@@ -207,7 +207,7 @@ Proposal:
 In an `xword-ocr` worktree on its own branch, a new harvest folder, so c1's state stays as it was:
 
 ```
-uv run xword-ocr harvest --folder ../newyorkworld-scans --pubid nyw \
+uv run --project ../xword-ocr-0.x xword-ocr harvest --folder ../newyorkworld-scans --pubid nyw \
   --fixes ../newyorkworld/fixes/fixes.toml --out harvests/nyw-s1 \
   --only milwaukee-sentinel-1913-12-21 milwaukee-sentinel-1913-12-28 … milwaukee-sentinel-1914-08-30 \
          kansas-farmer-and-mail-and-breeze-1914-02-14
