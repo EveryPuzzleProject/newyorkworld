@@ -1,5 +1,5 @@
 # Fixes for the New York World FUN harvest (xword-ocr harvests/nyw-c1).
-# See xword-ocr docs/fixing.md.
+# See xword-ocr docs/fixing.md (branch 0.x: the old pipeline that reads this file).
 #
 # The pages are Newspapers.com full pages of the papers that reprinted the World's
 # Sunday FUN section, described in newyorkworld-scans/pages.tsv (xword-ocr
@@ -19,7 +19,7 @@
 #   [page."minneapolis-journal-1914-02-15".0]
 #   include = true
 
-# Publication rules (xword-ocr pubrules.py). The project manager's proposal of 2026-11-12, which
+# Publication rules (xword-ocr 0.x pubrules.py). The project manager's proposal of 2026-11-12, which
 # the owner has not objected to; not yet the owner's own word. To take it back, delete this table
 # and run triage again.
 # No title is not a question for chain C1: the Journal's column headings ("Cross-Word Puzzles /
@@ -31,7 +31,7 @@
 untitled = { note = "the World's FUN printed its cross-word puzzle under the page's column heading, with no title of its own, in the issues of chain C1", from = "1914-02-01", to = "1914-08-09" }
 
 # The World's clue style: a clue names its word by the numbers printed in its two end squares
-# ("1-2 To unite in matrimony"); xword-ocr linkedends.py.
+# ("1-2 To unite in matrimony"); xword-ocr 0.x linkedends.py.
 [ocr]
 linked_ends = true
 # The clue lists are small type on big pages (2650 px): read each page in 2 x 2 pieces as well
