@@ -56,7 +56,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -64,6 +64,614 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 35: grid Milwaukee_Sentinel_1914_08_30_85.png, key The_Minneapolis_Journal_1914_09_06_61.jpg"
+  },
+  {
+   "at": "2026-12-11T22:20:29Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:21:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:31Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "328 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:33Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 49, loose 2, page only 7; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:33Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:34Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:35Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "328 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:36Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:53Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "328 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 49, loose 2, page only 7; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:09:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:10:58Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:10:59Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D13^Printed: reading 2 guessed “9-34” (printed as '9134' with no clear hyphen; MY runs between squares 59 and 34)",
+   "no box on the page for 14 clue(s): A48, A48^Printed, D2, D2^Printed, D4, D4^Printed, D13, D13^Printed, D15, D15^Printed, D23, D23^Printed",
+   "clue:A20^Printed: reading 1 proposes '10-64' be corrected to '60-64' (other: '1', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A36^Printed: reading 1 proposes '15-68' be corrected to '65-68' (other: '1', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D12^Printed: reading 1 proposes '8-36' be corrected to '58-36' (other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D2^Printed: reading 1 proposes '11-3' be corrected to '51-3' (other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D31^Printed: reading 1 proposes '12-47' be corrected to '42-47' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D3^Printed: reading 1 proposes '12-5' be corrected to '52-5' (other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D11"
+  ],
+  "settled_by_model": [
+   "clue:A32"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A28",
+    "printed": "Asumed",
+    "meant": "Assumed",
+    "by": "reading 1",
+    "why": "misprint? one s printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:A32",
+    "printed": "haviug",
+    "meant": "having",
+    "by": "reading 1",
+    "why": "misprint? turned n printed as u",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A20^Printed",
+    "printed": "10-64",
+    "meant": "60-64",
+    "by": "reading 1",
+    "why": "misprint? word runs between 60 and 64",
+    "class": "other: '1', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A36^Printed",
+    "printed": "15-68",
+    "meant": "65-68",
+    "by": "reading 1",
+    "why": "misprint? word runs between 65 and 68",
+    "class": "other: '1', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D12^Printed",
+    "printed": "8-36",
+    "meant": "58-36",
+    "by": "reading 1",
+    "why": "misprint? word runs between 58 and 36",
+    "class": "other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D2^Printed",
+    "printed": "11-3",
+    "meant": "51-3",
+    "by": "reading 1",
+    "why": "misprint? word runs between 51 and 3",
+    "class": "other: '1', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D31^Printed",
+    "printed": "12-47",
+    "meant": "42-47",
+    "by": "reading 1",
+    "why": "misprint? word runs between 42 and 47",
+    "class": "other: '1', other: '4'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D3^Printed",
+    "printed": "12-5",
+    "meant": "52-5",
+    "by": "reading 1",
+    "why": "misprint? word runs between 52 and 5",
+    "class": "other: '1', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A28",
+    "reading": 1,
+    "where": "A28",
+    "wrote": "Asumed name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Assumed name.",
+    "why": "misprint? one s printed"
+   },
+   {
+    "value": "clue:A32",
+    "reading": 1,
+    "where": "A32",
+    "wrote": "Large plant haviug a single trunk.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Large plant having a single trunk.",
+    "why": "misprint? turned n printed as u"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "A low, strong cart.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A low, strong caat.",
+    "why": "blot over the r of cart"
+   },
+   {
+    "value": "cell:r8c4",
+    "reading": 1,
+    "where": "cell r8c4",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "first letter of TREE in the key is malformed/smudged"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "_ at r6c15",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "a square",
+    "why": "puzzle diagram draws r6c15 as an enclosed box (right of 12); key row has 9 squares, no clue uses it"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 1,
+    "where": "D12^Printed",
+    "wrote": "8-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "58-36",
+    "why": "misprint? word runs between 58 and 36"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 1,
+    "where": "D13^Printed",
+    "wrote": "9-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "59-34",
+    "why": "printed 9134 (first digit 9 or 8, a 1 where the hyphen goes); word runs between 59 and 34"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "reading": 1,
+    "where": "D31^Printed",
+    "wrote": "12-47",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "42-47",
+    "why": "misprint? word runs between 42 and 47"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "reading": 1,
+    "where": "A20^Printed",
+    "wrote": "10-64",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "60-64",
+    "why": "misprint? word runs between 60 and 64"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "reading": 1,
+    "where": "A36^Printed",
+    "wrote": "15-68",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "65-68",
+    "why": "misprint? word runs between 65 and 68"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 1,
+    "where": "D2^Printed",
+    "wrote": "11-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "51-3",
+    "why": "misprint? word runs between 51 and 3"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 1,
+    "where": "D3^Printed",
+    "wrote": "12-5",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "52-5",
+    "why": "misprint? word runs between 52 and 5"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "reading": 2,
+    "where": "A20^Printed",
+    "wrote": "10-64",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "60-64",
+    "why": "misprint? BEGUN runs between squares 60 and 64; 10 is the end of DATA"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "reading": 2,
+    "where": "A36^Printed",
+    "wrote": "15-68",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "65-68",
+    "why": "misprint? ABAFT runs between squares 65 and 68; 15 starts TREE"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 2,
+    "where": "D2^Printed",
+    "wrote": "11-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "51-3",
+    "why": "misprint? OR runs between squares 51 and 3"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "12-5",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "52-5",
+    "why": "misprint? BOG runs between squares 52 and 5"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 2,
+    "where": "D12^Printed",
+    "wrote": "8-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "58-36",
+    "why": "misprint? OAR runs between squares 58 and 36"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 2,
+    "where": "D13^Printed",
+    "wrote": "9-34",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "9134 / 91-34 / 59-34",
+    "why": "printed as '9134' with no clear hyphen; MY runs between squares 59 and 34"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "reading": 2,
+    "where": "D31^Printed",
+    "wrote": "12-47",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "42-47",
+    "why": "misprint? SAPS runs between squares 42 and 47"
+   },
+   {
+    "value": "clue:A29^Printed",
+    "reading": 2,
+    "where": "A29^Printed",
+    "wrote": "13-14",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "18-14",
+    "why": "this type's 3 and 8 look alike; FILE runs 13-14"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "A low, strong cart.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A low, strong caat.",
+    "why": "r of 'cart' blotted by an ink mark"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 2,
+    "where": "A28",
+    "wrote": "Asumed name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? 'Asumed' for Assumed, written as printed"
+   },
+   {
+    "value": "cell:r8c4",
+    "reading": 2,
+    "where": "cell r8c4",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "odd broken glyph in the key for the T of TREE"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "It was sent in by S. Worcester of Biddle street, Milwaukee, Wis.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "whole sentence incl. 'who writes as follows:'",
+    "why": "credit is a sentence in the intro paragraph; cut point is a judgement"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D13^Printed",
+    "why": "reading 2 guessed “9-34” (printed as '9134' with no clear hyphen; MY runs between squares 59 and 34)"
+   },
+   {
+    "value": "clue:A48",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "why": "reading 1 proposes '10-64' be corrected to '60-64' (other: '1', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "reading 1 proposes '15-68' be corrected to '65-68' (other: '1', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "reading 1 proposes '8-36' be corrected to '58-36' (other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "reading 1 proposes '11-3' be corrected to '51-3' (other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "reading 1 proposes '12-47' be corrected to '42-47' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "reading 1 proposes '12-5' be corrected to '52-5' (other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c16": 11,
+   "r1c17": 12,
+   "r1c18": 13,
+   "r2c2": 14,
+   "r2c5": 15,
+   "r2c8": 16,
+   "r2c15": 17,
+   "r3c3": 18,
+   "r3c6": 19,
+   "r3c8": 20,
+   "r3c14": 21,
+   "r4c4": 22,
+   "r4c7": 23,
+   "r4c13": 24,
+   "r5c5": 25,
+   "r5c8": 26,
+   "r5c12": 27,
+   "r6c6": 28,
+   "r7c5": 29,
+   "r7c12": 30,
+   "r7c15": 31,
+   "r8c4": 32,
+   "r8c13": 33,
+   "r8c16": 34,
+   "r9c3": 35,
+   "r9c8": 36,
+   "r9c9": 37,
+   "r9c11": 38,
+   "r9c12": 39,
+   "r9c14": 40,
+   "r9c17": 41,
+   "r10c2": 42,
+   "r10c8": 43,
+   "r10c15": 44,
+   "r10c18": 45,
+   "r11c1": 46,
+   "r11c7": 47,
+   "r11c16": 48
+  },
+  "transcription": "sha256:7eeeaef5e569106279ed679041bdb8cbd777b8a64cc8c0a4573f7ff36def6149",
+  "inputs": {
+   "readings/1.xd": "sha256:45dbb78d24d7b2d79216394b1a24e9251bb65189b81c8cd105baf581e65912ac",
+   "readings/1.doubts.tsv": "sha256:956cacef522fa81a781c4ef63af5a256e5eaa4a9d5653210ca78a9abf7b481d6",
+   "readings/2.xd": "sha256:78cb0e0466d963fd7bbad2dea7d7c9478e93c03ae5aa62e722f9e1936c268763",
+   "readings/2.doubts.tsv": "sha256:578fc95c5dfed652bf4cb749d4bdbdb53fcf819f7d5e77757e6d20930267458a",
+   "compare.json": "sha256:8f1a5f97697cd1f02205ef8900e913800053f4c816876d7d570817829e83c55d",
+   "trace.json": "sha256:cd1b3a012e3e3f74da9cde5d644674a85cac23ab71eac8ca5f1982349a07b317",
+   "checks.json": "sha256:0d43d71f449c7149d5e528dad4b201bf4a87c614ee1baf3b8b56b7e4aa96c410",
+   "calls.jsonl": "sha256:40fca1582cea9373ddfcaaa440e264554a603de24c523b36cd19e78aee20e1b1",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

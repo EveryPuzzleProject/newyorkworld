@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:7b7c3738283f22e7799466c3448303df7c4f22af626510d4c5c0e77a8dfcd8c4",
+  "s2-leaf0000": "sha256:351f08cc6a99ce9daa3adb45e2f7e67e79f10afeba8b7fc6881bafdba16c7b2c"
+ },
+ "tokens": 1411574,
+ "seconds": 112.6,
+ "made": "2026-12-11T22:31:07Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ef5bb75017ed12b68a58c723d5aec85a827a600eec8b8407360a28451f5383a7",
+ "doubts": "sha256:a95ad99ee3a238b17c5284afa10f67c31bd3a431e4df64e897d3db36f00c84a5",
+ "notes": "GRID: 13x11 (counted on leaf0000: a stepped cross/diamond figure; 8 black squares in a ring around a small 5-square cross at the centre; 67 letter squares).\nNUMBER: 42 (\"No 42\" printed left of the grid, not in it; no centre panel).\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (the small filled figure under the No. 43 clue lists; its outline and black squares match No. 42 exactly). The large figure on that page is the new puzzle No. 43, not used.\nTitle: the heading \"CROSS-WORD PUZZLE\" sits upper right of the grid; \"No 42\" sits upper left; I joined them.\nClue labels: modern numbers computed by a script over my grid (allowed); every printed pair checked against the squares its word runs between; all 32 match, no misprinted pairs. The printed font makes 3 look like 8 (e.g. \"8-89\" read as 3-39 from the squares' printed numbers).\nSpecial squares: none. No letters printed in the blank grid. Every grid word has a printed clue.\nKey: r8c12 (last letter of ALTER / ENTER) is blotted and looks like B; written R.\nSELF-CHECK: script over out.xd: 32 slots (15 across, 17 down), 32 clues; every answer equals its slot's letters and length; clue numbers match the grid numbering; every printed pair names the word's end squares: OK.\n",
+ "usage": {
+  "input": 32,
+  "output": 11085,
+  "cache_write": 67114,
+  "cache_read": 1333343
+ },
+ "dollars": 0.8241,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

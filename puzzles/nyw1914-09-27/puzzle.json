@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -63,6 +63,768 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 39: grid The_Minneapolis_Journal_1914_09_27_49.jpg, key The_Minneapolis_Journal_1914_10_04_45.jpg"
+  },
+  {
+   "at": "2026-12-11T22:26:53Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:29:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "335 values agreed, 4 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:39Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 4, loose 4, page only 56; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:40Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:40Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 14 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "335 values agreed, 4 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 14 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:00Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "335 values agreed, 4 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:02Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 26, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:02Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:02Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 14 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 4 wait for a person"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A27: the readings differ (not adjudicated)",
+   "clue:A30: the readings differ (not adjudicated)",
+   "clue:A30^Printed: the readings differ (not adjudicated)",
+   "clue:A37: the readings differ (not adjudicated)",
+   "clue:A30: reading 1 guessed “A small piece.” (printed out of order: the line stands where 29-30 belongs but is labelled 33-34; two lines read 33-34, none 29-30; assigned by list position; text does not fit SEVER (misprint?))",
+   "clue:A35^Printed: reading 1 guessed “43-44” (label unreadable; taken from list position (the only slot left, JUROR 43-44 in the grid))",
+   "clue:D46^Printed: reading 1 guessed “52-86” (label smeared to blots; taken from the grid numbers of TOO (52 to 86))",
+   "clue:A35: reading 2 guessed “[unreadable]” (top half of the line cut off by a rule/fold line)",
+   "clue:A35^Printed: reading 2 guessed “43-44” (label unreadable; inferred from list order and grid numbers 43-44)",
+   "check no-text-twice: text twice: “A girl's name.”",
+   "no box on the page for 10 clue(s): A35, A35^Printed, A38, A38^Printed, D20, D20^Printed, D32, D32^Printed, D46, D46^Printed",
+   "clue:A30: reading 1 proposes 'A small piece.' be corrected to 'this line belongs to A37 (SCRAP), and A37's line to nobody' (a comma, a period, an apostrophe, other: '(', other: ')', other: '3', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A30^Printed: reading 1 proposes '33-34' be corrected to '29-30' (other: '0', other: '2', other: '3', other: '4', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A37: reading 1 proposes 'place.' be corrected to 'piece.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A1",
+   "clue:A19",
+   "clue:A36^Printed",
+   "clue:A39^Printed",
+   "clue:A41^Printed",
+   "clue:D46",
+   "clue:D46^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A30",
+    "printed": "A small piece.",
+    "meant": "this line belongs to A37 (SCRAP), and A37's line to nobody",
+    "by": "reading 1",
+    "why": "printed out of order: the line stands where 29-30 belongs but is labelled 33-34; two lines read 33-34, none 29-30; assigned by list position; text does not fit SEVER (misprint?)",
+    "class": "a comma, a period, an apostrophe, other: '(', other: ')', other: '3', other: '7'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A30^Printed",
+    "printed": "33-34",
+    "meant": "29-30",
+    "by": "reading 1",
+    "why": "misprint?: the word (SEVER) runs between 29 and 30; second of two lines labelled 33-34",
+    "class": "other: '0', other: '2', other: '3', other: '4', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A37",
+    "printed": "place.",
+    "meant": "piece.",
+    "by": "reading 1",
+    "why": "misprint?: possibly \"piece\"; the other 33-34 line reads \"A small piece.\"",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A27",
+   "clue:A30",
+   "clue:A30^Printed",
+   "clue:A37"
+  ],
+  "doubts": [
+   {
+    "value": "clue:A30",
+    "reading": 1,
+    "where": "A30",
+    "wrote": "A small piece.",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "this line belongs to A37 (SCRAP), and A37's line to nobody",
+    "why": "printed out of order: the line stands where 29-30 belongs but is labelled 33-34; two lines read 33-34, none 29-30; assigned by list position; text does not fit SEVER (misprint?)"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "reading": 1,
+    "where": "A30^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "29-30",
+    "why": "misprint?: the word (SEVER) runs between 29 and 30; second of two lines labelled 33-34"
+   },
+   {
+    "value": "clue:A37",
+    "reading": 1,
+    "where": "A37",
+    "wrote": "A small place.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small piece.",
+    "why": "misprint?: possibly \"piece\"; the other 33-34 line reads \"A small piece.\""
+   },
+   {
+    "value": "clue:A35",
+    "reading": 1,
+    "where": "A35",
+    "wrote": "[unreadable]",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "top half of the line cut off by a rule/smear; no word legible"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "reading": 1,
+    "where": "A35^Printed",
+    "wrote": "43-44",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label unreadable; taken from list position (the only slot left, JUROR 43-44 in the grid)"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 1,
+    "where": "D46",
+    "wrote": "An adverb of degree.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "An adverb of [unreadable]",
+    "why": "line heavily smeared; \"degree\" only a dark blot of about the right length"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 1,
+    "where": "D46^Printed",
+    "wrote": "52-86",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label smeared to blots; taken from the grid numbers of TOO (52 to 86)"
+   },
+   {
+    "value": "clue:A7",
+    "reading": 1,
+    "where": "A7",
+    "wrote": "A curved sword.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A ourved sword.",
+    "why": "the c looks open like an o"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "An affirmative motion of the head.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "middle of \"motion\" broken (mo..on)"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "One who visits.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"visits\" blotted"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 1,
+    "where": "A15",
+    "wrote": "Corn storehouses.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"storehouses\" blotted at end"
+   },
+   {
+    "value": "clue:A43",
+    "reading": 1,
+    "where": "A43",
+    "wrote": "Placid.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "clue looks odd for SET but reads Placid (misprint?)"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "reading": 1,
+    "where": "A36^Printed",
+    "wrote": "21-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "21-1",
+    "why": "second number broken; word MALE runs 21 to 22"
+   },
+   {
+    "value": "clue:A39^Printed",
+    "reading": 1,
+    "where": "A39^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "28-2",
+    "why": "numbers broken; word ICE runs 23 to 24"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "reading": 1,
+    "where": "A44^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-26",
+    "why": "first number blotted; word ME runs 25 to 26"
+   },
+   {
+    "value": "clue:A41^Printed",
+    "reading": 1,
+    "where": "A41^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word EEL runs 35 to 36"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "16-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "18-24",
+    "why": "a rule runs through the label"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "reading": 1,
+    "where": "D26^Printed",
+    "wrote": "28-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "88-86",
+    "why": "numbers blurred; printed with a space, not a hyphen"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 1,
+    "where": "D8^Printed",
+    "wrote": "69-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "60-9",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D50^Printed",
+    "reading": 1,
+    "where": "D50^Printed",
+    "wrote": "53-83",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "63-83",
+    "why": "first digit blurred"
+   },
+   {
+    "value": "clue:D48",
+    "reading": 1,
+    "where": "D48",
+    "wrote": "Meaning king.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"king\" blotted"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 1,
+    "where": "D52",
+    "wrote": "A personal pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"pronoun\" blotted"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 2,
+    "where": "A1",
+    "wrote": "One who visits.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "last word blotted by heavy ink; 'visits' from traces and answer"
+   },
+   {
+    "value": "clue:A7",
+    "reading": 2,
+    "where": "A7",
+    "wrote": "A curved sword.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A ourved sword.",
+    "why": "c of curved prints like o"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "An affirmative motion of the head.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "'motion' partly faded"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 2,
+    "where": "A27",
+    "wrote": "A domestic fowl",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A domestic fowl.",
+    "why": "no period visible, may be faded"
+   },
+   {
+    "value": "clue:A35",
+    "reading": 2,
+    "where": "A35",
+    "wrote": "[unreadable]",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "top half of the line cut off by a rule/fold line"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "reading": 2,
+    "where": "A35^Printed",
+    "wrote": "43-44",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label unreadable; inferred from list order and grid numbers 43-44"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "reading": 2,
+    "where": "A36^Printed",
+    "wrote": "21-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "21-1",
+    "why": "second number damaged"
+   },
+   {
+    "value": "clue:A39^Printed",
+    "reading": 2,
+    "where": "A39^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "23-2",
+    "why": "second number truncated"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "reading": 2,
+    "where": "A44^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-26",
+    "why": "first number smudged"
+   },
+   {
+    "value": "clue:A41^Printed",
+    "reading": 2,
+    "where": "A41^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "86-36",
+    "why": "first number smudged"
+   },
+   {
+    "value": "clue:A37",
+    "reading": 2,
+    "where": "A37",
+    "wrote": "A small piece.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small place.",
+    "why": "two clues printed with label 33-34 ('A small piece.' and 'A small place.'); 29-30 SEVER has none; misprint?"
+   },
+   {
+    "value": "clue:A55",
+    "reading": 2,
+    "where": "A55",
+    "wrote": "Loosened.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "L broken in print"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "64-5",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "61-5",
+    "why": "4 faint"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 2,
+    "where": "D8",
+    "wrote": "Third person singular of to be.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Third person singular of to be",
+    "why": "end of line blotted; period not clearly visible"
+   },
+   {
+    "value": "clue:D45^Printed",
+    "reading": 2,
+    "where": "D45^Printed",
+    "wrote": "51-84",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit damaged"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 2,
+    "where": "D46",
+    "wrote": "An adverb of degree.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "line struck through by rule; last word blotted"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 2,
+    "where": "D46^Printed",
+    "wrote": "52-86",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted; grid squares 52 and 86 bound TOO"
+   },
+   {
+    "value": "clue:D47",
+    "reading": 2,
+    "where": "D47",
+    "wrote": "A partner.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word blotted"
+   },
+   {
+    "value": "clue:D48",
+    "reading": 2,
+    "where": "D48",
+    "wrote": "Meaning king.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "'king' blotted"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 2,
+    "where": "D52",
+    "wrote": "A personal pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "'pronoun' blotted"
+   },
+   {
+    "value": "clue:D52^Printed",
+    "reading": 2,
+    "where": "D52^Printed",
+    "wrote": "59-88",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "58-88",
+    "why": "9 looks like 8"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A27",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A30",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A37",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A30",
+    "why": "reading 1 guessed “A small piece.” (printed out of order: the line stands where 29-30 belongs but is labelled 33-34; two lines read 33-34, none 29-30; assigned by list position; text does not fit SEVER (misprint?))"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "reading 1 guessed “43-44” (label unreadable; taken from list position (the only slot left, JUROR 43-44 in the grid))"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "why": "reading 1 guessed “52-86” (label smeared to blots; taken from the grid numbers of TOO (52 to 86))"
+   },
+   {
+    "value": "clue:A35",
+    "why": "reading 2 guessed “[unreadable]” (top half of the line cut off by a rule/fold line)"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "reading 2 guessed “43-44” (label unreadable; inferred from list order and grid numbers 43-44)"
+   },
+   {
+    "value": "clue:A35",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30",
+    "why": "reading 1 proposes 'A small piece.' be corrected to 'this line belongs to A37 (SCRAP), and A37's line to nobody' (a comma, a period, an apostrophe, other: '(', other: ')', other: '3', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "why": "reading 1 proposes '33-34' be corrected to '29-30' (other: '0', other: '2', other: '3', other: '4', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A37",
+    "why": "reading 1 proposes 'place.' be corrected to 'piece.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c4": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c11": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r1c14": 10,
+   "r1c15": 11,
+   "r1c16": 12,
+   "r2c1": 13,
+   "r2c4": 14,
+   "r2c12": 15,
+   "r2c19": 16,
+   "r3c1": 17,
+   "r3c2": 18,
+   "r3c5": 19,
+   "r3c10": 20,
+   "r3c13": 21,
+   "r3c18": 22,
+   "r4c1": 23,
+   "r4c3": 24,
+   "r4c9": 25,
+   "r4c11": 26,
+   "r4c17": 27,
+   "r5c1": 28,
+   "r5c4": 29,
+   "r5c8": 30,
+   "r5c12": 31,
+   "r5c16": 32,
+   "r6c1": 33,
+   "r6c7": 34,
+   "r6c15": 35,
+   "r7c1": 36,
+   "r7c8": 37,
+   "r7c16": 38,
+   "r8c1": 39,
+   "r8c6": 40,
+   "r8c9": 41,
+   "r8c14": 42,
+   "r8c17": 43,
+   "r9c1": 44,
+   "r9c5": 45,
+   "r9c7": 46,
+   "r9c13": 47,
+   "r9c15": 48,
+   "r9c18": 49,
+   "r10c4": 50,
+   "r10c8": 51,
+   "r10c12": 52,
+   "r10c16": 53,
+   "r11c3": 54,
+   "r11c11": 55
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:4aec5696cde42b884d85efd366757a721308be61597d9b0d0e3de55b6c20b4ce",
+  "inputs": {
+   "readings/1.xd": "sha256:7acaa25f73c705e864fff7b0de71188373db30db8a90911bc67cf5e4f42ee146",
+   "readings/1.doubts.tsv": "sha256:95c1e53bd318d5a8cdfe6a811adc6af73b855aefdbf914c95a4bc0ce3f5d73bd",
+   "readings/2.xd": "sha256:7f3870385217dcca5cb1eefdab25e6a07e69316e1fa004246e16cd3eaba22a50",
+   "readings/2.doubts.tsv": "sha256:40b363c523f5c4b28c1eba1033d069f393c9564e42085a671f054ef0045dfcc7",
+   "compare.json": "sha256:e56df7c7be0b9d2af1289308efe2e56cbb11c04642788124f82de463761da315",
+   "trace.json": "sha256:54d9e34d518d869e2e5d18c1e11689130653822ccb671315ce8259708e414699",
+   "checks.json": "sha256:5288b9e97ccca6efa81de574541fe9d4d7a4bbceb89726efa76e70f903bb5aa9",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

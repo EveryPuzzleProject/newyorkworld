@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T23:10:12Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:437d72e1c86d8b22b60ce7a9eacac7277fb8d0539f5e5d15e647ff4cc24ea027",
+  "readings/2.xd": "sha256:467d1e4bd5d188f56627cb265bf8c1515acad2af61ade262c4ea911ccfe45140"
+ },
+ "counts": {
+  "values": 629,
+  "agreed": 627,
+  "differ": 2,
+  "agreement": 0.9968,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 441
+   },
+   "clue": {
+    "values": 184,
+    "agreed": 182
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A63",
+   "kind": "clue",
+   "values": {
+    "1": "To have a purpose..",
+    "2": "To have a purpose."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D13^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "1-20",
+    "2": "1-12"
+   },
+   "settled": null
+  }
+ ]
+}

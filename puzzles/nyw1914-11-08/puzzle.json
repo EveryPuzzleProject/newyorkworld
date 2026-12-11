@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -63,6 +63,969 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 45: grid The_Minneapolis_Journal_1914_11_08_33.jpg, key The_Minneapolis_Journal_1914_11_15_35.jpg"
+  },
+  {
+   "at": "2026-12-11T22:46:34Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:47:31Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:45Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "757 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:46Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 1, loose 4, page only 111; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: seven separate figures (diamonds/crosses) under one title and one clue list; placed on one lattice by their printed positions, approximately (lattices of the figures do not align exactly); reading 2: seven separate diagrams (No. 45 is a group of figures numbered 1-132 in one series); placed on one lattice by snapping their page positions; the figures are not exactly on a common lattice",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "757 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: seven separate figures (diamonds/crosses) under one title and one clue list; placed on one lattice by their printed positions, approximately (lattices of the figures do not align exactly); reading 2: seven separate diagrams (No. 45 is a group of figures numbered 1-132 in one series); placed on one lattice by snapping their page positions; the figures are not exactly on a common lattice",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:10:08Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "757 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:10Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 58, loose 33, page only 25; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:10Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: seven separate figures (diamonds/crosses) under one title and one clue list; placed on one lattice by their printed positions, approximately (lattices of the figures do not align exactly); reading 2: seven separate diagrams (No. 45 is a group of figures numbered 1-132 in one series); placed on one lattice by snapping their page positions; the figures are not exactly on a common lattice",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: seven separate figures (diamonds/crosses) under one title and one clue list; placed on one lattice by their printed positions, approximately (lattices of the figures do not align exactly); reading 2: seven separate diagrams (No. 45 is a group of figures numbered 1-132 in one series); placed on one lattice by snapping their page positions; the figures are not exactly on a common lattice"
+  ],
+  "waits": [
+   "clue:A91: the readings differ (not adjudicated)",
+   "clue:D61: the readings differ (not adjudicated)",
+   "clue:D55^Printed: reading 1 guessed “23-15” (first number blotted out; word runs 23-15)",
+   "clue:A55^Printed: reading 1 guessed “23-11” (first number blotted out; word runs 23-11)",
+   "cell:r8c1: reading 2 guessed “M” (key square inked over; MUM for Silence; trace could be H)",
+   "check no-text-twice: text twice: “A preposition.”",
+   "no box on the page for 50 clue(s): A4, A4^Printed, A10, A10^Printed, A14, A14^Printed, A17, A17^Printed, A22, A22^Printed, A31, A31^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r10c3",
+   "cell:r11c4",
+   "cell:r1c18",
+   "cell:r6c3",
+   "cell:r8c1",
+   "cell:r8c3",
+   "clue:A55^Printed",
+   "clue:D54^Printed",
+   "clue:D55^Printed",
+   "clue:D57",
+   "clue:D61",
+   "clue:D61^Printed",
+   "clue:D63^Printed",
+   "clue:D70"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A91",
+   "clue:D61"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "several diagrams",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "seven separate figures (diamonds/crosses) under one title and one clue list; placed on one lattice by their printed positions, approximately (lattices of the figures do not align exactly)"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Cross-Word Puzzles--No. 45",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cross-Word Puzzles-No. 45",
+    "why": "dash between Puzzles and No. may be a short hyphen"
+   },
+   {
+    "value": "clue:A45",
+    "reading": 1,
+    "where": "A45",
+    "wrote": "To color. ~ DEY",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "DYE",
+    "why": "misprint? key prints DEY; crossings DELAY and YAK require it"
+   },
+   {
+    "value": "cell:r8c1",
+    "reading": 1,
+    "where": "cell r8c1",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "H",
+    "why": "faint key letter; looks like H or M, MUM fits Silence and crossing letter matches the M of TOMES"
+   },
+   {
+    "value": "cell:r1c18",
+    "reading": 1,
+    "where": "cell r1c18",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "H",
+    "why": "top letter of big diamond key blurred, looks like H; MENU fits Bill of fare"
+   },
+   {
+    "value": "cell:r10c3",
+    "reading": 1,
+    "where": "cell r10c3",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first letter of SWORD in key very faint"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "3-19",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-19",
+    "why": "first digit blurred; word runs 3-19"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "reading": 1,
+    "where": "D31^Printed",
+    "wrote": "4-12",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "4-13",
+    "why": "last digit blurred; word runs 4-12"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "reading": 1,
+    "where": "A22^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 1,
+    "where": "A48^Printed",
+    "wrote": "21-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "21-0",
+    "why": "second number looks like 0; word runs 21-9"
+   },
+   {
+    "value": "clue:D54^Printed",
+    "reading": 1,
+    "where": "D54^Printed",
+    "wrote": "22-14",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word runs 22-14"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "reading": 1,
+    "where": "D55^Printed",
+    "wrote": "23-15",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted out; word runs 23-15"
+   },
+   {
+    "value": "clue:A55^Printed",
+    "reading": 1,
+    "where": "A55^Printed",
+    "wrote": "23-11",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted out; word runs 23-11"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "reading": 1,
+    "where": "D63^Printed",
+    "wrote": "24-16",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word runs 24-16"
+   },
+   {
+    "value": "clue:A77^Printed",
+    "reading": 1,
+    "where": "A77^Printed",
+    "wrote": "101-105",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "101-103",
+    "why": "last digit 3 or 5 unclear; word runs 101 to the square right of it"
+   },
+   {
+    "value": "clue:D68^Printed",
+    "reading": 1,
+    "where": "D68^Printed",
+    "wrote": "103-104",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "105-104",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:D78^Printed",
+    "reading": 1,
+    "where": "D78^Printed",
+    "wrote": "105-106",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "103-106",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:A51^Printed",
+    "reading": 1,
+    "where": "A51^Printed",
+    "wrote": "116-128",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number smudged"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 1,
+    "where": "D61^Printed",
+    "wrote": "131-123",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "131-128",
+    "why": "second number smudged"
+   },
+   {
+    "value": "clue:D61",
+    "reading": 1,
+    "where": "D61",
+    "wrote": "Used in a boat",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Used in a boat.",
+    "why": "end of line smudged; period not seen"
+   },
+   {
+    "value": "clue:D72",
+    "reading": 1,
+    "where": "D72",
+    "wrote": "A thick stick",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A thick stick.",
+    "why": "no period seen"
+   },
+   {
+    "value": "clue:D43",
+    "reading": 1,
+    "where": "D43",
+    "wrote": "Attempt",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Attempt.",
+    "why": "no period seen"
+   },
+   {
+    "value": "clue:A74",
+    "reading": 1,
+    "where": "A74",
+    "wrote": "To take in sail",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To take in sail.",
+    "why": "no period seen"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 1,
+    "where": "D19",
+    "wrote": "An area.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An-area.",
+    "why": "mark between An and area, probably a smudge"
+   },
+   {
+    "value": "clue:A80",
+    "reading": 1,
+    "where": "A80",
+    "wrote": "Sullenness. ~ GLOAM",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "tiny type in key"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 1,
+    "where": "D57",
+    "wrote": "French historian (17th century). ~ YVES",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "clue word historian blotted"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "seven separate figures on one grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "figures in another arrangement",
+    "why": "seven separate diagrams (No. 45 is a group of figures numbered 1-132 in one series); placed on one lattice by snapping their page positions; the figures are not exactly on a common lattice"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "15x35 with seven figures",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "other relative placement of figures",
+    "why": "relative placement of the seven figures snapped from the page; changes modern numbering"
+   },
+   {
+    "value": "cell:r1c18",
+    "reading": 2,
+    "where": "cell r1c18",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "H",
+    "why": "key letter worn, looks like H; MENU for Bill of fare"
+   },
+   {
+    "value": "cell:r8c1",
+    "reading": 2,
+    "where": "cell r8c1",
+    "wrote": "M",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "H",
+    "why": "key square inked over; MUM for Silence; trace could be H"
+   },
+   {
+    "value": "cell:r8c3",
+    "reading": 2,
+    "where": "cell r8c3",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "H",
+    "why": "key letter blurred; TOMES crossing"
+   },
+   {
+    "value": "cell:r6c3",
+    "reading": 2,
+    "where": "cell r6c3",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter faint; TIMES/TOMES"
+   },
+   {
+    "value": "cell:r10c3",
+    "reading": 2,
+    "where": "cell r10c3",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square blotted; SWORD/TOMES"
+   },
+   {
+    "value": "cell:r11c4",
+    "reading": 2,
+    "where": "cell r11c4",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "C",
+    "why": "key square blotted; OUT/TWO"
+   },
+   {
+    "value": "cell:r6c10",
+    "reading": 2,
+    "where": "cell r6c10",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "small blurred key letter; TAKING"
+   },
+   {
+    "value": "cell:r15c26",
+    "reading": 2,
+    "where": "cell r15c26",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "small blurred key letter; COBRAS"
+   },
+   {
+    "value": "clue:A45",
+    "reading": 2,
+    "where": "A45",
+    "wrote": "DEY",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "DYE",
+    "why": "misprint? key prints DEY for To color; crossings END, DELAY, YAK agree"
+   },
+   {
+    "value": "clue:A80",
+    "reading": 2,
+    "where": "A80",
+    "wrote": "GLOAM",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "GLOOM",
+    "why": "misprint? Sullenness suggests GLOOM; key reads GLOAM"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "3-19",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-19",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "reading": 2,
+    "where": "A22^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 2,
+    "where": "A48^Printed",
+    "wrote": "21-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "21-0",
+    "why": "second number reads like 0; word runs 21 to 9"
+   },
+   {
+    "value": "clue:D54^Printed",
+    "reading": 2,
+    "where": "D54^Printed",
+    "wrote": "22-14",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number smudged"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "reading": 2,
+    "where": "D55^Printed",
+    "wrote": "23-15",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted out; word runs 23 to 15"
+   },
+   {
+    "value": "clue:A55^Printed",
+    "reading": 2,
+    "where": "A55^Printed",
+    "wrote": "23-11",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted out; word runs 23 to 11"
+   },
+   {
+    "value": "clue:A51^Printed",
+    "reading": 2,
+    "where": "A51^Printed",
+    "wrote": "116-128",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "110-128",
+    "why": "first number smudged"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 2,
+    "where": "D61^Printed",
+    "wrote": "131-123",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number blotted; word runs 131 to 123"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 2,
+    "where": "D19",
+    "wrote": "An area.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An-area.",
+    "why": "mark between words looks like a hyphen, probably a smudge"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 2,
+    "where": "D57",
+    "wrote": "French historian (17th century).",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "historian blotted"
+   },
+   {
+    "value": "clue:D61",
+    "reading": 2,
+    "where": "D61",
+    "wrote": "Used in a boat.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Used in a boat",
+    "why": "end of line blotted; period not visible"
+   },
+   {
+    "value": "clue:D70",
+    "reading": 2,
+    "where": "D70",
+    "wrote": "To put down.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "down blotted"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A91",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D61",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "why": "reading 1 guessed “23-15” (first number blotted out; word runs 23-15)"
+   },
+   {
+    "value": "clue:A55^Printed",
+    "why": "reading 1 guessed “23-11” (first number blotted out; word runs 23-11)"
+   },
+   {
+    "value": "cell:r8c1",
+    "why": "reading 2 guessed “M” (key square inked over; MUM for Silence; trace could be H)"
+   },
+   {
+    "value": "clue:A4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A10",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A42",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A44",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A65",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A65^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A67",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A67^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A69",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A69^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A79",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A79^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A82",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A82^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D29",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D29^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D55",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D80",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D80^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c10": 1,
+   "r1c18": 2,
+   "r1c26": 3,
+   "r2c9": 4,
+   "r2c11": 5,
+   "r2c17": 6,
+   "r2c19": 7,
+   "r2c25": 8,
+   "r2c27": 9,
+   "r3c8": 10,
+   "r3c12": 11,
+   "r3c16": 12,
+   "r3c20": 13,
+   "r3c24": 14,
+   "r3c28": 15,
+   "r4c5": 16,
+   "r4c8": 17,
+   "r4c15": 18,
+   "r4c21": 19,
+   "r4c24": 20,
+   "r4c31": 21,
+   "r5c4": 22,
+   "r5c6": 23,
+   "r5c9": 24,
+   "r5c14": 25,
+   "r5c19": 26,
+   "r5c22": 27,
+   "r5c25": 28,
+   "r5c30": 29,
+   "r5c32": 30,
+   "r6c3": 31,
+   "r6c7": 32,
+   "r6c13": 33,
+   "r6c20": 34,
+   "r6c23": 35,
+   "r6c29": 36,
+   "r6c33": 37,
+   "r7c2": 38,
+   "r7c6": 39,
+   "r7c8": 40,
+   "r7c12": 41,
+   "r7c21": 42,
+   "r7c24": 43,
+   "r7c28": 44,
+   "r7c32": 45,
+   "r7c34": 46,
+   "r8c1": 47,
+   "r8c7": 48,
+   "r8c11": 49,
+   "r8c22": 50,
+   "r8c27": 51,
+   "r8c33": 52,
+   "r9c2": 53,
+   "r9c4": 54,
+   "r9c6": 55,
+   "r9c12": 56,
+   "r9c15": 57,
+   "r9c21": 58,
+   "r9c28": 59,
+   "r9c30": 60,
+   "r9c32": 61,
+   "r10c3": 62,
+   "r10c5": 63,
+   "r10c10": 64,
+   "r10c13": 65,
+   "r10c16": 66,
+   "r10c20": 67,
+   "r10c26": 68,
+   "r10c29": 69,
+   "r10c31": 70,
+   "r11c4": 71,
+   "r11c9": 72,
+   "r11c11": 73,
+   "r11c14": 74,
+   "r11c17": 75,
+   "r11c19": 76,
+   "r11c25": 77,
+   "r11c27": 78,
+   "r11c30": 79,
+   "r12c8": 80,
+   "r12c12": 81,
+   "r12c15": 82,
+   "r12c18": 83,
+   "r12c24": 84,
+   "r12c28": 85,
+   "r13c8": 86,
+   "r13c16": 87,
+   "r13c24": 88,
+   "r14c9": 89,
+   "r14c17": 90,
+   "r14c25": 91
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:81b70d49d57fbb8b4bd7659e6f8c40eba838c54ffe886755e8cabd49c35ab1f5",
+  "inputs": {
+   "readings/1.xd": "sha256:364fb6805feb5efa53ea8a208e2e3050e74d35eceb7201182d3ba651e83b7185",
+   "readings/1.doubts.tsv": "sha256:20b90d26a54a524e87ff14ae63b6be436a616585b53679f3c586d136f9c7bce0",
+   "readings/2.xd": "sha256:0c63747982562fdeb089a3d3c141d9bcccb18261135c12847825a25de1d0839d",
+   "readings/2.doubts.tsv": "sha256:1dc5d2b4447e678bf2f5f5edcc45f01475b779671169c18c2c7cab403bceb8b3",
+   "compare.json": "sha256:bd1e12231cfa8aa705940b7a5ef5d3627f6da88c221afbc136d364cb34c5f815",
+   "trace.json": "sha256:937d7773a0cca0495a6344a8be1e7708bd2db779dede03c3c16e06055adaf7a2",
+   "checks.json": "sha256:1438897389553b45342e75d0fd58440a55d5cdb2df8f9e1507a34e9527884475",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

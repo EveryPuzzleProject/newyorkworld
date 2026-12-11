@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T23:10:08Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:364fb6805feb5efa53ea8a208e2e3050e74d35eceb7201182d3ba651e83b7185",
+  "readings/2.xd": "sha256:0c63747982562fdeb089a3d3c141d9bcccb18261135c12847825a25de1d0839d"
+ },
+ "counts": {
+  "values": 759,
+  "agreed": 757,
+  "differ": 2,
+  "agreement": 0.9974,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 525,
+    "agreed": 525
+   },
+   "clue": {
+    "values": 232,
+    "agreed": 230
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A91",
+   "kind": "clue",
+   "values": {
+    "1": "Baseball enthusiast.",
+    "2": "Baseball enthusiast"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D61",
+   "kind": "clue",
+   "values": {
+    "1": "Used in a boat",
+    "2": "Used in a boat."
+   },
+   "settled": null
+  }
+ ]
+}

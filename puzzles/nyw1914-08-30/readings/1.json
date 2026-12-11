@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0001": "sha256:f76c025e89658823996051ac7bb6cc670aa6e942579baaf9dc1e87914343058b",
+  "s2-leaf0000": "sha256:7146c3af6525fbcff7701faff9e53e922544c0b8c6dfb3f62bf24830f6b1d9dd"
+ },
+ "tokens": 2777079,
+ "seconds": 223.6,
+ "made": "2026-12-11T22:21:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:45dbb78d24d7b2d79216394b1a24e9251bb65189b81c8cd105baf581e65912ac",
+ "doubts": "sha256:956cacef522fa81a781c4ef63af5a256e5eaa4a9d5653210ca78a9abf7b481d6",
+ "notes": "GRID: 19x11 (across by down), an hourglass/X figure: rows 1 and 11 are 19 wide, each row inward is one square shorter at each end, row 6 is 9 squares (cols 6-14). Shaded checkered blocks form the X; written as # inside the outline (they are lattice blocks between words), positions outside the outline as _.\nNUMBER: 35 (from the title \"FUN'S CROSS-WORD PUZZLES, NO. 35\"; none printed inside the grid).\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-word Puzzle\" (Minneapolis Journal, Sept. 6, 1914), the filled hourglass figure ROBE TRANSIT DOME ... HEEL FEDERAL ATOM; its outline matches this puzzle and every printed pair resolves to a word of it. The empty \"No 36\" figure on that page is the next puzzle, not used.\nPuzzle diagram oddity: at r6c15 (right of the square numbered 12) the diagram's lines enclose a box; the key has no square there and no clue uses it, so it is written _ (doubt listed). At r6c5 there is only an ink blot, no box.\nPrinted labels: seven pairs have a lost leading digit (8-36 for 58-36, 9134 for 59-34, 12-47 for 42-47, 10-64 for 60-64, 15-68 for 65-68, 11-3 for 51-3, 12-5 for 52-5); written as printed, listed in doubts.\nClue typeface prints e much like o and 3 like 8; read as e and 3. \"Asumed\" and \"haviug\" kept as printed.\nEvery word in the grid has a printed clue. Byline taken from the introductory paragraph (\"It was sent in by S. Worcester of Biddle street, Milwaukee, Wis., who writes as follows:\").\nModern numbering computed and checked with a script (work/build.py).\nSELF-CHECK: script over out.xd: 27 across / 31 down slots, 27 / 31 clues; every answer matches its slot's letters and length; clue numbers match the grid's numbering: all OK.\n",
+ "usage": {
+  "input": 56,
+  "output": 22349,
+  "cache_write": 119509,
+  "cache_read": 2635165
+ },
+ "dollars": 1.5718,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

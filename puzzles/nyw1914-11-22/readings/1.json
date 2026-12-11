@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:39bd5890efb44ac4f1fdb262f32377878889d9dff26d7f7162e376d894b67153",
+  "s2-leaf0000": "sha256:ce8a8676782e357f5e017da7d96982b66a4a7a848be23b3becb252523695085e"
+ },
+ "tokens": 985105,
+ "seconds": 113.1,
+ "made": "2026-12-11T22:49:27Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:994de4f013a98930f2feae7da39c13db147233754cf4d8ecc39a5d1a2f855426",
+ "doubts": "sha256:38054c58c20f7c7bae1f40cb84d54619221d27582e9ec9c86cd0c1b0d6ab7532",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond with a turkey picture over the centre.\nNUMBER: 47 (\"No 47\" printed beside the grid, under \"FUN'S\"; not in the centre).\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE (diamond outline with the same centre cross gap; the other puzzle on that page is No 48, not this one).\n- Centre: the turkey picture covers r5c7, r6c6-8, r7c5-9, r8c6-8, r9c7; the key leaves the same positions empty. Written `_`.\n- No byline or credit line printed; Author/Byline omitted.\n- No circled or shaded squares. No words without clues.\n- Printed grid numbers in end squares: 13 (r6c5) and 15 (r6c12) are hard to tell apart in the grid; went by clue list (12-13 SLED, 14-15 TORN, 15-23 NED).\n- Printed pairs 22-22 (BLED, should be 22-23) and 22-23 (PIE, should be 32-33) look misprinted/blurred; listed in doubts.\n- Modern numbering was checked with a script (work/build.py).\nSELF-CHECK: script over out.xd: 16 across + 16 down clues = 16 + 16 slots; every answer matches its slot letters and length; clue numbers equal the grid's modern numbering. OK.\n",
+ "usage": {
+  "input": 22,
+  "output": 11939,
+  "cache_write": 70218,
+  "cache_read": 902926
+ },
+ "dollars": 0.7705,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

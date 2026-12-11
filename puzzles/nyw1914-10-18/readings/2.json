@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:7b7c3738283f22e7799466c3448303df7c4f22af626510d4c5c0e77a8dfcd8c4",
+  "s2-leaf0000": "sha256:351f08cc6a99ce9daa3adb45e2f7e67e79f10afeba8b7fc6881bafdba16c7b2c"
+ },
+ "tokens": 1520289,
+ "seconds": 119.4,
+ "made": "2026-12-11T22:32:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5588e7a36636a08093e963837fb937d2f205e3588709aacf15f18c98c0e8eea3",
+ "doubts": "sha256:4f86fc96c938b0f8e4b43f1f0a7e2c8dc1602f4272b1279351efa024454ed126",
+ "notes": "GRID: 13x11 (13 across, 11 down). Diamond/cross figure: rows of 1, 3, 5, 11, 11, 13, 11, 11, 5, 3, 1 squares; 8 black squares around the centre (a ring around the centre square). 75 squares, 67 letter squares.\nNUMBER: 42 (printed \"No 42\" to the left of the grid, not inside it).\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (the small filled figure in the centre column below the No. 43 clues). Its outline (1-3-5-11-11-13-11-11-5-3-1 with the same 8 black squares) matches No. 42; every printed clue pair matches the key's words. The large No. 43 grid on that page is the new puzzle, not used.\nTitle: heading printed beside the grid as \"CROSS- WORD PUZZLE\" with \"No 42\" to the left; written together. No byline or author printed.\nNo special (circled/shaded) letter squares. No letters printed in the blank puzzle. Every word in the grid has a printed clue.\nLayout: the clue list is two columns in no Across/Down order; each clue mapped to its slot by the printed square pair. Labels are as printed; D8's \"4-12\" has a blotted second digit.\nKey: bottom square (r11c7) is cut off at its lower edge; letter read as D (top of the letter visible), supported by LID.\nNumbering: modern numbers computed with a small script over the grid (work/check.py) and used for the A/D labels.\nSELF-CHECK: script work/check.py over out.xd: grid 13x11, rows equal length; 32 slots, 32 clues (15 across, 17 down); every answer matches its slot's letters and length; no missing or extra clue labels.\n",
+ "usage": {
+  "input": 34,
+  "output": 11900,
+  "cache_write": 66929,
+  "cache_read": 1441426
+ },
+ "dollars": 0.8611,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

@@ -1,0 +1,66 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T23:10:10Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:2480146cb84b97391b8dc37d05dad741215c1e996e8698874fc31518fdad7c3e",
+  "readings/2.xd": "sha256:01292389c29d88c02e649b04a47b1c5ad3cee2c9c2ef43585c2d88b50d6c7bf5"
+ },
+ "counts": {
+  "values": 429,
+  "agreed": 426,
+  "differ": 3,
+  "agreement": 0.993,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 289
+   },
+   "clue": {
+    "values": 136,
+    "agreed": 134
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "FUN'S CROSS-WORD PUZZLE No 46",
+    "2": "FUN'S CROSS-WORD PUZZLE No. 46"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A10",
+   "kind": "clue",
+   "values": {
+    "1": "Loam.",
+    "2": "Lean."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D17^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "16-32",
+    "2": "16-33"
+   },
+   "settled": null
+  }
+ ]
+}

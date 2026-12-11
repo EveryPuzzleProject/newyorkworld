@@ -1,0 +1,75 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T23:10:04Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:ef5bb75017ed12b68a58c723d5aec85a827a600eec8b8407360a28451f5383a7",
+  "readings/2.xd": "sha256:5588e7a36636a08093e963837fb937d2f205e3588709aacf15f18c98c0e8eea3"
+ },
+ "counts": {
+  "values": 209,
+  "agreed": 208,
+  "differ": 1,
+  "agreement": 0.9952,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 143,
+    "agreed": 143
+   },
+   "clue": {
+    "values": 64,
+    "agreed": 63
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A22",
+   "kind": "clue",
+   "values": {
+    "1": "An idle fancy.",
+    "2": "An idle fancy,"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "An idle fancy,",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:95f432b237cff8addc142bc529412b51d9566f920fbfdb3898f15601046258bf"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5 (Agent subagent)",
+  "tokens": 573739,
+  "seconds": 16.5,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 16,
+   "output": 1222,
+   "cache_write": 38490,
+   "cache_read": 534011
+  },
+  "dollars": 0.3238,
+  "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+ }
+}

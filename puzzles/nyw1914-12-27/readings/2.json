@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc",
+  "s2-leaf0000": "sha256:2e7b59db93aeefd9d5aea62b760e4fd4ad1b85ea4c58c2c23f0035eac0f913ed"
+ },
+ "tokens": 1075997,
+ "seconds": 97.3,
+ "made": "2026-12-11T23:02:07Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:95c496897a766823523d483f0f57702ce984849824e7fd1017ecb7f43e49fdac",
+ "doubts": "sha256:f9c55efcff589871ecd1e5f7cdb957b6479612666c4a3656e8ad1b0006e07513",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond with a cross-shaped blank centre (rows 5-9) and single squares at top and bottom; 64 letter squares.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to last week's cross-wo[rd] puzzle.\" (right side, below the Cross-Word Puzzle; heading partly cut). Its outline (1,3,5,7,9 squares, cross-shaped hole, 7,5,3,1) matches this grid, and its words fit the clues (NEW YEAR, FRAGILE, NEW LEAF).\nByline: none printed. Heading split around the grid: \"FUN'S\" with \"NEW YEAR\" under it on the left, \"CROSS-WORD PUZZLE\" on the right.\nClue labels: printed pairs kept as ^Printed. Two pairs look misprinted: 7-28 (word runs 7 to 29) and 26-23 (word runs 26 to 33). The grid's square at row 10 col 7 carries the number 35 (printed small, looks like 33).\nD13 (15-23, \"A label, or tag.\") reads TAP in the key: the crossing CROP gives P, so the puzzle itself conflicts with its clue; written as the key prints.\nNo words without clues; no starter letters; no circled or shaded squares.\nModern numbering computed with a script (work/build.py) from the grid.\nSELF-CHECK: script over out.xd: 16 across slots / 16 across clues, 16 down slots / 16 down clues; every answer equals its slot's letters and length; clue numbers match the grid's modern numbering. OK.\n",
+ "usage": {
+  "input": 24,
+  "output": 9802,
+  "cache_write": 66735,
+  "cache_read": 999436
+ },
+ "dollars": 0.7297,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

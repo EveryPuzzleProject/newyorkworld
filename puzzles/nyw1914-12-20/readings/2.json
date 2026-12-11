@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:214b77aac1be860b46c5c73f35b9a2faf5870125d60e4ea1cbcf21885b53c9ae",
+  "s2-leaf0000": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc"
+ },
+ "tokens": 953616,
+ "seconds": 94.9,
+ "made": "2026-12-11T23:00:31Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:97017232807a9a0e28523a90d6752c6933bab677609b332b7dd81a543b6b106e",
+ "doubts": "sha256:5e037397165b7ba6a98e2260e9e4db5a353677dd5e5f59f5cae7f70deaf40636",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond: row widths 1,3,5,7,9,11,13,11,9,7,5,3,1, with a diamond-shaped hole in the centre (row 5 col 7; row 6 cols 6-8; row 7 cols 5-9; row 8 cols 6-8; row 9 col 7) covered by a picture of a Christmas pudding. Those positions and everything outside the outline are `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross Word Puzzle\" (bottom left). Its outline (same row widths, same diamond hole) and its letters match this puzzle's printed starter words, so it is this puzzle's key. The other figure on that page (FUN's New Year puzzle, with clues) is the new week's puzzle, not used.\nStarter letters printed in the blank puzzle: XMAS (col 7, as X and M, plus A of CLAUS and S of PRESENT), CLAUS, PRESENT, PUDDING, TURKEY(S), GOODIES, DIET; the text below asks readers to complete the figure with their own words.\nNo clues and no square numbers are printed for this puzzle, so out.xd has no clue lines. Words in the grid with no printed clue (all of them): across EMS, CLAUS, PRESENT, DUET, TOUR, MADE, WREN, MEND, KIEF, TEIC, CENT, SNOB, TOYS, GOODIES, LAIRD, TEE; down XMAS, ELET, SUET, CREE, SNOW, PUDDING, TURKEYS, DANES, REINS, MET, NET, COOL, COED, BOAT, TIRE, DIET. TEIC and ELET are not ordinary words but are printed clearly so in the key (readers chose their own words).\nKey square row 7 col 1 is blotted black; read as M (MEND / single-letter down).\nNumbering checked with a small script (work/check.py): 16 across and 16 down slots; no ^Printed labels as none are printed.\nSELF-CHECK: grid 13x13, all rows equal length; 0 clue lines vs 32 slots (no clues printed, so no answer-length or numbering mismatches possible); 0 `?`, 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 22,
+  "output": 9198,
+  "cache_write": 66041,
+  "cache_read": 878355
+ },
+ "dollars": 0.6899,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

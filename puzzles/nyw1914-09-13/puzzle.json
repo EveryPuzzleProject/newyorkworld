@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -63,6 +63,767 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 37: grid The_Minneapolis_Journal_1914_09_13_50.jpg, key The_Minneapolis_Journal_1914_09_20_47.jpg"
+  },
+  {
+   "at": "2026-12-11T22:22:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:23:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:35Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "234 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:37Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 27, loose 5, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "234 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:57Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "234 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 27, loose 5, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:09:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:10:57Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:10:57Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D8^Printed: reading 1 guessed “8-25” (both numbers blotted solid)",
+   "clue:D8^Printed: reading 2 guessed “8-25” (both numbers heavily blotted; word runs 8 to 25)"
+  ],
+  "solved_not_read": [
+   "clue:A11",
+   "clue:A16^Printed",
+   "clue:A18^Printed",
+   "clue:A19^Printed",
+   "clue:A22^Printed",
+   "clue:A24^Printed",
+   "clue:A25",
+   "clue:A25^Printed",
+   "clue:A2^Printed",
+   "clue:A4",
+   "clue:A4^Printed",
+   "clue:A6^Printed",
+   "clue:D10",
+   "clue:D10^Printed",
+   "clue:D17^Printed",
+   "clue:D18^Printed",
+   "clue:D20^Printed",
+   "clue:D21^Printed",
+   "clue:D23^Printed",
+   "clue:D3^Printed",
+   "clue:D4^Printed",
+   "clue:D6^Printed",
+   "clue:D7^Printed"
+  ],
+  "settled_by_model": [
+   "clue:D10"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS WORD PUZZLE No 37",
+    "why": "heading is decorative lettering beside the grid; No 37 printed separately below-left"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 1,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "reading": 1,
+    "where": "A4^Printed",
+    "wrote": "4-5",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "6-5",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "reading": 1,
+    "where": "A6^Printed",
+    "wrote": "6-7",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A4",
+    "reading": 1,
+    "where": "A4",
+    "wrote": "What the reckless motorist was, when caught.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "h of when broken (w.en)"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "To separate into grades.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "broken type in separate"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "reading": 1,
+    "where": "A16^Printed",
+    "wrote": "21-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "both numbers blotted"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "[unreadable]llow metallic instrument for giving forth sound.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A hollow metallic instrument...",
+    "why": "start of clue missing; 'A ho' not printed/legible"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted"
+   },
+   {
+    "value": "clue:A19^Printed",
+    "reading": 1,
+    "where": "A19^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "reading": 1,
+    "where": "A22^Printed",
+    "wrote": "29-30",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "30 blotted/faint"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "reading": 1,
+    "where": "A24^Printed",
+    "wrote": "31-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "digits blotted"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 1,
+    "where": "A25^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "The best thing to do when hungry.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "t of best smudged by a ring mark"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "Comes high, but we must pay it.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Comes high. but we must pay it.",
+    "why": "faint mark after high: comma or period"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 1,
+    "where": "D3^Printed",
+    "wrote": "3-10",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "8-10",
+    "why": "3 blotted, looks like 8"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 1,
+    "where": "D4^Printed",
+    "wrote": "4-13",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "1 of 13 broken"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "reading": 1,
+    "where": "D6^Printed",
+    "wrote": "6-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "both numbers blotted"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "7-30",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "30 almost illegible"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 1,
+    "where": "D8^Printed",
+    "wrote": "8-25",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "6-25",
+    "why": "both numbers blotted solid"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "reading": 1,
+    "where": "D10^Printed",
+    "wrote": "11-28",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 1,
+    "where": "D10",
+    "wrote": "A shar[unreadable] end.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A sharp end.",
+    "why": "gap where p should be; no trace"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 1,
+    "where": "D17^Printed",
+    "wrote": "22-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "22 blotted"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 1,
+    "where": "D17",
+    "wrote": "A herb closely allied to the onion",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "...onion.",
+    "why": "no period visible at line end"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 1,
+    "where": "D18^Printed",
+    "wrote": "23-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "23 blotted"
+   },
+   {
+    "value": "clue:D18",
+    "reading": 1,
+    "where": "D18",
+    "wrote": "Sorrowfully wasting away.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "answer PINE is printed key; clue sounds like PINING; misprint?"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "reading": 1,
+    "where": "D20^Printed",
+    "wrote": "26-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "26 blotted"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "reading": 1,
+    "where": "D21^Printed",
+    "wrote": "27-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "27 blotted"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "35 blotted"
+   },
+   {
+    "value": "clue:D23",
+    "reading": 1,
+    "where": "D23",
+    "wrote": "A kingdom of S. E. Asia",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "...Asia.",
+    "why": "no period visible"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 2,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1-3",
+    "why": "first number blotted; word runs 2 to 3 in the printed grid"
+   },
+   {
+    "value": "clue:A4",
+    "reading": 2,
+    "where": "A4",
+    "wrote": "What the reckless motorist was, when caught.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"when\": h damaged, only w..en visible"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "reading": 2,
+    "where": "A9^Printed",
+    "wrote": "10-11",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit of 10 blotted"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "To separate into grades.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"separate\": e damaged/faint"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "reading": 2,
+    "where": "A14^Printed",
+    "wrote": "16-17",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit of 16 blotted"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "[unreadable]llow metallic instrument for giving forth sound.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A hollow metallic instrument for giving forth sound.",
+    "why": "start of line missing; only a dash-like trace before \"llow\""
+   },
+   {
+    "value": "clue:A16^Printed",
+    "reading": 2,
+    "where": "A16^Printed",
+    "wrote": "21-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "31-32",
+    "why": "both numbers heavily blotted"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 2,
+    "where": "A18^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted"
+   },
+   {
+    "value": "clue:A19^Printed",
+    "reading": 2,
+    "where": "A19^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "reading": 2,
+    "where": "A22^Printed",
+    "wrote": "29-30",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number damaged"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 2,
+    "where": "A25",
+    "wrote": "The best thing to do when hungry.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "t of \"best\" covered by a blot"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 2,
+    "where": "A25^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "13-34",
+    "why": "first number blotted, reads like 13"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "Comes high, but we must pay it.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Comes high. but we must pay it.",
+    "why": "comma after high faint"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "3-10",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "8-10",
+    "why": "first digit looks like 8; word runs from square 3 to 10"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "4-13",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "13 partly lost"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "reading": 2,
+    "where": "D6^Printed",
+    "wrote": "6-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 2,
+    "where": "D7^Printed",
+    "wrote": "7-30",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number lost"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 2,
+    "where": "D8^Printed",
+    "wrote": "8-25",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "6-25",
+    "why": "both numbers heavily blotted; word runs 8 to 25"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 2,
+    "where": "D10",
+    "wrote": "A sharp end.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A shar end.",
+    "why": "p of \"sharp\" not printed/lost"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "reading": 2,
+    "where": "D10^Printed",
+    "wrote": "11-28",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 2,
+    "where": "D17^Printed",
+    "wrote": "22-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 2,
+    "where": "D18^Printed",
+    "wrote": "23-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "reading": 2,
+    "where": "D20^Printed",
+    "wrote": "26-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "reading": 2,
+    "where": "D21^Printed",
+    "wrote": "27-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D8^Printed",
+    "why": "reading 1 guessed “8-25” (both numbers blotted solid)"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "reading 2 guessed “8-25” (both numbers heavily blotted; word runs 8 to 25)"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:784e035f7a333d6eea9c5e725cb0c7cce07dc1b55d8dd693ded4503105ba7136",
+  "inputs": {
+   "readings/1.xd": "sha256:9a54f6d93bf6a8ab67666a7069829edfb1a008958fcf97e39d405d1f18356c11",
+   "readings/1.doubts.tsv": "sha256:f52966f0e639e7589684d9532e2ee93ab1995177b6efbe17a06540196381205a",
+   "readings/2.xd": "sha256:5c94fc954385f7c34f62547d43eb219dd1e25e4a5616d2fddae8c39db987445a",
+   "readings/2.doubts.tsv": "sha256:daa05dd9db43e2e6613c7d33fa85238bca9a18bc504e4fbaa6c0ecbf0cd007d2",
+   "compare.json": "sha256:59ba9430a6c4e6122c6fc088f9e71c4e3c62d54a0252a5f4a8bc9cdf03557a1c",
+   "trace.json": "sha256:b459c7a5e50bf5d75f0815465d3a05d438b3d6257d45c7c2c0404eb8440eb0ed",
+   "checks.json": "sha256:b57d3840f009ceba4e13849fe19d516b4490140ab3271526432c24451abd484d",
+   "calls.jsonl": "sha256:0e275eb30990133550749026caed3294fc184700dc0b33cd584091bacc9ed9df",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

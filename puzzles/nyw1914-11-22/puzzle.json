@@ -56,7 +56,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -64,6 +64,381 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 47: grid Milwaukee_Sentinel_1914_11_22_77.png, key Milwaukee_Sentinel_1914_11_29_79.png"
+  },
+  {
+   "at": "2026-12-11T22:49:27Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:51:46Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:47Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:48Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 26, loose 4, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: a picture is set into the middle of the figure; written as _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: a picture is set into the middle of the figure; written as _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:10:11Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 27, loose 3, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: a picture is set into the middle of the figure; written as _",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 2: a picture is set into the middle of the figure; written as _"
+  ],
+  "waits": [
+   "no box on the page for 4 clue(s): A2, A2^Printed, A25, A25^Printed",
+   "clue:A18^Printed: reading 1 proposes '22-22' be corrected to '22-23' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A25^Printed: reading 1 proposes '22-23' be corrected to '32-33' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A16",
+   "clue:A9",
+   "clue:D3",
+   "clue:D8^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A18^Printed",
+    "printed": "22-22",
+    "meant": "22-23",
+    "by": "reading 1",
+    "why": "blurred second number; word runs between squares 22 and 23 (misprint?)",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A25^Printed",
+    "printed": "22-23",
+    "meant": "32-33",
+    "by": "reading 1",
+    "why": "misprint? word really runs between squares 32 and 33; first digits look like 2s",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FUN'S THANKSGIVING CROSS-WORD PUZZLE No 47",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S THANKSGIVING CROSS-WORD PUZZLE",
+    "why": "display lettering in pieces around the grid; \"No 47\" printed under FUN'S, order of parts is my choice"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "22-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-23",
+    "why": "blurred second number; word runs between squares 22 and 23 (misprint?)"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 1,
+    "where": "A25^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "32-33",
+    "why": "misprint? word really runs between squares 32 and 33; first digits look like 2s"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 1,
+    "where": "D13^Printed",
+    "wrote": "15-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "16-23",
+    "why": "blurred first number; word runs between squares 15 and 23"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "25-36",
+    "why": "blurred first digit"
+   },
+   {
+    "value": "clue:A9",
+    "reading": 1,
+    "where": "A9",
+    "wrote": "The odic force of electricity.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Tho odic force of electricity.",
+    "why": "worn e in \"The\""
+   },
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "They come before every Thanksgiving day.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "They ccme before every Thanksgiving day.",
+    "why": "worn o in \"come\""
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 2,
+    "where": "A18^Printed",
+    "wrote": "22-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-23",
+    "why": "misprint? second number blotted, reads 22; the word BLED runs between squares 22 and 23"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 2,
+    "where": "A25^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "32-33",
+    "why": "misprint? printed clearly as 22-23, but the word PIE runs between squares 32 and 33"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 2,
+    "where": "D8^Printed",
+    "wrote": "8-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "3-24",
+    "why": "first digit blotted, looks like 3 or 8; the word OLIVE runs from square 8 to 24"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 2,
+    "where": "D13^Printed",
+    "wrote": "15-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "16-23",
+    "why": "smudged second digit of first number; the word NED starts at square 15"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "25-36",
+    "why": "blotted first digit; the word KNIT starts at square 35"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "They come before every Thanksgiving day.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "They ccme before every Thanksgiving day.",
+    "why": "worn type: the o of come looks like c"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 2,
+    "where": "D3",
+    "wrote": "What you should do when offered a piece of pie.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"when\" blotted at line end; \"piece\" and \"pie\" worn"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S THANKSGIVING CROSS-WORD PUZZLE No 47",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S THANKSGIVING CROSS-WORD PUZZLE",
+    "why": "display lettering; \"No 47\" (printed with superscript o) sits beside the grid under FUN'S"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "______H______ ... ______T______ (13x13 with a centre hole)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "centre of the grid covered by a turkey picture; hole cells (r5c7, r6c6-8, r7c5-9, r8c6-8, r9c7) taken as not squares, agreeing with the key's empty centre"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "turkey picture in centre",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "a picture is set into the middle of the figure; written as _"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "reading 1 proposes '22-22' be corrected to '22-23' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "reading 1 proposes '22-23' be corrected to '32-33' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:5b3995409a48e77c9c01f79484f7e0507816ef45c1d705cc573f2b63aa923b0d",
+  "inputs": {
+   "readings/1.xd": "sha256:994de4f013a98930f2feae7da39c13db147233754cf4d8ecc39a5d1a2f855426",
+   "readings/1.doubts.tsv": "sha256:38054c58c20f7c7bae1f40cb84d54619221d27582e9ec9c86cd0c1b0d6ab7532",
+   "readings/2.xd": "sha256:994de4f013a98930f2feae7da39c13db147233754cf4d8ecc39a5d1a2f855426",
+   "readings/2.doubts.tsv": "sha256:33aef5fae49b148179e682aa2f6332027ef3d852a844458f6334849d85398c56",
+   "compare.json": "sha256:dc27c5153faf60ddf658b4c5150c7b2c9537b383f8aa9738f0bb737e322396f0",
+   "trace.json": "sha256:6cc8fe38dd884f20c76f760b8d9ef78adc872748e93385bbdb42812fe67ee62b",
+   "checks.json": "sha256:f45fe25d4b572e3934e981265877b0384d9bffae1171d82b66d240ee514847ba",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

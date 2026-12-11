@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:1ca1c27c7864c0f960a767a0f6e72e8ec783c06b417d7db4b17af2b558075c68",
+  "s2-leaf0000": "sha256:207c6f6862bcfdbc0b86d13227bdbf17a1bbe61ac845317490a47beaa27d03d4"
+ },
+ "tokens": 2416503,
+ "seconds": 197.9,
+ "made": "2026-12-11T22:29:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7f3870385217dcca5cb1eefdab25e6a07e69316e1fa004246e16cd3eaba22a50",
+ "doubts": "sha256:40b363c523f5c4b28c1eba1033d069f393c9564e42085a671f054ef0045dfcc7",
+ "notes": "# Notes\n\nGRID: 19x11 (across by down), 119 letter squares in an irregular figure (two top bars, side columns, a central diamond, two corner stairs, two bottom pyramids). All positions outside the figure are `_`; there are no black squares inside it.\n\nNUMBER: 39 (in the heading \"CROSS-WORD PUZZLES--NO. 39\" over the grid; no number inside the figure).\n\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (printed under the filled figure, beside Puzzle No. 40). Its outline matches No. 39 cell for cell (checked row by row against the blank grid's numbered squares, e.g. 65-68 IRON, 71-74 ILEX, 79-80 REVERED, 81-85 PART, 82-90 VERA). Key letters are clear.\n\nNo byline printed. No circled or shaded squares. No letters printed in the blank grid.\n\nClue list: one list labelled by square pairs; across and down assigned from the grid. Modern numbers computed with a script (work/build.py).\n\nWord with no printed clue: A30 SEVER (printed squares 29-30). The list instead prints label 33-34 twice: \"A small piece.\" (after 27-28) and \"A small place.\" (after 31-32). I gave SCRAP (33-34) the first; the second is not transcribed as a clue (see doubt on A37).\n\nHard to read: the first line of the second clue column (43-44, JUROR) has its top half cut off by a rule line: [unreadable]. Several clue ends are blotted by heavy ink (see doubts.tsv).\n\nSELF-CHECK: script work/check.py over out.xd: 19x11, all rows equal length; 64 slots (31 across, 33 down) by modern numbering; 63 clue lines, every answer matches its slot's letters and numbers; the one unclued slot is A30 (no printed clue).\n",
+ "usage": {
+  "input": 50,
+  "output": 20244,
+  "cache_write": 82613,
+  "cache_read": 2313596
+ },
+ "dollars": 1.2809,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

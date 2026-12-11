@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:52bbf6a761adef4f518299a56bab5e59624db4ad0efa21aa35db8737959a035a",
+  "s2-leaf0000": "sha256:b0672be13dc10b7d0213197bbf8861625e262fb180cb31c6ff9bf1e83e55e23a"
+ },
+ "tokens": 1481137,
+ "seconds": 116.1,
+ "made": "2026-12-11T22:23:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5c94fc954385f7c34f62547d43eb219dd1e25e4a5616d2fddae8c39db987445a",
+ "doubts": "sha256:daa05dd9db43e2e6613c7d33fa85238bca9a18bc504e4fbaa6c0ecbf0cd007d2",
+ "notes": "# Notes\n\nGRID: 13x13 (diamond: rows of 1,3,5,7,9,11,13,11,9,7,5,3,1 positions), 85 letter squares. The centre is an open diamond-shaped hole (r5c7; r6c6-8; r7c5-9; r8c6-8; r9c7), not squares, written `_`; outside the outline is `_`.\n\nNUMBER: 37 (\"No 37\" printed beside the grid). Heading over the grid: \"CROSS WORD PUZZLE\" (used as Title); \"Can You Solve It?\" beside it. No byline printed.\n\nKey used: s2-leaf0000.jpg: SOLUTION TO CROSS-WORD PUZZLE No 37 (outline and hole match this grid; the other figure on that page is No. 38, the new puzzle). The key is clean; no letter doubts.\n\nClues: one list of 32 square-pair labels (16 across, 16 down), every grid word clued. Many printed label numbers are blotted at the left margin (ink smear down the column); pairs written from the grid's printed numbers where blotted, each listed in doubts. A16 (BELL) clue: start of the line is missing (\"...llow metallic instrument\"), written [unreadable]llow. D17 and D23 print no final period.\n\nNo starter letters, no circled or shaded squares.\n\nNumbering: modern numbers computed with a small script over the grid (work/num.py, work/check.py).\n\nSELF-CHECK: work/check.py over out.xd: grid 13x13, rows equal length; 32 slots, 32 clues (16 A, 16 D); every clue's number matches the grid's numbering and every answer matches its slot's letters and length; no mismatches.\n",
+ "usage": {
+  "input": 34,
+  "output": 11741,
+  "cache_write": 64812,
+  "cache_read": 1404550
+ },
+ "dollars": 0.8399,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

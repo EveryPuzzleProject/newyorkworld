@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -63,6 +63,456 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 38: grid The_Minneapolis_Journal_1914_09_20_47.jpg, key The_Minneapolis_Journal_1914_09_27_49.jpg"
+  },
+  {
+   "at": "2026-12-11T22:25:42Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:27:45Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "598 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:38Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 7, loose 5, page only 66; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "598 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "598 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:00Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 56, loose 16, page only 6; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:00Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A4^Printed: the readings differ (not adjudicated)",
+   "clue:A4^Printed: reading 1 guessed “5-6” (tiny type; second digit looks like an open 3, SCENE runs 5 to 6)",
+   "no box on the page for 12 clue(s): A27, A27^Printed, A49, A49^Printed, D27, D27^Printed, D41, D41^Printed, D43, D43^Printed, D59, D59^Printed"
+  ],
+  "solved_not_read": [
+   "clue:A10^Printed",
+   "clue:A6",
+   "clue:A62^Printed",
+   "clue:D1^Printed",
+   "clue:D27^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A4^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "clue:A4^Printed",
+    "reading": 1,
+    "where": "A4^Printed",
+    "wrote": "5-6",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "5-3",
+    "why": "tiny type; second digit looks like an open 3, SCENE runs 5 to 6"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 1,
+    "where": "D1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1-8",
+    "why": "ink-filled tiny type; second digit blotted"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "reading": 1,
+    "where": "A10^Printed",
+    "wrote": "13-14",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "18-14",
+    "why": "ink-filled tiny type; 3 looks like 8"
+   },
+   {
+    "value": "clue:A62^Printed",
+    "reading": 1,
+    "where": "A62^Printed",
+    "wrote": "43-44",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "48-44",
+    "why": "ink-filled tiny type; 3 looks like 8"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 1,
+    "where": "D27^Printed",
+    "wrote": "53-60",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "58-60",
+    "why": "tiny type; 3 looks like 8"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 1,
+    "where": "A6",
+    "wrote": "Past tense of eat.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Past ense of eat.",
+    "why": "t of tense blotted, only a trace"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 1,
+    "where": "D29",
+    "wrote": "A sharp. quick report",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A sharp, quick report",
+    "why": "separator looks like a period, maybe a broken comma; end of report blotted, no final period visible"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 1,
+    "where": "A49",
+    "wrote": "Fish with long, narrow jaw",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fish with long, narrow jaw.",
+    "why": "end of line faint; no clear period"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLES",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS-WORD PUZZLES No. 38",
+    "why": "E of PUZZLES printed broken like F; No. 38 printed separately beside the grid"
+   },
+   {
+    "value": "cell:r18c9",
+    "reading": 1,
+    "where": "cell r18c9",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Q",
+    "why": "key letter has a stray mark through it (TOO); OAR and CAROM cross it"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLES",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS-WORD PUZZLFS; or with No. 38 added",
+    "why": "display lettering, last E has a broken lower bar; No 38 is printed apart, below left of the figure"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "reading": 2,
+    "where": "A4^Printed",
+    "wrote": "5-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5-6",
+    "why": "misprint? second digit reads as 3; the word runs between squares 5 and 6"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-8",
+    "why": "bold digit blotted"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 2,
+    "where": "D27^Printed",
+    "wrote": "53-60",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "58-60",
+    "why": "bold 3 blotted, looks like 8"
+   },
+   {
+    "value": "clue:A60",
+    "reading": 2,
+    "where": "A60",
+    "wrote": "Greek word meaning mother.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Greek word meaning mether.",
+    "why": "o of mother filled in with ink"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 2,
+    "where": "D29",
+    "wrote": "A sharp. quick report",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A sharp, quick report",
+    "why": "mark after sharp looks like a period, not a comma; no final period visible after blotted report"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 2,
+    "where": "A49",
+    "wrote": "Fish with long, narrow jaw",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fish with long, narrow jaw.",
+    "why": "line runs to the column edge; possible faint final period"
+   },
+   {
+    "value": "cell:r13c18",
+    "reading": 2,
+    "where": "cell r13c18",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint letter in RAPID in the key"
+   },
+   {
+    "value": "cell:r20c11",
+    "reading": 2,
+    "where": "cell r20c11",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint letter in RIB in the key"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A4^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "why": "reading 1 guessed “5-6” (tiny type; second digit looks like an open 3, SCENE runs 5 to 6)"
+   },
+   {
+    "value": "clue:A27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D59",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D59^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c11": 1,
+   "r2c10": 2,
+   "r2c12": 3,
+   "r3c9": 4,
+   "r3c13": 5,
+   "r4c8": 6,
+   "r4c12": 7,
+   "r4c14": 8,
+   "r5c7": 9,
+   "r5c13": 10,
+   "r6c8": 11,
+   "r6c10": 12,
+   "r6c12": 13,
+   "r7c5": 14,
+   "r7c9": 15,
+   "r7c11": 16,
+   "r7c17": 17,
+   "r8c4": 18,
+   "r8c6": 19,
+   "r8c10": 20,
+   "r8c16": 21,
+   "r8c18": 22,
+   "r9c3": 23,
+   "r9c7": 24,
+   "r9c15": 25,
+   "r9c19": 26,
+   "r10c2": 27,
+   "r10c6": 28,
+   "r10c8": 29,
+   "r10c14": 30,
+   "r10c18": 31,
+   "r10c20": 32,
+   "r11c1": 33,
+   "r11c7": 34,
+   "r11c19": 35,
+   "r12c2": 36,
+   "r12c4": 37,
+   "r12c6": 38,
+   "r12c14": 39,
+   "r12c16": 40,
+   "r12c18": 41,
+   "r13c3": 42,
+   "r13c5": 43,
+   "r13c15": 44,
+   "r13c17": 45,
+   "r14c4": 46,
+   "r14c10": 47,
+   "r14c12": 48,
+   "r14c16": 49,
+   "r15c9": 50,
+   "r15c13": 51,
+   "r16c8": 52,
+   "r16c12": 53,
+   "r16c14": 54,
+   "r17c7": 55,
+   "r17c13": 56,
+   "r18c8": 57,
+   "r18c10": 58,
+   "r18c12": 59,
+   "r19c9": 60,
+   "r19c11": 61,
+   "r20c10": 62
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:ab0e554ee401f47152a90c33e1a385006ef948fe7bae315f512bcc371f3d4f9d",
+  "inputs": {
+   "readings/1.xd": "sha256:d3d5992ed189fb89b06cdbd970d5e92a974578fc635ad2573d97216e0647f8e6",
+   "readings/1.doubts.tsv": "sha256:5c16f62b86009899b442775c911dc0d4c641a00daaab8c8c0e99b0fd8e2e8536",
+   "readings/2.xd": "sha256:dab0a1e815c5178f8a8320da280d8ee26beed08836ca5ab877101720e92e7305",
+   "readings/2.doubts.tsv": "sha256:c47cad1a0250ea1b0cc84db69a7b3c6e3a17dc79a36c988c61d9641fa1ad1fd5",
+   "compare.json": "sha256:413caa010b5fb406d3579464617dbb043379fa3f35e8a01e22b2cb9b3db087a7",
+   "trace.json": "sha256:bea6e56ec05ab7f2009332edb5dfeac06ee8cf0d9aca4260ad780618d020cbde",
+   "checks.json": "sha256:bbff8d780c0ecb6ad545364889343f6c4112081b61254530afa0340492d86e53",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

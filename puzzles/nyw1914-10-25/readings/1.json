@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:351f08cc6a99ce9daa3adb45e2f7e67e79f10afeba8b7fc6881bafdba16c7b2c",
+  "s2-leaf0000": "sha256:598442d40709092550e81bee50078c5a73612c41fa33dfe37066588ed7e44b39"
+ },
+ "tokens": 3822060,
+ "seconds": 395.2,
+ "made": "2026-12-11T22:37:46Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:eaafa938e99c41f72d78f9b256d91d458137384a5cbf134cfb33a0d1f7e759e3",
+ "doubts": "sha256:aec327775ffafa7a971de38950dab14d759147af01b32ef275f25106252af084",
+ "notes": "# Notes: Minneapolis Journal 1914-10-25, CROSS-WORD PUZZLES--NO. 43.\n\nGRID: 21x21 (across by down), counted on the blank figure: a stepped diamond of orthogonal squares, 21 columns at its widest (row 11) and 21 rows at its tallest (centre column). 149 letter squares and 20 shaded squares in the orthogonal figure (diagonal bar and corner-lattice squares not counted).\nNUMBER: 43 (printed in the heading \"CROSS-WORD PUZZLES--NO. 43.\", not in the grid)\nKey used: s2-leaf0000: \"Solution to Last Week's Cross-Word Puzzle.\" (the filled diamond/X figure at right of the Nov. 1 page; its outline, four shaded plus-shapes, diagonal X and four corner lattices match this puzzle). The other figure on that page (\"CAN YOU SOLVE IT?\", arrow shape) is the new puzzle, not used.\n\nLayout:\n- Four shaded plus-shaped blocks inside the diamond (top, bottom, left, right of centre) are written `#`.\n- An X of diagonal (45-degree) bars runs from the centre square (printed 93) out through the figure to four diagonal (rotated) corner lattices. Orthogonal positions covered by the bars, with their shaded half-triangles, are written `_`. The diagonal words cannot be held in the grid (shape doubt). Their printed clues, not given clue lines:\n  - 93-94 The act of comparing. / 93-119 Trust. / 93-120 One who corrects. / 93-121 A reference volume containing information alphabetically arranged.\n  - Corner lattices: 97-98 Hurry. / 95-99 Used in baseball. / 95-96 A neck-piece. / 96-100 The goddess of malicious mischief. / 99-100 To fasten. / 101-102 To hold a session. / 103-104 A beverage. / 101-105 A title. / 105-106 A color. / 102-106 An abbreviation for Theodore. / 107-108 A performance. / 109-110 Esteem. / 111-112 Short for Benjamin. / 111-107 A neck-piece worn by women. / 112-108 Expresses negation. / 118-114 To put on. / 117-113 A boy. / 118-114 A fasten. / 115-116 A silk fabric. / 117-118 To wrap around. (labels of the corner clues are in very worn type and were not checked closely; not part of out.xd)\n- The centre square C is shared by DECOCTION, TIERCELET and the four diagonal words.\n- Single unchecked letters in the orthogonal figure (e.g. row 7 I and D, row 9 E, row 10 R) belong to down words or diagonal crossings only; no word lacks a printed clue among the orthogonal slots.\n- The printed clue list is one list in three columns, mixing across and down; numbering in out.xd was recomputed by script and checked.\n- Key: row 16 square c14 (T of TEA / WET) is under a solid ink blot, written `?`; c13 (E) partly speckled.\n- Clue type is heavy and blotted in places: 51-52 (\"to\"), 57-58 (\"Gloomy.\"), 87-88 (\"desire\"), several printed labels with 3/8 and 9/0 indistinct; see doubts.\n\nSELF-CHECK: script over out.xd: grid 21x21, all rows equal length; 78 slots by modern numbering (39 across, 39 down), 78 clue lines (39 A, 39 D), every answer equals its slot's letters and length, no unclued slot, 78 ^Printed lines; numbering checked by script.\n",
+ "usage": {
+  "input": 68,
+  "output": 39634,
+  "cache_write": 108910,
+  "cache_read": 3673448
+ },
+ "dollars": 2.0722,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

@@ -1,0 +1,72 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-11T23:10:15Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:97017232807a9a0e28523a90d6752c6933bab677609b332b7dd81a543b6b106e",
+  "readings/2.xd": "sha256:97017232807a9a0e28523a90d6752c6933bab677609b332b7dd81a543b6b106e",
+  "puzzle.json#pages": "sha256:1cd4021055640cee281956d05efc29781abefcb1cd0aa4e74d1150c49cb01009"
+ },
+ "pages": {
+  "milwaukee-sentinel-1914-12-20/0": "ocr record ocr/4 1408aa9fcbb9"
+ },
+ "counts": {
+  "clues": {
+   "tight": 0,
+   "loose": 0,
+   "page": 0
+  },
+  "headers": {
+   "tight": 0,
+   "loose": 0,
+   "page": 1
+  },
+  "squares": {
+   "grid": "page",
+   "solution": "page"
+  }
+ },
+ "seconds": 0.65,
+ "values": {
+  "header:Title": {
+   "status": "none",
+   "score": 0.194,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "FUN.",
+   "aligned_text": "FUN'S CHRISTMAS CROSS-WORD PUZZLE",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1914-12-20",
+     "leaf": 0
+    }
+   ]
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "page",
+   "page": {
+    "scan": "milwaukee-sentinel-1914-12-20",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (answer-layout stage layout/10 26460134ed96)"
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "milwaukee-sentinel-1914-12-27",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (answer-layout stage layout/10 682fd02f4dc3)"
+  }
+ }
+}

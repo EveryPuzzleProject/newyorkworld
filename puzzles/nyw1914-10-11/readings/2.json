@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:2023cf37bed5cfc8c848854488f044474673828f06656dca1ca917d2486fd500",
+  "s2-leaf0000": "sha256:7b7c3738283f22e7799466c3448303df7c4f22af626510d4c5c0e77a8dfcd8c4"
+ },
+ "tokens": 1284946,
+ "seconds": 125.7,
+ "made": "2026-12-11T22:31:15Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1908eb021df9892dacb52d32a4d245864a5e227ccb6e191250032868911817a9",
+ "doubts": "sha256:5d06a00c45a28efd7dcccd75c54a5b80c850c391c7924b2626ff30484eba6ceb",
+ "notes": "GRID: 15x15 (across by down), a diamond outline with a diamond-shaped hole in the centre; 88 letter squares. Positions outside the outline and in the hole are `_`.\nNUMBER: 41 (printed beside the grid as \"PUZZLE Nº 41\", not in a centre panel)\nKey used: s2-leaf0000: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (the filled diamond on the right, under the bird-puzzle solution); its outline matches this grid square for square (single squares at top and bottom, the same inner hole). The other grid on s2-leaf0000 is No 42, the new puzzle. The filled figure on leaf0000 (\"Solution to Last Week's Cross-Word Puzzle\") is No 40's key, not used.\nNo letters printed in the blank grid. No circled or shaded squares. Every word in the grid has a printed clue.\nClue labels are printed pairs; several label digits are blotted (2/3 hard to tell apart in this type); where blotted I wrote the pair that names the word's end squares and listed it in doubts.\nTitle is printed in two parts around the grid (\"CROSS-WORD\" at left, \"PUZZLE Nº 41\" at upper right).\nSELF-CHECK: numbered the grid with a script (work/build.py): 40 slots (20 across, 20 down), 40 clues (20 A, 20 D); every printed pair maps to the start and end squares of the slot carrying that modern number; every answer's length matches its slot; no unclued slots.\n",
+ "usage": {
+  "input": 28,
+  "output": 13259,
+  "cache_write": 73395,
+  "cache_read": 1198264
+ },
+ "dollars": 0.8719,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

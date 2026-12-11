@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -63,6 +63,1762 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 46: grid Milwaukee_Sentinel_1914_11_15_75.png, key Milwaukee_Sentinel_1914_11_22_77.png"
+  },
+  {
+   "at": "2026-12-11T22:50:58Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:51:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:46Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "426 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:47Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 5, loose 25, page only 38; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: words are divided by heavy bars between an inner and an outer diamond, not by black squares; numbering here treats the bars as word ends; single letters at r1c9, r17c9, r9c1, r9c17, r5c9, r13c9 begin no across/down word on one axis; reading 2: an inner diamond (r5c9 to r13c9, r9c5 to r9c13) is set off by thick bars and has its own numbering; words stop at the bars, which xd cannot hold; A/D numbers counted with the bars as word ends",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "426 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: words are divided by heavy bars between an inner and an outer diamond, not by black squares; numbering here treats the bars as word ends; single letters at r1c9, r17c9, r9c1, r9c17, r5c9, r13c9 begin no across/down word on one axis; reading 2: an inner diamond (r5c9 to r13c9, r9c5 to r9c13) is set off by thick bars and has its own numbering; words stop at the bars, which xd cannot hold; A/D numbers counted with the bars as word ends",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:10:10Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "426 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:11Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 5, loose 28, page only 35; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: words are divided by heavy bars between an inner and an outer diamond, not by black squares; numbering here treats the bars as word ends; single letters at r1c9, r17c9, r9c1, r9c17, r5c9, r13c9 begin no across/down word on one axis; reading 2: an inner diamond (r5c9 to r13c9, r9c5 to r9c13) is set off by thick bars and has its own numbering; words stop at the bars, which xd cannot hold; A/D numbers counted with the bars as word ends",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: words are divided by heavy bars between an inner and an outer diamond, not by black squares; numbering here treats the bars as word ends; single letters at r1c9, r17c9, r9c1, r9c17, r5c9, r13c9 begin no across/down word on one axis; reading 2: an inner diamond (r5c9 to r13c9, r9c5 to r9c13) is set off by thick bars and has its own numbering; words stop at the bars, which xd cannot hold; A/D numbers counted with the bars as word ends"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "clue:A10: the readings differ (not adjudicated)",
+   "clue:D17^Printed: the readings differ (not adjudicated)",
+   "check labels-match: 68 clues for 36 slots; no clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40",
+   "check labels-match^Printed: ^Printed 68 clues for 36 slots; no ^Printed clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40",
+   "check answers-fit: reading 1: answer not the slot's: A8, A10, A12, A15, A17, A18, A22, A24, A26, A28, D1, D2; reading 2: answer not the slot's: A8, A10, A12, A15, A17, A18, A22, A24, A26, A28, D1, D2",
+   "no box on the page for 70 clue(s): A2, A2^Printed, A4, A4^Printed, A6, A6^Printed, A8, A8^Printed, A12, A12^Printed, A13, A13^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r8c3",
+   "clue:A10",
+   "clue:A12",
+   "clue:A15^Printed",
+   "clue:A17",
+   "clue:A17^Printed",
+   "clue:A20^Printed",
+   "clue:A22^Printed",
+   "clue:A26",
+   "clue:A26^Printed",
+   "clue:A28",
+   "clue:A28^Printed",
+   "clue:A31",
+   "clue:A31^Printed",
+   "clue:A32",
+   "clue:A32^Printed",
+   "clue:A37",
+   "clue:A37^Printed",
+   "clue:A38",
+   "clue:A38^Printed",
+   "clue:A4",
+   "clue:A42",
+   "clue:A42^Printed",
+   "clue:A43",
+   "clue:A43^Printed",
+   "clue:A45",
+   "clue:A45^Printed",
+   "clue:A46^Printed",
+   "clue:A49",
+   "clue:A4^Printed",
+   "clue:A50^Printed",
+   "clue:A52",
+   "clue:A52^Printed",
+   "clue:A53^Printed",
+   "clue:A8",
+   "clue:A8^Printed",
+   "clue:D11",
+   "clue:D11^Printed",
+   "clue:D12^Printed",
+   "clue:D13",
+   "clue:D13^Printed",
+   "clue:D14^Printed",
+   "clue:D16",
+   "clue:D16^Printed",
+   "clue:D17^Printed",
+   "clue:D18^Printed",
+   "clue:D19^Printed",
+   "clue:D21^Printed",
+   "clue:D22^Printed",
+   "clue:D25^Printed",
+   "clue:D27^Printed",
+   "clue:D2^Printed",
+   "clue:D33",
+   "clue:D33^Printed",
+   "clue:D36",
+   "clue:D36^Printed",
+   "clue:D37^Printed",
+   "clue:D39",
+   "clue:D39^Printed",
+   "clue:D3^Printed",
+   "clue:D41",
+   "clue:D41^Printed",
+   "clue:D42^Printed",
+   "clue:D44",
+   "clue:D44^Printed",
+   "clue:D46^Printed",
+   "clue:D48",
+   "clue:D48^Printed",
+   "clue:D49^Printed",
+   "clue:D51^Printed",
+   "clue:D6",
+   "clue:D7",
+   "clue:D8",
+   "clue:D8^Printed",
+   "clue:D9^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "clue:A10",
+   "clue:D17^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE No 46",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD PUZZLE Nº46",
+    "why": "heading is FUN'S CROSS-WORD PUZZLE with the number printed apart, beside the grid, as N with superscript o"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "It was sent in by Edward Thimme of Baltic street, Brooklyn.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Today's cross-word puzzle is of the \"two-in-one\" variety. It was sent in by Edward Thimme of Baltic street, Brooklyn.",
+    "why": "credit is a sentence inside the paragraph under the puzzle; extent of the credit line is a judgment"
+   },
+   {
+    "value": "cell:r8c3",
+    "reading": 1,
+    "where": "cell r8c3",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A",
+    "why": "misprint? key prints WORM (O clear) but clue 'Not cold.' wants WARM and the down 'To torment.' reads TOUNT; A gives TAUNT"
+   },
+   {
+    "value": "cell:r13c9",
+    "reading": 1,
+    "where": "cell r13c9",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, broken letter in the key"
+   },
+   {
+    "value": "cell:r13c10",
+    "reading": 1,
+    "where": "cell r13c10",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, broken letter in the key"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 1,
+    "where": "A22",
+    "wrote": "Not cold.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged; answer WORM in the key does not fit (misprint? see cell r8c3)"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 1,
+    "where": "D17",
+    "wrote": "To torment.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "answer TOUNT from the key's misprint at r8c3 (TAUNT intended)"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "Loam.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Lean.",
+    "why": "smudged word; Loam fits DIRT"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 1,
+    "where": "A28",
+    "wrote": "Noisy.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "smudged word"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 1,
+    "where": "D8",
+    "wrote": "Suds.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Sods.",
+    "why": "smudged word"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 1,
+    "where": "D7",
+    "wrote": "A liquid measure.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "smudged word 'liquid'"
+   },
+   {
+    "value": "clue:A32",
+    "reading": 1,
+    "where": "A32",
+    "wrote": "Always singular.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 1,
+    "where": "D39",
+    "wrote": "It has three feet.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "Imperfect of tear.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 1,
+    "where": "D33",
+    "wrote": "Plentiful at the seashore.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 1,
+    "where": "D46",
+    "wrote": "The red deer.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D41",
+    "reading": 1,
+    "where": "D41",
+    "wrote": "A cistern.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "An abstract condition.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D42",
+    "reading": 1,
+    "where": "D42",
+    "wrote": "To despatch.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 1,
+    "where": "D19",
+    "wrote": "What we all should be.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged last word"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "reading": 1,
+    "where": "D9^Printed",
+    "wrote": "1-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1-23",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "reading": 1,
+    "where": "A4^Printed",
+    "wrote": "4-5",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "4-6",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A8^Printed",
+    "reading": 1,
+    "where": "A8^Printed",
+    "wrote": "8-9",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "reading": 1,
+    "where": "A15^Printed",
+    "wrote": "14-15",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "reading": 1,
+    "where": "A17^Printed",
+    "wrote": "16-17",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "reading": 1,
+    "where": "A20^Printed",
+    "wrote": "18-19",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "reading": 1,
+    "where": "A22^Printed",
+    "wrote": "20-21",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "reading": 1,
+    "where": "A26^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "reading": 1,
+    "where": "A28^Printed",
+    "wrote": "24-25",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 1,
+    "where": "A31^Printed",
+    "wrote": "26-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "reading": 1,
+    "where": "A32^Printed",
+    "wrote": "28-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A37^Printed",
+    "reading": 1,
+    "where": "A37^Printed",
+    "wrote": "30-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "reading": 1,
+    "where": "A42^Printed",
+    "wrote": "34-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "reading": 1,
+    "where": "A43^Printed",
+    "wrote": "36-37",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "reading": 1,
+    "where": "A46^Printed",
+    "wrote": "38-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "reading": 1,
+    "where": "A50^Printed",
+    "wrote": "44-45",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A52^Printed",
+    "reading": 1,
+    "where": "A52^Printed",
+    "wrote": "46-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A53^Printed",
+    "reading": 1,
+    "where": "A53^Printed",
+    "wrote": "48-49",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 1,
+    "where": "D2^Printed",
+    "wrote": "2-9",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "3-9",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 1,
+    "where": "D3^Printed",
+    "wrote": "3-10",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 1,
+    "where": "D8^Printed",
+    "wrote": "8-21",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 1,
+    "where": "D11^Printed",
+    "wrote": "11-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 1,
+    "where": "D12^Printed",
+    "wrote": "12-36",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "reading": 1,
+    "where": "D16^Printed",
+    "wrote": "15-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 1,
+    "where": "D17^Printed",
+    "wrote": "16-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "reading": 1,
+    "where": "D21^Printed",
+    "wrote": "19-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 1,
+    "where": "D22^Printed",
+    "wrote": "20-28",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 1,
+    "where": "D27^Printed",
+    "wrote": "23-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 1,
+    "where": "D33^Printed",
+    "wrote": "29-40",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "reading": 1,
+    "where": "D37^Printed",
+    "wrote": "30-43",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 1,
+    "where": "D39^Printed",
+    "wrote": "33-44",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D42^Printed",
+    "reading": 1,
+    "where": "D42^Printed",
+    "wrote": "34-45",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D44^Printed",
+    "reading": 1,
+    "where": "D44^Printed",
+    "wrote": "37-46",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 1,
+    "where": "D46^Printed",
+    "wrote": "38-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D48^Printed",
+    "reading": 1,
+    "where": "D48^Printed",
+    "wrote": "41-48",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D49^Printed",
+    "reading": 1,
+    "where": "D49^Printed",
+    "wrote": "42-49",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "reading": 1,
+    "where": "D51^Printed",
+    "wrote": "51-52",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "reading": 1,
+    "where": "A45^Printed",
+    "wrote": "20-21",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D41^Printed",
+    "reading": 1,
+    "where": "D41^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 1,
+    "where": "D13^Printed",
+    "wrote": "2-7",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "reading": 1,
+    "where": "D14^Printed",
+    "wrote": "3-8",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 1,
+    "where": "D18^Printed",
+    "wrote": "4-18",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "reading": 1,
+    "where": "D19^Printed",
+    "wrote": "5-19",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 1,
+    "where": "D25^Printed",
+    "wrote": "9-17",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 1,
+    "where": "D36^Printed",
+    "wrote": "16-21",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "numbers blotted in the list; pair taken from the end squares' numbers in the diagram"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "barred two-in-one diamond",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "words are divided by heavy bars between an inner and an outer diamond, not by black squares; numbering here treats the bars as word ends; single letters at r1c9, r17c9, r9c1, r9c17, r5c9, r13c9 begin no across/down word on one axis"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "two-in-one barred grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "an inner diamond (r5c9 to r13c9, r9c5 to r9c13) is set off by thick bars and has its own numbering; words stop at the bars, which xd cannot hold; A/D numbers counted with the bars as word ends"
+   },
+   {
+    "value": "cell:r8c3",
+    "reading": 2,
+    "where": "cell r8c3",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A",
+    "why": "misprint? key prints WORM for 'Not cold' (WARM), giving D17 TOUNT for 'To torment'"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 2,
+    "where": "A22",
+    "wrote": "Not cold.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? key answer WORM does not fit the clue"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 2,
+    "where": "A10",
+    "wrote": "Lean.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? clue does not fit the key's DIRT (crossings confirm DIRT); article says the editor changed some words"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE No. 46",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD PUZZLE",
+    "why": "number printed beside the heading as N with raised o (No 46)"
+   },
+   {
+    "value": "clue:A4",
+    "reading": 2,
+    "where": "A4",
+    "wrote": "Near a ship's keel.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A8",
+    "reading": 2,
+    "where": "A8",
+    "wrote": "A land defense.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 2,
+    "where": "A12",
+    "wrote": "A favor.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "A tailless amphibian.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 2,
+    "where": "A26",
+    "wrote": "A famous English school.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 2,
+    "where": "A31",
+    "wrote": "A disturbance.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A32",
+    "reading": 2,
+    "where": "A32",
+    "wrote": "Always singular.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A37",
+    "reading": 2,
+    "where": "A37",
+    "wrote": "An open-faced pie.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A38",
+    "reading": 2,
+    "where": "A38",
+    "wrote": "A flat, shallow vessel.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A42",
+    "reading": 2,
+    "where": "A42",
+    "wrote": "A situation.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A43",
+    "reading": 2,
+    "where": "A43",
+    "wrote": "To break with a jerk.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 2,
+    "where": "A49",
+    "wrote": "A walking stick.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A52",
+    "reading": 2,
+    "where": "A52",
+    "wrote": "A perch for chickens.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "An abstract condition.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 2,
+    "where": "D7",
+    "wrote": "A liquid measure.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "Imperfect of tear.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D16",
+    "reading": 2,
+    "where": "D16",
+    "wrote": "A salt of nitric acid.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 2,
+    "where": "D33",
+    "wrote": "Plentiful at the seashore.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 2,
+    "where": "D39",
+    "wrote": "It has three feet.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D44",
+    "reading": 2,
+    "where": "D44",
+    "wrote": "A continuous flowing.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D48",
+    "reading": 2,
+    "where": "D48",
+    "wrote": "To walk laboriously.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "A rowdy assemblage.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D36",
+    "reading": 2,
+    "where": "D36",
+    "wrote": "A textile fabric.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:A45",
+    "reading": 2,
+    "where": "A45",
+    "wrote": "To strike softly.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D41",
+    "reading": 2,
+    "where": "D41",
+    "wrote": "A cistern.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted type"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-50",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed '150', hyphen not visible"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "reading": 2,
+    "where": "D9^Printed",
+    "wrote": "1-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1-23",
+    "why": "second number blotted; word ends in square 22"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "reading": 2,
+    "where": "A4^Printed",
+    "wrote": "4-5",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "4-6",
+    "why": "blotted digit"
+   },
+   {
+    "value": "clue:A8^Printed",
+    "reading": 2,
+    "where": "A8^Printed",
+    "wrote": "8-9",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "reading": 2,
+    "where": "A22^Printed",
+    "wrote": "20-21",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "reading": 2,
+    "where": "A26^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits; grid square at the word's end shows 28"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "reading": 2,
+    "where": "A28^Printed",
+    "wrote": "24-25",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 2,
+    "where": "A31^Printed",
+    "wrote": "26-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "reading": 2,
+    "where": "A32^Printed",
+    "wrote": "28-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A37^Printed",
+    "reading": 2,
+    "where": "A37^Printed",
+    "wrote": "30-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "reading": 2,
+    "where": "A38^Printed",
+    "wrote": "32-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "reading": 2,
+    "where": "A42^Printed",
+    "wrote": "34-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "reading": 2,
+    "where": "A43^Printed",
+    "wrote": "36-37",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "35-37",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "reading": 2,
+    "where": "A46^Printed",
+    "wrote": "38-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "reading": 2,
+    "where": "A50^Printed",
+    "wrote": "44-45",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A52^Printed",
+    "reading": 2,
+    "where": "A52^Printed",
+    "wrote": "46-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:A53^Printed",
+    "reading": 2,
+    "where": "A53^Printed",
+    "wrote": "48-49",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 2,
+    "where": "D11^Printed",
+    "wrote": "11-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number blotted"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 2,
+    "where": "D12^Printed",
+    "wrote": "12-36",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number blotted"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "reading": 2,
+    "where": "D16^Printed",
+    "wrote": "15-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 2,
+    "where": "D17^Printed",
+    "wrote": "16-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "15-33",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "reading": 2,
+    "where": "D21^Printed",
+    "wrote": "19-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 2,
+    "where": "D22^Printed",
+    "wrote": "20-28",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number blotted"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 2,
+    "where": "D27^Printed",
+    "wrote": "23-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 2,
+    "where": "D33^Printed",
+    "wrote": "29-40",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "29-43",
+    "why": "blotted digits"
+   },
+   {
+    "value": "clue:D41^Printed",
+    "reading": 2,
+    "where": "D41^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "13-24",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "reading": 2,
+    "where": "D51^Printed",
+    "wrote": "51-52",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted digits"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A10",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A8",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A8^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A40",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A40^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A42",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A46",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A50",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D44",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D44^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D48",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D49",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D49^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D51",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c9": 1,
+   "r2c8": 2,
+   "r2c10": 3,
+   "r3c7": 4,
+   "r3c11": 5,
+   "r4c6": 6,
+   "r4c12": 7,
+   "r5c5": 8,
+   "r5c13": 9,
+   "r6c4": 10,
+   "r6c14": 11,
+   "r7c3": 12,
+   "r7c15": 13,
+   "r8c2": 14,
+   "r8c10": 15,
+   "r8c16": 16,
+   "r9c1": 17,
+   "r9c11": 18,
+   "r10c2": 19,
+   "r10c8": 20,
+   "r10c10": 21,
+   "r11c3": 22,
+   "r11c9": 23,
+   "r12c4": 24,
+   "r13c5": 25,
+   "r14c6": 26,
+   "r15c7": 27,
+   "r16c8": 28
+  },
+  "transcription": "sha256:1dbe8015c6ee7b9bdc59c3d5727358f81d07fd4ed404d1c01f86e08fb489f20f",
+  "inputs": {
+   "readings/1.xd": "sha256:2480146cb84b97391b8dc37d05dad741215c1e996e8698874fc31518fdad7c3e",
+   "readings/1.doubts.tsv": "sha256:33296374855f921b5aaaffbeecba9f1212dba6b1751bc20e8f328dc52fc0b1f1",
+   "readings/2.xd": "sha256:01292389c29d88c02e649b04a47b1c5ad3cee2c9c2ef43585c2d88b50d6c7bf5",
+   "readings/2.doubts.tsv": "sha256:310e54734e7242035293cbfa1d4a1fba10840bf804b00b53bf4d364108638c9f",
+   "compare.json": "sha256:911f96defbcafd433b7a65810331fee98745ff02b270932e1cd9a941d00162c4",
+   "trace.json": "sha256:6aa070bc03bef8631a1fd0e3c676f9561412b8517faf4f506f8964bec4bd1b7d",
+   "checks.json": "sha256:d8f26ff5a20e2c51403c9d18307ac1cc452bda692b05f848c1bc76156d75b174",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

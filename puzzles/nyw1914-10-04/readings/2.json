@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:207c6f6862bcfdbc0b86d13227bdbf17a1bbe61ac845317490a47beaa27d03d4",
+  "s2-leaf0000": "sha256:2023cf37bed5cfc8c848854488f044474673828f06656dca1ca917d2486fd500"
+ },
+ "tokens": 1686446,
+ "seconds": 160.6,
+ "made": "2026-12-11T22:30:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7abe65b442252209cc6a32b95f6285b1be9e64a9d1e62200e6b2a7a420d04e0a",
+ "doubts": "sha256:7c7efa14b01375d220cd6ed5029f655b14a4744d294775caa82dcb0f9680549e",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond (row widths 1,3,5,7,9,11,13,11,9,7,5,3,1) with a stepped cross-shaped panel in the centre (13 positions, written `_`).\nNUMBER: 40 (printed \"№ 40\" beside the grid, under \"PUZZLE\"; nothing printed in the centre panel).\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle:\" (bottom right of the page). Its outline (diamond, same central cross hole, FUN in row 2) matches this grid exactly; the other grid on that page is the new puzzle No 41.\nPrinted letters: the puzzle grid prints FUN in row 2 (cols 6-8) as a starter word. The printed labels F-6 and N-7 use those letters in place of numbers (FAME, NERO).\nWords with no printed clue: A2 FUN (the starter word, row 2).\nClue labels are the printed pairs; modern numbers computed with a small script from the grid (done).\nDamaged print: D3 (N-7) and D5 (2-11) lines are smeared/torn mid-line; A16 last word and A19's \"folding\" blotted. Bold labels blot 3 vs 8.\nSELF-CHECK: script over out.xd: 13 rows all width 13; 32 slots (16 across, 16 down), 31 clues (15 across, 16 down), only unclued slot A2 FUN; every answer matches its slot's letters and length; clue numbers match the modern numbering.\n",
+ "usage": {
+  "input": 36,
+  "output": 16796,
+  "cache_write": 74839,
+  "cache_read": 1594775
+ },
+ "dollars": 1.0292,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

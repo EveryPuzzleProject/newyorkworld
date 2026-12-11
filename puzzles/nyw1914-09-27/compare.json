@@ -1,0 +1,91 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T23:10:00Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:7acaa25f73c705e864fff7b0de71188373db30db8a90911bc67cf5e4f42ee146",
+  "readings/2.xd": "sha256:7f3870385217dcca5cb1eefdab25e6a07e69316e1fa004246e16cd3eaba22a50"
+ },
+ "counts": {
+  "values": 339,
+  "agreed": 335,
+  "differ": 4,
+  "agreement": 0.9882,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 209,
+    "agreed": 209
+   },
+   "clue": {
+    "values": 128,
+    "agreed": 124
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A27",
+   "kind": "clue",
+   "values": {
+    "1": "A domestic fowl.",
+    "2": "A domestic fowl"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:A30",
+   "kind": "clue",
+   "values": {
+    "1": "A small piece.",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:A30^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "33-34",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:A37",
+   "kind": "clue",
+   "values": {
+    "1": "A small place.",
+    "2": "A small piece."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

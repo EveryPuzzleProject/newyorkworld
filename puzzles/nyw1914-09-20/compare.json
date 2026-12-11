@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-11T23:09:58Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:d3d5992ed189fb89b06cdbd970d5e92a974578fc635ad2573d97216e0647f8e6",
+  "readings/2.xd": "sha256:dab0a1e815c5178f8a8320da280d8ee26beed08836ca5ab877101720e92e7305"
+ },
+ "counts": {
+  "values": 599,
+  "agreed": 598,
+  "differ": 1,
+  "agreement": 0.9983,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 441
+   },
+   "clue": {
+    "values": 156,
+    "agreed": 155
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A4^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "5-6",
+    "2": "5-3"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

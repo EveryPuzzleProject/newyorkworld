@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1914-s2"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-11T21:44:27Z",
@@ -63,6 +63,745 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 49: grid The_Minneapolis_Journal_1914_12_06_29.jpg, key The_Minneapolis_Journal_1914_12_13_42.jpg"
+  },
+  {
+   "at": "2026-12-11T22:55:30Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:58:53Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:50Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "330 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:51Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 0, loose 0, page only 49; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:51Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:51Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "330 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:13Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "330 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:14Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 17, loose 12, page only 20; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:14Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:14Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A24^Printed: the readings differ (not adjudicated)",
+   "clue:A36^Printed: reading 1 guessed “25-33” (second number badly blurred; DEVON ends at square 33)",
+   "clue:A36^Printed: reading 2 guessed “25-33” (second number blotted; DEVON runs between squares 25 and 33)",
+   "no box on the page for 40 clue(s): A5, A5^Printed, A7, A7^Printed, A9, A9^Printed, A23, A23^Printed, A24, A24^Printed, A25, A25^Printed",
+   "clue:D5^Printed: reading 1 proposes '26-56' be corrected to '26-50' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A15^Printed",
+   "clue:A18^Printed",
+   "clue:A21",
+   "clue:A24^Printed",
+   "clue:A25^Printed",
+   "clue:D10^Printed",
+   "clue:D14^Printed",
+   "clue:D16^Printed",
+   "clue:D22^Printed",
+   "clue:D30^Printed",
+   "clue:D32^Printed",
+   "clue:D33^Printed",
+   "clue:D37^Printed",
+   "clue:D6^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D5^Printed",
+    "printed": "26-56",
+    "meant": "26-50",
+    "by": "reading 1",
+    "why": "misprint? ONE runs from square 26 to square 50 (R4c15 is labelled 50); 56 is RAT's first square",
+    "class": "other: '0', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A24^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D5^Printed",
+    "reading": 1,
+    "where": "D5^Printed",
+    "wrote": "26-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-50",
+    "why": "misprint? ONE runs from square 26 to square 50 (R4c15 is labelled 50); 56 is RAT's first square"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "reading": 1,
+    "where": "A36^Printed",
+    "wrote": "25-33",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "25-23",
+    "why": "second number badly blurred; DEVON ends at square 33"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "reading": 1,
+    "where": "D14^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-28",
+    "why": "second digit of 23 smudged, 3/8 alike in this type"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "reading": 1,
+    "where": "A24^Printed",
+    "wrote": "3-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "8-39",
+    "why": "first digit prints like an 8; NET starts at square 3"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "reading": 1,
+    "where": "D6^Printed",
+    "wrote": "30-54",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "80-54",
+    "why": "3 prints like 8 in this type"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "reading": 1,
+    "where": "D10^Printed",
+    "wrote": "32-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "82-33",
+    "why": "3 prints like 8 in this type"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "reading": 1,
+    "where": "D16^Printed",
+    "wrote": "34-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "84-35",
+    "why": "3 prints like 8 in this type"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 1,
+    "where": "D22^Printed",
+    "wrote": "36-37",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "86-37",
+    "why": "3 prints like 8 in this type"
+   },
+   {
+    "value": "clue:D30^Printed",
+    "reading": 1,
+    "where": "D30^Printed",
+    "wrote": "45-13",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "15-13",
+    "why": "first number faint at column edge"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "46-18",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "16-18",
+    "why": "first digit faint"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 1,
+    "where": "A25^Printed",
+    "wrote": "47-19",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "7-19",
+    "why": "first digit missing from print"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "reading": 1,
+    "where": "D32^Printed",
+    "wrote": "51-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number mostly missing"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "reading": 1,
+    "where": "D37^Printed",
+    "wrote": "53-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "53-20",
+    "why": "first number faint; 29 overstruck by a blot"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "reading": 1,
+    "where": "A15^Printed",
+    "wrote": "54-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number crossed by a stray stroke, faint"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 1,
+    "where": "D33^Printed",
+    "wrote": "55-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number faint"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 1,
+    "where": "A26",
+    "wrote": "A retreat.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "r of retreat barely printed"
+   },
+   {
+    "value": "clue:A21",
+    "reading": 1,
+    "where": "A21",
+    "wrote": "A rodent.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "ro of rodent barely printed"
+   },
+   {
+    "value": "clue:D14",
+    "reading": 1,
+    "where": "D14",
+    "wrote": "A goose.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "g of goose damaged"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 1,
+    "where": "A15",
+    "wrote": "To cut down with a scythe.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "end of line faint"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 1,
+    "where": "A23",
+    "wrote": "Best ever.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Best ever,",
+    "why": "final mark looks like a comma"
+   },
+   {
+    "value": "cell:r10c16",
+    "reading": 1,
+    "where": "cell r10c16",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blot over the A in the key (WAG)"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "reading": 2,
+    "where": "A24^Printed",
+    "wrote": "8-39",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "3-39",
+    "why": "first digit reads as 8 in worn type; the word runs between squares 3 and 39 (misprint?)"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 2,
+    "where": "D5^Printed",
+    "wrote": "26-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint?: the word (ONE) runs between squares 26 and 50; 56 is the start of RAT"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "reading": 2,
+    "where": "A36^Printed",
+    "wrote": "25-33",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "25-23",
+    "why": "second number blotted; DEVON runs between squares 25 and 33"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "reading": 2,
+    "where": "D14^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "22-28",
+    "why": "last digit smudged, reads 3 or 8; ANSER runs between 22 and 23"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 2,
+    "where": "A25^Printed",
+    "wrote": "47-19",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "17-19",
+    "why": "first digit faint at the column edge"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "reading": 2,
+    "where": "D32^Printed",
+    "wrote": "51-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "31-27",
+    "why": "first digit faint at the column edge"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "reading": 2,
+    "where": "D37^Printed",
+    "wrote": "53-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "33-20",
+    "why": "both numbers faint/smudged"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "reading": 2,
+    "where": "A15^Printed",
+    "wrote": "54-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "34-34",
+    "why": "first digit faint at the column edge"
+   },
+   {
+    "value": "clue:D30^Printed",
+    "reading": 2,
+    "where": "D30^Printed",
+    "wrote": "45-13",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "43-13",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 2,
+    "where": "D33^Printed",
+    "wrote": "55-31",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-31",
+    "why": "first digits faint"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "reading": 2,
+    "where": "A33^Printed",
+    "wrote": "55-35",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-35",
+    "why": "first digits faint"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 2,
+    "where": "D22^Printed",
+    "wrote": "36-37",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "30-37",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 2,
+    "where": "A26",
+    "wrote": "A retreat.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A ietreat.",
+    "why": "broken r in the print"
+   },
+   {
+    "value": "clue:A21",
+    "reading": 2,
+    "where": "A21",
+    "wrote": "A rodent.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "ro smudged"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 2,
+    "where": "A15",
+    "wrote": "To cut down with a scythe.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "end of line faint"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A24^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "reading 1 guessed “25-33” (second number badly blurred; DEVON ends at square 33)"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "reading 2 guessed “25-33” (second number blotted; DEVON runs between squares 25 and 33)"
+   },
+   {
+    "value": "clue:A5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D16",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "reading 1 proposes '26-56' be corrected to '26-50' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c6": 1,
+   "r1c16": 2,
+   "r2c5": 3,
+   "r2c7": 4,
+   "r2c15": 5,
+   "r2c17": 6,
+   "r3c4": 7,
+   "r3c8": 8,
+   "r3c14": 9,
+   "r3c18": 10,
+   "r4c3": 11,
+   "r4c7": 12,
+   "r4c9": 13,
+   "r4c13": 14,
+   "r4c17": 15,
+   "r4c19": 16,
+   "r5c2": 17,
+   "r5c8": 18,
+   "r5c10": 19,
+   "r5c12": 20,
+   "r5c18": 21,
+   "r5c20": 22,
+   "r6c1": 23,
+   "r7c2": 24,
+   "r7c8": 25,
+   "r7c12": 26,
+   "r7c18": 27,
+   "r8c3": 28,
+   "r8c5": 29,
+   "r8c7": 30,
+   "r8c13": 31,
+   "r8c15": 32,
+   "r8c17": 33,
+   "r9c4": 34,
+   "r9c6": 35,
+   "r9c14": 36,
+   "r9c16": 37,
+   "r10c5": 38,
+   "r10c15": 39
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:dfea6319d7d28787175d3e5fbc16abdbea8c520ac2e4332bca1101139cdcee71",
+  "inputs": {
+   "readings/1.xd": "sha256:f3dfcbd359f75846739fa66e2232db56746af39be7df6d42b074e188c5dbcc28",
+   "readings/1.doubts.tsv": "sha256:cab637cf3b97ae0f3a0fd0e765477eb422a012c1dfc8de52b5f1f9fa2fd3f8ba",
+   "readings/2.xd": "sha256:afeb0fd693f6d68398d79b6e16fffad33fd9f6505dcb887579b243855fa29b01",
+   "readings/2.doubts.tsv": "sha256:1f7d578940451775a6c115fbb353f2f085dfa9fcd16b57aa09ce9334a707da56",
+   "compare.json": "sha256:2a5312a7240792e0675da8ac8a09877a4089208b3f6f8976ab35cfaf04313292",
+   "trace.json": "sha256:45b9004b39dfb496268b7e93c2f4f4dae7761b1b0d774930e97a965e73971077",
+   "checks.json": "sha256:f0f57c077d1f13a103afd4e9f993571805602fc6bcff11cdd2b60e60a2f886e6",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }
