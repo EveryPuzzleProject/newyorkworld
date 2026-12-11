@@ -85,13 +85,6 @@
   },
   {
    "at": "2026-12-11T23:02:35Z",
-   "step": "manual",
-   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
-   "says": "trace.json removed so trace runs again: the issue's page OCR was read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and trace's run-once check does not cover the page OCR record (blitz design/world-run.md); the old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
-   "recorded": "2026-12-11T23:19:18Z"
-  },
-  {
-   "at": "2026-12-11T23:02:35Z",
    "step": "trace",
    "tool": "blitz 0.1.0",
    "says": "clues tight 21, loose 8, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
@@ -127,6 +120,13 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:56Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
   },
   {
    "at": "2026-12-11T23:09:56Z",
