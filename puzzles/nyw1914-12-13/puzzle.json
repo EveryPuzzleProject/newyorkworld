@@ -85,6 +85,13 @@
   },
   {
    "at": "2026-12-11T23:02:52Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again: the issue's page OCR was read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and trace's run-once check does not cover the page OCR record (blitz design/world-run.md); the old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:02:52Z",
    "step": "trace",
    "tool": "blitz 0.1.0",
    "says": "clues tight 25, loose 6, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
@@ -151,6 +158,20 @@
    "step": "ship",
    "tool": "blitz 0.1.0",
    "says": "shipped: nyw1914-12-13 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1914-s2; edition made, manifest held (not-published: the edition of the batch nyw-1914-s2 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-11T23:19:18Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "ship undone before review: the field form gained the Description's panel sentence (blitz#169 review), and ship runs only on a new transcription; its edition was never published. Shipped again below with the same xdid.",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-11T23:19:36Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1914-12-13 (pinned for its place: minneapolis-journal-1914-12-13 leaf 0, NonexNone), batch nyw-1914-s2; edition made, manifest held (not-published: the edition of the batch nyw-1914-s2 has not been published)",
    "state": "shipped"
   }
  ],
@@ -368,13 +389,13 @@
  "ships": [],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-11T23:11:44Z",
+  "at": "2026-12-11T23:19:36Z",
   "xdid": "nyw1914-12-13",
-  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "xdid_from": "pinned for its place: minneapolis-journal-1914-12-13 leaf 0, NonexNone",
   "batch": "nyw-1914-s2",
   "xd": "xd/nyw1914-12-13.xd",
-  "xd_sha256": "sha256:6a00e45cf053481c188c728652f952994d051d705ad2e0e3fde48627905f54c5",
-  "xd_fp": "172719f86ab1",
+  "xd_sha256": "sha256:6df31bdfa1bca2e9d31e3fd713991e8c5ac9d58fa025eb4e4d3b2d04fb90c5e0",
+  "xd_fp": "c2ae41c5d688",
   "transcription": "sha256:96b3021fdfb7b41da54cbc05dd3f755fd5ee319e62393da091d3b37e962a44c1",
   "headers": [
    {
@@ -399,8 +420,8 @@
    },
    {
     "header": "Description",
-    "value": "diamond with open cross, about 13 wide",
-    "from": "printings.tsv shape (hand-indexed from the page)"
+    "value": "Diamond with open cross, about 13 wide; the squares shown as _ are not part of the puzzle (the outside of the figure, and the open panel in it).",
+    "from": "printings.tsv shape (hand-indexed from the page), and the grid's _ squares"
    },
    {
     "header": "Source",
@@ -416,7 +437,7 @@
   "edition": {
    "status": "made",
    "path": "edition/nyw1914-12-13.xd",
-   "sha256": "6a00e45cf053481c188c728652f952994d051d705ad2e0e3fde48627905f54c5",
+   "sha256": "6df31bdfa1bca2e9d31e3fd713991e8c5ac9d58fa025eb4e4d3b2d04fb90c5e0",
    "held": [],
    "kinds": []
   },
@@ -426,7 +447,7 @@
    "updated_at": "2026-12-11"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+ga95462b",
+   "blitz": "blitz 0.1.0+g6a198bf",
    "ship": "ship/1",
    "decide": "decide/6",
    "trace": "xword-ocr==1.0.1",

@@ -86,6 +86,13 @@
   },
   {
    "at": "2026-12-11T23:02:53Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again: the issue's page OCR was read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and trace's run-once check does not cover the page OCR record (blitz design/world-run.md); the old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:02:53Z",
    "step": "trace",
    "tool": "blitz 0.1.0",
    "says": "clues tight 0, loose 0, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"

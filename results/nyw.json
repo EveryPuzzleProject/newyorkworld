@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "nyw",
- "made": "2026-12-11T23:11:45Z",
+ "made": "2026-12-11T23:19:37Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -295,11 +295,23 @@
     },
     "operating": {
      "tokens": 0,
-     "hours": 0,
+     "hours": 0.0,
      "owner_messages": 0,
-     "rows": [],
-     "dollars": 0,
-     "from": "batches/nyw-1914-s2.cost.tsv: no rows yet"
+     "rows": [
+      {
+       "at": "2026-12-11",
+       "kind": "operating",
+       "what": "nyw 1914-08-30 1914-09-06 1914-09-13 1914-09-20 1914-09-27 1914-10-04 1914-10-11 1914-10-18 1914-10-25 1914-11-01 1914-11-08 1914-11-15 1914-11-22 1914-11-29 1914-12-06 1914-12-13 1914-12-20 1914-12-27: blitz drive, stages ship, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it ran no model tasks as headless claude -p runs ($0.00, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary nyw-1914-s2-20261211T181145.json"
+      }
+     ],
+     "dollars": 0.0,
+     "from": "batches/nyw-1914-s2.cost.tsv"
     },
     "development": {
      "tokens": 0,
