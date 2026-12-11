@@ -1,0 +1,26 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "nyw",
+ "note": "The New York World's FUN puzzles. Not harvested: puzzle folders are made from printings.tsv and links.tsv by `blitz world locate` (blitz src/blitz/world.py), and the page OCR is `xword-ocr pages --folder ~/Projects/newyorkworld-scans`. This file is here because blitz drive reads a publication's rules; its harvest stages are not run for the World.",
+ "scans": {
+  "from": "folder",
+  "key": "{issue}",
+  "folder": "~/Projects/newyorkworld-scans"
+ },
+ "pid": "{pub}{issue}",
+ "keys": [
+  {
+   "where": [
+    "next issue"
+   ],
+   "window": 1,
+   "note": "the solution ran the next Sunday ('Solution to last week's cross-word puzzle')"
+  }
+ ],
+ "scope": {
+  "crossword": {
+   "in": true,
+   "why": "FUN's weekly cross-word puzzle"
+  }
+ }
+}

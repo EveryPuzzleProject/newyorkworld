@@ -1,5 +1,18 @@
 {
  "scan:milwaukee-sentinel-1914-08-23/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6e13eeca9af03d9106500de27ff32f63864f4ad20a6bf6f197d35d84d3d97dcf"
+   },
+   "made": "2026-12-11T21:44:43+00:00",
+   "output": "sha256:61ef13daa28eab74cf653a6f1e0d1006acc5c896e8d9848c9564d243a34c523e",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
   "extract": {
    "code": "xword-ocr 0.1.0",
    "inputs": {
@@ -37,6 +50,20 @@
    },
    "stage": "layout",
    "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:6e13eeca9af03d9106500de27ff32f63864f4ad20a6bf6f197d35d84d3d97dcf"
+   },
+   "made": "2026-12-11T21:44:48+00:00",
+   "output": "sha256:69281ab3da66ecf4f9ff53aa19706010153af9ff3fb255a1018def6528a59159",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
   }
  },
  "scan:milwaukee-sentinel-1914-08-23/0001": {

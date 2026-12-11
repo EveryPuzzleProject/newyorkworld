@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:2023cf37bed5cfc8c848854488f044474673828f06656dca1ca917d2486fd500",
+  "s2-leaf0000": "sha256:7b7c3738283f22e7799466c3448303df7c4f22af626510d4c5c0e77a8dfcd8c4"
+ },
+ "tokens": 681751,
+ "seconds": 4.6,
+ "made": "2026-12-11T21:56:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:948293dba735a18829abc3a5aff10306255fbaf257ae4830cdbacca8ab877794",
+ "doubts": "sha256:613895785d7a784a18822c964c546841a9433ac22bf9933d22614c9921914518",
+ "notes": "GRID: 15x15 (diamond outline; 88 letter squares counted by script from the key, blank centre and corners written as `_`)\nNUMBER: 41 (printed beside the grid: \"PUZZLE No 41\", \"CROSS-WORD\" on the other side)\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (diamond with the same outline, including single squares at top, bottom, left and right tips; rows LENT/YEAR... match the puzzle's numbered squares). The other figure on that page is the new puzzle No 42, not used. The filled figure on leaf0000 is the previous week's key, not used.\nSpecial squares: none. No letters printed in the blank grid. No byline printed.\nAll 40 words in the grid have a printed clue (20 across, 20 down); clue labels are printed pairs in two columns, mixed across/down.\nLayout: clue numbers small and blurred (2/3, 8/3 hard to tell); they were checked against the printed numbers in the grid squares.\nModern numbering computed with a small script (work/build.py) from the grid.\nSELF-CHECK: script over out.xd: 40 slots, 40 clues (20 A, 20 D), every answer length matches its slot, every clue number matches the computed modern numbering, no unclued slots: all passed.\n",
+ "usage": {
+  "input": 46,
+  "output": 13036,
+  "cache_read": 627651,
+  "cache_write": 41018
+ },
+ "dollars": 0.5915,
+ "dollars_from": "claude -p total_cost_usd (list prices), summed over its run"
+}

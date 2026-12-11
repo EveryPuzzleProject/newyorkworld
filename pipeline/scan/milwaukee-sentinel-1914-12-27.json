@@ -1,0 +1,55 @@
+{
+ "scan:milwaukee-sentinel-1914-12-27/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc"
+   },
+   "made": "2026-12-11T21:40:41+00:00",
+   "output": "sha256:682fd02f4dc37891ace550d0f514fca46fa423db178132f677585862f2008c48",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-11T21:40:34+00:00",
+   "output": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc"
+   },
+   "made": "2026-12-11T21:40:38+00:00",
+   "output": "sha256:682fd02f4dc37891ace550d0f514fca46fa423db178132f677585862f2008c48",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc"
+   },
+   "made": "2026-12-11T21:40:43+00:00",
+   "output": "sha256:d90c687f58b3bd6a56d520e894af027a854bf25e3642df701e72a9606fdf3af1",
+   "settings": {
+    "engine": "rapidocr",
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}
