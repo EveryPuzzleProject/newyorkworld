@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:54153b0d2ea0886f3b1c6c8d39e0b03e18a3f39e183a7e3602062cab10821a42",
+  "s2-leaf0000": "sha256:acc6ac6cda971c27bd8bcddb0957679912ab50cdeaccea0d89f1a976a6976466"
+ },
+ "tokens": 3804396,
+ "seconds": 380.6,
+ "made": "2026-12-12T06:56:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:44390ecf0842cee2f5d0a0fdc13a06b2caa896f5d758cf3480d1d85eef1c1175",
+ "doubts": "sha256:2fbd59120ae5a4b5f122bc371bc25bbc56b58e25fee9cf037b376da7100f2855",
+ "notes": "GRID: 24x24 (across by down), counted from the ruled lines of the blank figure on leaf0000_full.jpg (25 vertical and 25 horizontal rules).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE\" (bottom left of the page; its outline - four corner triangles, two diagonal staircases, four middle triangles and the 4x4 centre SALE/ORAL/LESS/DATE - matches this figure; the other figure on that page is the new \"Fun's Cross-Word Puzzle\", unfilled).\n\n- Figure: an X made of two 4-wide diagonal staircases, four corner triangles, four small triangles around a separate 4x4 centre block. The centre block touches no other square. The open areas carry decorative lettering \"FUN's\", \"CROSS\", \"WORD\", \"PUZZLE\" (written as `_`). Heading over the box: \"LIKE PUZZLES? TRY THIS ONE\".\n- Single-letter runs only (no words without clues): every 2+ letter slot has a printed clue (128 clues, 128 slots).\n- Printed pairs: the World prints two lists not split by direction; direction was taken from the slot each pair names. Many pairs run backwards (e.g. 26-21, 61-56). Leading \"1\" of 101..131 in the first list is lost in the gutter; last four lines of the first column (9-4, 8-6, 17-12, 18-14) are blotted.\n- The key is small and soft; several letters were settled with crossings (see doubts). A114-115 \"A weedy plant.\" is TREE in the key (crossing MIRE), not TARE.\n- Clue oddities kept as printed: \"Part of a circumstance.\" (ARC), \"Denoting disease.\" (NEAR).\n- Numbering checked with a script (modern numbering from the grid).\nSELF-CHECK: grid 24x24; 128 slots (64 A, 64 D); 128 clues (64 A, 64 D); all answer lengths and letters match their slots; no unclued slots; clue numbers match the computed numbering.\n",
+ "usage": {
+  "input": 68,
+  "output": 41902,
+  "cache_read": 3642560,
+  "cache_write": 119866
+ },
+ "dollars": 2.1662,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa92da6546db0cca5.jsonl): every model call's usage, at list prices"
+}

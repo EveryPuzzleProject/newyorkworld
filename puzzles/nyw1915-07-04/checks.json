@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:48Z",
+ "inputs": {
+  "readings/1.xd": "sha256:bb6f49933abf44f259c45c72f9008bf485d460992baedba287c55eb19fefc816",
+  "readings/2.xd": "sha256:c7237db3de0f61463f48e3cfa2af122318f7fc09bde71d3dfe1536b096c9def6",
+  "compare.json": "sha256:a68b01c9dd6047905814a5313a3423e5f29399d758f3c96babf9e120d5ffcb97",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:1ca3da5bfde1be701f57152ceb01f3d7ea3816f7167338041e10e40343917a13"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (128 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 1,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "35x6"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "54 clues for 54 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 54 clues for 54 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A girl's name.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   }
+  ]
+ }
+}

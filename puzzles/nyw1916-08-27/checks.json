@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T07:01:38Z",
+ "inputs": {
+  "readings/1.xd": "sha256:426d1541390df48884e18adbdebe80ea19ba1328720b0455a484880041047d10",
+  "readings/2.xd": "sha256:80bd94cf57f260e30977b0d88f5063baf9398428406dddcfed8bf1fb8bb9f83a",
+  "compare.json": "sha256:9caad9370ce7198deea83ff659b2ce82416b3807ff45a80525682ba512876240",
+  "calls.jsonl": "sha256:a4703f62d74454da48ca03a5ff5fa8bbb10037d51dccc6188ba25c69d36c2df1",
+  "puzzle.json#pages": "sha256:144939510fde1f86ce1b0b192bd2bcfa1719151c27996e04ba7eb94241d08121"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "62 clues for 62 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 62 clues for 62 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

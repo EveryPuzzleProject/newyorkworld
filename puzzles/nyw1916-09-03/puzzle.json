@@ -1,0 +1,808 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-09-03",
+ "publication": "nyw",
+ "issue": "1916-09-03",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-09-03",
+   "scan": "minneapolis-journal-1916-09-03",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_09_03_58.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-09-03",
+   "page": "58",
+   "url": "https://www.newspapers.com/image/810874782/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_09_03_58.jpg is World No. 142 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in pittsburgh-press 1916-09-10, shreveport-times 1916-09-10, tacoma-daily-ledger 1916-09-10, los-angeles-tribune 1916-09-24"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-09-17",
+   "scan": "minneapolis-journal-1916-09-17",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_09_17_58.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-09-17",
+   "page": "58",
+   "url": "https://www.newspapers.com/image/810876347/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_09_17_58.jpg, minneapolis-journal 1916-09-17, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle; diamond ~17 wide (words PROCRASTINATION, UNAUTHE”), the next Sunday after The_Minneapolis_Journal_1916_09_03_58.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 142,
+  "date_inferred": "1916-09-03",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE (display lettering)",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "X / butterfly-like with black center and decorative corners, ~25 wide; clues grouped under Upper Left/Upper Right/Lower Left/Lower Right Diagonal and Center/Left/Right Inside Ornament",
+  "copies": [
+   "The_Minneapolis_Journal_1916_09_03_58.jpg",
+   "The_Pittsburgh_Press_1916_09_10_Page_71.jpg",
+   "The_Times_1916_09_10_Page_34.jpg",
+   "The_Tacoma_Daily_Ledger_1916_09_10_43.jpg",
+   "Morning_Tribune_1916_09_24_64.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_09_17_58.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_09_17_58.jpg, minneapolis-journal 1916-09-17, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle; diamond ~17 wide (words PROCRASTINATION, UNAUTHE”), the next Sunday after The_Minneapolis_Journal_1916_09_03_58.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 142: grid The_Minneapolis_Journal_1916_09_03_58.jpg, key The_Minneapolis_Journal_1916_09_17_58.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:31Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:32Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:58:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "644 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:58:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 50, loose 26, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:58:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "3 passed, 4 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-12T06:58:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the figure is four diagonal arms plus three small diamond ornaments around a black circular panel; the printed numbers restart in each of seven sections (Upper Left Diagonal, Upper Right Diagonal, Lower Left, Lower Right, Centre, Left Inside, Right Inside Ornament), so printed pairs repeat across sections; reading 2: grid is seven separate figures (four diagonal arms, centre, left and right inside ornaments) each numbered on its own, so printed numbers repeat; clues printed under section headings (UPPER LEFT DIAGONAL etc.) the form cannot hold; centre black disc written _",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: the figure is four diagonal arms plus three small diamond ornaments around a black circular panel; the printed numbers restart in each of seven sections (Upper Left Diagonal, Upper Right Diagonal, Lower Left, Lower Right, Centre, Left Inside, Right Inside Ornament), so printed pairs repeat across sections; reading 2: grid is seven separate figures (four diagonal arms, centre, left and right inside ornaments) each numbered on its own, so printed numbers repeat; clues printed under section headings (UPPER LEFT DIAGONAL etc.) the form cannot hold; centre black disc written _"
+  ],
+  "waits": [
+   "clue:A18: the readings differ (not adjudicated)",
+   "clue:D8: the readings differ (not adjudicated)",
+   "clue:D12^Printed: the readings differ (not adjudicated)",
+   "clue:A18^Printed: reading 1 guessed “28-30” (blurred label; word runs between squares 28 and 29 of the upper right diagonal)",
+   "clue:D18^Printed: reading 1 guessed “28-29” (blurred label; word runs between squares 28 and 36 (misprint?))",
+   "clue:D12^Printed: reading 1 guessed “25-33” (blurred label; word runs between 25 and 33)",
+   "clue:D12^Printed: reading 2 guessed “25-21” (second number worn; word runs between squares 25 and 33; misprint?)",
+   "check labels-match: 81 clues for 82 slots; no clue for A29",
+   "check labels-match^Printed: ^Printed 81 clues for 82 slots; no ^Printed clue for A29",
+   "check no-text-twice: text twice: “A girl's name.”",
+   "no box on the page for 10 clue(s): D2, D2^Printed, D3, D3^Printed, D9, D9^Printed, D14, D14^Printed, D31, D31^Printed",
+   "clue:A18^Printed: reading 2 proposes '28-30' be corrected to '28-29' (other: '0', other: '2', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A38: reading 1 proposes 'war.' be corrected to 'law.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D18^Printed: reading 1 proposes '28-29' be corrected to '28-20; 28-36' (a hyphen, other: '0', other: '2', other: '3', other: '6', other: '8', other: '9', other: ';'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D55^Printed: reading 1 proposes '27-24' be corrected to '27-34' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D24^Printed",
+   "clue:D26^Printed",
+   "clue:D29"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A18^Printed",
+    "printed": "28-30",
+    "meant": "28-29",
+    "by": "reading 2",
+    "why": "worn digits; word runs between squares 28 and 29; misprint?",
+    "class": "other: '0', other: '2', other: '3', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A38",
+    "printed": "war.",
+    "meant": "law.",
+    "by": "reading 1",
+    "why": "misprint? last word smudged",
+    "class": "more than two letters of a word, the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D18^Printed",
+    "printed": "28-29",
+    "meant": "28-20; 28-36",
+    "by": "reading 1",
+    "why": "blurred label; word runs between squares 28 and 36 (misprint?)",
+    "class": "a hyphen, other: '0', other: '2', other: '3', other: '6', other: '8', other: '9', other: ';'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D55^Printed",
+    "printed": "27-24",
+    "meant": "27-34",
+    "by": "reading 1",
+    "why": "word runs between 27 and 34 of the lower right diagonal; misprint? or blurred 3",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A18",
+   "clue:D8",
+   "clue:D12^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "seven separate figures in one rectangle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the figure is four diagonal arms plus three small diamond ornaments around a black circular panel; the printed numbers restart in each of seven sections (Upper Left Diagonal, Upper Right Diagonal, Lower Left, Lower Right, Centre, Left Inside, Right Inside Ornament), so printed pairs repeat across sections"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS- WORD PUZZLE",
+    "why": "title is display lettering arched around the grid, hyphen at a break"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "28-30",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "28-29",
+    "why": "blurred label; word runs between squares 28 and 29 of the upper right diagonal"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 1,
+    "where": "D18^Printed",
+    "wrote": "28-29",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "28-20; 28-36",
+    "why": "blurred label; word runs between squares 28 and 36 (misprint?)"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 1,
+    "where": "D12^Printed",
+    "wrote": "25-33",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "25-23",
+    "why": "blurred label; word runs between 25 and 33"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "reading": 1,
+    "where": "D9^Printed",
+    "wrote": "23-31",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "23-81",
+    "why": "blurred digits"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "reading": 1,
+    "where": "D6^Printed",
+    "wrote": "22-26",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-20",
+    "why": "second number blurred"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "reading": 1,
+    "where": "A12^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label smudged"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "reading": 1,
+    "where": "D55^Printed",
+    "wrote": "27-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "27-34",
+    "why": "word runs between 27 and 34 of the lower right diagonal; misprint? or blurred 3"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "reading": 1,
+    "where": "A42^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-24",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "reading": 1,
+    "where": "D26^Printed",
+    "wrote": "7-8",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1-8",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "9-10",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "0-10",
+    "why": "first digit faint"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 1,
+    "where": "D3^Printed",
+    "wrote": "3-7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-7",
+    "why": "first digit looks like 8"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "Pale",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Pale.",
+    "why": "no period visible, faint print"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 1,
+    "where": "D8",
+    "wrote": "Vehement, impetuous.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Vehement; impetuous.",
+    "why": "punctuation unclear"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 1,
+    "where": "A15",
+    "wrote": "Brightness; splendor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Brightness, splendor.",
+    "why": "punctuation unclear, smudge"
+   },
+   {
+    "value": "clue:A38",
+    "reading": 1,
+    "where": "A38",
+    "wrote": "Bachelor of civil war.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Bachelor of civil law.",
+    "why": "misprint? last word smudged"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 1,
+    "where": "D29",
+    "wrote": "A convulsive catching of the breath in weeping.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'breath in' blotted at line end"
+   },
+   {
+    "value": "clue:A33",
+    "reading": 1,
+    "where": "A33",
+    "wrote": "A label.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "heavy blotted ink"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "To exclude.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To exclude",
+    "why": "period faint"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 1,
+    "where": "D17",
+    "wrote": "Work.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Work",
+    "why": "period faint"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 1,
+    "where": "D33",
+    "wrote": "A thick, dark colored substance obtained from pine.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A thick dark colored substance obtained from pine.",
+    "why": "comma faint"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "seven sections",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "grid is seven separate figures (four diagonal arms, centre, left and right inside ornaments) each numbered on its own, so printed numbers repeat; clues printed under section headings (UPPER LEFT DIAGONAL etc.) the form cannot hold; centre black disc written _"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD",
+    "why": "decorative lettering split around the figure: FUN'S / CROSS- / WORD / PUZZLE"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 2,
+    "where": "A18^Printed",
+    "wrote": "28-30",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-29",
+    "why": "worn digits; word runs between squares 28 and 29; misprint?"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 2,
+    "where": "D12^Printed",
+    "wrote": "25-21",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "25-23",
+    "why": "second number worn; word runs between squares 25 and 33; misprint?"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 2,
+    "where": "D18^Printed",
+    "wrote": "28-29",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "word runs between squares 28 and 36; misprint?"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "reading": 2,
+    "where": "D55^Printed",
+    "wrote": "27-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "27-34",
+    "why": "word runs between squares 27 and 34; misprint? or worn 3"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "reading": 2,
+    "where": "D9^Printed",
+    "wrote": "23-31",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "23-81",
+    "why": "worn type, 3 looks like 8"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "reading": 2,
+    "where": "A12^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-26",
+    "why": "first number smudged by scratch marks"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 2,
+    "where": "D46^Printed",
+    "wrote": "22-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "23-28",
+    "why": "faint first number"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 2,
+    "where": "A48^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "21-24",
+    "why": "faint first number"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "reading": 2,
+    "where": "A42^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-24",
+    "why": "blotted first number"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "reading": 2,
+    "where": "D26^Printed",
+    "wrote": "7-8",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit faint"
+   },
+   {
+    "value": "clue:D53^Printed",
+    "reading": 2,
+    "where": "D53^Printed",
+    "wrote": "9-17",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "9-27",
+    "why": "smudged, rule line through it"
+   },
+   {
+    "value": "clue:A38",
+    "reading": 2,
+    "where": "A38",
+    "wrote": "Bachelor of civil war.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Bachelor of civil law.",
+    "why": "misprint? (law); faint print"
+   },
+   {
+    "value": "clue:A33",
+    "reading": 2,
+    "where": "A33",
+    "wrote": "A label.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "heavy ink blot over the word"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 2,
+    "where": "D29",
+    "wrote": "A convulsive catching of the breath in weeping.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'breath in' blotted at line end; period after weeping faint"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 2,
+    "where": "D8",
+    "wrote": "Vehement; impetuous.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Vehement, impetuous.",
+    "why": "faint punctuation mark"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 2,
+    "where": "A15",
+    "wrote": "Brightness; splendor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Brightness: splendor.",
+    "why": "scratch mark over the punctuation"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "Pale",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Pale.",
+    "why": "no period visible; faint print"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 2,
+    "where": "D20",
+    "wrote": "To give leave or power.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "For autographs.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, 'For' partly broken"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 2,
+    "where": "D33",
+    "wrote": "A thick, dark colored substance obtained from pine.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A thick, dark-colored substance obtained from pine.",
+    "why": "no hyphen visible; faint"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "reading 1 guessed “28-30” (blurred label; word runs between squares 28 and 29 of the upper right diagonal)"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "reading 1 guessed “28-29” (blurred label; word runs between squares 28 and 36 (misprint?))"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "reading 1 guessed “25-33” (blurred label; word runs between 25 and 33)"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "reading 2 guessed “25-21” (second number worn; word runs between squares 25 and 33; misprint?)"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "reading 2 proposes '28-30' be corrected to '28-29' (other: '0', other: '2', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A38",
+    "why": "reading 1 proposes 'war.' be corrected to 'law.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "reading 1 proposes '28-29' be corrected to '28-20; 28-36' (a hyphen, other: '0', other: '2', other: '3', other: '6', other: '8', other: '9', other: ';'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "why": "reading 1 proposes '27-24' be corrected to '27-34' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c21": 2,
+   "r2c2": 3,
+   "r2c4": 4,
+   "r2c20": 5,
+   "r2c22": 6,
+   "r3c1": 7,
+   "r3c5": 8,
+   "r3c19": 9,
+   "r4c2": 10,
+   "r4c6": 11,
+   "r4c18": 12,
+   "r5c3": 13,
+   "r5c7": 14,
+   "r5c17": 15,
+   "r6c4": 16,
+   "r6c8": 17,
+   "r6c16": 18,
+   "r7c5": 19,
+   "r7c9": 20,
+   "r7c15": 21,
+   "r8c6": 22,
+   "r8c14": 23,
+   "r9c4": 24,
+   "r9c7": 25,
+   "r9c12": 26,
+   "r9c15": 27,
+   "r9c20": 28,
+   "r10c3": 29,
+   "r10c5": 30,
+   "r10c11": 31,
+   "r10c13": 32,
+   "r10c19": 33,
+   "r10c21": 34,
+   "r11c2": 35,
+   "r11c10": 36,
+   "r11c18": 37,
+   "r12c3": 38,
+   "r12c8": 39,
+   "r12c11": 40,
+   "r12c16": 41,
+   "r12c19": 42,
+   "r13c7": 43,
+   "r13c9": 44,
+   "r13c15": 45,
+   "r13c17": 46,
+   "r14c6": 47,
+   "r14c14": 48,
+   "r14c18": 49,
+   "r15c5": 50,
+   "r15c15": 51,
+   "r15c19": 52,
+   "r16c4": 53,
+   "r16c16": 54,
+   "r16c20": 55,
+   "r17c3": 56,
+   "r17c17": 57,
+   "r17c21": 58,
+   "r18c2": 59,
+   "r18c18": 60,
+   "r18c22": 61,
+   "r19c1": 62,
+   "r19c19": 63,
+   "r20c2": 64,
+   "r20c20": 65
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:cc36a47d323065d2ceacbf459b8823afa4dc251621706a8ced5186bbfdf292e0",
+  "inputs": {
+   "readings/1.xd": "sha256:d7522db5528b4ee3cc29ab5c8bec431e1825e05631f61e8182a468c52baef9d2",
+   "readings/1.doubts.tsv": "sha256:b89c6ab8441ac49be97592bfb510732aa0b96dd1a49e4b539595be1a34319765",
+   "readings/2.xd": "sha256:a2a630b9b1907031138f114c4fcf26249378f43e4ee8da7851ac22915f398513",
+   "readings/2.doubts.tsv": "sha256:f84d3bbdb7fee28269946c2fcd78d5d1655cd2b486e679be3c6c56080193b821",
+   "compare.json": "sha256:57274e895860f97e8e97473654d8df29c779d2dc5e5182b98c83229fe74a0326",
+   "trace.json": "sha256:534ef743767c7d490b6ee27cec0a3083da33da02ac6fc89982d2c5a23780cdb3",
+   "checks.json": "sha256:5b9088500103b325195fdf75ea4c2c88edd689c0fdc9c52e2dccf67206223d87",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

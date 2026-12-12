@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:57:16Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:5234e2d8eb96a94c975c1a6edac1c926200e106fb231922bd98eabdbeb04b36b",
+  "readings/2.xd": "sha256:225cd915d58941ddad16078a1f454c8e1a50b2e6775e66ffb6e58c15e9d64560"
+ },
+ "counts": {
+  "values": 499,
+  "agreed": 498,
+  "differ": 1,
+  "agreement": 0.998,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 289
+   },
+   "clue": {
+    "values": 208,
+    "agreed": 207
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A77",
+   "kind": "clue",
+   "values": {
+    "1": "To be ill.",
+    "2": "To be ill,"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

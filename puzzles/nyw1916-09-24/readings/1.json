@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:82bec1929d74bac32cb0e7f02fedf816391e63c231122660ff0dc4375af7e7a2",
+  "s2-leaf0000": "sha256:5d65f06ac73bbc9c2b56edf0123156c51c7259475b05ff9d56f7d41fe6342a49"
+ },
+ "tokens": 2961076,
+ "seconds": 256.7,
+ "made": "2026-12-12T06:56:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:87a07f525e3c65cb7a7c8ce526579f380b693c39fd6c9b198b37c461d326fe40",
+ "doubts": "sha256:c30c5743a6092f6de5d0f197eb47cedfda38b3587b409abc5081617a6034e662",
+ "notes": "GRID: 17x13 (across x down), a stepped pyramid outline; 1 square in row 1 widening by two each row to 17 in row 9, then rows of 15/15/13-span/15/17 below with large black areas. Counted from the blank figure on leaf0000 and confirmed against the key's outline.\nNUMBER: none (no puzzle number in or over the grid; the \"59\" in the centre column is a clue square, not a panel).\nKey used: s2-leaf0000: \"Solution of Last Week's Cross-Word Puzzle.\" (Seattle Post-Intelligencer 1916-10-08, lower right); its outline and black squares match this grid exactly. The key is clear; no grid letter is in doubt.\nTitle from the box heading \"Fun's Cross Word Puzzle\". No credit line printed; no Author/Byline.\nGrid letters: A20 ELOD is as printed in the key (= \"electric od\"); D5 DRAC as printed.\nPrinted labels 49-50 (BORN), 53-55 (ERA), 54-56 (ONE), 59-60 (PRAYERS) name end squares that carry no printed number in the grid (no 50, 55, 56, 60 in the figure); written as printed.\nThe clue list (below the grid, two columns) is very worn and crossed by diagonal ink streaks; many labels and several words are faint. Unreadable words: A18, A20, D4, D5, D6, D14 (see doubts). Clues A22, A24, A32 show no closing period.\nNo words without clues; no special squares; no starter letters.\nModern numbering checked with a script (work/g.py, work/check.py).\nSELF-CHECK: work/check.py on out.xd: grid 17x13, 50 slots, 50 clues (24 across, 26 down), every answer matches its slot's letters and length, clue numbers match the grid's numbering, no mismatches.\n",
+ "usage": {
+  "input": 56,
+  "output": 27941,
+  "cache_read": 2832230,
+  "cache_write": 100849
+ },
+ "dollars": 1.6297,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa0811b81aef1aa69.jsonl): every model call's usage, at list prices"
+}

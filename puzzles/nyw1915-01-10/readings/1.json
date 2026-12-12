@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3c738aac6ddc1e4aa4fb51abbf41af766899aa6576510977344473278830b7b3",
+  "s2-leaf0000": "sha256:5f7d81d20fe5ec2c1ad0cec25f22a0d8a70d9af2be2496c000609dab898b366a"
+ },
+ "tokens": 1067694,
+ "seconds": 101.4,
+ "made": "2026-12-12T04:38:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c2ac1ca45c94c754bc8ac6593534588454f6027f44ceb8702d682aee4665c09e",
+ "doubts": "sha256:aa21c3b0a0b0e0c7d538da1322df91c431ac4a1578070a8b551bd941167479b2",
+ "notes": "GRID: 15x15 (across by down), a diamond outline with a diamond-shaped open centre (no panel; the centre is not squares, written `_`). 88 letter squares counted.\nNUMBER: 54 (printed beside the grid, \"No 54\", not inside it).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (bottom right of the page). Its outline matches this grid exactly (same diamond, same open centre); the only filled figure on that page.\nThe figure on leaf0000 headed \"Solution to last week's cross-word puzzle No 53\" is another puzzle's key and was not used.\nClue labels: printed as square pairs in one list (e.g. \"3-4\"); A/D numbers are modern numbers computed by a script over my grid, which also checked every printed pair maps to the slot starting at the printed first number's square.\nThe printed end-square label for 23-24 at row 8 col 15 is blurred in the grid (looks like \"26\"/\"28\"); the clue list prints 23-24 and that is what I wrote.\nNo starter letters in the blank grid. No circled or shaded squares. Every grid word has a printed clue.\nByline: the credit is the first sentence of the paragraph above the clues (\"Mrs. May Hurst of Third avenue, New York City, ...\"); the rest of the paragraph is instructions.\nSELF-CHECK: script over out.xd: 20 across + 20 down clues = 20 + 20 slots; every answer length equals its slot length; every clue number equals the grid's modern numbering; all OK.\n",
+ "usage": {
+  "input": 24,
+  "output": 10037,
+  "cache_read": 955516,
+  "cache_write": 102117
+ },
+ "dollars": 0.9025,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a319aac0a5c83702c.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,770 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-01-24",
+ "publication": "nyw",
+ "issue": "1915-01-24",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-01-24",
+   "scan": "milwaukee-sentinel-1915-01-24",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_01_24_60.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-01-24",
+   "page": "60",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCA9A348FF349D%402420522-16CCA5830CC904FA%4059-16CCA5830CC904FA%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_01_24_60.png is World No. 58 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-01-24"
+  },
+  {
+   "source": "folder:minneapolis-journal-1915-01-31",
+   "scan": "minneapolis-journal-1915-01-31",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_01_31_96.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-01-31",
+   "page": "96",
+   "url": "https://www.newspapers.com/image/810996583/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1915_01_31_96.jpg, minneapolis-journal 1915-01-31, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-[Word] P[uzzle] (large diamond ~19 wide, bottom of”), the next Sunday after The_Minneapolis_Journal_1915_01_24_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 58,
+  "date_inferred": "1915-01-24",
+  "number_printed": "",
+  "heading": "FUN'S CROSS WORD PUZZLE (banner); caption 'Can You Solve it?'",
+  "credit": "Idea for this puzzle was sent in by George E. Price of Catherine street, Hornell, N. Y.",
+  "copyright_line": "",
+  "shape": "irregular: letter F built of rotated-diamond cells, 30 numbers",
+  "copies": [
+   "Milwaukee_Sentinel_1915_01_24_60.png",
+   "The_Minneapolis_Journal_1915_01_24_48.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1915_01_31_96.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1915_01_31_96.jpg, minneapolis-journal 1915-01-31, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-[Word] P[uzzle] (large diamond ~19 wide, bottom of”), the next Sunday after The_Minneapolis_Journal_1915_01_24_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:08Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 58: grid Milwaukee_Sentinel_1915_01_24_60.png, key The_Minneapolis_Journal_1915_01_31_96.jpg"
+  },
+  {
+   "at": "2026-12-12T04:38:35Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:36Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:15Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "3 values agreed, 65 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:16Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 8, loose 5, page only 19; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:16Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 2 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the printed clue 11-12 'An exclamation of surprise.' labels a 2-square word running horizontally between diamonds that touch only at a corner (b-row pair); xd cannot hold this third direction, so it has no clue line; grid is a 45-degree diamond lattice (F shape) rotated so down-right words are Across and down-left words are Down; reading 2: printed clue \"11-12 An exclamation of surprise.\" names squares 11 and 12, which sit side by side on one horizontal level of the diamond lattice touching only at a corner; no word runs between them, so the clue has no slot in out.xd (perhaps meant for one of the unclued 2-letter words 21-18 or 30-29)",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: the printed clue 11-12 'An exclamation of surprise.' labels a 2-square word running horizontally between diamonds that touch only at a corner (b-row pair); xd cannot hold this third direction, so it has no clue line; grid is a 45-degree diamond lattice (F shape) rotated so down-right words are Across and down-left words are Down; reading 2: printed clue \"11-12 An exclamation of surprise.\" names squares 11 and 12, which sit side by side on one horizontal level of the diamond lattice touching only at a corner; no word runs between them, so the clue has no slot in out.xd (perhaps meant for one of the unclued 2-letter words 21-18 or 30-29)"
+  ],
+  "waits": [
+   "grid: the readings differ (not adjudicated)",
+   "clue:A1: the readings differ (not adjudicated)",
+   "clue:A1^Printed: the readings differ (not adjudicated)",
+   "clue:A3: the readings differ (not adjudicated)",
+   "clue:A3^Printed: the readings differ (not adjudicated)",
+   "clue:A4: the readings differ (not adjudicated)",
+   "clue:A4^Printed: the readings differ (not adjudicated)",
+   "clue:A5: the readings differ (not adjudicated)",
+   "clue:A5^Printed: the readings differ (not adjudicated)",
+   "clue:A6: the readings differ (not adjudicated)",
+   "clue:A6^Printed: the readings differ (not adjudicated)",
+   "clue:A7: the readings differ (not adjudicated)",
+   "clue:A7^Printed: the readings differ (not adjudicated)",
+   "clue:A9: the readings differ (not adjudicated)",
+   "clue:A9^Printed: the readings differ (not adjudicated)",
+   "clue:A12: the readings differ (not adjudicated)",
+   "clue:A12^Printed: the readings differ (not adjudicated)",
+   "clue:A13: the readings differ (not adjudicated)",
+   "clue:A13^Printed: the readings differ (not adjudicated)",
+   "clue:A14: the readings differ (not adjudicated)",
+   "clue:A14^Printed: the readings differ (not adjudicated)",
+   "clue:A16: the readings differ (not adjudicated)",
+   "clue:A16^Printed: the readings differ (not adjudicated)",
+   "clue:A18: the readings differ (not adjudicated)",
+   "clue:A18^Printed: the readings differ (not adjudicated)",
+   "clue:A20: the readings differ (not adjudicated)",
+   "clue:A20^Printed: the readings differ (not adjudicated)",
+   "clue:D1: the readings differ (not adjudicated)",
+   "clue:D1^Printed: the readings differ (not adjudicated)",
+   "clue:D2: the readings differ (not adjudicated)",
+   "clue:D2^Printed: the readings differ (not adjudicated)",
+   "clue:D3: the readings differ (not adjudicated)",
+   "clue:D3^Printed: the readings differ (not adjudicated)",
+   "clue:D4: the readings differ (not adjudicated)",
+   "clue:D4^Printed: the readings differ (not adjudicated)",
+   "clue:D5: the readings differ (not adjudicated)",
+   "clue:D5^Printed: the readings differ (not adjudicated)",
+   "clue:D7: the readings differ (not adjudicated)",
+   "clue:D7^Printed: the readings differ (not adjudicated)",
+   "clue:D10: the readings differ (not adjudicated)",
+   "clue:D10^Printed: the readings differ (not adjudicated)",
+   "clue:D11: the readings differ (not adjudicated)",
+   "clue:D11^Printed: the readings differ (not adjudicated)",
+   "clue:D15: the readings differ (not adjudicated)",
+   "clue:D15^Printed: the readings differ (not adjudicated)",
+   "clue:D17: the readings differ (not adjudicated)",
+   "clue:D17^Printed: the readings differ (not adjudicated)",
+   "clue:A2: the readings differ (not adjudicated)",
+   "clue:A2^Printed: the readings differ (not adjudicated)",
+   "clue:A8: the readings differ (not adjudicated)",
+   "clue:A8^Printed: the readings differ (not adjudicated)",
+   "clue:A11: the readings differ (not adjudicated)",
+   "clue:A11^Printed: the readings differ (not adjudicated)",
+   "clue:A15: the readings differ (not adjudicated)",
+   "clue:A15^Printed: the readings differ (not adjudicated)",
+   "clue:A17: the readings differ (not adjudicated)",
+   "clue:A17^Printed: the readings differ (not adjudicated)",
+   "clue:D6: the readings differ (not adjudicated)",
+   "clue:D6^Printed: the readings differ (not adjudicated)",
+   "clue:D8: the readings differ (not adjudicated)",
+   "clue:D8^Printed: the readings differ (not adjudicated)",
+   "clue:D13: the readings differ (not adjudicated)",
+   "clue:D13^Printed: the readings differ (not adjudicated)",
+   "clue:D14: the readings differ (not adjudicated)",
+   "clue:D14^Printed: the readings differ (not adjudicated)",
+   "shape: reading 2 guessed “(clue 11-12 left out)” (printed clue \"11-12 An exclamation of surprise.\" names squares 11 and 12, which sit side by side on one horizontal level of the diamond lattice touching only at a corner; no word runs between them, so the clue has no slot in out.xd (perhaps meant for one of the unclued 2-letter words 21-18 or 30-29))",
+   "clue:A11: reading 2 guessed “A country in Asia.” (printed with a one-letter gap: \"con try\" (third letter looks like n, maybe a turned u); a letter is missing from the type)",
+   "check labels-match: 23 clues for 25 slots; no clue for D8, D19",
+   "check labels-match^Printed: ^Printed 23 clues for 25 slots; no ^Printed clue for D8, D19",
+   "no box on the page for 26 clue(s): A7, A7^Printed, A13, A13^Printed, A14, A14^Printed, A16, A16^Printed, A18, A18^Printed, A20, A20^Printed",
+   "clue:A20: reading 1 proposes 'profession' be corrected to 'professional' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D11"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A20",
+    "printed": "profession",
+    "meant": "professional",
+    "by": "reading 1",
+    "why": "misprint? 'profession' at line end, no 'al'",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "grid",
+   "clue:A1",
+   "clue:A1^Printed",
+   "clue:A3",
+   "clue:A3^Printed",
+   "clue:A4",
+   "clue:A4^Printed",
+   "clue:A5",
+   "clue:A5^Printed",
+   "clue:A6",
+   "clue:A6^Printed",
+   "clue:A7",
+   "clue:A7^Printed",
+   "clue:A9",
+   "clue:A9^Printed",
+   "clue:A12",
+   "clue:A12^Printed",
+   "clue:A13",
+   "clue:A13^Printed",
+   "clue:A14",
+   "clue:A14^Printed",
+   "clue:A16",
+   "clue:A16^Printed",
+   "clue:A18",
+   "clue:A18^Printed",
+   "clue:A20",
+   "clue:A20^Printed",
+   "clue:D1",
+   "clue:D1^Printed",
+   "clue:D2",
+   "clue:D2^Printed",
+   "clue:D3",
+   "clue:D3^Printed",
+   "clue:D4",
+   "clue:D4^Printed",
+   "clue:D5",
+   "clue:D5^Printed",
+   "clue:D7",
+   "clue:D7^Printed",
+   "clue:D10",
+   "clue:D10^Printed",
+   "clue:D11",
+   "clue:D11^Printed",
+   "clue:D15",
+   "clue:D15^Printed",
+   "clue:D17",
+   "clue:D17^Printed",
+   "clue:A2",
+   "clue:A2^Printed",
+   "clue:A8",
+   "clue:A8^Printed",
+   "clue:A11",
+   "clue:A11^Printed",
+   "clue:A15",
+   "clue:A15^Printed",
+   "clue:A17",
+   "clue:A17^Printed",
+   "clue:D6",
+   "clue:D6^Printed",
+   "clue:D8",
+   "clue:D8^Printed",
+   "clue:D13",
+   "clue:D13^Printed",
+   "clue:D14",
+   "clue:D14^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "11-12 clue omitted; diamond lattice written rotated 45 degrees",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the printed clue 11-12 'An exclamation of surprise.' labels a 2-square word running horizontally between diamonds that touch only at a corner (b-row pair); xd cannot hold this third direction, so it has no clue line; grid is a 45-degree diamond lattice (F shape) rotated so down-right words are Across and down-left words are Down"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "A country in Asia.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A con try in Asia.",
+    "why": "the 'u' of country is broken/missing in print; trace of a gap only"
+   },
+   {
+    "value": "clue:A20",
+    "reading": 1,
+    "where": "A20",
+    "wrote": "Charge for profession services.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Charge for professional services.",
+    "why": "misprint? 'profession' at line end, no 'al'"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "25-17",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "25-1/",
+    "why": "the 7 is broken, looks like a slash"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "(clue 11-12 left out)",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "An exclamation of surprise. (printed 11-12) belongs to no slot",
+    "why": "printed clue \"11-12 An exclamation of surprise.\" names squares 11 and 12, which sit side by side on one horizontal level of the diamond lattice touching only at a corner; no word runs between them, so the clue has no slot in out.xd (perhaps meant for one of the unclued 2-letter words 21-18 or 30-29)"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "45-degree diamond lattice rotated clockwise",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "rotate counterclockwise (Across and Down swap, numbering changes)",
+    "why": "printed figure is a diagonal lattice: words running down-right written as Down, words running up-right written as Across"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "A country in Asia.",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "A con try in Asia.",
+    "why": "printed with a one-letter gap: \"con try\" (third letter looks like n, maybe a turned u); a letter is missing from the type"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "Charge for profession services.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Charge for professional services.",
+    "why": "misprint? \"profession\" ends the line; \"professional\" makes sense"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "grid",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A3^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A5",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A5^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A7^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A9",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A13^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D5",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D10",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A8^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A11^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "shape",
+    "why": "reading 2 guessed “(clue 11-12 left out)” (printed clue \"11-12 An exclamation of surprise.\" names squares 11 and 12, which sit side by side on one horizontal level of the diamond lattice touching only at a corner; no word runs between them, so the clue has no slot in out.xd (perhaps meant for one of the unclued 2-letter words 21-18 or 30-29))"
+   },
+   {
+    "value": "clue:A11",
+    "why": "reading 2 guessed “A country in Asia.” (printed with a one-letter gap: \"con try\" (third letter looks like n, maybe a turned u); a letter is missing from the type)"
+   },
+   {
+    "value": "clue:A7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A16",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20",
+    "why": "reading 1 proposes 'profession' be corrected to 'professional' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c5": 1,
+   "r1c6": 2,
+   "r2c4": 3,
+   "r3c3": 4,
+   "r4c2": 5,
+   "r5c1": 6,
+   "r5c7": 7,
+   "r5c8": 8,
+   "r6c2": 9,
+   "r6c5": 10,
+   "r6c6": 11,
+   "r7c3": 12,
+   "r8c4": 13,
+   "r9c5": 14,
+   "r9c8": 15,
+   "r10c6": 16,
+   "r10c9": 17,
+   "r11c7": 18,
+   "r11c10": 19,
+   "r12c8": 20
+  },
+  "transcription": "sha256:3762c58ab7824db5315132fa6a69d0569fefba0e68882b3f55b95de607ef1905",
+  "inputs": {
+   "readings/1.xd": "sha256:f9b001a203b547fbf080391938444f52a918c6545302f7dd671e88fe1fef1164",
+   "readings/1.doubts.tsv": "sha256:08b210cd873c9fab57115abe41919fdd768c49fce20c015dee6da5b17579b2a4",
+   "readings/2.xd": "sha256:f764497d3cc7b61758dbb67100ab014f04fa252ed205950b511c4f87e5017707",
+   "readings/2.doubts.tsv": "sha256:ff126f21b6ce6403788dfceccaf02fd81d20511018a5d09e9b50665765b248c6",
+   "compare.json": "sha256:525259f4445a6dd94e643707778d8be91a594b3b666ec6ed2bcbe2f10317d527",
+   "trace.json": "sha256:d1e91e4d6a827ec3d680631ab237d63bc9c6187882d8092488725f66bd18ea5a",
+   "checks.json": "sha256:b9bd62a3b2a37f18f3b718603183a76c2b9502ff284fb4a715db9901d7a494f3",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

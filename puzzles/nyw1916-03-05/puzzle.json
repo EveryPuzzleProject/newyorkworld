@@ -1,0 +1,281 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-03-05",
+ "publication": "nyw",
+ "issue": "1916-03-05",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-03-05",
+   "scan": "minneapolis-journal-1916-03-05",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_05_71.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-05",
+   "page": "71",
+   "url": "https://www.newspapers.com/image/810760870/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_03_05_71.jpg is World No. 116 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-03-12",
+   "scan": "minneapolis-journal-1916-03-12",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_12_59.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-12",
+   "page": "59",
+   "url": "https://www.newspapers.com/image/810763019/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_03_12_59.jpg, minneapolis-journal 1916-03-12, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; irregular diamond-like grid with four”), the next Sunday after The_Minneapolis_Journal_1916_03_05_71.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 116,
+  "date_inferred": "1916-03-05",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular diamond-like with four black blobs, ~27 wide, numbers to ~104",
+  "copies": [
+   "The_Minneapolis_Journal_1916_03_05_71.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_03_12_59.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_03_12_59.jpg, minneapolis-journal 1916-03-12, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; irregular diamond-like grid with four”), the next Sunday after The_Minneapolis_Journal_1916_03_05_71.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 116: grid The_Minneapolis_Journal_1916_03_05_71.jpg, key The_Minneapolis_Journal_1916_03_12_59.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:06Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "377 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 36, loose 21, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:08Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:08Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "check no-text-twice: text twice: “A preposition.”",
+   "no box on the page for 6 clue(s): A43, A43^Printed, A56, A56^Printed, D54, D54^Printed"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r6c12",
+    "reading": 1,
+    "where": "cell r6c12",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "misprint? key prints F; clue \"To lose one's footing\" wants SLIP"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "To lose one's footing.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "answer SLIF as printed in key; misprint? (SLIP)"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "A small island.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A smali island.",
+    "why": "damaged type: second l of small looks like i"
+   },
+   {
+    "value": "cell:r6c12",
+    "reading": 2,
+    "where": "cell r6c12",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "misprint? key clearly prints F; D12 \"To lose one's footing\" wants SLIP"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "A small island.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A smali island.",
+    "why": "broken type: second l of \"small\" looks like i"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D54",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D54^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c8": 1,
+   "r2c2": 2,
+   "r2c6": 3,
+   "r2c7": 4,
+   "r2c9": 5,
+   "r2c14": 6,
+   "r3c2": 7,
+   "r3c3": 8,
+   "r3c4": 9,
+   "r3c7": 10,
+   "r3c11": 11,
+   "r3c12": 12,
+   "r3c13": 13,
+   "r4c2": 14,
+   "r4c12": 15,
+   "r5c1": 16,
+   "r5c7": 17,
+   "r5c9": 18,
+   "r5c12": 19,
+   "r6c6": 20,
+   "r6c9": 21,
+   "r6c10": 22,
+   "r7c2": 23,
+   "r7c5": 24,
+   "r7c9": 25,
+   "r7c14": 26,
+   "r8c2": 27,
+   "r8c3": 28,
+   "r8c13": 29,
+   "r9c1": 30,
+   "r9c12": 31,
+   "r10c2": 32,
+   "r10c6": 33,
+   "r10c10": 34,
+   "r10c13": 35,
+   "r11c5": 36,
+   "r11c7": 37,
+   "r11c9": 38,
+   "r12c4": 39,
+   "r12c6": 40,
+   "r12c9": 41,
+   "r12c12": 42,
+   "r13c1": 43,
+   "r13c2": 44,
+   "r13c3": 45,
+   "r13c12": 46,
+   "r13c13": 47,
+   "r13c14": 48,
+   "r14c2": 49,
+   "r14c8": 50,
+   "r14c12": 51,
+   "r15c2": 52,
+   "r15c7": 53,
+   "r15c9": 54,
+   "r15c11": 55,
+   "r16c6": 56
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:81004bb75bacd010d3baf6fdd7e3ade96551ce393edac3423a657abf9e79efa4",
+  "inputs": {
+   "readings/1.xd": "sha256:f916eb1254a0e62f59686e49684f13c4730b574b16a20bf38ccc36162f71316b",
+   "readings/1.doubts.tsv": "sha256:0a571bb1a16f3bf2c3f88071382c6eb9a32b3927729d60e37728daa838d566e9",
+   "readings/2.xd": "sha256:f916eb1254a0e62f59686e49684f13c4730b574b16a20bf38ccc36162f71316b",
+   "readings/2.doubts.tsv": "sha256:efd1216bccf2d0b42e6a40fac97dbaee2980aad0102ffb7dd959db991a81230c",
+   "compare.json": "sha256:ce235b682821a4712013c716e452dfa717932c5b68f1eacf63d4098a57854684",
+   "trace.json": "sha256:03f0ec5cfde5e2ca9daaa50d909fd8764ff1122bc81d97392f6ee6ef5fda1faa",
+   "checks.json": "sha256:c798d227b0de4ea8e0c2632eedc046a4781318e96e3f44d870e1bbbd3ffc7ccc",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

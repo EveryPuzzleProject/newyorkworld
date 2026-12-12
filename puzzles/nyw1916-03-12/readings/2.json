@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:f668d9d61c227ce201faeb8a3142949a68b3d88cf3c6cff053f70d77661328f7",
+  "s2-leaf0000": "sha256:c189ebba7f6eb5d2f7d80da9958157412df89975c5be5ba447f8369e290249b6"
+ },
+ "tokens": 1659334,
+ "seconds": 121.7,
+ "made": "2026-12-12T06:56:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e1cfc503ccd919684958b226c516d9cf2bd6919e123b0614efd08e2994ba635d",
+ "doubts": "sha256:894367dce8992d01b2ea91206a2b9a7fe056db8bf334d0a2072948357795a01b",
+ "notes": "GRID: 17x19 (across by down), counted from the blank figure on leaf0000: a central 9x9 square frame (open interior) with a 19-square vertical bar through its centre column and a 17-square horizontal bar through its middle row; small crosses (3x3 plus arms) at top, bottom, left and right.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (outline matches this puzzle's figure exactly; letters fit every printed clue pair).\nTitle is the heading over the grid on leaf0000. No byline or credit line printed.\nThe frame's interior (between its sides and the centre bars) is open page, written as `_`.\nNo special squares; no letters printed in the blank puzzle. Every word in the grid has a printed clue.\nThe right clue column is faint and worn; doubtful readings are in doubts.tsv.\nModern clue numbers computed by script over the grid (work/write.py); printed pairs kept as ^Printed lines.\nSELF-CHECK: script over out.xd: 13 across + 13 down clues = 26 slots, every slot clued once; every answer's length matches its slot; clue numbers match the grid's modern numbering; all OK.\n",
+ "usage": {
+  "input": 36,
+  "output": 12989,
+  "cache_read": 1574116,
+  "cache_write": 72193
+ },
+ "dollars": 0.9357,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a877147b8ae18b1b9.jsonl): every model call's usage, at list prices"
+}

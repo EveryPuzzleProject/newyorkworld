@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:fbcc054cc07d1f9706423dea95789283e9a7cc4bae66eed041a71de3264d98ff",
+  "s2-leaf0000": "sha256:87f7c2d9bb95593502d0b83521db5fb5317d0da9b394afc50ae9c7ab65c0dcdc"
+ },
+ "tokens": 1665090,
+ "seconds": 214.1,
+ "made": "2026-12-12T04:39:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:54eb3304f7998ead222758ee5c847e3bda32aa996f00eccdcb37fd48bc7f0496",
+ "doubts": "sha256:66cda4787e35ffed45e4c1586ffce6690874d04d301df476377595dd725ea116",
+ "notes": "GRID: 13x21 (13 across by 21 down), diamond figure with an open inner diamond (positions inside the figure with no box are `_`) and a shaded cross in the centre (r9-r13 c7 plus r11 c6 and c8), written as `_`.\nNUMBER: none\nKey used: s2-leaf0000: \"Solution of Last Week's Cross-Word Puzzle\" (bottom left of the page); its outline (13x21 diamond, inner hole, centre cross) matches this puzzle square for square. The other figure on that page (the round puzzle with sections A-F) is next week's new puzzle.\nTitle from the hand-lettered art heading \"Fun's CROSS-WORD PUZZLE\" over the grid.\nClues are printed in six groups: Upper/Center/Bottom Cross Words and Upper/Center/Bottom Vertical Words. Every printed pair was checked against the printed numbers in the grid squares.\nCenter Vertical Words prints 13 clues but only 12 words exist there: \"21-22 Good insight.\" and, at the end of the group, \"21-22 Adroitness.\" both name the TACT slot (D22). \"Good insight.\" is used; \"Adroitness.\" is left out (see doubts).\nA32 printed \"9-4\" (first digit ambiguous 2/9).\nNo words without clues. No letters printed in the blank grid. No circled or shaded letter squares.\nModern numbering computed with a script over out.xd's grid.\nSELF-CHECK: script over out.xd: 40 across slots / 40 across clues, 38 down slots / 38 down clues; every clue number matches the grid's modern numbering; every answer is copied from its slot so lengths match; 0 `?`, 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 34,
+  "output": 24879,
+  "cache_read": 1552663,
+  "cache_write": 87514
+ },
+ "dollars": 1.2458,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0851522eaba49d9d.jsonl): every model call's usage, at list prices"
+}

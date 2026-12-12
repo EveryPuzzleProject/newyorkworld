@@ -1,0 +1,919 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-06-06",
+ "publication": "nyw",
+ "issue": "1915-06-06",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1915-06-06",
+   "scan": "minneapolis-journal-1915-06-06",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_06_06_74.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-06-06",
+   "page": "74",
+   "url": "https://www.newspapers.com/image/810714549/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1915_06_06_74.jpg is World No. 77 (inferred: World No. = the Journal's own date. In 1915 the Journal printed the same puzzle on the same Sunday as the Milwaukee Sentinel at every overlap from 01-24 to 07-25, and the Sentinel ran FUN on the World's date; tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-06-13",
+   "scan": "milwaukee-sentinel-1915-06-13",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_06_13_63.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-06-13",
+   "page": "63",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCF0B697365A78%402420662-16CC41B4AC2113F0%4062-16CC41B4AC2113F0%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_06_13_63.png answers The_Minneapolis_Journal_1915_06_06_74.jpg (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 77,
+  "date_inferred": "1915-06-06",
+  "number_printed": "",
+  "heading": "CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square, ~24 x 24, numbers to 302; clue list grouped 'Lower Left Corner', 'Upper Left Corner', 'In the Centre', 'Upper Right Corner' etc.",
+  "copies": [
+   "The_Minneapolis_Journal_1915_06_06_74.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_06_13_63.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_06_13_63.png answers The_Minneapolis_Journal_1915_06_06_74.jpg (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 77: grid The_Minneapolis_Journal_1915_06_06_74.jpg, key Milwaukee_Sentinel_1915_06_13_63.png"
+  },
+  {
+   "at": "2026-12-12T04:38:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1229 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:43Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 181, loose 54, page only 15; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T04:40:12Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T04:43:24Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 settled from sight, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T04:43:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:43:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r5c5: the readings differ (the solution square's box is page)",
+   "clue:D91: the readings differ (the adjudicator could not tell)",
+   "check labels-match: 250 clues for 252 slots; no clue for A140, A150",
+   "check labels-match^Printed: ^Printed 250 clues for 252 slots; no ^Printed clue for A140, A150",
+   "check no-text-twice: text twice: “A composition in verse.”",
+   "no box on the page for 30 clue(s): A26, A26^Printed, A30, A30^Printed, A76, A76^Printed, A151, A151^Printed, A165, A165^Printed, D56, D56^Printed",
+   "clue:A109^Printed: reading 2 proposes '116' be corrected to '115-116' (a hyphen, other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A18^Printed: reading 1 proposes '71-78' be corrected to '71-72' (other: '2', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r12c13",
+   "cell:r5c22",
+   "clue:A102",
+   "clue:A109",
+   "clue:A134",
+   "clue:A143^Printed",
+   "clue:A26^Printed",
+   "clue:A82",
+   "clue:D131^Printed",
+   "clue:D133^Printed",
+   "clue:D142",
+   "clue:D144^Printed",
+   "clue:D164^Printed",
+   "clue:D176^Printed",
+   "clue:D27^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A109^Printed",
+    "printed": "116",
+    "meant": "115-116",
+    "by": "reading 2",
+    "why": "misprint? only 116 printed; the word runs between squares 115 and 116",
+    "class": "a hyphen, other: '1', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A18^Printed",
+    "printed": "71-78",
+    "meant": "71-72",
+    "by": "reading 1",
+    "why": "misprint? BAT runs between 71 and 72; 78 is the end of BABE",
+    "class": "other: '2', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r5c5",
+   "clue:D91"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r12c13",
+    "reading": 1,
+    "where": "cell r12c13",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "G",
+    "why": "key letter has a speck/bar inside, could be read as G; clue 3-4 'A house pet' (CAT)"
+   },
+   {
+    "value": "cell:r5c22",
+    "reading": 1,
+    "where": "cell r5c22",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square blotted, only part of a stroke visible; KIND / KNOB"
+   },
+   {
+    "value": "cell:r15c8",
+    "reading": 1,
+    "where": "cell r15c8",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "N",
+    "why": "misprint? key clearly prints L (ELOD across, FIELD down) but D clue 'An implacable foe' wants FIEND"
+   },
+   {
+    "value": "clue:D90",
+    "reading": 1,
+    "where": "D90",
+    "wrote": "Part of a flower.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? clue clearly printed but does not fit the key's COROT (3-13)"
+   },
+   {
+    "value": "clue:D113",
+    "reading": 1,
+    "where": "D113",
+    "wrote": "To squall.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? clue clearly printed but does not fit the key's DAUB"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "71-78",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "71-72",
+    "why": "misprint? BAT runs between 71 and 72; 78 is the end of BABE"
+   },
+   {
+    "value": "clue:A109^Printed",
+    "reading": 1,
+    "where": "A109^Printed",
+    "wrote": "116",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "115-116",
+    "why": "only one number printed; SAUM runs between 115 and 116"
+   },
+   {
+    "value": "clue:D164^Printed",
+    "reading": 1,
+    "where": "D164^Printed",
+    "wrote": "273-280",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "278-280",
+    "why": "3 and 8 look alike in this type; printed digit looks like 8; WENT runs 273-280"
+   },
+   {
+    "value": "clue:D131^Printed",
+    "reading": 1,
+    "where": "D131^Printed",
+    "wrote": "231-255",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "281-255",
+    "why": "3 and 8 look alike in this type; EFFLORESCE starts at 231"
+   },
+   {
+    "value": "clue:D144^Printed",
+    "reading": 1,
+    "where": "D144^Printed",
+    "wrote": "234-239",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "284-289",
+    "why": "3 and 8 look alike in this type; RENT runs 234-239"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 1,
+    "where": "D27^Printed",
+    "wrote": "203-212",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "208-212",
+    "why": "3 and 8 look alike in this type; DRIP starts at 203"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "reading": 1,
+    "where": "A26^Printed",
+    "wrote": "202-203",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "202-208",
+    "why": "3 and 8 look alike in this type; SLED ends at 203"
+   },
+   {
+    "value": "clue:A143^Printed",
+    "reading": 1,
+    "where": "A143^Printed",
+    "wrote": "233-234",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "238-284",
+    "why": "3 and 8 look alike in this type; FEAR runs 233-234"
+   },
+   {
+    "value": "clue:D176^Printed",
+    "reading": 1,
+    "where": "D176^Printed",
+    "wrote": "277-295",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "877-295",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:A109",
+    "reading": 1,
+    "where": "A109",
+    "wrote": "A former Austrian unit of weight.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'of' is an ink blot"
+   },
+   {
+    "value": "clue:A134",
+    "reading": 1,
+    "where": "A134",
+    "wrote": "An East Indian plant of valerian family.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'of' is an ink blot"
+   },
+   {
+    "value": "clue:A102",
+    "reading": 1,
+    "where": "A102",
+    "wrote": "To beat with a club.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'a' is an ink blot"
+   },
+   {
+    "value": "clue:D123",
+    "reading": 1,
+    "where": "D123",
+    "wrote": "Chloride of sodium",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Chloride of sodium.",
+    "why": "end of line heavily inked; no period visible"
+   },
+   {
+    "value": "clue:A173",
+    "reading": 1,
+    "where": "A173",
+    "wrote": "Used playing ball",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Used playing ball.",
+    "why": "end of line heavily inked; no period visible"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 1,
+    "where": "A24",
+    "wrote": "Indicating something interlined.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "'inter-' heavily inked at line end"
+   },
+   {
+    "value": "cell:r5c22",
+    "reading": 2,
+    "where": "cell r5c22",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted in the key (KI?D); faint trace only, N from the across/down words"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 2,
+    "where": "A18^Printed",
+    "wrote": "71-78",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "71-72",
+    "why": "misprint? the across word A club (BAT) runs between squares 71 and 72; 71-78 is the down word (An infant)"
+   },
+   {
+    "value": "clue:A109^Printed",
+    "reading": 2,
+    "where": "A109^Printed",
+    "wrote": "116",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "115-116",
+    "why": "misprint? only 116 printed; the word runs between squares 115 and 116"
+   },
+   {
+    "value": "clue:A102",
+    "reading": 2,
+    "where": "A102",
+    "wrote": "To beat with a club.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "To beat with the club.",
+    "why": "the word \"a\" is a black blot"
+   },
+   {
+    "value": "clue:A109",
+    "reading": 2,
+    "where": "A109",
+    "wrote": "A former Austrian unit of weight.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"of\" blotted, only the f visible"
+   },
+   {
+    "value": "clue:A82",
+    "reading": 2,
+    "where": "A82",
+    "wrote": "Firm.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "bold smudge over the word; F..rm visible"
+   },
+   {
+    "value": "clue:D142",
+    "reading": 2,
+    "where": "D142",
+    "wrote": "Firm and persevering.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"pe\" of persevering smudged"
+   },
+   {
+    "value": "clue:A173",
+    "reading": 2,
+    "where": "A173",
+    "wrote": "Used playing ball",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Used playing ball.",
+    "why": "smudged line end, no period seen"
+   },
+   {
+    "value": "clue:D123",
+    "reading": 2,
+    "where": "D123",
+    "wrote": "Chloride of sodium",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Chloride of sodium.",
+    "why": "smudged line end, no period seen"
+   },
+   {
+    "value": "clue:D91",
+    "reading": 2,
+    "where": "D91",
+    "wrote": "Article of furniture",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Article of furniture.",
+    "why": "smudged line end, no period seen"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 2,
+    "where": "A24",
+    "wrote": "Indicating something interlined.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"inter\" heavily inked at the line end"
+   },
+   {
+    "value": "clue:A134",
+    "reading": 2,
+    "where": "A134",
+    "wrote": "An East Indian plant of valerian family.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"of\" is a blot at the line end"
+   },
+   {
+    "value": "clue:D131^Printed",
+    "reading": 2,
+    "where": "D131^Printed",
+    "wrote": "231-255",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "281-255",
+    "why": "tiny type: 3 and 8 look alike; 231 is the square the word starts in"
+   },
+   {
+    "value": "clue:D144^Printed",
+    "reading": 2,
+    "where": "D144^Printed",
+    "wrote": "234-239",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "284-289",
+    "why": "tiny type: 3 and 8 look alike; word runs 234 to 239"
+   },
+   {
+    "value": "clue:D133^Printed",
+    "reading": 2,
+    "where": "D133^Printed",
+    "wrote": "232-237",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "282-287",
+    "why": "tiny type: 3 and 8 look alike; word runs 232 to 237"
+   },
+   {
+    "value": "clue:D176^Printed",
+    "reading": 2,
+    "where": "D176^Printed",
+    "wrote": "277-295",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "877-295",
+    "why": "first digit faint"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r5c5",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "clue:D91",
+    "why": "the readings differ (the adjudicator could not tell)"
+   },
+   {
+    "value": "clue:A26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A76",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A76^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A151",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A151^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A165",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A165^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D56",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D56^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D67",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D67^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D69",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D69^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D81",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D81^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D82",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D82^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D142",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D142^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D144",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D144^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D159",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D159^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D172",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D172^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D193",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D193^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A109^Printed",
+    "why": "reading 2 proposes '116' be corrected to '115-116' (a hyphen, other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "reading 1 proposes '71-78' be corrected to '71-72' (other: '2', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c8": 5,
+   "r1c9": 6,
+   "r1c10": 7,
+   "r1c14": 8,
+   "r1c18": 9,
+   "r1c19": 10,
+   "r1c20": 11,
+   "r1c24": 12,
+   "r1c25": 13,
+   "r1c26": 14,
+   "r1c27": 15,
+   "r2c1": 16,
+   "r2c8": 17,
+   "r2c13": 18,
+   "r2c15": 19,
+   "r2c18": 20,
+   "r2c24": 21,
+   "r3c1": 22,
+   "r3c7": 23,
+   "r3c12": 24,
+   "r3c16": 25,
+   "r3c18": 26,
+   "r3c21": 27,
+   "r3c24": 28,
+   "r4c1": 29,
+   "r4c6": 30,
+   "r4c11": 31,
+   "r4c17": 32,
+   "r4c19": 33,
+   "r4c22": 34,
+   "r4c24": 35,
+   "r5c5": 36,
+   "r5c10": 37,
+   "r5c15": 38,
+   "r5c18": 39,
+   "r5c20": 40,
+   "r5c23": 41,
+   "r6c4": 42,
+   "r6c9": 43,
+   "r6c14": 44,
+   "r6c16": 45,
+   "r6c19": 46,
+   "r6c21": 47,
+   "r6c24": 48,
+   "r7c3": 49,
+   "r7c8": 50,
+   "r7c13": 51,
+   "r7c15": 52,
+   "r7c17": 53,
+   "r7c20": 54,
+   "r7c22": 55,
+   "r7c25": 56,
+   "r8c1": 57,
+   "r8c2": 58,
+   "r8c7": 59,
+   "r8c12": 60,
+   "r8c16": 61,
+   "r8c18": 62,
+   "r8c21": 63,
+   "r8c23": 64,
+   "r8c26": 65,
+   "r9c1": 66,
+   "r9c6": 67,
+   "r9c11": 68,
+   "r9c17": 69,
+   "r9c19": 70,
+   "r9c22": 71,
+   "r9c24": 72,
+   "r10c1": 73,
+   "r10c5": 74,
+   "r10c10": 75,
+   "r10c15": 76,
+   "r10c18": 77,
+   "r10c20": 78,
+   "r10c23": 79,
+   "r10c25": 80,
+   "r11c4": 81,
+   "r11c9": 82,
+   "r11c14": 83,
+   "r11c16": 84,
+   "r11c19": 85,
+   "r11c21": 86,
+   "r11c24": 87,
+   "r12c3": 88,
+   "r12c8": 89,
+   "r12c13": 90,
+   "r12c15": 91,
+   "r12c17": 92,
+   "r12c20": 93,
+   "r12c22": 94,
+   "r12c25": 95,
+   "r13c2": 96,
+   "r13c7": 97,
+   "r13c12": 98,
+   "r13c16": 99,
+   "r13c18": 100,
+   "r13c21": 101,
+   "r13c23": 102,
+   "r13c26": 103,
+   "r14c1": 104,
+   "r14c6": 105,
+   "r14c11": 106,
+   "r14c15": 107,
+   "r14c19": 108,
+   "r14c24": 109,
+   "r15c2": 110,
+   "r15c5": 111,
+   "r15c7": 112,
+   "r15c10": 113,
+   "r15c12": 114,
+   "r15c14": 115,
+   "r15c18": 116,
+   "r15c23": 117,
+   "r16c3": 118,
+   "r16c6": 119,
+   "r16c8": 120,
+   "r16c11": 121,
+   "r16c13": 122,
+   "r16c17": 123,
+   "r16c22": 124,
+   "r17c4": 125,
+   "r17c7": 126,
+   "r17c9": 127,
+   "r17c12": 128,
+   "r17c16": 129,
+   "r17c21": 130,
+   "r18c1": 131,
+   "r18c2": 132,
+   "r18c3": 133,
+   "r18c5": 134,
+   "r18c8": 135,
+   "r18c10": 136,
+   "r18c13": 137,
+   "r18c15": 138,
+   "r18c20": 139,
+   "r18c25": 140,
+   "r18c26": 141,
+   "r18c27": 142,
+   "r19c1": 143,
+   "r19c4": 144,
+   "r19c6": 145,
+   "r19c9": 146,
+   "r19c11": 147,
+   "r19c14": 148,
+   "r19c19": 149,
+   "r19c24": 150,
+   "r20c1": 151,
+   "r20c5": 152,
+   "r20c7": 153,
+   "r20c10": 154,
+   "r20c12": 155,
+   "r20c18": 156,
+   "r20c23": 157,
+   "r21c3": 158,
+   "r21c6": 159,
+   "r21c8": 160,
+   "r21c11": 161,
+   "r21c13": 162,
+   "r21c17": 163,
+   "r21c22": 164,
+   "r22c4": 165,
+   "r22c7": 166,
+   "r22c9": 167,
+   "r22c12": 168,
+   "r22c16": 169,
+   "r22c21": 170,
+   "r23c5": 171,
+   "r23c8": 172,
+   "r23c10": 173,
+   "r23c13": 174,
+   "r23c15": 175,
+   "r23c20": 176,
+   "r24c1": 177,
+   "r24c2": 178,
+   "r24c3": 179,
+   "r24c4": 180,
+   "r24c6": 181,
+   "r24c9": 182,
+   "r24c11": 183,
+   "r24c14": 184,
+   "r24c19": 185,
+   "r24c24": 186,
+   "r24c25": 187,
+   "r24c26": 188,
+   "r25c1": 189,
+   "r25c7": 190,
+   "r25c10": 191,
+   "r25c12": 192,
+   "r25c18": 193,
+   "r25c24": 194,
+   "r26c1": 195,
+   "r26c8": 196,
+   "r26c13": 197,
+   "r26c18": 198,
+   "r26c24": 199,
+   "r27c1": 200,
+   "r27c18": 201
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:3acb4fd5aaf4f32e49053a9364e015aa9150f35e2ac3cd05959fd96a2c27182c",
+  "inputs": {
+   "readings/1.xd": "sha256:9ef614f1cac40d4efcf36b7b2a0f2f3f2e8afa64d13954242b89c3b767f6faa5",
+   "readings/1.doubts.tsv": "sha256:521582ab2ec8d71fc9fcdb94f7957db3033aeff8a8afc0b2921b5af073cf2cc7",
+   "readings/2.xd": "sha256:4ba3b9e95d0fdaab6ee4df828964dfe95fa376c8d67fb70863b340c27d909060",
+   "readings/2.doubts.tsv": "sha256:8c062d3d97ad6bbe96f8527656714f712fb751e09d2f3cb3cfb4276234f84770",
+   "compare.json": "sha256:6b0a125c4e6f86681cfcf1efd43523ff8fd657ceb59a4c87878e2dd980dc5bfd",
+   "trace.json": "sha256:82a9a9af06298f6bb8e5f5dd6f3104ec9b5bb2adfc450493ca00fb00a2d9f79c",
+   "checks.json": "sha256:6525ed80f2aef762ebcbeca70d2b2ede02026e06db098678e91945989dc68def",
+   "calls.jsonl": "sha256:155a332c9e863f0e8046b644affb5bb5e7dfad2bcfac8d9b64d96715b3e367ca",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

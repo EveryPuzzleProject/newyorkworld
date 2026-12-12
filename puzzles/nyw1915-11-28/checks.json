@@ -1,0 +1,105 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:43:26Z",
+ "inputs": {
+  "readings/1.xd": "sha256:eb44ad97bda51ff077f0a67562a50901b161f8d84a9983d3d75da5d44fd377b3",
+  "readings/2.xd": "sha256:f37a11e34ae3271396bd54239cd88a20cb6c9dc0b26fed1b14400287502e472e",
+  "compare.json": "sha256:a5df693132f4b8ee8b5e4838091738d62005148c16145cda9820576f709d07d9",
+  "calls.jsonl": "sha256:6f3c7b403d08c2b775b1010670bb989aa9fe447797b638e971a8600f5ee24989",
+  "puzzle.json#pages": "sha256:f0f7e1665f5d1d2eed5720c77695f5b9100ba007d0046f0d12b0bf6973307f33"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (10 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "23x23"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": false,
+   "says": "1 square(s) not read ('?')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "156 clues for 156 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 156 clues for 156 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A preposition.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "1 square(s) not read ('?')"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "1 square(s) not read ('?')"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

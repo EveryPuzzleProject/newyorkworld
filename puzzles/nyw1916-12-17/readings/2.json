@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:342a7021d2697c8ba1e7bfdd89b57d5e4a067ceb93e031fe195853facbf8f295",
+  "s2-leaf0000": "sha256:d96b415d5fd6f16be6d960fb79b104e329e35290c8f2484a87e5e81a71f884c0"
+ },
+ "tokens": 5956838,
+ "seconds": 353.2,
+ "made": "2026-12-12T06:56:46Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:eda1f77181123b027bfe1516dc9ceb2360ddca4ab6b3c0d3918e3df738b591e7",
+ "doubts": "sha256:d1827e1ad854177a83eff44507f5feb40bbba5a458cc9b43366a4d7d7058e76f",
+ "notes": "GRID: 19x19 (19 across by 19 down), symmetric; no shaded centre panel.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S PUZZLE.\" (its outline and black squares match this puzzle's grid exactly; the other figure on that page is the new diamond puzzle).\nTitle is the heading over the grid, \"CROSS WORD PUZZLE\". No byline printed.\nNo circled or shaded letter squares; no letters printed in the blank puzzle.\nSingle-letter cells (r1c10, r2c7, r2c13, r6c10, r9c10, r11c10, r14c10, r18c7, r18c13, r19c10) belong only to down words.\nKey: rows 8-10 crossed by two rule lines and faint; r9c2 and r9c4 settled by crossings. Key prints EMTL in row 17 (r17c3 T), which makes the down word MTTE; written as printed, flagged as misprint?.\nClues: bottom of the VERTICAL list (left column) is ink-blotted and worn: labels of the water bird, note, pronoun and \"be it\" clues are partly or wholly unreadable; the last clue's first word is unreadable. Across 125-126 \"formed\" is hard to read.\nModern numbering checked with a script.\nSELF-CHECK: script over out.xd: grid 19x19, 126 slots (63 across, 63 down), 126 clues (63 A, 63 D), every answer matches its slot letters and length, clue numbers match the grid numbering, none missing.\n",
+ "usage": {
+  "input": 104,
+  "output": 35798,
+  "cache_read": 5804914,
+  "cache_write": 116022
+ },
+ "dollars": 2.4575,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7c009a66ba6b3ac4.jsonl): every model call's usage, at list prices"
+}

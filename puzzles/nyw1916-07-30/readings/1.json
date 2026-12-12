@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:5b90f246e01fd5e30341c4c2d7db91b0500dee15015365dfb7c05d5e0b68b2fd",
+  "s2-leaf0000": "sha256:90ad6ca9faa1488e9b145509c49c0e772fc78685f9f17d052fe6dc4572f6e1bc"
+ },
+ "tokens": 2350983,
+ "seconds": 152.5,
+ "made": "2026-12-12T06:56:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a1acfffbd8892f01feb132b63c73cfb2b62401c9094030b656b743d29ee31280",
+ "doubts": "sha256:4bf6489792707a93dba10f65d6eb60a7f331fadaee52e2ad1b902442faf06966",
+ "notes": "GRID: 15x15 (15 across by 15 down), counted on the puzzle grid on leaf0000.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (bottom left of the page; its 15x15 outline and black squares match this puzzle's grid square for square).\n\n- The puzzle grid on leaf0000 is printed upside down (its numbers read rotated 180 degrees, with 1 at the lower right). I read it rotated 180 degrees; in that orientation the numbers run 1-6 along the top row and the black-square pattern matches the printed solution exactly. out.xd is in that (solution) orientation.\n- Title is the heading over the grid, \"Fun's Cross-Word Puzzle\". No byline or credit line printed.\n- Clue list: one list (\"Below is a complete list of clues and definitions:\"), first part under the grid in two columns, the rest in the column to the right of the grid.\n- Every slot has a printed clue; no unclued words. No circled or shaded squares; no letters printed in the blank grid.\n- Printed pairs that do not name the word's end squares: 34-45 (PUNIC, 34-35) and 55-56 (CAPITOL, 55-66); written as printed, listed in doubts.\n- Modern numbering computed and checked with a script (work/build.py), which also mapped every printed pair to its slot.\n\nSELF-CHECK: script over out.xd's grid: 80 slots (40 across, 40 down), 80 clues (40 A, 40 D), every printed pair maps to exactly one slot, every answer length matches its slot, clue numbers equal the modern grid numbering, no slot unclued. OK.\n",
+ "usage": {
+  "input": 50,
+  "output": 16571,
+  "cache_read": 2251725,
+  "cache_write": 82637
+ },
+ "dollars": 1.1952,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4d53ddce0a94c2ef.jsonl): every model call's usage, at list prices"
+}

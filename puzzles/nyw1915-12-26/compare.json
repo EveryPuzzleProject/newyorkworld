@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:40:09Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:17beb5e80a4bb7bf05f1c56a68b7e2c8b550d7e1e934fc83c2435147e51999d9",
+  "readings/2.xd": "sha256:b27c54ade1ff8538288743e69f7f07fdd60958424d45c551ca17fe0695c96c8f"
+ },
+ "counts": {
+  "values": 414,
+  "agreed": 412,
+  "differ": 2,
+  "agreement": 0.9952,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 300,
+    "agreed": 300
+   },
+   "clue": {
+    "values": 112,
+    "agreed": 110
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D4",
+   "kind": "clue",
+   "values": {
+    "1": "Used the navy yard.",
+    "2": "Used [unreadable] the navy yard."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D18^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "25-63",
+    "2": "25-53"
+   },
+   "settled": null
+  }
+ ]
+}

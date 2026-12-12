@@ -1,0 +1,115 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T07:01:34Z",
+ "inputs": {
+  "readings/1.xd": "sha256:2133ccbfb3d6f08b3bf4d4f847a7473dd29cd9457d18fbf07e93febdea1e5ad3",
+  "readings/2.xd": "sha256:08d5c6e6f9d154837a97259cb903e5a444c7bc3e88ec8c3093834dcf33f8cbc0",
+  "compare.json": "sha256:6aba7542d9856e5c4e7ae0f74761b2b4d1fefc820f3d98123034fcb83af5a227",
+  "calls.jsonl": "sha256:bb7cbadde896a497c20e0523f05441e8133a0b57cd3b286c1e570b0b2b7a97bf",
+  "puzzle.json#pages": "sha256:dd3de5a815fe3a08ae6231037dfd5cf1fcae6fc87cce1d3e334b5b9e212a8e3d"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 4,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "19x20"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "94 clues for 96 slots; no clue for D15, D67"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 94 clues for 96 slots; no ^Printed clue for D15, D67"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A preposition.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "94 clues for 96 slots; no clue for D15, D67"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 94 clues for 96 slots; no ^Printed clue for D15, D67"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "94 clues for 96 slots; no clue for D15, D67"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 94 clues for 96 slots; no ^Printed clue for D15, D67"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

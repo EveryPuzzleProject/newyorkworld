@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:21Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:ab9fb1bbb83c1d4a61abdaa0d8b88a5b1df7ea2f642d391a2203d37fcf1d1579",
+  "readings/2.xd": "sha256:b1221a01213367be960255f321958a995169fff3c8f773e5620106b451896fce"
+ },
+ "counts": {
+  "values": 277,
+  "agreed": 275,
+  "differ": 2,
+  "agreement": 0.9928,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 169,
+    "agreed": 169
+   },
+   "clue": {
+    "values": 104,
+    "agreed": 103
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "FUN'S CROSS WORD PUZZLE.",
+    "2": "FUN'S CROSS WORD PUZZLE"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D24^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "50-53",
+    "2": "30-53"
+   },
+   "settled": null
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:5ed8603fc4e37bef1687af2f4c15b4b7a41f6540dd46cef17333e7b5d3ad60a1",
+  "s2-leaf0000": "sha256:18cc90baa0e88c200991e2e8964093e20205d7d60a0356a08843c75450baba05"
+ },
+ "tokens": 4286836,
+ "seconds": 223.1,
+ "made": "2026-12-12T06:56:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:43e2c0e1c8e102a0ab20cd61a9921d834c2f45ff3e48df0398aaabdd9ae7dfd9",
+ "doubts": "sha256:c8291461dcf50c2ec22ae9c97a43768f7bce94fca381320e4d0e7174d43e9999",
+ "notes": "# Notes\n\nGRID: 17x17 (across by down), counted on leaf0000: an X/lattice pattern of black squares, every square of the rectangle is a square of the puzzle (no `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (bottom right of the Pittsburgh Press page). Its outline (17x17, same black-square pattern row by row) matches this puzzle; the new \"Cross-Word Puzzle\" on that page is a different (pyramid) figure.\n\n- Title is the box heading over the grid, \"Fun's Cross-Word Puzzle\". No byline or credit printed.\n- Clue list is printed in four runs: two columns under the grid (1-4 ... 44-45) and two columns to the right (34-41 ... 158-155). 114 clues, one per word; no word lacks a clue.\n- Key letter r4c5 is printed B (RABID / PIB), but the clues \"Very swift.\" (34-36) and \"A seed.\" (31-35) want RAPID / PIP: probable key misprint, written as the key prints it and listed in doubts.\n- Several printed labels are blotted by heavy ink (13-21, 14-20, 39-40, 41-43, 44-45); 78-82 \"Sorrowful.\" looks printed as 78-85.\n- Clue 75-86 has an ink blot over its last letters.\n- Modern numbering computed with a script over the grid (work/grid.py, work/check.py); printed pairs taken from the grid's printed end-square numbers and matched to the list.\n\nSELF-CHECK: work/check.py over out.xd: grid 17x17, 114 slots (57 across, 57 down), 114 clues, every answer matches its slot length and letters, clue numbers match the grid numbering, no missing or extra clues.\n",
+ "usage": {
+  "input": 82,
+  "output": 22584,
+  "cache_read": 4169364,
+  "cache_write": 94806
+ },
+ "dollars": 1.7599,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5aeaa56fab78dc74.jsonl): every model call's usage, at list prices"
+}

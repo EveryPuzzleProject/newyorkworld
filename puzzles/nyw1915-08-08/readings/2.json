@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:1d5d21c759427f14dc552198a2ce3c85107f4c91481ce913c85ff68d6b2d9e30",
+  "s2-leaf0001": "sha256:33c7092588e3924644c40eca63a203e6ebf93ff916ec515fcdc97a41347acc52"
+ },
+ "tokens": 1166145,
+ "seconds": 103.2,
+ "made": "2026-12-12T04:39:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6628b27d18ca476513c1a0e9c1eb46236a43bc9e5598887335c1c8775a449963",
+ "doubts": "sha256:703f18c880b9db0e4da644b8168bbfd7f28e53211dfc75464c07f4deccb66199",
+ "notes": "GRID: 15x15 (across by down), a cross/lattice figure; 30 words (15 across, 15 down).\nNUMBER: none\nKey used: s2-leaf0001: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (bottom left; its outline matches this puzzle's lattice, and its words fit the clues).\n- Positions outside the figure and the open spaces between the bars are `_`; no black squares, no circled or shaded squares, no letters printed in the blank puzzle.\n- Key square r6c2 (second letter of FJORD) is covered by an ink blot; written J from the clue (doubt listed).\n- Printed label \"89-40\" for Answer. (REPLY) runs between squares 39 and 40.\n- Byline: the paragraph under the grid; Byline holds its first sentence; the name is printed in capitals with a drop-cap J.\n- Every word in the grid has a printed clue.\n- Modern numbering was computed with a small script (work/build.py) over the grid.\nSELF-CHECK: script over out.xd grid: all 30 answers match their slot letters and lengths; clue numbers match the grid's modern numbering; 15 across clues = 15 across slots, 15 down clues = 15 down slots. OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 11426,
+  "cache_read": 1084281,
+  "cache_write": 70412
+ },
+ "dollars": 0.7975,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa96e0deeabdbee31.jsonl): every model call's usage, at list prices"
+}

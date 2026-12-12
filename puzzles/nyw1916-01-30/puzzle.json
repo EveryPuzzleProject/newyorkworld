@@ -1,0 +1,442 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-01-30",
+ "publication": "nyw",
+ "issue": "1916-01-30",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-01-30",
+   "scan": "minneapolis-journal-1916-01-30",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_01_30_26.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-01-30",
+   "page": "26",
+   "url": "https://www.newspapers.com/image/810951471/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_01_30_26.jpg is World No. 111 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; same first clue as boston-globe 1919-06-01 (automatic))"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-02-06",
+   "scan": "minneapolis-journal-1916-02-06",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_02_06_44.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-02-06",
+   "page": "44",
+   "url": "https://www.newspapers.com/image/810952671/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_02_06_44.jpg, minneapolis-journal 1916-02-06, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; diamond about 15 wide with black cros”), the next Sunday after The_Minneapolis_Journal_1916_01_30_26.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 111,
+  "date_inferred": "1916-01-30",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLES",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "diamond with black cross center, about 25 wide",
+  "copies": [
+   "The_Minneapolis_Journal_1916_01_30_26.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_02_06_44.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_02_06_44.jpg, minneapolis-journal 1916-02-06, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; diamond about 15 wide with black cros”), the next Sunday after The_Minneapolis_Journal_1916_01_30_26.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:15Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 111: grid The_Minneapolis_Journal_1916_01_30_26.jpg, key The_Minneapolis_Journal_1916_02_06_44.jpg"
+  },
+  {
+   "at": "2026-12-12T06:55:54Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:55:55Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:56:57Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "307 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:56:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 18, loose 14, page only 8; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:56:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:56:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 16 clue(s): A32, A32^Printed, A33, A33^Printed, D1, D1^Printed, D2, D2^Printed, D3, D3^Printed, D8, D8^Printed",
+   "clue:D13^Printed: reading 1 proposes '55-60' be corrected to '59-60' (other: '5', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D24^Printed: reading 1 proposes '24-40' be corrected to '25-40' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A20"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D13^Printed",
+    "printed": "55-60",
+    "meant": "59-60",
+    "by": "reading 1",
+    "why": "misprint? or faint 9; NEGRO runs between squares 59 and 60 (55 is LEO's end)",
+    "class": "other: '5', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D24^Printed",
+    "printed": "24-40",
+    "meant": "25-40",
+    "by": "reading 1",
+    "why": "misprint? ERNEST runs between squares 25 and 40; 24 starts RATTLE",
+    "class": "other: '4', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A20",
+    "reading": 1,
+    "where": "A20",
+    "wrote": "A chasm.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A consm.",
+    "why": "smeared type: letters read c?asm, \"h\" and \"a\" blotted; GAP in key supports chasm"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "24-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "25-40",
+    "why": "misprint? ERNEST runs between squares 25 and 40; 24 starts RATTLE"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 1,
+    "where": "D13^Printed",
+    "wrote": "55-60",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "59-60",
+    "why": "misprint? or faint 9; NEGRO runs between squares 59 and 60 (55 is LEO's end)"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 1,
+    "where": "D4^Printed",
+    "wrote": "3-53",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5-53",
+    "why": "first digit faint; APT runs 3-53"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "Gray with age.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Grey with age.",
+    "why": "initial letter faint/broken"
+   },
+   {
+    "value": "clue:A20",
+    "reading": 2,
+    "where": "A20",
+    "wrote": "A chasm.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A cousin.",
+    "why": "worn type, word reads like \"cuasm\"; GAP in the key"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "Enraged.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Euraged.",
+    "why": "worn type: n looks like u"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "Slang word meaning a foolish person.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "meanlug",
+    "why": "worn type in \"meaning\""
+   },
+   {
+    "value": "clue:A14",
+    "reading": 2,
+    "where": "A14",
+    "wrote": "A dealer in cloth.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "deale:",
+    "why": "last letter of \"dealer\" broken"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 2,
+    "where": "A26",
+    "wrote": "We need it to live.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"it\" blotted"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 2,
+    "where": "D30",
+    "wrote": "Crude metal.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"Crude\" blotted"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 2,
+    "where": "D17",
+    "wrote": "Not on.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "o in \"Not\" blotted"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 2,
+    "where": "D24^Printed",
+    "wrote": "24-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "25-40",
+    "why": "misprint? word runs between squares 25 and 40; second number partly blotted"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 2,
+    "where": "D13^Printed",
+    "wrote": "55-60",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "59-60",
+    "why": "misprint? word runs between squares 59 and 60; first number may be a worn 59"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 2,
+    "where": "D11^Printed",
+    "wrote": "49-50",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second number faint"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "3-53",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number faint"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "reading 1 proposes '55-60' be corrected to '59-60' (other: '5', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "reading 1 proposes '24-40' be corrected to '25-40' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c8": 1,
+   "r2c7": 2,
+   "r2c9": 3,
+   "r3c6": 4,
+   "r3c10": 5,
+   "r4c5": 6,
+   "r4c9": 7,
+   "r4c11": 8,
+   "r5c4": 9,
+   "r5c9": 10,
+   "r6c3": 11,
+   "r6c7": 12,
+   "r6c13": 13,
+   "r7c2": 14,
+   "r7c6": 15,
+   "r7c9": 16,
+   "r7c10": 17,
+   "r7c14": 18,
+   "r8c1": 19,
+   "r8c13": 20,
+   "r9c2": 21,
+   "r9c5": 22,
+   "r9c7": 23,
+   "r9c9": 24,
+   "r9c11": 25,
+   "r10c7": 26,
+   "r11c4": 27,
+   "r11c6": 28,
+   "r11c9": 29,
+   "r11c10": 30,
+   "r12c5": 31,
+   "r12c9": 32,
+   "r13c6": 33,
+   "r13c8": 34,
+   "r14c7": 35
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:d5af2f7762f5cf19c7520bbacac8c67906e5ae80c05c737603def424b06e4216",
+  "inputs": {
+   "readings/1.xd": "sha256:9debac2555916fe19a41a65390e483414797dc9e22314805c581deb44fba4036",
+   "readings/1.doubts.tsv": "sha256:38286479abd3a4aa87620a8574c4b3259315b87c6386123342c84d4b588abb57",
+   "readings/2.xd": "sha256:9debac2555916fe19a41a65390e483414797dc9e22314805c581deb44fba4036",
+   "readings/2.doubts.tsv": "sha256:1b4919e81885e2fb8efe8d85e3e613dfd885d7ebff416cae13349fe4281d2f0d",
+   "compare.json": "sha256:f2b8e9b6842ad1b92fba80d58b925a9241e5b58a416c408b5718af73fbb00cdb",
+   "trace.json": "sha256:cb25781108204e8c1e2a1ccb9fe7f454dd57e1163124b92b979e424d5822e9eb",
+   "checks.json": "sha256:283c5e0def68b2dee9a94f8cdeefa320067c2ab3b87df5e6688dd2d9ebeffa75",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

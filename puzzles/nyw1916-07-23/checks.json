@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T06:57:53Z",
+ "inputs": {
+  "readings/1.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
+  "readings/2.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
+  "compare.json": "sha256:7af605392a71f7d08c5b2e8d9d018f98630caa889b4d934cc09a97d75b8c22fd",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:8cfac256dc28e83a14e9670f2a510c80baf11d4ae61165d7eaddc412b48b254a"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 5,
+ "failed": 2,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "64 clues for 64 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 64 clues for 64 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A girl's name.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

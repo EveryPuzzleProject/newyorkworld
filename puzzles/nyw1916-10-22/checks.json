@@ -1,0 +1,115 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T06:58:22Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b035d5d2a3b52ba631ad7f541bbbe22271cbb5f68dcce9cac75da9be3f46f469",
+  "readings/2.xd": "sha256:9621bd3dedb235d3ed74377a6b61b22a656efc1bb14971003b977a4185b192cf",
+  "compare.json": "sha256:f88a3a1899e6ae30f3b9798c12487f3b410b1dc5c52bd7e55e9eb9a973c501e9",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:2f8763ba10e327260f5fa2ea471659cb49c1e3f90c7686ea9ead3ba576d2bc47"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (7 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 4,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "22x22"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "99 clues for 100 slots; no clue for A59"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 99 clues for 100 slots; no ^Printed clue for A59"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A preposition.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "99 clues for 100 slots; no clue for A59"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 99 clues for 100 slots; no ^Printed clue for A59"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "99 clues for 100 slots; no clue for A59"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 99 clues for 100 slots; no ^Printed clue for A59"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

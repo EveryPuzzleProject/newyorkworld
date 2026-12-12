@@ -1,0 +1,452 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-11-05",
+ "publication": "nyw",
+ "issue": "1916-11-05",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-11-12",
+   "scan": "minneapolis-journal-1916-11-12",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_11_12_38.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-11-12",
+   "page": "38",
+   "url": "https://www.newspapers.com/image/810901005/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_11_12_38.jpg is World No. 151 (inferred: the Journal printed its 10-29 puzzle again on 11-05 and ran a week late until it dropped No. 154; Fort Wayne printed the 11-26 puzzle on 11-19, and Pittsburgh ran every one of them a week behind the World (was No. 152)); also printed in pittsburgh-press 1916-11-12, tacoma-daily-ledger 1916-11-12, los-angeles-tribune 1916-12-03"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-11-19",
+   "scan": "minneapolis-journal-1916-11-19",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_11_19_48.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-11-19",
+   "page": "48",
+   "url": "https://www.newspapers.com/image/810902838/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_11_19_48.jpg, minneapolis-journal 1916-11-19, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S PUZZLE (small diamond-shaped filled grid with cross-shap”), the next Sunday after The_Minneapolis_Journal_1916_11_12_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 151,
+  "date_inferred": "1916-11-05",
+  "number_printed": "",
+  "heading": "Cross Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: four separate diamond/cross-shaped sections (upper left, upper right, lower left, lower right) joined in a big diamond, each with cells numbered 1-11; about 30 wide",
+  "copies": [
+   "The_Minneapolis_Journal_1916_11_12_38.jpg",
+   "The_Pittsburgh_Press_1916_11_12_Page_70.jpg",
+   "The_Tacoma_Daily_Ledger_1916_11_12_31.jpg",
+   "Morning_Tribune_1916_12_03_58.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_11_19_48.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_11_19_48.jpg, minneapolis-journal 1916-11-19, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S PUZZLE (small diamond-shaped filled grid with cross-shap”), the next Sunday after The_Minneapolis_Journal_1916_11_12_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:17Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 151: grid The_Minneapolis_Journal_1916_11_12_38.jpg, key The_Minneapolis_Journal_1916_11_19_48.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:39Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:40Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:58:24Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "481 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:58:27Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 28, page only 8; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:58:27Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:58:27Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T06:58:46Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 2 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r9c3: the readings differ (not adjudicated)",
+   "clue:D31: the readings differ (not adjudicated)",
+   "check no-text-twice: text twice: “A girl's name.”",
+   "no box on the page for 16 clue(s): A4, A4^Printed, A23, A23^Printed, A56, A56^Printed, A68, A68^Printed, A75, A75^Printed, A77, A77^Printed"
+  ],
+  "solved_not_read": [
+   "clue:D27^Printed",
+   "clue:D57^Printed",
+   "clue:D62^Printed",
+   "clue:D74"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r9c3",
+   "clue:D31"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r9c3",
+    "reading": 1,
+    "where": "cell r9c3",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "misprint? key prints BALL/LLE; clues (handle of a pail = BAIL, to recline = LIE) want I"
+   },
+   {
+    "value": "clue:A41",
+    "reading": 1,
+    "where": "A41",
+    "wrote": "The handle of a pail or kettle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? key gives BALL; clue fits BAIL"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 1,
+    "where": "D35",
+    "wrote": "To recline.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? key gives LLE; clue fits LIE"
+   },
+   {
+    "value": "clue:D57^Printed",
+    "reading": 1,
+    "where": "D57^Printed",
+    "wrote": "37-40",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "87-40",
+    "why": "first digit looks like 8 (3 and 8 alike in this worn type); word runs 37 to 40"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 1,
+    "where": "D27^Printed",
+    "wrote": "16-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "10-32",
+    "why": "second digit worn, 6 or 0"
+   },
+   {
+    "value": "clue:D31",
+    "reading": 1,
+    "where": "D31",
+    "wrote": "A tone.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A topic.",
+    "why": "worn type; answer THEME suggests topic"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "The head of the Roman Catholic church.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "'The head of the Roman Catholic church.",
+    "why": "mark before The, probably a broken T, not a quote"
+   },
+   {
+    "value": "cell:r9c3",
+    "reading": 2,
+    "where": "cell r9c3",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "L",
+    "why": "key letter thin and blurred; reads BAIL but low-res view looked like BALL"
+   },
+   {
+    "value": "clue:D74",
+    "reading": 2,
+    "where": "D74",
+    "wrote": "A mark left by a wound.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "letter before wound blotted; only a blob visible"
+   },
+   {
+    "value": "clue:D31",
+    "reading": 2,
+    "where": "D31",
+    "wrote": "A topic.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A tonic.",
+    "why": "tiny worn type; third letter p or n"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "The head of the Roman Catholic church.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "'The head of the Roman Catholic church.",
+    "why": "stray tick before The, read as a smudge not a quote"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "reading": 2,
+    "where": "D62^Printed",
+    "wrote": "3-8",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "8-8",
+    "why": "first digit looks like 8; word runs 3 to 8"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 2,
+    "where": "A49",
+    "wrote": "Form of the verb \"To Be.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "opening quote printed as a blot"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r9c3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A68",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A68^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A75",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A75^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A77",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A77^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D40",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D40^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c5": 1,
+   "r1c9": 2,
+   "r1c13": 3,
+   "r2c4": 4,
+   "r2c8": 5,
+   "r2c10": 6,
+   "r2c12": 7,
+   "r2c14": 8,
+   "r3c3": 9,
+   "r3c8": 10,
+   "r3c13": 11,
+   "r3c15": 12,
+   "r4c2": 13,
+   "r4c7": 14,
+   "r4c11": 15,
+   "r4c13": 16,
+   "r4c16": 17,
+   "r5c1": 18,
+   "r5c6": 19,
+   "r5c10": 20,
+   "r5c12": 21,
+   "r5c14": 22,
+   "r6c5": 23,
+   "r6c9": 24,
+   "r6c12": 25,
+   "r6c13": 26,
+   "r7c4": 27,
+   "r7c7": 28,
+   "r7c8": 29,
+   "r7c10": 30,
+   "r7c11": 31,
+   "r7c13": 32,
+   "r7c14": 33,
+   "r8c2": 34,
+   "r8c3": 35,
+   "r8c7": 36,
+   "r8c10": 37,
+   "r8c13": 38,
+   "r8c15": 39,
+   "r8c16": 40,
+   "r9c1": 41,
+   "r9c6": 42,
+   "r9c11": 43,
+   "r9c14": 44,
+   "r10c2": 45,
+   "r10c5": 46,
+   "r10c7": 47,
+   "r10c8": 48,
+   "r10c10": 49,
+   "r10c13": 50,
+   "r11c4": 51,
+   "r11c7": 52,
+   "r11c9": 53,
+   "r11c13": 54,
+   "r12c2": 55,
+   "r12c5": 56,
+   "r12c6": 57,
+   "r12c12": 58,
+   "r12c16": 59,
+   "r13c1": 60,
+   "r13c3": 61,
+   "r13c4": 62,
+   "r13c6": 63,
+   "r13c7": 64,
+   "r13c8": 65,
+   "r13c10": 66,
+   "r13c11": 67,
+   "r13c14": 68,
+   "r13c15": 69,
+   "r14c2": 70,
+   "r14c5": 71,
+   "r14c7": 72,
+   "r14c9": 73,
+   "r14c13": 74,
+   "r15c3": 75,
+   "r15c8": 76,
+   "r15c13": 77,
+   "r16c4": 78,
+   "r16c8": 79,
+   "r16c12": 80
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:0b9e4134e9478e85bc65debcf90aed5830f2169d21ca27bd6288d8b37cdab9cb",
+  "inputs": {
+   "readings/1.xd": "sha256:061c49729f66ee569688ed5a5c556bf97ef88182ed647912f3bc4be2f5423df6",
+   "readings/1.doubts.tsv": "sha256:0921e9a90992b3903dc5edf297ef46770c0c323a469887a9d26131a9d66f3112",
+   "readings/2.xd": "sha256:a9ab49f61b4cd69aff8536e2ea2af227796ab6272aff4475ff61ea96aa916f4c",
+   "readings/2.doubts.tsv": "sha256:feab4b3c36b2815af2c91ac7f0b2e7f486a9198f35f982808327a2facbb18a36",
+   "compare.json": "sha256:2cc4f24a1bb3cad7c48e8c326733164b7d2c3c2fb987a0891dab85ed5ee6195d",
+   "trace.json": "sha256:575f5abb88942f3fa5f33bef482d7310e1f8ed0a3d35b1f45caec285bd92832f",
+   "checks.json": "sha256:17424df978e72720b04465c85067f5ab23c37efa2a57b0b4025b05dd2002bfca",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

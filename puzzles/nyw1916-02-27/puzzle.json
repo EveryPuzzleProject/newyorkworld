@@ -1,0 +1,244 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-02-27",
+ "publication": "nyw",
+ "issue": "1916-02-27",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-02-27",
+   "scan": "minneapolis-journal-1916-02-27",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_02_27_67.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-02-27",
+   "page": "67",
+   "url": "https://www.newspapers.com/image/810955236/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_02_27_67.jpg is World No. 115 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-03-05",
+   "scan": "minneapolis-journal-1916-03-05",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_05_71.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-05",
+   "page": "71",
+   "url": "https://www.newspapers.com/image/810760870/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_03_05_71.jpg, minneapolis-journal 1916-03-05, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE; ~13-wide diamond/square with center b”), the next Sunday after The_Minneapolis_Journal_1916_02_27_67.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 115,
+  "date_inferred": "1916-02-27",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square, about 12 wide, symmetrical black squares with big black centre block, numbered to 84",
+  "copies": [
+   "The_Minneapolis_Journal_1916_02_27_67.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_03_05_71.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_03_05_71.jpg, minneapolis-journal 1916-03-05, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE; ~13-wide diamond/square with center b”), the next Sunday after The_Minneapolis_Journal_1916_02_27_67.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 115: grid The_Minneapolis_Journal_1916_02_27_67.jpg, key The_Minneapolis_Journal_1916_03_05_71.jpg"
+  },
+  {
+   "at": "2026-12-12T06:55:59Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:05Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "283 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:06Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 20, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:06Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:06Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "check no-text-twice: text twice: “A preposition.”",
+   "no box on the page for 6 clue(s): A45, A45^Printed, A48, A48^Printed, A49, A49^Printed"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A4^Printed",
+    "reading": 2,
+    "where": "A4^Printed",
+    "wrote": "5-8",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "6-8",
+    "why": "first digit of the label is worn and oddly shaped; 5 is where the word starts"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "_ at r1c7, r7c1, r7c13, r13c7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "letter squares",
+    "why": "the outline is open at these four edge positions (no border line, no number) and the key leaves them blank"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c5": 3,
+   "r1c8": 4,
+   "r1c9": 5,
+   "r1c11": 6,
+   "r1c13": 7,
+   "r2c7": 8,
+   "r3c1": 9,
+   "r3c2": 10,
+   "r3c6": 11,
+   "r3c8": 12,
+   "r3c10": 13,
+   "r3c12": 14,
+   "r4c1": 15,
+   "r4c5": 16,
+   "r4c11": 17,
+   "r5c1": 18,
+   "r5c4": 19,
+   "r5c6": 20,
+   "r5c10": 21,
+   "r5c12": 22,
+   "r6c3": 23,
+   "r6c5": 24,
+   "r6c9": 25,
+   "r6c11": 26,
+   "r7c2": 27,
+   "r7c9": 28,
+   "r8c1": 29,
+   "r8c3": 30,
+   "r8c9": 31,
+   "r8c13": 32,
+   "r9c1": 33,
+   "r9c2": 34,
+   "r9c6": 35,
+   "r9c7": 36,
+   "r9c8": 37,
+   "r9c12": 38,
+   "r10c1": 39,
+   "r10c3": 40,
+   "r10c5": 41,
+   "r10c11": 42,
+   "r11c1": 43,
+   "r11c6": 44,
+   "r11c10": 45,
+   "r12c5": 46,
+   "r12c9": 47,
+   "r13c1": 48,
+   "r13c8": 49
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:bcaa783e2eda09bb8fc01f7087822c4f6d251ad45ff95087767a1ccd177be97b",
+  "inputs": {
+   "readings/1.xd": "sha256:af56550c8516794bc0656f9e15ecf7d0056f0e903c1232716f27a5ab190ae654",
+   "readings/1.doubts.tsv": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+   "readings/2.xd": "sha256:af56550c8516794bc0656f9e15ecf7d0056f0e903c1232716f27a5ab190ae654",
+   "readings/2.doubts.tsv": "sha256:3226927b7da0a7b9b097822ef295593b5460b384a9d516fe3873d75c0806bdb6",
+   "compare.json": "sha256:54ec207db6b4a880c67b2c0e3b42c61ea0d4d55445c1492141b03704fb315331",
+   "trace.json": "sha256:36c6f4c64321a22593897d0f3f4b5f8e72f0ecded8437dbdd616312669a08c96",
+   "checks.json": "sha256:b20cb22f9e6d69d1a635c9be64d3911fc9444612c84f0010efab34b75422b485",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

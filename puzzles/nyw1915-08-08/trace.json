@@ -1,0 +1,1450 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-12T04:39:54Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:9ebcd67b5b2d87b76a657a63eab72a68e09b976cd5986da1df38d2eb53a4f010",
+  "readings/2.xd": "sha256:6628b27d18ca476513c1a0e9c1eb46236a43bc9e5598887335c1c8775a449963",
+  "puzzle.json#pages": "sha256:76e99f1b63195e7c230b00683cfc3ab4542551db6b7fdf31059dc6cc8e6a7e21"
+ },
+ "pages": {
+  "milwaukee-sentinel-1915-08-08/0": "ocr record ocr/4 c9eb0439bd6f"
+ },
+ "counts": {
+  "clues": {
+   "tight": 17,
+   "loose": 10,
+   "page": 3
+  },
+  "headers": {
+   "tight": 1,
+   "loose": 1,
+   "page": 1
+  },
+  "squares": {
+   "grid": "page",
+   "solution": "page"
+  }
+ },
+ "seconds": 0.76,
+ "values": {
+  "clue:A1": {
+   "status": "none",
+   "score": 0.093,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "12",
+   "aligned_text": "1-2 To take possession of by force or without right.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A6": {
+   "status": "high",
+   "score": 0.984,
+   "margin": 0.924,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      468,
+      994,
+      777,
+      1037
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-9 Contracted words, phrase | or titles.",
+   "aligned_text": "6-9 Contracted words, phrases or titles.",
+   "tightness": "tight"
+  },
+  "clue:A9": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.75,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      461,
+      1032,
+      638,
+      1058
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-11 Atmosphere.",
+   "aligned_text": "10-11 Atmosphere.",
+   "tightness": "tight"
+  },
+  "clue:A10": {
+   "status": "high",
+   "score": 0.929,
+   "margin": 0.402,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      461,
+      1055,
+      652,
+      1078
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-13 A malechilã.",
+   "aligned_text": "12-13 A male child.",
+   "tightness": "tight"
+  },
+  "clue:A11": {
+   "status": "none",
+   "score": 0.077,
+   "margin": -0.032,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1078,
+      714,
+      1165
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14",
+   "aligned_text": "14-15 A long, narrow arm of the sea, between high rocks and banks.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A12": {
+   "status": "none",
+   "score": 0.154,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1078,
+      714,
+      1165
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16",
+   "aligned_text": "16-17 One who tends to the sick.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.517,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1165,
+      714,
+      1191
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-19 A disorderly crowd.",
+   "aligned_text": "18-19 A disorderly crowd.",
+   "tightness": "tight"
+  },
+  "clue:A16": {
+   "status": "none",
+   "score": 0.125,
+   "margin": 0.06,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      458,
+      1191,
+      772,
+      1245
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20",
+   "aligned_text": "20-21 The science of number and space.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A17": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      463,
+      1224,
+      616,
+      1248
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-23.A horse.",
+   "aligned_text": "22-23 A horse.",
+   "tightness": "loose"
+  },
+  "clue:A18": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.842,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      458,
+      1245,
+      772,
+      1286
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-25 Any preparation for rais- | ing dough.",
+   "aligned_text": "24-25 Any preparation for raising dough.",
+   "tightness": "tight"
+  },
+  "clue:A20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.692,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1281,
+      601,
+      1307
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-27 Plaster.",
+   "aligned_text": "26-27 Plaster.",
+   "tightness": "tight"
+  },
+  "clue:A21": {
+   "status": "none",
+   "score": 0.222,
+   "margin": 0.162,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1307,
+      772,
+      1364
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28 | 29",
+   "aligned_text": "28-29 Used for washing floors and decks.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A23": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      459,
+      1339,
+      645,
+      1367
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30-31 To consume.",
+   "aligned_text": "30-31 To consume.",
+   "tightness": "loose"
+  },
+  "clue:A24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.875,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      461,
+      1364,
+      772,
+      1405
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32-35 Inspiring a favorable opin- | ion",
+   "aligned_text": "32-35 Inspiring a favorable opinion.",
+   "tightness": "tight"
+  },
+  "clue:A25": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.818,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1398,
+      599,
+      1424
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "89-40 Answer.",
+   "aligned_text": "89-40 Answer.",
+   "tightness": "tight"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      791,
+      1045,
+      926,
+      1070
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-11 Beneath.",
+   "aligned_text": "1-11 Beneath.",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      793,
+      1199,
+      939,
+      1225
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-12 Trousers.",
+   "aligned_text": "2-12 Trousers.",
+   "tightness": "tight"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.565,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      980,
+      1028,
+      1008
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "3-37 Confusion of mind.",
+   "aligned_text": "3-37 Confusion of mind.",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "none",
+   "score": 0.438,
+   "margin": 0.396,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      1008,
+      1097,
+      1126
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-38T | \"Yes,\" replied the actor. \"I think",
+   "aligned_text": "4-38 The act or manner of articulating words or syllables.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D5": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.961,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      794,
+      1126,
+      1097,
+      1183
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-36 One who is skilled in con- | ducting international af- | fairs.",
+   "aligned_text": "5-36 One who is skilled in conducting international affairs.",
+   "tightness": "tight"
+  },
+  "clue:D7": {
+   "status": "none",
+   "score": 0.538,
+   "margin": 0.438,
+   "boxes": [],
+   "ocr": "7-15T | oce.",
+   "aligned_text": "7-15 To clear or destroy.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D8": {
+   "status": "doubtful",
+   "score": 0.822,
+   "margin": 0.762,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      793,
+      1256,
+      1098,
+      1300
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    },
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      745,
+      1077,
+      776,
+      1101
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-16 A substance resulting | from the decomposition | of",
+   "aligned_text": "8-16 A substance resulting from the decomposition of a body by electrolysis.",
+   "tightness": "loose"
+  },
+  "clue:D11": {
+   "status": "none",
+   "score": 0.345,
+   "margin": 0.191,
+   "boxes": [],
+   "ocr": "14-24 A",
+   "aligned_text": "14-24 A passage across a river.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D13": {
+   "status": "doubtful",
+   "score": 0.6,
+   "margin": 0.35,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      781,
+      1398,
+      863,
+      1425
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17-27 Gr",
+   "aligned_text": "17-27 Ground; soil.",
+   "tightness": "loose"
+  },
+  "clue:D14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.765,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      783,
+      1103,
+      991,
+      1131
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-22 Plural of man.",
+   "aligned_text": "18-22 Plural of man.",
+   "tightness": "tight"
+  },
+  "clue:D15": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.46,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      1175,
+      919,
+      1205
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-33 A sack.",
+   "aligned_text": "19-23 A sack.",
+   "tightness": "tight"
+  },
+  "clue:D19": {
+   "status": "doubtful",
+   "score": 0.696,
+   "margin": 0.46,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      788,
+      1024,
+      863,
+      1048
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    },
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      736,
+      1093,
+      774,
+      1119
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25-33H | igh",
+   "aligned_text": "25-33 Highest part.",
+   "tightness": "loose"
+  },
+  "clue:D20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.778,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      786,
+      1326,
+      1082,
+      1352
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-34 Used for light and heat.",
+   "aligned_text": "26-34 Used for light and heat.",
+   "tightness": "tight"
+  },
+  "clue:D22": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.867,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      1065,
+      1099,
+      1112
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29-39 Pertaining to or situated | at any of the poles.",
+   "aligned_text": "29-39 Pertaining to or situated at any of the poles.",
+   "tightness": "tight"
+  },
+  "clue:D23": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.9,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      786,
+      1220,
+      1096,
+      1264
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30-40A short written.composi- | tion or treatise.",
+   "aligned_text": "30-40 A short written composition or treatise.",
+   "tightness": "tight"
+  },
+  "header:Title": {
+   "status": "high",
+   "score": 0.882,
+   "margin": 0.059,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      191,
+      1493,
+      447,
+      1522
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "CROSS-WORD PUZZLE",
+   "aligned_text": "FUN'S Cross-Word Puzzle",
+   "tightness": "tight"
+  },
+  "header:Author": {
+   "status": "doubtful",
+   "score": 0.839,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      480,
+      810,
+      767,
+      843
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "OSEPH T. POMAYZL of No.",
+   "aligned_text": "JOSEPH T. POMAYZL",
+   "tightness": "loose"
+  },
+  "header:Byline": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A1^Printed": {
+   "status": "none",
+   "score": 0.093,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "12",
+   "aligned_text": "1-2 To take possession of by force or without right.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A1",
+   "from": "the line of A1: the printed label is at its start"
+  },
+  "clue:A6^Printed": {
+   "status": "high",
+   "score": 0.984,
+   "margin": 0.924,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      468,
+      994,
+      777,
+      1037
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-9 Contracted words, phrase | or titles.",
+   "aligned_text": "6-9 Contracted words, phrases or titles.",
+   "tightness": "tight",
+   "within": "clue:A6",
+   "from": "the line of A6: the printed label is at its start"
+  },
+  "clue:A9^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.75,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      461,
+      1032,
+      638,
+      1058
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-11 Atmosphere.",
+   "aligned_text": "10-11 Atmosphere.",
+   "tightness": "tight",
+   "within": "clue:A9",
+   "from": "the line of A9: the printed label is at its start"
+  },
+  "clue:A10^Printed": {
+   "status": "high",
+   "score": 0.929,
+   "margin": 0.402,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      461,
+      1055,
+      652,
+      1078
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-13 A malechilã.",
+   "aligned_text": "12-13 A male child.",
+   "tightness": "tight",
+   "within": "clue:A10",
+   "from": "the line of A10: the printed label is at its start"
+  },
+  "clue:A11^Printed": {
+   "status": "none",
+   "score": 0.077,
+   "margin": -0.032,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1078,
+      714,
+      1165
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14",
+   "aligned_text": "14-15 A long, narrow arm of the sea, between high rocks and banks.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A11",
+   "from": "the line of A11: the printed label is at its start"
+  },
+  "clue:A12^Printed": {
+   "status": "none",
+   "score": 0.154,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1078,
+      714,
+      1165
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16",
+   "aligned_text": "16-17 One who tends to the sick.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A12",
+   "from": "the line of A12: the printed label is at its start"
+  },
+  "clue:A14^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.517,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1165,
+      714,
+      1191
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-19 A disorderly crowd.",
+   "aligned_text": "18-19 A disorderly crowd.",
+   "tightness": "tight",
+   "within": "clue:A14",
+   "from": "the line of A14: the printed label is at its start"
+  },
+  "clue:A16^Printed": {
+   "status": "none",
+   "score": 0.125,
+   "margin": 0.06,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      458,
+      1191,
+      772,
+      1245
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20",
+   "aligned_text": "20-21 The science of number and space.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A16",
+   "from": "the line of A16: the printed label is at its start"
+  },
+  "clue:A17^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      463,
+      1224,
+      616,
+      1248
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-23.A horse.",
+   "aligned_text": "22-23 A horse.",
+   "tightness": "loose",
+   "within": "clue:A17",
+   "from": "the line of A17: the printed label is at its start"
+  },
+  "clue:A18^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.842,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      458,
+      1245,
+      772,
+      1286
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-25 Any preparation for rais- | ing dough.",
+   "aligned_text": "24-25 Any preparation for raising dough.",
+   "tightness": "tight",
+   "within": "clue:A18",
+   "from": "the line of A18: the printed label is at its start"
+  },
+  "clue:A20^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.692,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1281,
+      601,
+      1307
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-27 Plaster.",
+   "aligned_text": "26-27 Plaster.",
+   "tightness": "tight",
+   "within": "clue:A20",
+   "from": "the line of A20: the printed label is at its start"
+  },
+  "clue:A21^Printed": {
+   "status": "none",
+   "score": 0.222,
+   "margin": 0.162,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1307,
+      772,
+      1364
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28 | 29",
+   "aligned_text": "28-29 Used for washing floors and decks.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A21",
+   "from": "the line of A21: the printed label is at its start"
+  },
+  "clue:A23^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      459,
+      1339,
+      645,
+      1367
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30-31 To consume.",
+   "aligned_text": "30-31 To consume.",
+   "tightness": "loose",
+   "within": "clue:A23",
+   "from": "the line of A23: the printed label is at its start"
+  },
+  "clue:A24^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.875,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      461,
+      1364,
+      772,
+      1405
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32-35 Inspiring a favorable opin- | ion",
+   "aligned_text": "32-35 Inspiring a favorable opinion.",
+   "tightness": "tight",
+   "within": "clue:A24",
+   "from": "the line of A24: the printed label is at its start"
+  },
+  "clue:A25^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.818,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      460,
+      1398,
+      599,
+      1424
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "89-40 Answer.",
+   "aligned_text": "89-40 Answer.",
+   "tightness": "tight",
+   "within": "clue:A25",
+   "from": "the line of A25: the printed label is at its start"
+  },
+  "clue:D1^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      791,
+      1045,
+      926,
+      1070
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-11 Beneath.",
+   "aligned_text": "1-11 Beneath.",
+   "tightness": "tight",
+   "within": "clue:D1",
+   "from": "the line of D1: the printed label is at its start"
+  },
+  "clue:D2^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      793,
+      1199,
+      939,
+      1225
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-12 Trousers.",
+   "aligned_text": "2-12 Trousers.",
+   "tightness": "tight",
+   "within": "clue:D2",
+   "from": "the line of D2: the printed label is at its start"
+  },
+  "clue:D3^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.565,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      980,
+      1028,
+      1008
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "3-37 Confusion of mind.",
+   "aligned_text": "3-37 Confusion of mind.",
+   "tightness": "tight",
+   "within": "clue:D3",
+   "from": "the line of D3: the printed label is at its start"
+  },
+  "clue:D4^Printed": {
+   "status": "none",
+   "score": 0.438,
+   "margin": 0.396,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      1008,
+      1097,
+      1126
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-38T | \"Yes,\" replied the actor. \"I think",
+   "aligned_text": "4-38 The act or manner of articulating words or syllables.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D4",
+   "from": "the line of D4: the printed label is at its start"
+  },
+  "clue:D5^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.961,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      794,
+      1126,
+      1097,
+      1183
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-36 One who is skilled in con- | ducting international af- | fairs.",
+   "aligned_text": "5-36 One who is skilled in conducting international affairs.",
+   "tightness": "tight",
+   "within": "clue:D5",
+   "from": "the line of D5: the printed label is at its start"
+  },
+  "clue:D7^Printed": {
+   "status": "none",
+   "score": 0.538,
+   "margin": 0.438,
+   "boxes": [],
+   "ocr": "7-15T | oce.",
+   "aligned_text": "7-15 To clear or destroy.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D7",
+   "from": "the line of D7: the printed label is at its start"
+  },
+  "clue:D8^Printed": {
+   "status": "doubtful",
+   "score": 0.822,
+   "margin": 0.762,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      793,
+      1256,
+      1098,
+      1300
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    },
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      745,
+      1077,
+      776,
+      1101
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-16 A substance resulting | from the decomposition | of",
+   "aligned_text": "8-16 A substance resulting from the decomposition of a body by electrolysis.",
+   "tightness": "loose",
+   "within": "clue:D8",
+   "from": "the line of D8: the printed label is at its start"
+  },
+  "clue:D11^Printed": {
+   "status": "none",
+   "score": 0.345,
+   "margin": 0.191,
+   "boxes": [],
+   "ocr": "14-24 A",
+   "aligned_text": "14-24 A passage across a river.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D11",
+   "from": "the line of D11: the printed label is at its start"
+  },
+  "clue:D13^Printed": {
+   "status": "doubtful",
+   "score": 0.6,
+   "margin": 0.35,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      781,
+      1398,
+      863,
+      1425
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17-27 Gr",
+   "aligned_text": "17-27 Ground; soil.",
+   "tightness": "loose",
+   "within": "clue:D13",
+   "from": "the line of D13: the printed label is at its start"
+  },
+  "clue:D14^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.765,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      783,
+      1103,
+      991,
+      1131
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-22 Plural of man.",
+   "aligned_text": "18-22 Plural of man.",
+   "tightness": "tight",
+   "within": "clue:D14",
+   "from": "the line of D14: the printed label is at its start"
+  },
+  "clue:D15^Printed": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.46,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      1175,
+      919,
+      1205
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-33 A sack.",
+   "aligned_text": "19-23 A sack.",
+   "tightness": "tight",
+   "within": "clue:D15",
+   "from": "the line of D15: the printed label is at its start"
+  },
+  "clue:D19^Printed": {
+   "status": "doubtful",
+   "score": 0.696,
+   "margin": 0.46,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      788,
+      1024,
+      863,
+      1048
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    },
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      736,
+      1093,
+      774,
+      1119
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25-33H | igh",
+   "aligned_text": "25-33 Highest part.",
+   "tightness": "loose",
+   "within": "clue:D19",
+   "from": "the line of D19: the printed label is at its start"
+  },
+  "clue:D20^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.778,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      786,
+      1326,
+      1082,
+      1352
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-34 Used for light and heat.",
+   "aligned_text": "26-34 Used for light and heat.",
+   "tightness": "tight",
+   "within": "clue:D20",
+   "from": "the line of D20: the printed label is at its start"
+  },
+  "clue:D22^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.867,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      785,
+      1065,
+      1099,
+      1112
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29-39 Pertaining to or situated | at any of the poles.",
+   "aligned_text": "29-39 Pertaining to or situated at any of the poles.",
+   "tightness": "tight",
+   "within": "clue:D22",
+   "from": "the line of D22: the printed label is at its start"
+  },
+  "clue:D23^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.9,
+   "boxes": [
+    {
+     "page": "milwaukee-sentinel-1915-08-08/0",
+     "box": [
+      786,
+      1220,
+      1096,
+      1264
+     ],
+     "scan": "milwaukee-sentinel-1915-08-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30-40A short written.composi- | tion or treatise.",
+   "aligned_text": "30-40 A short written composition or treatise.",
+   "tightness": "tight",
+   "within": "clue:D23",
+   "from": "the line of D23: the printed label is at its start"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "page",
+   "page": {
+    "scan": "milwaukee-sentinel-1915-08-08",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (layout stage layout/10 a8e26df3e42b)"
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "milwaukee-sentinel-1915-08-15",
+    "leaf": 1
+   },
+   "why": "no grid recorded on the page (answer-layout stage layout/10 3a80ff1e44f1)"
+  }
+ }
+}

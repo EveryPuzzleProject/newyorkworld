@@ -1,0 +1,642 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-01-03",
+ "publication": "nyw",
+ "issue": "1915-01-03",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-01-03",
+   "scan": "milwaukee-sentinel-1915-01-03",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_01_03_60.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-01-03",
+   "page": "60",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCA8C6773CE2AE%402420501-16CC410E62838D8C%4059-16CC410E62838D8C%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_01_03_60.png is World No. 53 (the Sentinel's 1915-01-10 page labels its solution to this puzzle No. 53); also printed in minneapolis-journal 1915-01-03"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-01-10",
+   "scan": "milwaukee-sentinel-1915-01-10",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_01_10_84.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-01-10",
+   "page": "84",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCA915436964F6%402420508-16CC9FB500274734%4083-16CC9FB500274734%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_01_10_84.png answers Milwaukee_Sentinel_1915_01_03_60.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 53,
+  "date_inferred": "1915-01-03",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLES",
+  "credit": "Intro: Paul West, author of the famous \"Bill\" stories, contributes today's cross word puzzle",
+  "copyright_line": "",
+  "shape": "diamond, very large (~39 wide, ~100 numbered squares), some words pre-filled ([word], [word], [word], [word]), irregular shaded blocks",
+  "copies": [
+   "Milwaukee_Sentinel_1915_01_03_60.png",
+   "The_Minneapolis_Journal_1915_01_03_44.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_01_10_84.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_01_10_84.png answers Milwaukee_Sentinel_1915_01_03_60.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:08Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 53: grid Milwaukee_Sentinel_1915_01_03_60.png, key Milwaukee_Sentinel_1915_01_10_84.png"
+  },
+  {
+   "at": "2026-12-12T04:38:33Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:33Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:13Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1556 values agreed, 5 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:14Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 12, loose 4, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:14Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: World words overlap and abut in one run (SCENE+EELER share a square, THERE/DRAMA/HOVER/CEDAR/REGAL run together); words starting mid-run have no modern number, written under the run's number, so labels repeat (A8, A13, A16, A34, A51, A78) and answers are shorter than the slot; clue list continues on a page not supplied, so only 30 clues; reading 2: overlapping across words: several printed words start or end inside a longer run (SCENE/EELER, SCOOP/PANIC/CAGED, THERE/DRAMA/HOVER/REGAL, ...), so modern numbering cannot label them; each is labelled with its run's number and answered with its own letters",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: World words overlap and abut in one run (SCENE+EELER share a square, THERE/DRAMA/HOVER/CEDAR/REGAL run together); words starting mid-run have no modern number, written under the run's number, so labels repeat (A8, A13, A16, A34, A51, A78) and answers are shorter than the slot; clue list continues on a page not supplied, so only 30 clues; reading 2: overlapping across words: several printed words start or end inside a longer run (SCENE/EELER, SCOOP/PANIC/CAGED, THERE/DRAMA/HOVER/REGAL, ...), so modern numbering cannot label them; each is labelled with its run's number and answered with its own letters"
+  ],
+  "waits": [
+   "header:Byline: the readings differ (not adjudicated)",
+   "cell:r21c2: the readings differ (not adjudicated)",
+   "cell:r21c28: the readings differ (not adjudicated)",
+   "cell:r23c19: the readings differ (not adjudicated)",
+   "clue:A52: the readings differ (not adjudicated)",
+   "cell:r25c27: reading 1 guessed “M” (key letter at edge of black area prints like N (VENOM; crossing down reads RENAMED))",
+   "cell:r21c28: reading 2 guessed “R” (key letter partly merged with the black square below; looks R-like; ATE down and ATONE across suggest E (misprint?))",
+   "check labels-match: 18 clues for 178 slots; no clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47",
+   "check labels-match^Printed: ^Printed 18 clues for 178 slots; no ^Printed clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47",
+   "check answers-fit: reading 1: answer not the slot's: A8, A13, A16, A34, A51, A78; reading 2: answer not the slot's: A8, A13, A16, A34, A51, A78",
+   "no box on the page for 4 clue(s): A2, A2^Printed, A30, A30^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r18c14",
+   "cell:r21c2",
+   "cell:r21c28",
+   "cell:r33c20",
+   "header:Byline"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A6",
+    "printed": "onger.",
+    "meant": "longer.",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Byline",
+   "cell:r21c2",
+   "cell:r21c28",
+   "cell:r23c19",
+   "clue:A52"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r18c14",
+    "reading": 1,
+    "where": "cell r18c14",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "C",
+    "why": "key letter blotted, looks like C (LOT)"
+   },
+   {
+    "value": "cell:r18c21",
+    "reading": 1,
+    "where": "cell r18c21",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter worn, bottom bar faint (TIMED)"
+   },
+   {
+    "value": "cell:r21c2",
+    "reading": 1,
+    "where": "cell r21c2",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "key letter broken, bowl not closed (PLIES)"
+   },
+   {
+    "value": "cell:r21c28",
+    "reading": 1,
+    "where": "cell r21c28",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "R",
+    "why": "key letter blotted, could be R (ENURE)"
+   },
+   {
+    "value": "cell:r23c19",
+    "reading": 1,
+    "where": "cell r23c19",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "key letter blotted, round (DEN)"
+   },
+   {
+    "value": "cell:r25c27",
+    "reading": 1,
+    "where": "cell r25c27",
+    "wrote": "M",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "N",
+    "why": "key letter at edge of black area prints like N (VENOM; crossing down reads RENAMED)"
+   },
+   {
+    "value": "cell:r33c20",
+    "reading": 1,
+    "where": "cell r33c20",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter worn, bottom bar faint (MEET)"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 1,
+    "where": "A6",
+    "wrote": "Not onger.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Not longer.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 1,
+    "where": "A30",
+    "wrote": "To refrain from talking.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? clue does not fit the key's SPARE in squares 33-34"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 1,
+    "where": "A34",
+    "wrote": "A play;",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A play.",
+    "why": "smudged punctuation after \"play\" (clue 37-39)"
+   },
+   {
+    "value": "clue:A52",
+    "reading": 1,
+    "where": "A52",
+    "wrote": "Fruit of a citrus tree.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fruit of a citrus trea",
+    "why": "worn type at end, period not clearly visible"
+   },
+   {
+    "value": "clue:A64^Printed",
+    "reading": 1,
+    "where": "A64^Printed",
+    "wrote": "99-100",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "90-100",
+    "why": "small type in clue list; grid label in square also smudged"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "Paul West, author of the famous \"Bill\" stories, contributes today's cross word puzzle.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "oday's",
+    "why": "first letter of \"today's\" cut off at the column edge"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(overlapping words)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "World words overlap and abut in one run (SCENE+EELER share a square, THERE/DRAMA/HOVER/CEDAR/REGAL run together); words starting mid-run have no modern number, written under the run's number, so labels repeat (A8, A13, A16, A34, A51, A78) and answers are shorter than the slot; clue list continues on a page not supplied, so only 30 clues"
+   },
+   {
+    "value": "cell:r21c28",
+    "reading": 2,
+    "where": "cell r21c28",
+    "wrote": "R",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key letter partly merged with the black square below; looks R-like; ATE down and ATONE across suggest E (misprint?)"
+   },
+   {
+    "value": "cell:r23c19",
+    "reading": 2,
+    "where": "cell r23c19",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "key prints a round O; DEN across and PIRATED down suggest D (misprint?)"
+   },
+   {
+    "value": "cell:r33c20",
+    "reading": 2,
+    "where": "cell r33c20",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "bottom bar of the key letter merged with the black square below; MEETS/DREAM"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "reading": 2,
+    "where": "A34^Printed",
+    "wrote": "87-39",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "37-39",
+    "why": "word runs between squares 37 and 39; first digit inked like 8 (misprint?)"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "reading": 2,
+    "where": "A60^Printed",
+    "wrote": "97-98",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "07-98",
+    "why": "worn first digit"
+   },
+   {
+    "value": "clue:A64^Printed",
+    "reading": 2,
+    "where": "A64^Printed",
+    "wrote": "99-100",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "90-100",
+    "why": "second digit worn; grid number at the square blotted"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 2,
+    "where": "A34",
+    "wrote": "A play;",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A play.",
+    "why": "punctuation after play looks like a semicolon"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 2,
+    "where": "A6",
+    "wrote": "Not onger.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Not longer.",
+    "why": "misprint? letter missing"
+   },
+   {
+    "value": "clue:A32",
+    "reading": 2,
+    "where": "A32",
+    "wrote": "The eagle's talons.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The eaglo's talons.",
+    "why": "worn type: last e of eagle looks like o"
+   },
+   {
+    "value": "clue:A52",
+    "reading": 2,
+    "where": "A52",
+    "wrote": "Fruit of a citrus tree",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fruit of a citrus tree.",
+    "why": "no period visible at line end"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 2,
+    "where": "A30",
+    "wrote": "To refrain from talking.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed clearly but does not fit SPARE (misprint?)"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "Paul West, author of the famous \"Bill\" stories, contributes oday's cross word puzzle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "today's",
+    "why": "t of today's not printed at line start; famous split fam-/ous"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "overlapping across words: several printed words start or end inside a longer run (SCENE/EELER, SCOOP/PANIC/CAGED, THERE/DRAMA/HOVER/REGAL, ...), so modern numbering cannot label them; each is labelled with its run's number and answered with its own letters"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Byline",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r21c2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r21c28",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r23c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A52",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r25c27",
+    "why": "reading 1 guessed “M” (key letter at edge of black area prints like N (VENOM; crossing down reads RENAMED))"
+   },
+   {
+    "value": "cell:r21c28",
+    "why": "reading 2 guessed “R” (key letter partly merged with the black square below; looks R-like; ATE down and ATONE across suggest E (misprint?))"
+   },
+   {
+    "value": "clue:A2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c20": 1,
+   "r2c19": 2,
+   "r2c21": 3,
+   "r3c18": 4,
+   "r3c22": 5,
+   "r4c17": 6,
+   "r4c23": 7,
+   "r5c16": 8,
+   "r5c24": 9,
+   "r6c15": 10,
+   "r6c21": 11,
+   "r6c25": 12,
+   "r7c14": 13,
+   "r7c20": 14,
+   "r7c26": 15,
+   "r8c13": 16,
+   "r8c27": 17,
+   "r9c12": 18,
+   "r9c18": 19,
+   "r9c24": 20,
+   "r9c28": 21,
+   "r10c11": 22,
+   "r10c18": 23,
+   "r10c25": 24,
+   "r10c29": 25,
+   "r11c10": 26,
+   "r11c18": 27,
+   "r11c26": 28,
+   "r11c30": 29,
+   "r12c9": 30,
+   "r12c19": 31,
+   "r12c27": 32,
+   "r12c31": 33,
+   "r13c8": 34,
+   "r13c14": 35,
+   "r13c15": 36,
+   "r13c16": 37,
+   "r13c17": 38,
+   "r13c18": 39,
+   "r13c22": 40,
+   "r13c23": 41,
+   "r13c24": 42,
+   "r13c25": 43,
+   "r13c26": 44,
+   "r13c32": 45,
+   "r14c7": 46,
+   "r14c13": 47,
+   "r14c29": 48,
+   "r14c33": 49,
+   "r15c6": 50,
+   "r15c13": 51,
+   "r15c30": 52,
+   "r15c34": 53,
+   "r16c5": 54,
+   "r16c13": 55,
+   "r16c19": 56,
+   "r16c23": 57,
+   "r16c31": 58,
+   "r16c35": 59,
+   "r17c4": 60,
+   "r17c13": 61,
+   "r17c19": 62,
+   "r17c23": 63,
+   "r17c32": 64,
+   "r17c36": 65,
+   "r18c3": 66,
+   "r18c9": 67,
+   "r18c10": 68,
+   "r18c11": 69,
+   "r18c13": 70,
+   "r18c18": 71,
+   "r18c22": 72,
+   "r18c25": 73,
+   "r18c29": 74,
+   "r18c30": 75,
+   "r18c31": 76,
+   "r18c37": 77,
+   "r19c2": 78,
+   "r19c12": 79,
+   "r19c16": 80,
+   "r19c17": 81,
+   "r19c23": 82,
+   "r19c24": 83,
+   "r19c28": 84,
+   "r19c38": 85,
+   "r20c1": 86,
+   "r20c7": 87,
+   "r20c35": 88,
+   "r21c2": 89,
+   "r21c6": 90,
+   "r21c34": 91,
+   "r22c3": 92,
+   "r22c13": 93,
+   "r22c18": 94,
+   "r22c25": 95,
+   "r22c29": 96,
+   "r23c4": 97,
+   "r23c13": 98,
+   "r23c16": 99,
+   "r23c17": 100,
+   "r23c19": 101,
+   "r23c23": 102,
+   "r23c24": 103,
+   "r23c32": 104,
+   "r24c5": 105,
+   "r24c9": 106,
+   "r24c13": 107,
+   "r24c19": 108,
+   "r24c23": 109,
+   "r24c31": 110,
+   "r25c6": 111,
+   "r25c10": 112,
+   "r25c13": 113,
+   "r25c18": 114,
+   "r25c22": 115,
+   "r25c30": 116,
+   "r26c7": 117,
+   "r26c11": 118,
+   "r26c13": 119,
+   "r26c29": 120,
+   "r27c8": 121,
+   "r27c12": 122,
+   "r27c28": 123,
+   "r28c9": 124,
+   "r28c19": 125,
+   "r28c27": 126,
+   "r29c10": 127,
+   "r29c14": 128,
+   "r29c18": 129,
+   "r29c22": 130,
+   "r29c26": 131,
+   "r30c11": 132,
+   "r30c15": 133,
+   "r30c18": 134,
+   "r30c25": 135,
+   "r31c12": 136,
+   "r31c16": 137,
+   "r31c18": 138,
+   "r31c24": 139,
+   "r32c13": 140,
+   "r32c17": 141,
+   "r32c23": 142,
+   "r33c14": 143,
+   "r34c15": 144,
+   "r34c21": 145,
+   "r35c16": 146,
+   "r35c20": 147,
+   "r36c17": 148,
+   "r37c18": 149,
+   "r38c19": 150
+  },
+  "transcription": "sha256:653ef5a48584491ba85ebbfb68e8d690aa509d93699ff651ed4b49df42045d43",
+  "inputs": {
+   "readings/1.xd": "sha256:b9bb7ae72e5ad052bea39f48b44cf54d1def5e3f57326878313887f55d45904e",
+   "readings/1.doubts.tsv": "sha256:ebc4843ac05e7320753a0fef09dcb14809bbb5d108be194169e3985dfdb0f7d8",
+   "readings/2.xd": "sha256:d73c39687f23f41f47a8b35f1cb8596669f1306d143298cfae052897093f5853",
+   "readings/2.doubts.tsv": "sha256:f3906a933d933ffd74ed5cc7a2558e95034d99d98544fd9f41fab10ba2c016b1",
+   "compare.json": "sha256:3ba0485647693de632a1764f9791bc9444f9d8a33ac443621193b5156dfb92df",
+   "trace.json": "sha256:ed3e34ef59a3b3b38f20a45ee3eb95efdd21b3404d519409813df9a697f5d4ea",
+   "checks.json": "sha256:9ef97c2e7daa3f2b24a1a6cc9d0e483fc75c6b738c6bcbee31d9ef5e31c56416",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

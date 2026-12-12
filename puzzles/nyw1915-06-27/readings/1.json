@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:579bfd93478e5a7fc740fc9eca5dfa51def8b834eb6957172d8693c478716878",
+  "s2-leaf0000": "sha256:bb60e487a22fc1ed1366b8722ab157c575f7e411331cdd72caf94fbe45658679"
+ },
+ "tokens": 1072016,
+ "seconds": 112.9,
+ "made": "2026-12-12T04:38:55Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7484a245f6e356768069399be909c434e68e68e68ff0f216106b999b50898b39",
+ "doubts": "sha256:c4a6a68d24db8a2462c69dd1bebeb8ca46ac706cb6a50041c5be0f4ce75f315a",
+ "notes": "GRID: 14x14 (cross: top and bottom arms 4 wide x 5 rows, cols 6-9; middle band 14 wide x 4 rows, rows 6-9). 112 letter squares; the rest of the rectangle is `_` (the dark disc behind the cross is background, not squares).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE.\" (bottom right; same cross-on-disc outline, 14x14, and its words fit every clue). The star puzzle at the top of that page is the new puzzle, not used.\n\n- Layout: printed words overlap and end on shared numbered squares (e.g. 21-25 CURSE, 25-26 EVADER, 26-30 ROPED across row 6). The centre has no black squares, so the full rows 6-9 and columns 6-9 run on with no clue. Modern numbers here are given to the first square of every printed word only (strict edge-or-black numbering would leave EVADER, KELPIE, ROPED, REAP etc. unnumbered); numbering computed by script.\n- Runs with no clue: the full 14-letter rows 6-9, the full 14-letter columns 6-9, and cols 6-9 within rows 6-9 (e.g. VENA, ALIT, DPGR, EIMA) are not words.\n- Printed pair misprints: \"25-56. To harvest.\" is REAP (26-56); \"25-57. An abbreviated...\" is OLEO (27-57).\n- 41-45 \"Used for food.\" the key prints LENTE (row 8: LENTENIGMAERIE) -- written as printed. 2-18 key gives IEROE; 23-53 RONE; 17-20 KESS.\n- Byline: \"The compact cross word printed today was submitted by R. Mitchell of 271 Tomkins avenue, New Brighton, Staten Island.\"\n- \"61-77. Entitlcd.\" written as printed (looks like c).\n\nSELF-CHECK: script (work/build.py) derives each answer from the grid between its two printed end squares: all 40 answers fit their slots (no `_` crossed, lengths match), 22 across + 18 down clues = 40 printed word slots, all labels unique, numbers recomputed from the grid's word-start squares and match the labels. 0 `?`, 0 [unreadable].\n",
+ "usage": {
+  "input": 24,
+  "output": 11707,
+  "cache_read": 992803,
+  "cache_write": 67482
+ },
+ "dollars": 0.7702,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a62f39f27e68c4385.jsonl): every model call's usage, at list prices"
+}

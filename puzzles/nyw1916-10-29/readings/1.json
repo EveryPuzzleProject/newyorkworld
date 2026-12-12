@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:47a7cefc25316ec91bc6f7ac84a8c3017b25b8765914b9e08101da8f3d6c223c",
+  "s2-leaf0000": "sha256:41130548e67b1ac7dc7021b6cce68342d88f45fe8dea4b42528befd7fdd731ac"
+ },
+ "tokens": 1386674,
+ "seconds": 134.0,
+ "made": "2026-12-12T06:56:38Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:17124eb3373aac841321a498263545e8d07527bb3fa962571f180aa282b72357",
+ "doubts": "sha256:1d73410a3c89fe905866f23672e7fe9826576c146901a67c6373b76ec37849b7",
+ "notes": "GRID: 13x13 (counted on the puzzle grid; matches the key's 13x13)\nNUMBER: none\nTitle: printed heading \"CROSS WORD PUZZLE\". No byline, no author.\nKey used: s2-leaf0000: Solution to Last Week's Cross-Word Puzzle. (the filled 13x13 figure on the Nov. 12 page; its black-square pattern matches this puzzle's grid square for square; the other figure on that page is the new unsolved puzzle)\n\n- The puzzle grid on leaf0000 is printed upside down (rotated 180 degrees); read after rotating. The clue list is printed upright.\n- No circled or shaded squares; no `_` positions; no letters printed in the blank grid.\n- A stray \"1\"-like mark in grid square r12c7 of the blank puzzle; no effect on the transcription.\n- Clue list continues at the top of the next column (91-92 to 98-99).\n- Every word in the grid has a printed clue; no unclued words.\n- 8-11 \"Belonging to him.\" (HIS) actually runs between printed squares 9 and 11; label kept as printed.\n- Modern numbering checked with a script (work/build.py).\n\nSELF-CHECK: script over out.xd: 62 slots, 62 clues (31 across, 31 down); every answer length matches its slot; clue numbers match the grid numbering; no unclued slots. PASS\n",
+ "usage": {
+  "input": 30,
+  "output": 15247,
+  "cache_read": 1293182,
+  "cache_write": 78215
+ },
+ "dollars": 0.9548,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abab4c78eb7d92085.jsonl): every model call's usage, at list prices"
+}

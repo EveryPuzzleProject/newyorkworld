@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:56:48Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:c2244aa9728172b56d2913efe24b5bc81adeb42a444bfef252fac6baf25dfbd6",
+  "readings/2.xd": "sha256:812b7160e083d82ab051aeeefc36639756affc4ac2345363e0dd1eded5e4a767"
+ },
+ "counts": {
+  "values": 338,
+  "agreed": 336,
+  "differ": 2,
+  "agreement": 0.9941,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 260,
+    "agreed": 260
+   },
+   "clue": {
+    "values": 76,
+    "agreed": 74
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A6^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "8-4",
+    "2": "3-4"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D12^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "84-35",
+    "2": "34-35"
+   },
+   "settled": null
+  }
+ ]
+}

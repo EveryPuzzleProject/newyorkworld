@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:82bec1929d74bac32cb0e7f02fedf816391e63c231122660ff0dc4375af7e7a2",
+  "s2-leaf0000": "sha256:5d65f06ac73bbc9c2b56edf0123156c51c7259475b05ff9d56f7d41fe6342a49"
+ },
+ "tokens": 4486385,
+ "seconds": 270.2,
+ "made": "2026-12-12T06:56:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:fb251a3145b9232f86b98c50f2f3f80b3412a33dcac4f0dfdab0b44ddea0c7ad",
+ "doubts": "sha256:8d3f265e3f1f858aa88bf9ad606120ac72ce00fec660db7cb7f3bbc973a6be3b",
+ "notes": "# Notes\n\nGRID: 17x13 (17 across, 13 down). A step pyramid: one square at the top (printed 49), widening by one square each side per row to the full 17-wide row 9, then rows 10-13 with notched outline (row 11 has squares only at c3, c8-c10, c15). Positions outside the outline are `_`; the black squares inside the figure (a large black \"A\"-like region) are `#`.\nNUMBER: none (no puzzle number printed in or over the grid).\nKey used: s2-leaf0000: \"Solution of Last Week's Cross-Word Puzzle.\" (Seattle Post-Intelligencer, Oct. 8, 1916). Its outline and black squares match this grid square for square; the key's letters are clear and legible.\nTitle printed over the grid: \"Fun's Cross Word Puzzle\". No byline.\n\nLabels: modern numbers computed with a script over my grid (checked). Printed pairs are written as I could make them out; the clue list on leaf0000 is very faint and scratched, so most clue text and many pair labels were read with help from the key answers (listed in doubts.tsv). The across list fills column 1 (1-2 to 45-46) and 47-48 heads column 2, followed by the downs.\nPrinted labels name squares with no printed number in the grid: 50 (r4c9, end of 49-50 BORN), 55 (r12c3, end of ERA), 56 (r12c15, end of ONE), 60 (r12c9, end of 59-60 PRAYERS).\nD10's label looks like \"10-21\" but the word runs 10-23 (doubt listed).\nA20 answer ELOD (as the key prints it; crossings agree); the clue's middle word is unreadable.\nNo special (circled/shaded) letter squares; no letters printed in the blank puzzle. Every word has a printed clue.\n\nSELF-CHECK: script over out.xd: grid 17x13, all rows equal length; 50 slots (24 across, 26 down) and 50 clues (24 A, 26 D); every clue's number matches my grid numbering and every answer equals its slot's letters; no slot without a clue. OK.\n",
+ "usage": {
+  "input": 88,
+  "output": 28466,
+  "cache_read": 4360650,
+  "cache_write": 97181
+ },
+ "dollars": 1.9277,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa925c665a3b5209f.jsonl): every model call's usage, at list prices"
+}

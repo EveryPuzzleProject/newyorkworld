@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:16Z",
+ "inputs": {
+  "readings/1.xd": "sha256:f9b001a203b547fbf080391938444f52a918c6545302f7dd671e88fe1fef1164",
+  "readings/2.xd": "sha256:f764497d3cc7b61758dbb67100ab014f04fa252ed205950b511c4f87e5017707",
+  "compare.json": "sha256:525259f4445a6dd94e643707778d8be91a594b3b666ec6ed2bcbe2f10317d527",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:fd3861d9aa589a323f618b548a8fa8cfc1f3860ed1522612c1341949c62db009"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (65 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 2,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "10x12"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "23 clues for 25 slots; no clue for D8, D19"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 23 clues for 25 slots; no ^Printed clue for D8, D19"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "23 clues for 25 slots; no clue for D8, D19"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 23 clues for 25 slots; no ^Printed clue for D8, D19"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "23 clues for 25 slots; no clue for A16, A18"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 23 clues for 25 slots; no ^Printed clue for A16, A18"
+   }
+  ]
+ }
+}

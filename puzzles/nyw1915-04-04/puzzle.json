@@ -1,0 +1,435 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-04-04",
+ "publication": "nyw",
+ "issue": "1915-04-04",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1915-04-04",
+   "scan": "minneapolis-journal-1915-04-04",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_04_04_70.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-04-04",
+   "page": "70",
+   "url": "",
+   "how": "printings.tsv: The_Minneapolis_Journal_1915_04_04_70.jpg is World No. 68 (inferred: World No. = the Journal's own date. In 1915 the Journal printed the same puzzle on the same Sunday as the Milwaukee Sentinel at every overlap from 01-24 to 07-25, and the Sentinel ran FUN on the World's date; tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:minneapolis-journal-1915-04-11",
+   "scan": "minneapolis-journal-1915-04-11",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_04_11_76.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-04-11",
+   "page": "76",
+   "url": "https://www.newspapers.com/image/810995643/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1915_04_11_76.jpg, minneapolis-journal 1915-04-11, carries a solution box (printings.tsv solution_label “'Solutions to Last Week's Puzzles': text says NAVY to ARMY in eight jumps (Navy,”), the next Sunday after The_Minneapolis_Journal_1915_04_04_70.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 68,
+  "date_inferred": "1915-04-04",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "diamond, 13 rows, shaded cross at centre, clues 1-36",
+  "copies": [
+   "The_Minneapolis_Journal_1915_04_04_70.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1915_04_11_76.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1915_04_11_76.jpg, minneapolis-journal 1915-04-11, carries a solution box (printings.tsv solution_label “'Solutions to Last Week's Puzzles': text says NAVY to ARMY in eight jumps (Navy,”), the next Sunday after The_Minneapolis_Journal_1915_04_04_70.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:11Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 68: grid The_Minneapolis_Journal_1915_04_04_70.jpg, key The_Minneapolis_Journal_1915_04_11_76.jpg"
+  },
+  {
+   "at": "2026-12-12T04:38:45Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:45Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:23Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 2, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-12T04:43:30Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1915-04-04 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1915; edition made, manifest held (not-published: the edition of the batch nyw-1915 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "cell:r5c9",
+   "clue:A18^Printed",
+   "clue:A25^Printed",
+   "clue:A9",
+   "clue:D18^Printed",
+   "clue:D1^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r5c9",
+    "reading": 1,
+    "where": "cell r5c9",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "key letter's bowl broken/blotted, reads like F; RIPE and SPAR fit P"
+   },
+   {
+    "value": "clue:A9",
+    "reading": 1,
+    "where": "A9",
+    "wrote": "Part of a ship.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "[unreadable]",
+    "why": "\"ship\" heavily blotted; only s...p traces visible"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "An agreeable salute.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"salute\" smudged"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 1,
+    "where": "D2^Printed",
+    "wrote": "2-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "3-9",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 1,
+    "where": "D1^Printed",
+    "wrote": "1-20",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "2-20",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 1,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "2-8",
+    "why": "3 and 8 look alike in this worn type"
+   },
+   {
+    "value": "clue:A11^Printed",
+    "reading": 1,
+    "where": "A11^Printed",
+    "wrote": "12-13",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "12-18",
+    "why": "3 and 8 look alike in this worn type"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-24",
+    "why": "3 and 8 look alike in this worn type"
+   },
+   {
+    "value": "clue:A21^Printed",
+    "reading": 1,
+    "where": "A21^Printed",
+    "wrote": "27-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "27-38",
+    "why": "second number blotted"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 1,
+    "where": "A25^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "38-34",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 1,
+    "where": "D18^Printed",
+    "wrote": "23-32",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-32",
+    "why": "3 and 8 look alike in this worn type"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-86",
+    "why": "3 and 8 look alike in this worn type"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "Evergreen trees.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"trees\" end blotted"
+   },
+   {
+    "value": "cell:r5c9",
+    "reading": 2,
+    "where": "cell r5c9",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "key letter blotted (bowl of P covered by a spot, reads like F); RIPE/SPAR"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-20",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted; word runs between squares 1 and 20"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 2,
+    "where": "A18^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "28-24",
+    "why": "flat-topped 3 looks like 8 in this type"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 2,
+    "where": "D18^Printed",
+    "wrote": "23-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "28-32",
+    "why": "flat-topped 3 looks like 8 in this type"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 2,
+    "where": "A25^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "38-84",
+    "why": "flat-topped 3 looks like 8 in this type"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:aa73e82e7a36b2ee2e63c97d88013dd7cf3bb83270d77159786356e42b9bfc88",
+  "inputs": {
+   "readings/1.xd": "sha256:414d80cfe904fc801203728b8c3962b05ebf478dfe16436f5955f49430b4ef81",
+   "readings/1.doubts.tsv": "sha256:8c63395e435f1cb94266c9f608be195b638b29771c7e6816df05733c0d21add1",
+   "readings/2.xd": "sha256:414d80cfe904fc801203728b8c3962b05ebf478dfe16436f5955f49430b4ef81",
+   "readings/2.doubts.tsv": "sha256:09221bc7e824731d8eb318ff4be01465076d364e1fe7612fa92b73454c0ebc96",
+   "compare.json": "sha256:19f24e73ea6c192853a7d9e3b842ebd37184f665ee894de4a8526ce2f676857f",
+   "trace.json": "sha256:ebda8c8086057ae924fbe30fdfa8a15305ceaf575ef235779e703bfb8a88a179",
+   "checks.json": "sha256:ee8c08d78cc9ae596a4d1983f344553bb0a8886046d62f129782ba317f6960de",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-12T04:43:30Z",
+  "xdid": "nyw1915-04-04",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "nyw-1915",
+  "xd": "xd/nyw1915-04-04.xd",
+  "xd_sha256": "sha256:82d78653e147003a4f01f099417ba2085d5d441591da2ff5fbbc4bcd5328b312",
+  "xd_fp": "35c2d3c5e89e",
+  "transcription": "sha256:aa73e82e7a36b2ee2e63c97d88013dd7cf3bb83270d77159786356e42b9bfc88",
+  "headers": [
+   {
+    "header": "Title",
+    "value": "FUN's Cross-Word Puzzle",
+    "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+   },
+   {
+    "header": "Copyright",
+    "value": "New York World",
+    "from": "the series (FUN, the New York World's Sunday supplement)"
+   },
+   {
+    "header": "Date",
+    "value": "1915-04-04",
+    "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+   },
+   {
+    "header": "Number",
+    "value": "68",
+    "from": "printings.tsv world_no (the World's series number)"
+   },
+   {
+    "header": "Description",
+    "value": "Diamond, 13 rows, shaded cross at centre, clues 1-36; the squares shown as _ are not part of the puzzle (the outside of the figure, and any open panel in it).",
+    "from": "printings.tsv shape (hand-indexed from the page), and the grid's _ squares"
+   },
+   {
+    "header": "Source",
+    "value": "Minneapolis Journal, 1915-04-04, p. 70",
+    "from": "puzzle.json pages: the grid page (pages/The_Minneapolis_Journal_1915_04_04_70.jpg)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "Minneapolis Journal, 1915-04-11, p. 76",
+    "from": "puzzle.json pages: the solution page (pages/The_Minneapolis_Journal_1915_04_11_76.jpg)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/nyw1915-04-04.xd",
+   "sha256": "82d78653e147003a4f01f099417ba2085d5d441591da2ff5fbbc4bcd5328b312",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch nyw-1915 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g68dffe4",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
+}

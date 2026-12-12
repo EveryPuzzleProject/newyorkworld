@@ -1,0 +1,371 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-06-04",
+ "publication": "nyw",
+ "issue": "1916-06-04",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-06-04",
+   "scan": "minneapolis-journal-1916-06-04",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_06_04_42.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-06-04",
+   "page": "42",
+   "url": "https://www.newspapers.com/image/810989879/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_06_04_42.jpg is World No. 129 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; same puzzle as the Pittsburgh Press's first, 1916-06-11); also printed in pittsburgh-press 1916-06-11"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-06-11",
+   "scan": "minneapolis-journal-1916-06-11",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_06_11_14.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-06-11",
+   "page": "14",
+   "url": "https://www.newspapers.com/image/810991363/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_06_11_14.jpg, minneapolis-journal 1916-06-11, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE; four small crosses around a central r”), the next Sunday after The_Minneapolis_Journal_1916_06_04_42.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 129,
+  "date_inferred": "1916-06-04",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: symmetric figure of four small crosses around a central ring/wheel, ~17 wide, numbers 1-104; clues headed ACROSS / DOWNWARD",
+  "copies": [
+   "The_Minneapolis_Journal_1916_06_04_42.jpg",
+   "The_Pittsburgh_Press_1916_06_11_Page_73.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_06_11_14.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_06_11_14.jpg, minneapolis-journal 1916-06-11, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE; four small crosses around a central r”), the next Sunday after The_Minneapolis_Journal_1916_06_04_42.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 129: grid The_Minneapolis_Journal_1916_06_04_42.jpg, key The_Minneapolis_Journal_1916_06_11_14.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:31Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "438 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:33Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 27, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:33Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:33Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked"
+  ],
+  "waits": [
+   "clue:D57: the readings differ (not adjudicated)",
+   "shape: reading 1 guessed “(no lower case)” (central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked)",
+   "check no-text-twice: text twice: “A boy's name.”"
+  ],
+  "solved_not_read": [
+   "cell:r11c15",
+   "clue:D1"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D57"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r11c15",
+    "reading": 1,
+    "where": "cell r11c15",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter is worn and looks like I (no clear top bar); clue 39-65 \"Sense of smell.\" gives SCENT"
+   },
+   {
+    "value": "cell:r17c15",
+    "reading": 1,
+    "where": "cell r17c15",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "key letter worn, top bar faint; TENET fits \"A doctrine.\""
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "A creator.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A creator",
+    "why": "ink blot over the end of the line; period only partly visible"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "Used instead of thou and thee",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Used instead of thou and thee.",
+    "why": "no period visible at line end (rule line runs through it)"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "A broad, shallow vessel.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A broad. shallow vessel.",
+    "why": "comma tail lost under a horizontal rule line"
+   },
+   {
+    "value": "clue:A8",
+    "reading": 1,
+    "where": "A8",
+    "wrote": "The end of a timber cut wedge shaped for fitting into a mortise in another timber.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "wedge-shaped",
+    "why": "worn type; \"shaped\" p looks like n; no hyphen visible between wedge and shaped"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(no lower case)",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "Special: shaded on the central squares",
+    "why": "central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked"
+   },
+   {
+    "value": "cell:r11c15",
+    "reading": 2,
+    "where": "cell r11c15",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter smudged, looks like I; SCENT (D27) and the clue need T"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "A creator.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A creator",
+    "why": "ink blot over the end of the clue; final period not visible"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "Used instead of thou and thee",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Used instead of thou and thee.",
+    "why": "no period visible after thee; rule line runs through the text"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 2,
+    "where": "D57",
+    "wrote": "The period between sunrise and sunset",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The period between sunrise and sunset.",
+    "why": "clue runs to the column edge; no period visible"
+   },
+   {
+    "value": "clue:A54",
+    "reading": 2,
+    "where": "A54",
+    "wrote": "Plural of penny.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Plural of penny",
+    "why": "smudge after penny; period not clear"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "reading": 2,
+    "where": "A32^Printed",
+    "wrote": "46-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit of 48 smudged"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "17x17 upper case",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Special: shaded (central squares lower case)",
+    "why": "central squares carry an uneven light gray tint around the black diamond; read as print tone, not shaded letter squares"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D57",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "shape",
+    "why": "reading 1 guessed “(no lower case)” (central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked)"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c8": 2,
+   "r1c9": 3,
+   "r1c10": 4,
+   "r1c15": 5,
+   "r2c2": 6,
+   "r2c4": 7,
+   "r2c7": 8,
+   "r2c11": 9,
+   "r2c14": 10,
+   "r2c16": 11,
+   "r3c1": 12,
+   "r3c7": 13,
+   "r3c13": 14,
+   "r4c2": 15,
+   "r4c14": 16,
+   "r5c5": 17,
+   "r5c6": 18,
+   "r5c9": 19,
+   "r5c12": 20,
+   "r5c13": 21,
+   "r6c5": 22,
+   "r6c12": 23,
+   "r7c3": 24,
+   "r7c8": 25,
+   "r7c10": 26,
+   "r7c15": 27,
+   "r8c2": 28,
+   "r8c4": 29,
+   "r8c7": 30,
+   "r8c11": 31,
+   "r8c13": 32,
+   "r8c14": 33,
+   "r8c16": 34,
+   "r9c1": 35,
+   "r9c10": 36,
+   "r10c2": 37,
+   "r10c7": 38,
+   "r10c9": 39,
+   "r10c13": 40,
+   "r11c8": 41,
+   "r12c5": 42,
+   "r12c6": 43,
+   "r12c12": 44,
+   "r13c3": 45,
+   "r13c5": 46,
+   "r13c7": 47,
+   "r13c11": 48,
+   "r13c15": 49,
+   "r14c2": 50,
+   "r14c4": 51,
+   "r14c14": 52,
+   "r14c16": 53,
+   "r15c1": 54,
+   "r15c7": 55,
+   "r15c8": 56,
+   "r15c9": 57,
+   "r15c10": 58,
+   "r15c13": 59,
+   "r16c2": 60,
+   "r16c7": 61,
+   "r16c14": 62,
+   "r17c8": 63
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:92b5a9191efde7cfe058eb1179f14224b40481797933714da01f466258486290",
+  "inputs": {
+   "readings/1.xd": "sha256:d9d0c9d3583b9a7e9b9989707c4b4b12b3aad3dcf0e55de09a0b700ba688fa77",
+   "readings/1.doubts.tsv": "sha256:8c1e944599f9e9f01a51ca6c900eca75eb3743941237aefed8d5ccd650a250a7",
+   "readings/2.xd": "sha256:f78635cf7c07ab9fb6e5840726e8c4f074104fd18ce3b5ae32b0665611c1ae19",
+   "readings/2.doubts.tsv": "sha256:dc0f7acccba33cf1924bc7ac859acdf84efb2c40347511a1e7d84aa92dbaa33b",
+   "compare.json": "sha256:51085fa6ae532b346876b4d173f11f7b217ce5bfe305481752359b508f996cbd",
+   "trace.json": "sha256:6be6cbee30dcc2a7b4990b8af7846d207487100750271561601bd5e55c12f887",
+   "checks.json": "sha256:df188a72740f5d3b0e49977f054170f51f0d3f7cdb4848091282a6f750d94b7e",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

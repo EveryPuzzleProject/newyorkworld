@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:4f49f1ed8350fc130d9aae36baded6799426f89e160e06b92aaab8d6e5768023",
+  "s2-leaf0000": "sha256:cf17415f9bbfee38ac62d54dc09b9a7b53de59cc5ba9f30e16ad66372ebddd95"
+ },
+ "tokens": 3149537,
+ "seconds": 209.2,
+ "made": "2026-12-12T06:56:24Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d0ef0d199cf8ba249c34383747596375c032513e849a0384a3ceaa0fe86b07ea",
+ "doubts": "sha256:2bdab5cac799ace02cef699a850abfb759addb518f5640e6ef26063b584a4c33",
+ "notes": "# Fun's Cross-Word Puzzle (Minneapolis Journal, Sunday July 16, 1916, page 8)\n\nGRID: 13x15 (13 across, 15 down), a full rectangle with a symmetric pattern of black squares; no `_` positions.\nNUMBER: none (no number printed in or over the grid).\n\nKey used: s2-leaf0000: \"Solution of Last Week's Cross Word Puzzle\" (bottom right of the July 23, 1916 page). Its outline and black squares match this grid square for square. The other grid on that page (\"Fun's Cross-Word Puzzle\", above it) is the new, unfilled puzzle.\n\n- No byline or credit line printed; the intro reads \"Can you unravel this one? ...\" (not a credit).\n- No circled or shaded squares; no letters printed in the blank grid.\n- Clue list: one combined list of square pairs (across words first, then down words, then four down clues in a short second column at top right). Every slot in the grid has a clue; no unclued words.\n- The printed label for \"Produced in mines.\" is \"10-100\", though METAL runs 10-11 (doubt listed).\n- The clue labels sit at the dark, worn left edge of the column; many first digits (and most of the down labels) are blotted. Where they could not be read fully, the label was written as the pair of numbered end squares of the word, which agrees with every digit that is visible; each such label is in doubts.tsv.\n- Key letters were clear; row 3 col 10 is P (PHIAL), not D.\n- Modern clue numbers were computed with a small script over the grid (work/build.py), and checked (work/check.py).\n\nSELF-CHECK: work/check.py over out.xd: grid 13x15, 76 slots (39 across, 37 down), 76 clues (39 A, 37 D); every answer matches its slot's letters and length; clue numbers match the grid's numbering; no missing or extra clues.\n",
+ "usage": {
+  "input": 62,
+  "output": 22351,
+  "cache_read": 3034501,
+  "cache_write": 92623
+ },
+ "dollars": 1.5173,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a423971e1df667e1a.jsonl): every model call's usage, at list prices"
+}

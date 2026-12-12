@@ -1,0 +1,390 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-02-07",
+ "publication": "nyw",
+ "issue": "1915-02-07",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-02-07",
+   "scan": "milwaukee-sentinel-1915-02-07",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_02_07_62.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-02-07",
+   "page": "62",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCE89703354F8B%402420536-16CCAEF18CFF6676%4061-16CCAEF18CFF6676%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_02_07_62.png is World No. 60 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-02-07"
+  }
+ ],
+ "world": {
+  "number": 60,
+  "date_inferred": "1915-02-07",
+  "number_printed": "",
+  "heading": "FUN'S CROSS WORD PUZZLE (banner); 'Can You Solve It?'",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: letter N built of rotated-diamond cells, 43 numbers",
+  "copies": [
+   "Milwaukee_Sentinel_1915_02_07_62.png",
+   "The_Minneapolis_Journal_1915_02_07_52.jpg"
+  ],
+  "solution": null,
+  "solution_how": "no page with this puzzle's solution: no printing records it, no link, no next-Sunday solution box saved"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:11Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 60: grid Milwaukee_Sentinel_1915_02_07_62.png, no key found"
+  },
+  {
+   "at": "2026-12-12T04:38:37Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:38Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:17Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "270 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:18Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 17, loose 6, page only 13; squares grid page, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:18Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "4 passed, 3 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the figure is printed as diamonds (an N); rotated so up-right words are across and down-right words are down, the only turn in which every printed pair reads first-to-second; reading 1: a two-letter run in the grid with no printed pair or clue; the printed pairs do not number it; reading 2: printed lattice is diagonal (diamond squares, N-shaped figure); up-right words written as Across, down-right words as Down after a 45-degree clockwise turn; half-diamond shaded triangles along the outline written as _",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: the figure is printed as diamonds (an N); rotated so up-right words are across and down-right words are down, the only turn in which every printed pair reads first-to-second; reading 1: a two-letter run in the grid with no printed pair or clue; the printed pairs do not number it; reading 2: printed lattice is diagonal (diamond squares, N-shaped figure); up-right words written as Across, down-right words as Down after a 45-degree clockwise turn; half-diamond shaded triangles along the outline written as _"
+  ],
+  "waits": [
+   "check labels-match: 36 clues for 37 slots; no clue for A11",
+   "check labels-match^Printed: ^Printed 36 clues for 37 slots; no ^Printed clue for A11",
+   "no box on the page for 26 clue(s): A18, A18^Printed, A24, A24^Printed, D1, D1^Printed, D2, D2^Printed, D4, D4^Printed, D5, D5^Printed"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "diagonal lattice rotated 45 deg clockwise",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "rotate counterclockwise",
+    "why": "the figure is printed as diamonds (an N); rotated so up-right words are across and down-right words are down, the only turn in which every printed pair reads first-to-second"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "shaded edge triangles as _",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "#",
+    "why": "the shaded half-squares that square off the N legs are not squares of the puzzle; written _"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "A11 slot (r7c7-r7c8) has no clue",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "a two-letter run in the grid with no printed pair or clue; the printed pairs do not number it"
+   },
+   {
+    "value": "clue:A4",
+    "reading": 1,
+    "where": "A4",
+    "wrote": "What savage dogs do.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "dog3",
+    "why": "broken type: last letter of dogs prints like 3"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "A professional performer.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "professiocal perforin-er",
+    "why": "broken type in professional and perform-"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "To constitute a difference between.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "diflerence",
+    "why": "broken ff, prints like fl"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 1,
+    "where": "A12",
+    "wrote": "It comes before Easter.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Eastec",
+    "why": "broken final r"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "(grid rotated 45 degrees)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed lattice is diagonal (diamond squares, N-shaped figure); up-right words written as Across, down-right words as Down after a 45-degree clockwise turn; half-diamond shaded triangles along the outline written as _"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "(14x14 rotated lattice)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "edge triangles as #",
+    "why": "shaded half-squares at the figure's edges are not full squares; written as _ rather than #"
+   },
+   {
+    "value": "clue:A4",
+    "reading": 2,
+    "where": "A4",
+    "wrote": "What savage dogs do.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "What savage dog) do.",
+    "why": "final s of dogs broken in print"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 2,
+    "where": "A12",
+    "wrote": "It comes before Easter.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "final r of Easter broken in print"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "To constitute a difference between.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To constitute a diflerence between.",
+    "why": "ff ligature worn; looks like fl"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D16",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c8": 1,
+   "r2c7": 2,
+   "r2c9": 3,
+   "r3c6": 4,
+   "r4c5": 5,
+   "r5c4": 6,
+   "r6c3": 7,
+   "r6c12": 8,
+   "r6c13": 9,
+   "r7c2": 10,
+   "r7c7": 11,
+   "r7c11": 12,
+   "r8c1": 13,
+   "r8c10": 14,
+   "r9c1": 15,
+   "r9c6": 16,
+   "r9c9": 17,
+   "r10c1": 18,
+   "r10c6": 19,
+   "r10c8": 20,
+   "r11c6": 21,
+   "r12c6": 22,
+   "r13c5": 23,
+   "r14c5": 24
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:890eadb6994dcdca03f132eba802f64570ddf4749472776d779e041adb76a3d9",
+  "inputs": {
+   "readings/1.xd": "sha256:7a63ce95867f08b18b08c72edce95884369365e3f0fe5a76f7b03e3d3291d360",
+   "readings/1.doubts.tsv": "sha256:52f963861d8f546d53ca29d6cb5df88cb5846bd6cfce5ffba0144e5da8cb1226",
+   "readings/2.xd": "sha256:7a63ce95867f08b18b08c72edce95884369365e3f0fe5a76f7b03e3d3291d360",
+   "readings/2.doubts.tsv": "sha256:8d4973edf67a418b1129052ce41bac6f6518291167f67ba4dd6d7d970a680b6a",
+   "compare.json": "sha256:c188f915c47a7d067f9494f63139d7bf42986d42dabeff8a9642b2534911cb34",
+   "trace.json": "sha256:fb6d128039f6c30cc49204a77533f5a14ff5c579c00d1c0d98ca4d6b50ff2a12",
+   "checks.json": "sha256:1e0ee7dfa221bf5046b1970e8e8618fc7c9be6a48529bf273253565ed153de54",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

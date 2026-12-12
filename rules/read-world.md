@@ -1,4 +1,4 @@
-# The New York World's FUN puzzles: notes for the reader (world reader notes, version 1)
+# The New York World's FUN puzzles: notes for the reader (world reader notes, version 2)
 
 These puzzles ran in FUN, the New York World's Sunday supplement, from 1913 on, and were reprinted the same day or
 later by other papers (the Milwaukee Sentinel, the Minneapolis Journal). The pages are newspaper scans, often worn.
@@ -29,6 +29,11 @@ D1 ^Printed: 33-34
   `A2^Printed`, saying which squares the word really runs between.
 - The clue text leaves out the label and the dash or period printed after it.
 - A word in the grid that has no printed clue gets no clue line (READ.md): list it in notes.md.
+- **Printed letters win over sense.** When the letters you can see in a clue spell a word that does not fit (the
+  print shows "Mad knowledge of." and the answer is KNEW), write what is printed ("Mad"), not the word that makes
+  sense, and add a doubt for that clue with `why` = `misprint?` and the word that makes sense as `alternative`.
+  Never write a word from context over letters you can read; if a letter is truly blotted, say so (`how` =
+  `context`) and give what is visible in `why`. (nyw-1914-s2, No. 50: both readers wrote "Had" over a printed "Ma…".)
 
 ## The grid
 

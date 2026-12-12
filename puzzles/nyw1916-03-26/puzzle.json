@@ -1,0 +1,482 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-03-26",
+ "publication": "nyw",
+ "issue": "1916-03-26",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-03-26",
+   "scan": "minneapolis-journal-1916-03-26",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_26_73.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-26",
+   "page": "73",
+   "url": "https://www.newspapers.com/image/810768998/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_03_26_73.jpg is World No. 119 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-04-02",
+   "scan": "minneapolis-journal-1916-04-02",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_04_02_47.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-04-02",
+   "page": "47",
+   "url": "https://www.newspapers.com/image/810771491/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_04_02_47.jpg, minneapolis-journal 1916-04-02, carries a solution box (printings.tsv solution_label “'SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE.' filled grid, irregular cross/octago”), the next Sunday after The_Minneapolis_Journal_1916_03_26_73.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 119,
+  "date_inferred": "1916-03-26",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square, about 13 wide, symmetrical black blocks, numbered to 48",
+  "copies": [
+   "The_Minneapolis_Journal_1916_03_26_73.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_04_02_47.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_04_02_47.jpg, minneapolis-journal 1916-04-02, carries a solution box (printings.tsv solution_label “'SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE.' filled grid, irregular cross/octago”), the next Sunday after The_Minneapolis_Journal_1916_03_26_73.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 119: grid The_Minneapolis_Journal_1916_03_26_73.jpg, key The_Minneapolis_Journal_1916_04_02_47.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:12Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "291 values agreed, 4 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 21, loose 9, page only 4; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: down word MANIPLE (col 8, rows 5-11) has printed end numbers 13-36 but no clue of its own; the 13-36 clue fits RATIO",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 2: down word MANIPLE (col 8, rows 5-11) has printed end numbers 13-36 but no clue of its own; the 13-36 clue fits RATIO"
+  ],
+  "waits": [
+   "clue:D11: the readings differ (not adjudicated)",
+   "clue:D11^Printed: the readings differ (not adjudicated)",
+   "clue:D3: the readings differ (not adjudicated)",
+   "clue:D3^Printed: the readings differ (not adjudicated)",
+   "clue:D11: reading 1 guessed “The relation between two numbers.” (misprint? label 13-36 names the MANIPLE column but the text fits RATIO; no clue printed for 3-14)",
+   "check labels-match: 33 clues for 34 slots; no clue for D3",
+   "check labels-match^Printed: ^Printed 33 clues for 34 slots; no ^Printed clue for D3",
+   "check no-text-twice: text twice: “A girl's name.”",
+   "no box on the page for 8 clue(s): D1, D1^Printed, D4, D4^Printed, D9, D9^Printed, D11, D11^Printed",
+   "clue:D11: reading 1 proposes 'The relation between two numbers.' be corrected to 'clue belongs to D3 RATIO (squares 3-14), MANIPLE unclued' (a comma, a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r12c1",
+   "cell:r12c4",
+   "cell:r4c12",
+   "cell:r4c4",
+   "clue:D22^Printed",
+   "clue:D23^Printed",
+   "clue:D24^Printed",
+   "clue:D25^Printed",
+   "clue:D5^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D11",
+    "printed": "The relation between two numbers.",
+    "meant": "clue belongs to D3 RATIO (squares 3-14), MANIPLE unclued",
+    "by": "reading 1",
+    "why": "misprint? label 13-36 names the MANIPLE column but the text fits RATIO; no clue printed for 3-14",
+    "class": "a comma, a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '3', other: '4'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D11",
+   "clue:D11^Printed",
+   "clue:D3",
+   "clue:D3^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r4c4",
+    "reading": 1,
+    "where": "cell r4c4",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "letter square (white in puzzle grid)",
+    "why": "puzzle grid prints this square white, key prints it black; no clued word uses it"
+   },
+   {
+    "value": "cell:r4c12",
+    "reading": 1,
+    "where": "cell r4c12",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "letter square (white in puzzle grid)",
+    "why": "puzzle grid prints this square white, key prints it black; no clued word uses it"
+   },
+   {
+    "value": "cell:r12c4",
+    "reading": 1,
+    "where": "cell r12c4",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "letter square (white in puzzle grid)",
+    "why": "puzzle grid prints this square white, key prints it black; no clued word uses it"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "The relation between two numbers.",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "clue belongs to D3 RATIO (squares 3-14), MANIPLE unclued",
+    "why": "misprint? label 13-36 names the MANIPLE column but the text fits RATIO; no clue printed for 3-14"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 1,
+    "where": "D5^Printed",
+    "wrote": "5-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "5-89",
+    "why": "heavy ink: 3 looks like 8"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 1,
+    "where": "D22^Printed",
+    "wrote": "34-45",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "84-45",
+    "why": "heavy ink: 3 looks like 8"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "35-46",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "85-46",
+    "why": "heavy ink: 3 looks like 8"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "37-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "87-47",
+    "why": "heavy ink: 3 looks like 8"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 1,
+    "where": "D25^Printed",
+    "wrote": "38-48",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "88-48",
+    "why": "heavy ink: 3 looks like 8"
+   },
+   {
+    "value": "cell:r4c4",
+    "reading": 2,
+    "where": "cell r4c4",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "white letter square",
+    "why": "puzzle grid prints a white square here; solution prints black; no clue for a word through it; wrote the solution"
+   },
+   {
+    "value": "cell:r4c12",
+    "reading": 2,
+    "where": "cell r4c12",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "white letter square",
+    "why": "puzzle grid prints a white square here; solution prints black; no clue for a word through it; wrote the solution"
+   },
+   {
+    "value": "cell:r12c4",
+    "reading": 2,
+    "where": "cell r12c4",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "white letter square",
+    "why": "puzzle grid prints a white square here; solution prints black; no clue for a word through it; wrote the solution"
+   },
+   {
+    "value": "cell:r12c1",
+    "reading": 2,
+    "where": "cell r12c1",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "key letter's bottom bar faint, looks like F; UNORGANIZED"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "13-36",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "15-36",
+    "why": "misprint? pair names squares 13-36 (an unclued 7-letter down, MANIPLE); the clue fits RATIO, which runs 3-14; second digit of 13 blurred"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 2,
+    "where": "D3",
+    "wrote": "The relation between two numbers.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "clue for D11 (13-36)",
+    "why": "clue attached to RATIO by its sense, not its printed label"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "35-46",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "85-46",
+    "why": "first digit prints like 8 (worn 3)"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 2,
+    "where": "D24^Printed",
+    "wrote": "37-47",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "87-47",
+    "why": "first digit prints like 8 (worn 3)"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 2,
+    "where": "D25^Printed",
+    "wrote": "38-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "88-48",
+    "why": "first digit prints like 8 (worn 3)"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 2,
+    "where": "D5^Printed",
+    "wrote": "5-39",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5-89",
+    "why": "3 blotted, looks like 8"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "reading": 2,
+    "where": "D6^Printed",
+    "wrote": "6-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "0-40",
+    "why": "first digit faint"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "unclued D11 MANIPLE",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "down word MANIPLE (col 8, rows 5-11) has printed end numbers 13-36 but no clue of its own; the 13-36 clue fits RATIO"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D11",
+    "why": "reading 1 guessed “The relation between two numbers.” (misprint? label 13-36 names the MANIPLE column but the text fits RATIO; no clue printed for 3-14)"
+   },
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "reading 1 proposes 'The relation between two numbers.' be corrected to 'clue belongs to D3 RATIO (squares 3-14), MANIPLE unclued' (a comma, a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c7": 2,
+   "r1c9": 3,
+   "r1c13": 4,
+   "r3c1": 5,
+   "r3c5": 6,
+   "r3c7": 7,
+   "r3c11": 8,
+   "r3c15": 9,
+   "r5c3": 10,
+   "r5c8": 11,
+   "r7c1": 12,
+   "r7c3": 13,
+   "r7c7": 14,
+   "r7c9": 15,
+   "r7c11": 16,
+   "r7c13": 17,
+   "r8c5": 18,
+   "r9c1": 19,
+   "r9c7": 20,
+   "r9c11": 21,
+   "r11c3": 22,
+   "r11c7": 23,
+   "r11c9": 24,
+   "r11c13": 25,
+   "r13c1": 26,
+   "r13c7": 27,
+   "r13c11": 28,
+   "r15c3": 29
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:199f3d7629643221b69325e3fe4a7b677b77030f9cdfeb4d3005acac2f1709eb",
+  "inputs": {
+   "readings/1.xd": "sha256:ea1ed99f43e0d72fb1856020821e8a1b25f9c9831b6d2015fc4d0190f7a835b0",
+   "readings/1.doubts.tsv": "sha256:d928dc524ec62214331e41ca11a8041a9f1f7289a65298209c348a81b01affd7",
+   "readings/2.xd": "sha256:512e6152cb58d707775bf9bf6db7322a5472f0b53dc3c201f461df55c9dd8849",
+   "readings/2.doubts.tsv": "sha256:236ef70be2dd2e2674952913004a1afa7d8d6778134b2a2c602b60861be055b6",
+   "compare.json": "sha256:826c42902db21abdcc3331ca1c5876ab689037ec0e8ab76ee9ff3915d95981ac",
+   "trace.json": "sha256:7000d77b5d4f27d2615f510b6d1e719bde6c7fb40b659e2fba8a4200d2528f70",
+   "checks.json": "sha256:e8b2a57acac33f4dbd35df36989eed7b60dbb468e946dfec6cc8622e26017835",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,730 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-09-05",
+ "publication": "nyw",
+ "issue": "1915-09-05",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-09-05",
+   "scan": "milwaukee-sentinel-1915-09-05",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_09_05_64.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-09-05",
+   "page": "64",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCCE5A310B819C%402420746-16CC41AF6030A9BA%4063-16CC41AF6030A9BA%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_09_05_64.png is World No. 90 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-09-12",
+   "scan": "milwaukee-sentinel-1915-09-12",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_09_12_66.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-09-12",
+   "page": "66",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCCEB592024B58%402420753-16CC41B5F8509443%4065-16CC41B5F8509443%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_09_12_66.png answers Milwaukee_Sentinel_1915_09_05_64.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 90,
+  "date_inferred": "1915-09-05",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE. (with hand-lettered UPPER SECTION / LOWER SECTION)",
+  "credit": "furnished by Frank M. Hart of 170 Vine street, Hartford, Conn.",
+  "copyright_line": "",
+  "shape": "three stacked sections (upper, center, lower), each a cluster of small cross pieces; ~19 wide",
+  "copies": [
+   "Milwaukee_Sentinel_1915_09_05_64.png"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_09_12_66.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_09_12_66.png answers Milwaukee_Sentinel_1915_09_05_64.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 90: grid Milwaukee_Sentinel_1915_09_05_64.png, key Milwaukee_Sentinel_1915_09_12_66.png"
+  },
+  {
+   "at": "2026-12-12T04:39:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:39:06Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:56Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "685 values agreed, 6 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 78, loose 18, page only 6; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: three sections in one figure: printed words share or abut squares inside one run (c3 and c19 down runs each hold two words sharing the square numbered 11/34; rows 6 and 18 hold three across words each; c11 down runs cross the thick section bars, BECAUSE/NUT and DIN/GANDERS); clue numbers here count every printed word start, not only run starts; reading 2: row 6 and row 18 are one 17-letter run holding three printed words; column 11 runs BECAUSE+NUT and DIN+GANDERS are split by heavy bars; columns 3 and 19 hold two words each that share the 11/34 square (SAILOR/ROOTER etc.); strict numbering can't give these words, so each printed word's first square is numbered",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: three sections in one figure: printed words share or abut squares inside one run (c3 and c19 down runs each hold two words sharing the square numbered 11/34; rows 6 and 18 hold three across words each; c11 down runs cross the thick section bars, BECAUSE/NUT and DIN/GANDERS); clue numbers here count every printed word start, not only run starts; reading 2: row 6 and row 18 are one 17-letter run holding three printed words; column 11 runs BECAUSE+NUT and DIN+GANDERS are split by heavy bars; columns 3 and 19 hold two words each that share the 11/34 square (SAILOR/ROOTER etc.); strict numbering can't give these words, so each printed word's first square is numbered"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "cell:r11c11: the readings differ (not adjudicated)",
+   "cell:r12c10: the readings differ (not adjudicated)",
+   "cell:r12c11: the readings differ (not adjudicated)",
+   "cell:r12c12: the readings differ (not adjudicated)",
+   "cell:r13c11: the readings differ (not adjudicated)",
+   "check labels-match: 102 clues for 92 slots; no clue for A24, A25, A29, A30, A32, A43, A54, A56, A62, A65, A72, A74; no slot for A22, A26, A28, A31, A42, A44, A57, A58, A63, A70, A77, A79",
+   "check labels-match^Printed: ^Printed 102 clues for 92 slots; no ^Printed clue for A24, A25, A29, A30, A32, A43, A54, A56, A62, A65, A72, A74; no slot for A22, A26, A28, A31, A42, A44, A57, A58, A63, A70, A77, A79",
+   "check no-text-twice: text twice: “A boy's name.”",
+   "check answers-fit: reading 1: answer not the slot's: A20, A23, A27, A33, A34, A36, A37, A38, A40, A41, A45, A47; reading 2: answer not the slot's: A20, A23, A27, A33, A34, A36, A37, A38, A40, A41, A45, A47",
+   "no box on the page for 12 clue(s): A47, A47^Printed, D5, D5^Printed, D7, D7^Printed, D8, D8^Printed, D9, D9^Printed, D29, D29^Printed",
+   "clue:A10: reading 1 proposes '9' be corrected to 'A' (other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D1: reading 1 proposes 'On' be corrected to 'One' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D20: reading 1 proposes 'On' be corrected to 'One' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r2c4",
+   "cell:r3c21",
+   "clue:A60^Printed",
+   "clue:D72^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A10",
+    "printed": "9",
+    "meant": "A",
+    "by": "reading 1",
+    "why": "misprint? printed 9 for A",
+    "class": "other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D1",
+    "printed": "On",
+    "meant": "One",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D20",
+    "printed": "On",
+    "meant": "One",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "cell:r11c11",
+   "cell:r12c10",
+   "cell:r12c11",
+   "cell:r12c12",
+   "cell:r13c11"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(whole grid)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "three sections in one figure: printed words share or abut squares inside one run (c3 and c19 down runs each hold two words sharing the square numbered 11/34; rows 6 and 18 hold three across words each; c11 down runs cross the thick section bars, BECAUSE/NUT and DIN/GANDERS); clue numbers here count every printed word start, not only run starts"
+   },
+   {
+    "value": "cell:r2c20",
+    "reading": 1,
+    "where": "cell r2c20",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "misprint? key prints MAD / DEG where clues (map, wooden pin) want MAP / PEG"
+   },
+   {
+    "value": "clue:A8",
+    "reading": 1,
+    "where": "A8",
+    "wrote": "An illustration of the location of land and water. ~ MAD",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "MAP",
+    "why": "misprint? in the printed key (D in r2c20)"
+   },
+   {
+    "value": "clue:D9",
+    "reading": 1,
+    "where": "D9",
+    "wrote": "A wooden pin. ~ DEG",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "PEG",
+    "why": "misprint? in the printed key (D in r2c20)"
+   },
+   {
+    "value": "cell:r2c4",
+    "reading": 1,
+    "where": "cell r2c4",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "key letter broken, bowl open, could be R"
+   },
+   {
+    "value": "cell:r3c17",
+    "reading": 1,
+    "where": "cell r3c17",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter smudged, looks like a 4"
+   },
+   {
+    "value": "cell:r8c8",
+    "reading": 1,
+    "where": "cell r8c8",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter broken into two strokes"
+   },
+   {
+    "value": "cell:r14c19",
+    "reading": 1,
+    "where": "cell r14c19",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter faint, shows as an apostrophe-like mark"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "9 small mat like napkin.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small mat like napkin.",
+    "why": "misprint? printed 9 for A"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "On who travels on the sea.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One who travels on the sea.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 1,
+    "where": "D20",
+    "wrote": "On who upholds the home team.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One who upholds the home team.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A82",
+    "reading": 1,
+    "where": "A82",
+    "wrote": "A boy's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A boy-s name.",
+    "why": "apostrophe smudged, looks like a hyphen"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "reading": 1,
+    "where": "A60^Printed",
+    "wrote": "17-18",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "17-38",
+    "why": "second number blotted (reads 17-:8); word runs between lower 17 and 18"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "reading": 1,
+    "where": "D72^Printed",
+    "wrote": "34-48",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted (3?-48); word runs between lower 34 and 48"
+   },
+   {
+    "value": "clue:D34",
+    "reading": 1,
+    "where": "D34",
+    "wrote": "A section of the bones of the chest.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "bone",
+    "why": "last letter of bones at the column edge, faint"
+   },
+   {
+    "value": "cell:r2c4",
+    "reading": 2,
+    "where": "cell r2c4",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "R",
+    "why": "key letter worn, only a top bowl and stem visible; clue 'To draw liquid from' gives TAP"
+   },
+   {
+    "value": "cell:r2c20",
+    "reading": 2,
+    "where": "cell r2c20",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "misprint? key clearly prints MAD; clues want MAP (35-36) and PEG (36-40)"
+   },
+   {
+    "value": "cell:r3c17",
+    "reading": 2,
+    "where": "cell r3c17",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "K",
+    "why": "key letter blotted, looks like a 4"
+   },
+   {
+    "value": "cell:r3c21",
+    "reading": 2,
+    "where": "cell r3c21",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter blotted at the box edge"
+   },
+   {
+    "value": "cell:r13c19",
+    "reading": 2,
+    "where": "cell r13c19",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5",
+    "why": "worn type"
+   },
+   {
+    "value": "cell:r14c19",
+    "reading": 2,
+    "where": "cell r14c19",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "very faint, shows as an apostrophe"
+   },
+   {
+    "value": "cell:r16c19",
+    "reading": 2,
+    "where": "cell r16c19",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "worn, reads like C"
+   },
+   {
+    "value": "cell:r19c7",
+    "reading": 2,
+    "where": "cell r19c7",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "faint thin letter"
+   },
+   {
+    "value": "cell:r19c9",
+    "reading": 2,
+    "where": "cell r19c9",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "faint thin letter"
+   },
+   {
+    "value": "cell:r23c19",
+    "reading": 2,
+    "where": "cell r23c19",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "B",
+    "why": "blotted, looks like 8"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 2,
+    "where": "A10",
+    "wrote": "9 small mat like napkin.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small mat like napkin.",
+    "why": "misprint? printed 9 for A"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "On who travels on the sea.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One who travels on the sea.",
+    "why": "misprint? On for One"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 2,
+    "where": "D20",
+    "wrote": "On who upholds the home team.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One who upholds the home team.",
+    "why": "misprint? On for One"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 2,
+    "where": "D19",
+    "wrote": "Part of the body.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Part cf the body.",
+    "why": "worn type, o reads like c"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 2,
+    "where": "A34",
+    "wrote": "A beverage.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "v broken in print"
+   },
+   {
+    "value": "clue:D34",
+    "reading": 2,
+    "where": "D34",
+    "wrote": "A section of the bones of the chest.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A section of the bonea of the chest.",
+    "why": "worn s in bones"
+   },
+   {
+    "value": "clue:D55",
+    "reading": 2,
+    "where": "D55",
+    "wrote": "A proclamation.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "ink blot over the p"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "reading": 2,
+    "where": "A60^Printed",
+    "wrote": "17-18",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "17-38",
+    "why": "second number blotted; word runs between 17 and 18"
+   },
+   {
+    "value": "clue:A82^Printed",
+    "reading": 2,
+    "where": "A82^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "reading": 2,
+    "where": "D72^Printed",
+    "wrote": "34-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the 4 of 34 blotted"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "_ for the shaded centre cross (r11c11, r12c10-12, r13c11)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "#",
+    "why": "shaded cross of five lattice-size squares, no number in it; written _ per WORLD.md"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "printed words separated by bars inside continuous runs; words sharing a square",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "row 6 and row 18 are one 17-letter run holding three printed words; column 11 runs BECAUSE+NUT and DIN+GANDERS are split by heavy bars; columns 3 and 19 hold two words each that share the 11/34 square (SAILOR/ROOTER etc.); strict numbering can't give these words, so each printed word's first square is numbered"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r11c11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r12c10",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r12c11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r12c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r13c11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A47",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D29",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D29^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A10",
+    "why": "reading 1 proposes '9' be corrected to 'A' (other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D1",
+    "why": "reading 1 proposes 'On' be corrected to 'One' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D20",
+    "why": "reading 1 proposes 'On' be corrected to 'One' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c11": 2,
+   "r1c19": 3,
+   "r2c2": 4,
+   "r2c4": 5,
+   "r2c10": 6,
+   "r2c12": 7,
+   "r2c18": 8,
+   "r2c20": 9,
+   "r3c1": 10,
+   "r3c9": 11,
+   "r3c17": 12,
+   "r4c2": 13,
+   "r4c10": 14,
+   "r4c18": 15,
+   "r5c7": 16,
+   "r5c9": 17,
+   "r5c13": 18,
+   "r5c15": 19,
+   "r6c3": 20,
+   "r6c8": 21,
+   "r6c14": 22,
+   "r7c7": 23,
+   "r7c13": 24,
+   "r8c2": 25,
+   "r8c4": 26,
+   "r8c18": 27,
+   "r8c20": 28,
+   "r9c1": 29,
+   "r9c10": 30,
+   "r9c12": 31,
+   "r9c17": 32,
+   "r10c2": 33,
+   "r10c9": 34,
+   "r10c13": 35,
+   "r10c18": 36,
+   "r11c8": 37,
+   "r11c12": 38,
+   "r11c14": 39,
+   "r12c7": 40,
+   "r12c13": 41,
+   "r13c3": 42,
+   "r13c8": 43,
+   "r13c10": 44,
+   "r13c12": 45,
+   "r13c19": 46,
+   "r14c2": 47,
+   "r14c4": 48,
+   "r14c9": 49,
+   "r14c11": 50,
+   "r14c18": 51,
+   "r14c20": 52,
+   "r15c1": 53,
+   "r15c10": 54,
+   "r15c17": 55,
+   "r16c2": 56,
+   "r16c8": 57,
+   "r16c14": 58,
+   "r16c18": 59,
+   "r17c7": 60,
+   "r17c9": 61,
+   "r17c13": 62,
+   "r17c15": 63,
+   "r18c3": 64,
+   "r20c2": 65,
+   "r20c4": 66,
+   "r20c10": 67,
+   "r20c12": 68,
+   "r20c18": 69,
+   "r20c20": 70,
+   "r21c1": 71,
+   "r21c9": 72,
+   "r21c17": 73,
+   "r22c2": 74,
+   "r22c10": 75,
+   "r22c18": 76
+  },
+  "transcription": "sha256:cff2645bee9e84a3b472006feea6269ac8eb83a4f0594af7745069323d274101",
+  "inputs": {
+   "readings/1.xd": "sha256:e21c87417e8aa28116a06127e3f52edff75a63fe26209a374d397f72d8deefd9",
+   "readings/1.doubts.tsv": "sha256:ed49debaf4ec080f6404962a4a630338151e96e0764b927925437454e1768b62",
+   "readings/2.xd": "sha256:b10ea1c65074cf5cfa1edb919ef2ace383dab376863e9b3915a98cd3791d84b9",
+   "readings/2.doubts.tsv": "sha256:85d4afd83b7ddc5bcfbef56f1a0ceaad2bf3291d61ca51085caf3a04ee886051",
+   "compare.json": "sha256:893fae88cfd09938d956586941522f00684065b346dfa2f586f042ce4d1d51a9",
+   "trace.json": "sha256:99d601f593ed845ff5055c95e395e590f69a02a352002af78ebb676aa608bcc8",
+   "checks.json": "sha256:c059cbec62fe6ff49c9269f4f5285e2a6d326ec4deb3dea6c5edefcf9cee5f88",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

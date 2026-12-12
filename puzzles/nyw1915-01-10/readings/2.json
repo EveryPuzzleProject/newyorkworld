@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3c738aac6ddc1e4aa4fb51abbf41af766899aa6576510977344473278830b7b3",
+  "s2-leaf0000": "sha256:5f7d81d20fe5ec2c1ad0cec25f22a0d8a70d9af2be2496c000609dab898b366a"
+ },
+ "tokens": 1081418,
+ "seconds": 93.8,
+ "made": "2026-12-12T04:38:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b61773dc3573e9bd0219bc2dadcb6272edb45d7ff4806b293f5c441091333958",
+ "doubts": "sha256:3aa6d65da84bcf242b993441fc57afe096e0f87a4d8ef2c83014175153296a83",
+ "notes": "GRID: 15x15 (across by down), a stepped diamond with a stepped diamond-shaped hole in the centre (no shaded panel, no number in the hole; positions outside the outline and in the hole are `_`). 88 letter squares.\nNUMBER: 54 (printed beside the grid as \"No 54\" in the heading, not in the hole).\n\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (bottom right of the page). Its outline matches this puzzle's diamond row for row (1,3,5,7,9 with hole,...), and its words fit the clues. The other filled figure on leaf0000 (\"Solution to last week's Cross-word Puzzle No 53\") is a different puzzle and was not used.\n\nClue labels are printed square pairs in one list (across first, then down); each written with its modern number and a ^Printed line. Numbering checked with a script (work/build.py), which also derives each answer from the grid.\nAll 40 grid words have a printed clue. No starter letters printed in the blank grid. No circled or shaded squares.\nThe clue type is worn: several e's read like o (\"Atmosphero\", \"Tho\"); written as e, listed in doubts. \"9,10\" is printed with a comma-like separator; written 9-10.\nTitle: the heading is \"FUN'S PUZZLE\" in large letters over the grid with \"CROSS-WORD\" at the left and \"No 54\" at the right; written in reading order FUN'S CROSS-WORD PUZZLE No 54.\n\nSELF-CHECK: script over out.xd: 15 rows all 15 wide; 20 across + 20 down clues = 20 + 20 slots; every clue number equals the modern number of its slot start; every answer's length matches its slot; 0 `?`, 0 [unreadable].\n",
+ "usage": {
+  "input": 24,
+  "output": 9357,
+  "cache_read": 1004176,
+  "cache_write": 67861
+ },
+ "dollars": 0.7274,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a59df8fd00b9dc5c4.jsonl): every model call's usage, at list prices"
+}

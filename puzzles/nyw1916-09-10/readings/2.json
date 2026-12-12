@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:dbc4dfeb9d50a0b5fb89aa8a6b8c76fd88a9cc81d584cf2cc63ac908110b32cb",
+  "s2-leaf0000": "sha256:9bb327f35c07acb099f7be7d645ed690f73e752b92e761c04ff92a0c709be009"
+ },
+ "tokens": 2906898,
+ "seconds": 214.7,
+ "made": "2026-12-12T06:56:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0039a84e5f830bb4ef5204fd31314995b6ce01eeb3083213493051b114f89294",
+ "doubts": "sha256:c897ee4e09c06081cc67e95999a40dddddac2ac1e70a01fdfbc8985435a4d3e5",
+ "notes": "# Notes\n\nGRID: 19x19 (across by down), a diamond-shaped figure with an inner diamond; 173 letter squares, 28 black squares.\nNUMBER: none (no number printed in or over the grid; the centre of the figure is letter squares).\n\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (lower right). Its outline matches this\npuzzle's diamond square for square (same black squares, same 19x19 extent); the other grid on that page is the\nnew week's 25x25 puzzle.\n\n- Title is the heading \"CROSS-WORD PUZZLE\" over the grid. No credit line printed, so no Byline/Author.\n- The clue list is printed in two parts, \"OUTER PART\" (pairs 1-16 ... 65-66) and \"INNER PART\" (pairs 1-12 ... 10-11).\n  The inner diamond has its own numbers 1-12 printed in its squares, which repeat numbers used in the outer part;\n  ^Printed lines give the pair as printed, so inner pairs like 1-12, 2-3, 4-5 also appear among outer pairs.\n- Every word in the grid has a printed clue (62 slots, 62 clues); no unclued words. No circled or shaded letter squares.\n- Clue numbering in out.xd is modern numbering, computed with a script over the grid (checked).\n- Hard spots: blotted \"d\" in 19-68 \"derived\"; first number of \"25-37\" malformed; stray mark on inner \"2-3\";\n  the B of DEBTS in the key is poorly printed.\n\nSELF-CHECK: script over out.xd: 62 slots (31 across, 31 down), 62 clues (31 A, 31 D); every answer is taken from and\nmatches its slot length; every clue number equals the modern number of its slot's first square; each printed pair\nmatches the printed numbers in the slot's end squares. 0 '?' squares, 0 [unreadable].\n",
+ "usage": {
+  "input": 58,
+  "output": 22378,
+  "cache_read": 2799639,
+  "cache_write": 84823
+ },
+ "dollars": 1.4318,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa5807c0f34216dac.jsonl): every model call's usage, at list prices"
+}

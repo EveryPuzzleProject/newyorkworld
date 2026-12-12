@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:79027d38f2bbd8fff85396c51f472195e08e42f0837aacd52c5c055da2d6c02c",
+  "s2-leaf0000": "sha256:1626224cd8ab86ae1a1019f63524084ded54557829ca326cb19e4b43c428bfc7"
+ },
+ "tokens": 1980143,
+ "seconds": 188.9,
+ "made": "2026-12-12T06:55:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f064cfa47ae8b46bf821029097be82f7f86708b43489658c72fc4512ebdf7547",
+ "doubts": "sha256:0e5143df50c76f3b65b12a2f6fac13f5e613574a2c63369798f3e786b32e7f7f",
+ "notes": "GRID: 10x28 (across by down). A vertical stem 4 squares wide (columns 4-7) crossed by four arms 10 wide and 4 deep; each arm has a 2x2 black block in its middle (columns 5-6, arm rows 2-3). Stem: 3 rows on top, 2 rows between arms, 3 rows at the bottom. Positions outside the outline are `_`. 280 positions, 192 letter squares (my count), 16 black squares, 72 `_`.\nNUMBER: none (no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (lower centre of the page; same cross outline, 28 rows, arms 10 wide with 2x2 blacks; letters fit the definitions). The other figure on that page is the new week's blank puzzle, not used.\nTitle: \"FUN'S CROSS-WORD PUZZLES\" (box heading over the puzzle). No byline printed.\n\nFORM: The intro says the puzzle is made of word squares of four words each, reading the same across and down, and the definitions are for the left-to-right words only. Each printed definition names a 4-letter word between two printed numbers. In the arm rows the printed words overlap: e.g. row 4 CRIBESSOLD = 7-8 CRIB, 8-15 BESS, 15-16 SOLD. The modern numbering makes each full arm row one 10-letter across run, so 16 printed words (8-15, 15-16, 14-21, 21-22, 28-29, 29-30, 36-41, 41-42, 48-55, 55-56, 54-61, 61-62, 68-75, 75-76, 74-81, 81-82) start at squares with no modern number. I gave each of them the A-number of the run it lies in (so A7, A17, A22, A32, A37, A47, A52, A62 each have three lines, in left-to-right order) and wrote the printed 4-letter word as the answer. Listed as a `shape` doubt.\nPrinted numbering of the second arm differs from the others: 27,28,29,30 on its top row, then 31,32,37,38 / 33,34,39,40 / 35,36,41,42.\nWords with no printed clue: every down run (the down words repeat the across words of each square): cols 4 and 7 run the full 28 rows (GRABLEBALDRUGLUMENDALETTARID, BESSOLDADSTEMETELSEDNAMIDEEP); cols 5-6 stem runs RACE, ACTS, ASIA, LIND, LONE, UNIT, AVID, LION, ROSE, ISLE; arm column runs CRIB, RILL, ILLE, OLIO, LINT, DOTS, SHAD, HEIR, AINU, TINA, ENID, MADE, SLAM, LAME, AMEN, LOOT, SOON, ETNA, EDGE, DONT, GNAT, MATE, ITEM, DEMI. Also the full 10-letter across runs have no clue as a whole.\nPrinted label \"28-29\" (Fathers.): first digit faint but readable. Definitions 48-55 and 74-81 are printed without a period after the pair.\nNumbering checked with a script (work/build.py), which also placed each printed pair on the blank grid's printed numbers and confirmed every printed word is the key's letters between those two squares.\nSELF-CHECK: 52 printed clues, all placed; every answer equals the key letters between its printed pair (52/52). Modern grid has 36 across runs and 36 down runs; 28 clue lines match their run's length and number; 24 lines (the three-word arm rows, 8 runs x 3) are 4-letter words inside 10-letter runs, so length does not match the slot (the shape doubt). 0 down clues against 36 down runs (none printed).\n",
+ "usage": {
+  "input": 42,
+  "output": 18981,
+  "cache_read": 1883236,
+  "cache_write": 77884
+ },
+ "dollars": 1.1459,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a1b58b35c4cf74ae6.jsonl): every model call's usage, at list prices"
+}

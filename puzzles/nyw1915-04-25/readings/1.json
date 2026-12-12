@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0001": "sha256:64e06bfe1f614e322563ae4e6bd1540b15369eb260985b13e41c90baccb469f2",
+  "s2-leaf0000": "sha256:4eb371164ec2db085bcbc2badd997d90eb758e196c92f1de8fbc9b8cff7a1f2a"
+ },
+ "tokens": 1323933,
+ "seconds": 84.5,
+ "made": "2026-12-12T04:38:48Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:db12235a1cd1b1a3097a9ef8a95ee3b86ac2322ef510b1585dde26d811e44920",
+ "doubts": "sha256:9b8f189d5a8ed0e387fb7161ffc98a741289299142b7bb0be84373505195cee6",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond: 1,3,5,7,9,11,13,11,9,7,5,3,1 squares per row, with a shaded diamond-shaped cross in the centre (rows 5-9) written as `_`. 72 letter squares counted (outline 1,3,5,7,9,11,13,11,9,7,5,3,1 positions per row, 13 of them shaded).\nNUMBER: none\nKey used: s2-leaf0000: SOLUTIONS TO LAST WEEK'S PUZZLES (\"The solutions to last week's cross-word puzzle is shown herewith\"). Its outline (diamond with open centre cross) matches this puzzle's grid square for square; it is the only filled figure on the page. All letters clear.\nTitle taken from the hand-lettered heading \"FUN'S CROSS-WORD PUZZLE\" over the grid.\nByline is the first sentence of the text under the grid.\nPrinted numbers: the end square at row 8 col 5 is labelled 33 in the clue list (18-33, 33-15), but its number in the grid looks like \"35\" (35 also printed at row 6 col 5). Printed squares 1, 13, 19 and 7 are the single ends of the arms; no one-letter words. No words without clues; no letters printed in the blank grid; no circled/shaded letter squares.\nClue 22-4 is broken \"fig-/uratively\" at a line end; joined as \"figuratively\", printed long dash written \"--\".\nModern numbering checked with a script (work/build.py), which also maps each printed pair to its squares.\nSELF-CHECK: script over out.xd: 16 across + 16 down clues = 16 + 16 slots; every answer length matches its slot; clue numbers match grid numbering; every printed pair names the word's end squares. OK.\n",
+ "usage": {
+  "input": 30,
+  "output": 8999,
+  "cache_read": 1249275,
+  "cache_write": 65629
+ },
+ "dollars": 0.7581,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af00a854b5cb09fa0.jsonl): every model call's usage, at list prices"
+}

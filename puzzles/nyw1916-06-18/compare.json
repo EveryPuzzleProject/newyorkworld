@@ -1,0 +1,155 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:57:35Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:2133ccbfb3d6f08b3bf4d4f847a7473dd29cd9457d18fbf07e93febdea1e5ad3",
+  "readings/2.xd": "sha256:08d5c6e6f9d154837a97259cb903e5a444c7bc3e88ec8c3093834dcf33f8cbc0"
+ },
+ "counts": {
+  "values": 570,
+  "agreed": 564,
+  "differ": 6,
+  "agreement": 0.9895,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 380,
+    "agreed": 379
+   },
+   "clue": {
+    "values": 188,
+    "agreed": 183
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r18c14",
+   "kind": "cell",
+   "values": {
+    "1": "D",
+    "2": "B"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the solution square's box is page"
+   }
+  },
+  {
+   "id": "clue:A15",
+   "kind": "clue",
+   "values": {
+    "1": "A definite article.",
+    "2": "A definite article.."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "A definite article..",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:9c41f6840732ac0749fd09587ba247c4d0237c12fa43b750b3ddc63839c738f5"
+   }
+  },
+  {
+   "id": "clue:A22",
+   "kind": "clue",
+   "values": {
+    "1": "One of the arteries o fthe neck.",
+    "2": "One of the arteries of the neck."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:A36",
+   "kind": "clue",
+   "values": {
+    "1": "A hawaiian food",
+    "2": "A Hawaiian food"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D49",
+   "kind": "clue",
+   "values": {
+    "1": "It affords instructive amustment to Sunday World readers.",
+    "2": "It affords instructive amusment to Sunday World readers."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "It affords instructive amustment to Sunday World readers.",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v005",
+    "crop": "sha256:56008ca88a365c8fcfafd1cec028d758a5f13ec6cd6e88dc9637e88f2a9b90e1"
+   }
+  },
+  {
+   "id": "clue:D81",
+   "kind": "clue",
+   "values": {
+    "1": "A pronoun, third person masculine.",
+    "2": "A pronoun. third person masculine."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "A pronoun. third person masculine.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v006",
+    "crop": "sha256:38ffb3a6b242e3cfdd9247f1af584d2ffa128c13fd2c804edef9a3b967ab58b8"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 434584,
+  "seconds": 16.1,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 3,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 12,
+   "output": 1494,
+   "cache_read": 393238,
+   "cache_write": 39840
+  },
+  "dollars": 0.3078,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a756e48bcbd7053a3.jsonl): every model call's usage, at list prices"
+ }
+}

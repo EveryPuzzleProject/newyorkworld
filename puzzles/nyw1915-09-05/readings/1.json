@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e65df27f72a195e5e21f49b2ab378886a54f963010be340ff4a625c15a800c00",
+  "s2-leaf0000": "sha256:40c29ee40bdee23ac2e1270546ed13580d66dc1a069ca134f320d3cfe942b5fa"
+ },
+ "tokens": 2810291,
+ "seconds": 320.8,
+ "made": "2026-12-12T04:39:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e21c87417e8aa28116a06127e3f52edff75a63fe26209a374d397f72d8deefd9",
+ "doubts": "sha256:ed49debaf4ec080f6404962a4a630338151e96e0764b927925437454e1768b62",
+ "notes": "# Notes\n\nGRID: 21x23 (across by down), counted from the puzzle grid on leaf0000: 226 letter squares, 9 black (shaded) squares, the rest `_` outside the figure.\nNUMBER: none (no number printed in or over the grid; heading is \"FUN'S CROSS-WORD PUZZLE.\")\n\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (bottom left of the page; its outline, the upper/center/lower sections and the shaded centre cross match this puzzle).\n\n- The figure is three sections printed as one diagram (\"UPPER SECTION\", centre, \"LOWER SECTION\"), each with its own clue list numbered from 1, so printed pairs repeat (e.g. 1-2 three times). The ^Printed lines keep each section's pair.\n- Shape: printed words do not follow runs. Column 3 and column 19 (upper and lower) are 11-letter runs holding two words that share the middle square (25-11 + 11-26, 47-34 + 34-48). Rows 6 and 18 are 17-letter runs holding three words (11-12, 9-10, 33-34). Column 11 runs through thick section bars: upper 1-2 (BECAUSE) + centre 1-2 (NUT), and centre 23-24 (DIN) + lower 1-2 (GANDERS). The A/D numbers here number every square where a printed word starts (all standard run starts plus these 8 mid-run starts), left to right, top to bottom; checked with a script.\n- Black squares: two shaded squares beside the c11 column in row 5 and row 19, and the shaded centre cross (r11c11, r12c10-12, r13c11).\n- Key: r2 of the upper right section prints MAD (so 36-40 reads DEG), where the clues want MAP / PEG; written as printed, doubt listed. The key also shows a smudge between BAG and G in row 17 (c10), where the puzzle has no square; ignored.\n- Clue misprints written as printed: \"9 small mat like napkin.\" (A), \"On who travels...\" / \"On who upholds...\" (One). \"37 38\" printed with a space, written 37-38. Lower 17-18 and 34-48 labels partly blotted.\n- No unclued words; no circled/shaded letter squares; no starter letters.\n\nSELF-CHECK: work/check.py over out.xd: grid 21x23 rectangular; all 102 answers (50 across, 52 down) match the grid letters from their numbered square; numbers 1-84 consecutive in reading order; every letter square in a run is covered by an across/down clue; 102 ^Printed lines; standard run starts are all numbered. OK.\n",
+ "usage": {
+  "input": 48,
+  "output": 36476,
+  "cache_read": 2662492,
+  "cache_write": 111275
+ },
+ "dollars": 1.8186,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-adb5c2b0de10a65fb.jsonl): every model call's usage, at list prices"
+}

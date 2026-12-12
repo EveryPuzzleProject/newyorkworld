@@ -1,0 +1,913 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-12-17",
+ "publication": "nyw",
+ "issue": "1916-12-17",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-12-17",
+   "scan": "minneapolis-journal-1916-12-17",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_12_17_44.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-12-17",
+   "page": "44",
+   "url": "https://www.newspapers.com/image/810812131/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_12_17_44.jpg is World No. 157 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; same first clue as morning-tribune 1917-01-28 (automatic)); also printed in shreveport-times 1916-12-23, pittsburgh-press 1916-12-24, tacoma-daily-ledger 1916-12-24, los-angeles-tribune 1917-01-28"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-12-24",
+   "scan": "minneapolis-journal-1916-12-24",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_12_24_12.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-12-24",
+   "page": "12",
+   "url": "https://www.newspapers.com/image/810812504/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_12_24_12.jpg, minneapolis-journal 1916-12-24, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S PUZZLE. - rectangle ~17 wide, filled”), the next Sunday after The_Minneapolis_Journal_1916_12_17_44.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 157,
+  "date_inferred": "1916-12-17",
+  "number_printed": "",
+  "heading": "CROSS WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "rectangle/near-square about 17 wide by 17 tall, numbered 1-160ish (not the 14x14 of 12-10)",
+  "copies": [
+   "The_Minneapolis_Journal_1916_12_17_44.jpg",
+   "The_Times_1916_12_23_Page_18.jpg",
+   "The_Pittsburgh_Press_1916_12_24_Page_60.jpg",
+   "The_Tacoma_Daily_Ledger_1916_12_24_32.jpg",
+   "Morning_Tribune_1917_01_28_58.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_12_24_12.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_12_24_12.jpg, minneapolis-journal 1916-12-24, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S PUZZLE. - rectangle ~17 wide, filled”), the next Sunday after The_Minneapolis_Journal_1916_12_17_44.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:17Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 157: grid The_Minneapolis_Journal_1916_12_17_44.jpg, key The_Minneapolis_Journal_1916_12_24_12.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:46Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:47Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:58:39Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "611 values agreed, 4 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:58:43Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 65, loose 49, page only 12; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:58:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:58:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 16 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T06:58:47Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 4 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D15^Printed: the readings differ (not adjudicated)",
+   "clue:D72^Printed: the readings differ (not adjudicated)",
+   "clue:D90^Printed: the readings differ (not adjudicated)",
+   "clue:D99^Printed: the readings differ (not adjudicated)",
+   "clue:D15: reading 1 guessed “[unreadable] be it.” (first word under an ink blot; only \"be it.\" visible)",
+   "clue:D15^Printed: reading 1 guessed “7-27” (label entirely under ink blot; word runs between printed squares 7 and 27)",
+   "clue:D90^Printed: reading 1 guessed “107-140” (first number under ink blot; word runs between squares 107 and 140)",
+   "clue:D15: reading 2 guessed “[unreadable] be it.” (first word blotted by ink; label blotted)",
+   "clue:D15^Printed: reading 2 guessed “?-?” (label blotted by ink; word runs between squares 7 and 27)",
+   "clue:D72^Printed: reading 2 guessed “?-137” (first number blotted; word runs 85-137)",
+   "clue:D90^Printed: reading 2 guessed “?-140” (first number blotted; word runs 107-140)",
+   "clue:D99^Printed: reading 2 guessed “?-138” (numbers blotted; word runs 118-138)",
+   "clue:A103: reading 2 guessed “A formed declaration of dissent.” (tiny worn type; word may be formest; sense wants formal)",
+   "check no-text-twice: text twice: “A girl's name.”",
+   "no box on the page for 24 clue(s): A22, A22^Printed, A72, A72^Printed, A83, A83^Printed, D6, D6^Printed, D15, D15^Printed, D20, D20^Printed",
+   "clue:A103: reading 1 proposes 'formed' be corrected to 'formal' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r15c4",
+   "cell:r1c1",
+   "cell:r9c2",
+   "cell:r9c4",
+   "clue:A81^Printed",
+   "clue:A83^Printed",
+   "clue:A84^Printed",
+   "clue:A92^Printed",
+   "clue:D24^Printed",
+   "clue:D25^Printed",
+   "clue:D36^Printed",
+   "clue:D60^Printed",
+   "clue:D61^Printed",
+   "clue:D72^Printed",
+   "clue:D82^Printed",
+   "clue:D99^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A103",
+    "printed": "formed",
+    "meant": "formal",
+    "by": "reading 1",
+    "why": "misprint? worn type reads \"formed\"",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D15^Printed",
+   "clue:D72^Printed",
+   "clue:D90^Printed",
+   "clue:D99^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r17c3",
+    "reading": 1,
+    "where": "cell r17c3",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "misprint? key prints T; A94 \"A man's name\" (EMIL) and D89 \"A small insect\" (MITE) want I"
+   },
+   {
+    "value": "clue:A94",
+    "reading": 1,
+    "where": "A94",
+    "wrote": "EMTL",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "EMIL",
+    "why": "misprint? in the printed key (r17c3)"
+   },
+   {
+    "value": "clue:D89",
+    "reading": 1,
+    "where": "D89",
+    "wrote": "MTTE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "MITE",
+    "why": "misprint? in the printed key (r17c3)"
+   },
+   {
+    "value": "cell:r9c2",
+    "reading": 1,
+    "where": "cell r9c2",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "M",
+    "why": "key letter crossed by a printed rule line; Mature = RIPE, D49 ROB"
+   },
+   {
+    "value": "cell:r9c4",
+    "reading": 1,
+    "where": "cell r9c4",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D",
+    "why": "key letter crossed by a rule line, looks D/P; RIPE / OPINE"
+   },
+   {
+    "value": "cell:r15c4",
+    "reading": 1,
+    "where": "cell r15c4",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "N",
+    "why": "key letter scratched, looks N/M; MEAD / EMBLEM"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 1,
+    "where": "D15",
+    "wrote": "[unreadable] be it.",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "So be it.",
+    "why": "first word under an ink blot; only \"be it.\" visible"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "reading": 1,
+    "where": "D15^Printed",
+    "wrote": "7-27",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label entirely under ink blot; word runs between printed squares 7 and 27"
+   },
+   {
+    "value": "clue:A8^Printed",
+    "reading": 1,
+    "where": "A8^Printed",
+    "wrote": "3-4",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-4",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A81^Printed",
+    "reading": 1,
+    "where": "A81^Printed",
+    "wrote": "95-96",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted; word runs between squares 95 and 96"
+   },
+   {
+    "value": "clue:A83^Printed",
+    "reading": 1,
+    "where": "A83^Printed",
+    "wrote": "97-98",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word runs between squares 97 and 98"
+   },
+   {
+    "value": "clue:A84^Printed",
+    "reading": 1,
+    "where": "A84^Printed",
+    "wrote": "99-100",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word runs between squares 99 and 100"
+   },
+   {
+    "value": "clue:A92^Printed",
+    "reading": 1,
+    "where": "A92^Printed",
+    "wrote": "109-110",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted; word runs between squares 109 and 110"
+   },
+   {
+    "value": "clue:D82^Printed",
+    "reading": 1,
+    "where": "D82^Printed",
+    "wrote": "96-128",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word runs between squares 96 and 128"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "136-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number blotted; word runs between squares 136 and 39"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "reading": 1,
+    "where": "D72^Printed",
+    "wrote": "85-137",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word runs between squares 85 and 137"
+   },
+   {
+    "value": "clue:D99^Printed",
+    "reading": 1,
+    "where": "D99^Printed",
+    "wrote": "118-138",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number under ink blot; word runs between squares 118 and 138"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 1,
+    "where": "D25^Printed",
+    "wrote": "18-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number under ink blot; word runs between squares 18 and 47"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "reading": 1,
+    "where": "D60^Printed",
+    "wrote": "69-98",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; word runs between squares 69 and 98"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "reading": 1,
+    "where": "D20^Printed",
+    "wrote": "139-19",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "130-19",
+    "why": "smudged; word runs between squares 139 and 19"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 1,
+    "where": "D36^Printed",
+    "wrote": "34-56",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "84-56",
+    "why": "first number smudged; word runs between squares 34 and 56"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 1,
+    "where": "D61^Printed",
+    "wrote": "70-92",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "50-92",
+    "why": "first number blotted; word runs between squares 70 and 92"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "reading": 1,
+    "where": "D90^Printed",
+    "wrote": "107-140",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "first number under ink blot; word runs between squares 107 and 140"
+   },
+   {
+    "value": "clue:D90",
+    "reading": 1,
+    "where": "D90",
+    "wrote": "A pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "worn type near ink blot"
+   },
+   {
+    "value": "clue:A72",
+    "reading": 1,
+    "where": "A72",
+    "wrote": "Sheltered from glare of light.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Shel-tered from glare of light.",
+    "why": "broken type; a hyphen-like mark inside the word"
+   },
+   {
+    "value": "clue:A103",
+    "reading": 1,
+    "where": "A103",
+    "wrote": "A formed declaration of dissent.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A formal declaration of dissent.",
+    "why": "misprint? worn type reads \"formed\""
+   },
+   {
+    "value": "cell:r17c3",
+    "reading": 2,
+    "where": "cell r17c3",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "misprint? key prints EMTL; down 131-132 \"A small insect\" wants MITE, across 111-112 \"A man's name\" EMIL"
+   },
+   {
+    "value": "cell:r9c2",
+    "reading": 2,
+    "where": "cell r9c2",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "key letter very faint, under a rule line; ROB / RIPE"
+   },
+   {
+    "value": "cell:r9c4",
+    "reading": 2,
+    "where": "cell r9c4",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D",
+    "why": "key letter faint and crossed by a rule line; OPINE / RIPE"
+   },
+   {
+    "value": "cell:r1c1",
+    "reading": 2,
+    "where": "cell r1c1",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter at left edge faint (PANACEA / PARSNIP)"
+   },
+   {
+    "value": "cell:r15c5",
+    "reading": 2,
+    "where": "cell r15c5",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letters of MEAD scribbled over by a pen mark"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "[unreadable] be it.",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "So be it.",
+    "why": "first word blotted by ink; label blotted"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "reading": 2,
+    "where": "D15^Printed",
+    "wrote": "?-?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "7-27",
+    "why": "label blotted by ink; word runs between squares 7 and 27"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "reading": 2,
+    "where": "D72^Printed",
+    "wrote": "?-137",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "85-137",
+    "why": "first number blotted; word runs 85-137"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "reading": 2,
+    "where": "D90^Printed",
+    "wrote": "?-140",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "107-140",
+    "why": "first number blotted; word runs 107-140"
+   },
+   {
+    "value": "clue:D99^Printed",
+    "reading": 2,
+    "where": "D99^Printed",
+    "wrote": "?-138",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "118-138",
+    "why": "numbers blotted; word runs 118-138"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 2,
+    "where": "D24^Printed",
+    "wrote": "136-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "136-59",
+    "why": "second number blurred"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "reading": 2,
+    "where": "D60^Printed",
+    "wrote": "69-98",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "60-98",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 2,
+    "where": "D61^Printed",
+    "wrote": "70-92",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "50-92",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 2,
+    "where": "D36^Printed",
+    "wrote": "34-56",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "84-56",
+    "why": "first digit blurred"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 2,
+    "where": "D25^Printed",
+    "wrote": "18-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "10-47",
+    "why": "first number partly blotted"
+   },
+   {
+    "value": "clue:A103",
+    "reading": 2,
+    "where": "A103",
+    "wrote": "A formed declaration of dissent.",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "A formest declaration of dissent.",
+    "why": "tiny worn type; word may be formest; sense wants formal"
+   },
+   {
+    "value": "clue:D66",
+    "reading": 2,
+    "where": "D66",
+    "wrote": "To clip from the surface.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To slip from the surface.",
+    "why": "worn type"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "The matter of a sore.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "worn type"
+   },
+   {
+    "value": "clue:D31",
+    "reading": 2,
+    "where": "D31",
+    "wrote": "Natives of a country in Europe.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "worn type"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D15^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D99^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15",
+    "why": "reading 1 guessed “[unreadable] be it.” (first word under an ink blot; only \"be it.\" visible)"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "reading 1 guessed “7-27” (label entirely under ink blot; word runs between printed squares 7 and 27)"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "why": "reading 1 guessed “107-140” (first number under ink blot; word runs between squares 107 and 140)"
+   },
+   {
+    "value": "clue:D15",
+    "why": "reading 2 guessed “[unreadable] be it.” (first word blotted by ink; label blotted)"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "reading 2 guessed “?-?” (label blotted by ink; word runs between squares 7 and 27)"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "why": "reading 2 guessed “?-137” (first number blotted; word runs 85-137)"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "why": "reading 2 guessed “?-140” (first number blotted; word runs 107-140)"
+   },
+   {
+    "value": "clue:D99^Printed",
+    "why": "reading 2 guessed “?-138” (numbers blotted; word runs 118-138)"
+   },
+   {
+    "value": "clue:A103",
+    "why": "reading 2 guessed “A formed declaration of dissent.” (tiny worn type; word may be formest; sense wants formal)"
+   },
+   {
+    "value": "clue:A22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A72",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A72^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A83",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A83^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D61",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D90",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A103",
+    "why": "reading 1 proposes 'formed' be corrected to 'formal' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c10": 7,
+   "r1c13": 8,
+   "r1c15": 9,
+   "r1c16": 10,
+   "r1c17": 11,
+   "r1c18": 12,
+   "r1c19": 13,
+   "r2c1": 14,
+   "r2c9": 15,
+   "r2c11": 16,
+   "r2c15": 17,
+   "r3c1": 18,
+   "r3c7": 19,
+   "r3c8": 20,
+   "r3c12": 21,
+   "r3c16": 22,
+   "r4c1": 23,
+   "r4c5": 24,
+   "r4c6": 25,
+   "r4c8": 26,
+   "r4c14": 27,
+   "r4c15": 28,
+   "r5c1": 29,
+   "r5c4": 30,
+   "r5c7": 31,
+   "r5c9": 32,
+   "r5c13": 33,
+   "r5c18": 34,
+   "r6c4": 35,
+   "r6c8": 36,
+   "r6c12": 37,
+   "r7c1": 38,
+   "r7c3": 39,
+   "r7c5": 40,
+   "r7c9": 41,
+   "r7c11": 42,
+   "r7c17": 43,
+   "r8c3": 44,
+   "r8c4": 45,
+   "r8c6": 46,
+   "r8c11": 47,
+   "r8c16": 48,
+   "r9c2": 49,
+   "r9c5": 50,
+   "r9c7": 51,
+   "r9c10": 52,
+   "r9c12": 53,
+   "r9c15": 54,
+   "r9c18": 55,
+   "r10c1": 56,
+   "r10c9": 57,
+   "r10c14": 58,
+   "r11c2": 59,
+   "r11c7": 60,
+   "r11c8": 61,
+   "r11c12": 62,
+   "r11c13": 63,
+   "r11c15": 64,
+   "r12c3": 65,
+   "r12c6": 66,
+   "r12c9": 67,
+   "r12c11": 68,
+   "r12c14": 69,
+   "r12c16": 70,
+   "r13c1": 71,
+   "r13c5": 72,
+   "r13c11": 73,
+   "r13c15": 74,
+   "r13c17": 75,
+   "r13c19": 76,
+   "r14c4": 77,
+   "r14c10": 78,
+   "r14c12": 79,
+   "r14c16": 80,
+   "r15c1": 81,
+   "r15c2": 82,
+   "r15c4": 83,
+   "r15c9": 84,
+   "r15c11": 85,
+   "r15c13": 86,
+   "r15c18": 87,
+   "r16c1": 88,
+   "r16c3": 89,
+   "r16c8": 90,
+   "r16c12": 91,
+   "r16c14": 92,
+   "r16c17": 93,
+   "r17c1": 94,
+   "r17c7": 95,
+   "r17c13": 96,
+   "r17c16": 97,
+   "r18c1": 98,
+   "r18c5": 99,
+   "r18c9": 100,
+   "r18c15": 101,
+   "r19c1": 102,
+   "r19c13": 103
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:6961cefafabff80d9d7c8e5ca979bd910faaafb7767d3e2d1ac38b2f5c47eb93",
+  "inputs": {
+   "readings/1.xd": "sha256:fd4a6c7d8ee47a3e8d12c8469c1ccf369a821730fda0763f799b659100b215f6",
+   "readings/1.doubts.tsv": "sha256:217a8954f923d2f7f6d9cd0cfe7fadc4a9f6e8f15f9bfd7c046dce36ef778488",
+   "readings/2.xd": "sha256:eda1f77181123b027bfe1516dc9ceb2360ddca4ab6b3c0d3918e3df738b591e7",
+   "readings/2.doubts.tsv": "sha256:d1827e1ad854177a83eff44507f5feb40bbba5a458cc9b43366a4d7d7058e76f",
+   "compare.json": "sha256:2d2f164821506b9a5018cc578f27b67c3f80734882debf1a451d86fd6122318c",
+   "trace.json": "sha256:71d61783d233a010514625fb46488eb93d84a5a5b94a2834ae8f4ce81b0d520b",
+   "checks.json": "sha256:2c6337fa329d22f1450ac7367a8c9b4889a5d44283cff4a66d764d84820c111a",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

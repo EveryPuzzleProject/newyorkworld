@@ -1,0 +1,104 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:43Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:fdc21ab6cc6e5ad549a01f4453a8474821074f1ac8915b065c9bfbf6f287b558",
+  "readings/2.xd": "sha256:e82aa6507e78b4dd8424fafd1a5e8301b3960b6b6b15784eb94e2564cebc8972"
+ },
+ "counts": {
+  "values": 307,
+  "agreed": 304,
+  "differ": 3,
+  "agreement": 0.9902,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 80,
+    "agreed": 77
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A33",
+   "kind": "clue",
+   "values": {
+    "1": "An indian's place of abode",
+    "2": "An indian's place of abode."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "An indian's place of abode",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:07e0e9b30947482057b179144d6ea48322213d6cdeaf6ca3fb69fdd422e7dd15"
+   }
+  },
+  {
+   "id": "clue:D4",
+   "kind": "clue",
+   "values": {
+    "1": "An intimate friend.",
+    "2": "An intimate friends."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D14",
+   "kind": "clue",
+   "values": {
+    "1": "A receptacle for coal",
+    "2": "A receptacle for coal."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 428945,
+  "seconds": 12.4,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 12,
+   "output": 923,
+   "cache_read": 389671,
+   "cache_write": 38339
+  },
+  "dollars": 0.2881,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a3fda91c35aa6556a.jsonl): every model call's usage, at list prices"
+ }
+}

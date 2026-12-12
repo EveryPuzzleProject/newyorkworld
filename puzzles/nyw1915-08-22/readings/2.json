@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0d22ea85fc17e9e272f0b8fee4b3ab1d38a202e816688a3c1be84586b6bd1fcc",
+  "s2-leaf0000": "sha256:5c61fae9f579b1a3be2c61880673756063e10e257590311b340adf3f3c3e78b0"
+ },
+ "tokens": 1616871,
+ "seconds": 94.0,
+ "made": "2026-12-12T04:39:04Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ad0a6585b85e70d6aa94a47763e36585c972c444d65269c6b8aaff1b9aac23a8",
+ "doubts": "sha256:dafe36f02889bfbbd17575379df3f6006680c8f3e1cdeca71d45341a8f05328c",
+ "notes": "GRID: 11x10 (across by down), 64 letter squares, each with a printed number 1-64. Two halves (left and right figures), separated by one empty column (col 6, all `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (bottom left); its outline matches this puzzle square for square (SONG/STAB top rows, TARGET and GERMAN side columns, SOME/SWOP bottom rows). The other figure on that page is the new week's puzzle.\nTitle from the heading over the grid; Byline is the first sentence of the note under the grid.\nEvery word in the grid has a printed clue (38 words, 38 clues; none unclued).\nHard: the word before \"point\" in 22-23 is blotted; 36-39 has a dash-like mark after \"Abbreviation\"; the 48 in \"48-50\" is worn and could be read 43.\nModern numbering computed with a small script over out.xd's grid, and every printed pair was matched to the word running between those two squares.\nSELF-CHECK: script over out.xd: all 38 answers match their slot letters and lengths; clue numbers match the grid's modern numbering; 20 across clues = 20 across slots, 18 down clues = 18 down slots. OK.\n",
+ "usage": {
+  "input": 36,
+  "output": 9850,
+  "cache_read": 1537248,
+  "cache_write": 69737
+ },
+ "dollars": 0.8533,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a075db9ed5129b877.jsonl): every model call's usage, at list prices"
+}

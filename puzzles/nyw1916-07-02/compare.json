@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:57:40Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:52ecac6a96b3958f13f45c11af9c99b77648e11ccef9c68f30f0a227998c09e3",
+  "readings/2.xd": "sha256:ad5aa5e933c2fa08126e791df92d2dbea99454581971351b78b2ac6715d60ebc"
+ },
+ "counts": {
+  "values": 488,
+  "agreed": 486,
+  "differ": 2,
+  "agreement": 0.9959,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 374,
+    "agreed": 372
+   },
+   "clue": {
+    "values": 112,
+    "agreed": 112
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r1c6",
+   "kind": "cell",
+   "values": {
+    "1": "B",
+    "2": "S"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r10c4",
+   "kind": "cell",
+   "values": {
+    "1": "R",
+    "2": "A"
+   },
+   "settled": null
+  }
+ ]
+}

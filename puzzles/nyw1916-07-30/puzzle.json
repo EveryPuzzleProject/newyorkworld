@@ -1,0 +1,548 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-07-30",
+ "publication": "nyw",
+ "issue": "1916-07-30",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-07-30",
+   "scan": "minneapolis-journal-1916-07-30",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_07_30_38.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-07-30",
+   "page": "38",
+   "url": "https://www.newspapers.com/image/810949048/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_07_30_38.jpg is World No. 137 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in pittsburgh-press 1916-08-06, shreveport-times 1916-08-06"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-08-06",
+   "scan": "minneapolis-journal-1916-08-06",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_08_06_46.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-08-06",
+   "page": "46",
+   "url": "https://www.newspapers.com/image/810949284/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_08_06_46.jpg, minneapolis-journal 1916-08-06, carries a solution box (printings.tsv solution_label “'Solution to Last Week's Cross-Word Puzzle' filled square 15 wide (STRIPE M SUNS”), the next Sunday after The_Minneapolis_Journal_1916_07_30_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 137,
+  "date_inferred": "1916-07-30",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square 15 wide x 15 tall, checker pattern; printed UPSIDE DOWN (rotated 180, number 1 at bottom right, digits inverted)",
+  "copies": [
+   "The_Minneapolis_Journal_1916_07_30_38.jpg",
+   "The_Pittsburgh_Press_1916_08_06_Page_67.jpg",
+   "The_Times_1916_08_06_Page_53.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_08_06_46.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_08_06_46.jpg, minneapolis-journal 1916-08-06, carries a solution box (printings.tsv solution_label “'Solution to Last Week's Cross-Word Puzzle' filled square 15 wide (STRIPE M SUNS”), the next Sunday after The_Minneapolis_Journal_1916_07_30_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 137: grid The_Minneapolis_Journal_1916_07_30_38.jpg, key The_Minneapolis_Journal_1916_08_06_46.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:26Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:26Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:53Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "387 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:56Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 55, loose 18, page only 7; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:56Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "check no-text-twice: text twice: “A preposition.”",
+   "no box on the page for 14 clue(s): A14, A14^Printed, A17, A17^Printed, A26, A26^Printed, D4, D4^Printed, D8, D8^Printed, D9, D9^Printed",
+   "clue:A18^Printed: reading 1 proposes '34-45' be corrected to '34-35' (other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D27^Printed: reading 1 proposes '55-56' be corrected to '55-66' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A24",
+    "printed": "Abbreviatin",
+    "meant": "Abbreviation",
+    "by": "reading 1",
+    "why": "misprint?; scratch line through the word",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A18^Printed",
+    "printed": "34-45",
+    "meant": "34-35",
+    "by": "reading 1",
+    "why": "misprint? word PUNIC runs between squares 34 and 35",
+    "class": "other: '3', other: '4'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D27^Printed",
+    "printed": "55-56",
+    "meant": "55-66",
+    "by": "reading 1",
+    "why": "misprint? or worn digit; CAPITOL runs between squares 55 and 66",
+    "class": "other: '5', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "34-45",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "34-35",
+    "why": "misprint? word PUNIC runs between squares 34 and 35"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 1,
+    "where": "D27^Printed",
+    "wrote": "55-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "55-66",
+    "why": "misprint? or worn digit; CAPITOL runs between squares 55 and 66"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 1,
+    "where": "A24",
+    "wrote": "Abbreviatin of one of the states of the union.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation of one of the states of the union.",
+    "why": "misprint?; scratch line through the word"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 1,
+    "where": "A13",
+    "wrote": "One of the darkeyed nymphs of the Mohammedan paradise.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One of the dark-eyed nymphs of the Mohammedan paradise.",
+    "why": "faint print, no hyphen seen"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 1,
+    "where": "D30",
+    "wrote": "A girl's name",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A girl's name.",
+    "why": "no period seen at end of line"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "reading": 1,
+    "where": "A16^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label very faint, under a rule line"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 1,
+    "where": "D8^Printed",
+    "wrote": "17-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label faint"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 1,
+    "where": "D36^Printed",
+    "wrote": "58-62",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label faint"
+   },
+   {
+    "value": "clue:D52^Printed",
+    "reading": 1,
+    "where": "D52^Printed",
+    "wrote": "86-90",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "80-90",
+    "why": "first number faint"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "reading": 1,
+    "where": "A60^Printed",
+    "wrote": "89-90",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "rule line runs through the label"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 2,
+    "where": "A18^Printed",
+    "wrote": "34-45",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "34-35",
+    "why": "misprint? the word runs between squares 34 and 35; second number reads as 45"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 2,
+    "where": "D27^Printed",
+    "wrote": "55-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "55-66",
+    "why": "misprint? the word runs between squares 55 and 66; last digit reads as 6 then 6/5 unclear"
+   },
+   {
+    "value": "clue:D52^Printed",
+    "reading": 2,
+    "where": "D52^Printed",
+    "wrote": "86-90",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "80-90",
+    "why": "tiny type, second digit of first number smudged"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 2,
+    "where": "D12^Printed",
+    "wrote": "21-30",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number smudged"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "reading": 2,
+    "where": "A16^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label crossed by a rule line, smudged"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 2,
+    "where": "D8^Printed",
+    "wrote": "17-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second number smudged"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "reading": 2,
+    "where": "D9^Printed",
+    "wrote": "18-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label smudged"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 2,
+    "where": "A24",
+    "wrote": "Abbreviatin of one of the states of the union.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation of one of the states of the union.",
+    "why": "misprint? no o visible before final n; a scratch crosses the word"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 2,
+    "where": "A13",
+    "wrote": "One of the darkeyed nymphs of the Mohammedan paradise.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One of the dark-eyed nymphs of the Mohammedan paradise.",
+    "why": "worn type; no hyphen seen in darkeyed; Mohammedan smudged"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "A flower.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged type"
+   },
+   {
+    "value": "clue:A21",
+    "reading": 2,
+    "where": "A21",
+    "wrote": "Consumed.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged type"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 2,
+    "where": "D30",
+    "wrote": "A girl's name",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A girl's name.",
+    "why": "no period visible after name"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 2,
+    "where": "A49",
+    "wrote": "You and me.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "a mark after me, read as the period"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D48",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "reading 1 proposes '34-45' be corrected to '34-35' (other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "why": "reading 1 proposes '55-56' be corrected to '55-66' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c8": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c7": 14,
+   "r2c9": 15,
+   "r2c11": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c10": 19,
+   "r3c12": 20,
+   "r4c1": 21,
+   "r4c5": 22,
+   "r4c13": 23,
+   "r5c1": 24,
+   "r5c4": 25,
+   "r5c6": 26,
+   "r5c12": 27,
+   "r5c14": 28,
+   "r6c3": 29,
+   "r6c5": 30,
+   "r6c7": 31,
+   "r6c11": 32,
+   "r6c13": 33,
+   "r7c2": 34,
+   "r7c6": 35,
+   "r7c10": 36,
+   "r7c14": 37,
+   "r8c1": 38,
+   "r8c9": 39,
+   "r9c2": 40,
+   "r9c8": 41,
+   "r9c10": 42,
+   "r10c1": 43,
+   "r10c3": 44,
+   "r10c7": 45,
+   "r10c9": 46,
+   "r10c11": 47,
+   "r10c15": 48,
+   "r11c1": 49,
+   "r11c2": 50,
+   "r11c6": 51,
+   "r11c10": 52,
+   "r11c14": 53,
+   "r12c1": 54,
+   "r12c3": 55,
+   "r12c5": 56,
+   "r12c13": 57,
+   "r13c1": 58,
+   "r13c4": 59,
+   "r13c6": 60,
+   "r13c12": 61,
+   "r14c1": 62,
+   "r14c5": 63,
+   "r14c7": 64,
+   "r14c11": 65,
+   "r15c1": 66,
+   "r15c10": 67
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:e77ac2dbf8eb3deb1b87a8cc8a7a1a3fd3b0f04c92c86196671b0c0c1a635380",
+  "inputs": {
+   "readings/1.xd": "sha256:a1acfffbd8892f01feb132b63c73cfb2b62401c9094030b656b743d29ee31280",
+   "readings/1.doubts.tsv": "sha256:4bf6489792707a93dba10f65d6eb60a7f331fadaee52e2ad1b902442faf06966",
+   "readings/2.xd": "sha256:a1acfffbd8892f01feb132b63c73cfb2b62401c9094030b656b743d29ee31280",
+   "readings/2.doubts.tsv": "sha256:91abf358d259c4d14991f834830666ce8e4579f1a2a7c1945969a4dcbe983285",
+   "compare.json": "sha256:0c87b8a4e65c3ec49ff214c6460ea26729312c39727bd6f7056408cfc437bb61",
+   "trace.json": "sha256:26ddd93f267164f92f69e05b7e4e96e09dfb190b061cbdc9a90af88b5d3c1cdf",
+   "checks.json": "sha256:816e559c29b2e32b1372967186b522d10a97713202098abb1a7aa0adba0902e7",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

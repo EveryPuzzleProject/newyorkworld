@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:6bd602d1ea62b8326ce64e55983fb6e33a3c5d8a9aed69e226c0adc74c2def79",
+  "s2-leaf0001": "sha256:592c48d57560dd0e78a28467417c5732c2f5c463f9c9a252d739d88b36d307e6"
+ },
+ "tokens": 2843348,
+ "seconds": 250.6,
+ "made": "2026-12-12T04:38:55Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:511c2c32e3690316d3e441318bf112d640bf5507b50eb294347344469722759e",
+ "doubts": "sha256:74bcd06dfd984cc8774c965dc59f2388f1ea59110e27d155fb91fcd554123635",
+ "notes": "# Notes\n\nGRID: 16x20 (16 across by 20 down), a full rectangle; no `_` positions. No shaded centre panel.\nNUMBER: none (no puzzle number printed in or over the grid).\n\nKey used: s2-leaf0001.jpg: \"SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE.\" (the only filled figure on that page; its 16x20 outline and black-square pattern match this puzzle's grid square for square, and its words fit the clues).\n\n- Clues are printed in sections: Horizontal Cross Words (main area, then \"Top Insert\", \"Left Side Insert\", \"Right Side Insert\", \"Bottom Insert\"), continued across a \"(Continued on Next Page.)\" break within the same column block, then \"Vertical Words Cross\" with the same insert sections (the bottom one printed \"Botton Insert.\"). Section headings are not stored.\n- Modern numbering computed by a script over the grid (work/build.py); each printed pair was mapped from the printed numbers I located in the grid squares, and checked against the word's real end squares. Seven printed pairs do not match the word's ends (A5 67-62, A18 6-6, A47 86-57, A66 112-112, A67 31-22, A86 61-52, A89 122-124): written as printed and listed in doubts.tsv.\n- Printed square numbers 114 (r15c16) and 64/66 are faint in the grid but readable.\n- Clues that look misprinted and are written as printed: D26 \"Crimee.\", A67 \"particie.\", D38 \"Errcrs.\", D54 \"Used in fighting.\" (answer BAIT).\n- Hard to read: D3 \"Sorrow.\" (top of line cut by a rule), D82 \"A high card.\" and its label (worn almost away), D50 \"Abbreviation for college degree.\" (faint), D73 label under a rule line.\n- No letters printed in the blank puzzle. No circled or shaded letter squares. Every grid word has a clue.\n- Byline is the first sentence of the paragraph under the grid.\n\nSELF-CHECK: work/check.py over out.xd: all 20 rows 16 wide; across 58 clues / 58 slots, down 54 clues / 54 slots; every answer matches its slot's letters and length; numbering recomputed and matches the clue labels; no slot without a clue.\n",
+ "usage": {
+  "input": 52,
+  "output": 28313,
+  "cache_read": 2706942,
+  "cache_write": 108041
+ },
+ "dollars": 1.6481,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7a84701be64cdc20.jsonl): every model call's usage, at list prices"
+}

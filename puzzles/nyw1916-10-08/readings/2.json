@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:06d926052df86ced17f5d238c2340b8f032e39ff9566896641f8da4ee15b6f9f",
+  "s2-leaf0000": "sha256:04f3325f2ce8bdf0420ef33576d60fd0bc3357c56ce7379aba7aa6653af28213"
+ },
+ "tokens": 2547040,
+ "seconds": 209.5,
+ "made": "2026-12-12T06:56:36Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b9d29beefdea963826b04a42491ca95db649c112eab94d0e6dde3884e24c662e",
+ "doubts": "sha256:1ffc301f7aace85e2acbecd5507f99c22303e09f2442ab1cd95ac876cc8547cb",
+ "notes": "# Notes\n\n- Source page: The Minneapolis Journal, Sunday October 8, 1916, page four, \"Cross Word Puzzle\" (reprint of the World's FUN puzzle). No byline or constructor credit printed; Author/Byline omitted.\n- GRID: 19x19 (across by down), counted from the blank puzzle grid and confirmed against the key. An X-shaped figure: two 7-wide top blocks joined by a 5-square middle stub, a narrowing centre (rows 8-12) and the mirror at the bottom. Positions outside the outline written `_`.\n- NUMBER: none (no puzzle number printed in or over the grid).\n- Key used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (bottom right of the World FUN page dated Oct. 14, 1916). Its outline matches this grid square for square, and its letters fit every printed clue. The other figure on that page (\"Fun's Cross-Word Puzzle\", by Arthur R. Barwick) is the new puzzle, not used.\n- Special squares: none. No starter letters printed in the blank grid.\n- Every word in the grid has a printed clue (106 clues, 106 slots). Labels are modern numbers computed by script; printed pairs kept as printed.\n- Printed-pair oddities: \"17-9\" (PRIM, really 17-19); \"88-100\" (HYDRA, really 88-109). Many 3s and 8s in the worn type look alike; read by matching the grid's printed numbers.\n- Clue text worn in places (Smell., An opening., A groove., A proposition.); see doubts. \"A proposition.\" is likely a misprint for \"preposition\" (UNTO), written as printed.\nSELF-CHECK: script over out.xd: grid 19x19, 106 clues for 106 slots (53 across, 53 down), all answers match their slot's letters and lengths, clue numbers match the computed numbering, no unclued slots.\n",
+ "usage": {
+  "input": 50,
+  "output": 23110,
+  "cache_read": 2437276,
+  "cache_write": 86604
+ },
+ "dollars": 1.3829,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-acaf440f5b4084cb0.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:43:24Z",
+ "inputs": {
+  "readings/1.xd": "sha256:0b3a8fee197f3fde0508aabbb1401a03c8b0a8bfb573c61b3717d2f2ba96c468",
+  "readings/2.xd": "sha256:511c2c32e3690316d3e441318bf112d640bf5507b50eb294347344469722759e",
+  "compare.json": "sha256:572624f6570daa5a86c8ee73d07e8be9fd3ad5b1542abbbeaac444e61cc0f325",
+  "calls.jsonl": "sha256:f8da4da97bfb20030c04d617d2b7aa46b8e8e764d7a058dc82358368b2e8da2b",
+  "puzzle.json#pages": "sha256:55da96c964a1a7a07e957636c373568d5b76882af798f78982e85e7789e854c7"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "16x20"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "112 clues for 112 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 112 clues for 112 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A preposition.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   }
+  ]
+ }
+}

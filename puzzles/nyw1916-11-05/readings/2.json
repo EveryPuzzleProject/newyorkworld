@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:41130548e67b1ac7dc7021b6cce68342d88f45fe8dea4b42528befd7fdd731ac",
+  "s2-leaf0000": "sha256:89f58391a5993eab56232287376fba117e369ce593018f2715c02b0db99e1c41"
+ },
+ "tokens": 3633516,
+ "seconds": 243.8,
+ "made": "2026-12-12T06:56:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a9ab49f61b4cd69aff8536e2ea2af227796ab6272aff4475ff61ea96aa916f4c",
+ "doubts": "sha256:feab4b3c36b2815af2c91ac7f0b2e7f486a9198f35f982808327a2facbb18a36",
+ "notes": "GRID: 17x17 (across by down), counted from the puzzle grid on leaf0000 and matched cell for cell to the key.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S PUZZLE (left column, under CROSS WORD PUZZLE; its outline of four small diamonds around an outer and inner diamond matches this grid exactly). The other figure on that page is the new puzzle.\n\n- Form: one figure made of six printed sections, each with its own numbering restarting at 1: UPPER LEFT SECTION, UPPER RIGHT SECTION, LOWER LEFT SECTION, LOWER RIGHT SECTION, OUTER DIAMOND, INNER DIAMOND. The section headings are in the clue list; they are not written in out.xd. Printed pairs repeat across sections (e.g. 2-3 appears six times); each A/D label is the modern number.\n- Some outer-diamond labels name a later number first (54-44, 55-45, 56-50, 24-22 in the inner diamond, 11-6 and 11-7 in the lower sections); written as printed, they do match the word's ends.\n- Every slot of 2+ letters has a printed clue; no unclued words.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- The key's row 9 left word reads BAIL (third letter thin), matching clue 24-25 \"The handle of a pail or kettle\" and 57-58 LIE.\n- Row 6 cols 14-15 (and 3-4) are not squares: the key shows nothing there and the puzzle grid has no boxes there.\n- Numbering was checked with a small script (work/build.py) over the grid.\n\nSELF-CHECK: script over out.xd grid: 96 slots (2+ letters), 96 clues (A and D), every clue's answer equals its slot letters and length, every A/D number equals the modern number of its start square; no unclued slots. All passed.\n",
+ "usage": {
+  "input": 68,
+  "output": 26447,
+  "cache_read": 3510797,
+  "cache_write": 96204
+ },
+ "dollars": 1.7124,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7c9159c22c21dcb5.jsonl): every model call's usage, at list prices"
+}

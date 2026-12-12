@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:8ee0febba4dcfbb60e618c77ebd2568dd3261cb5cdfb572f57e7391693c76ac4",
+  "s2-leaf0000": "sha256:68afaafbd3fc895e54ef980458d8c467c9a5066b8c40365668ab11175efd888b"
+ },
+ "tokens": 2877617,
+ "seconds": 220.4,
+ "made": "2026-12-12T04:39:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8f06d3cd6fe23bddd361ad87292ee4e0661a2f83ba28822bcec7daad1baf3667",
+ "doubts": "sha256:23da4cdecff5f881c4693245601e5b5c44c548b8d95991f894e34ee2e59a5897",
+ "notes": "GRID: 17x23 (17 across at the widest row, 23 rows down). Goblet/chalice outline: a diamond (rows 1-14) on a stem of 3-wide rows (15-18) and a stepped base (rows 19-23). Positions outside the outline are `_`.\nNUMBER: none (91 and 92 inside the diamond are square numbers, not a puzzle number).\nTitle: the heading \"Fun's Crossword Puzzle\" over the grid. Credit: the intro \"HERE is Noble's cross-word puzzle for this week.\" (written as Byline, Author Noble).\nKey used: s2-leaf0000: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (bottom middle; its goblet outline matches this grid square for square). The other grid on that page (\"Fun's Crossword Puzzle\", a diamond) is the new puzzle, not used.\nKey is small and blurry; every letter was read from it, and every across and down word checked against its clue. Two key letters were settled with the clue: r6c4 (E/F) and r6c14 (blotted P).\nClue list: one mixed list of square pairs (across first, then down from 3-8 on, in two columns). Every word of 2+ letters has a clue; no unclued words. Single unchecked squares (r1c9, r9c1, r9c17, r23c3, r23c15) belong only to one word.\nPrinted pair 50-52 (\"To obtain.\") is a misprint for 50-57; 69-78 has a blotted digit.\nNo circled or shaded letter squares; no letters printed in the blank grid.\nModern numbering computed with a small script over the grid (as WORLD.md asks).\nSELF-CHECK: script over out.xd: grid 17x23, all rows equal length; 80 slots (41 across, 39 down), 80 clues (41 A, 39 D); every clue label matches the grid's numbering and every answer matches its slot's letters and length; no unclued slots.\n",
+ "usage": {
+  "input": 58,
+  "output": 24431,
+  "cache_read": 2765481,
+  "cache_write": 87647
+ },
+ "dollars": 1.4802,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aefa3c78fe8a96a5e.jsonl): every model call's usage, at list prices"
+}

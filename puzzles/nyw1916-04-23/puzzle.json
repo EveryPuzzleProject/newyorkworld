@@ -1,0 +1,989 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-04-23",
+ "publication": "nyw",
+ "issue": "1916-04-23",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-04-23",
+   "scan": "minneapolis-journal-1916-04-23",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_04_23_72.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-04-23",
+   "page": "72",
+   "url": "https://www.newspapers.com/image/810706729/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_04_23_72.jpg is World No. 123 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-04-30",
+   "scan": "minneapolis-journal-1916-04-30",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_04_30_70.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-04-30",
+   "page": "70",
+   "url": "https://www.newspapers.com/image/810708301/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_04_30_70.jpg, minneapolis-journal 1916-04-30, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (black rectangle with white squares sp”), the next Sunday after The_Minneapolis_Journal_1916_04_23_72.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 123,
+  "date_inferred": "1916-04-23",
+  "number_printed": "",
+  "heading": "Fun's Easter Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: white squares spell EASTER SUNDAY with ornaments between, on large black rectangle; numbered to ~46",
+  "copies": [
+   "The_Minneapolis_Journal_1916_04_23_72.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_04_30_70.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_04_30_70.jpg, minneapolis-journal 1916-04-30, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (black rectangle with white squares sp”), the next Sunday after The_Minneapolis_Journal_1916_04_23_72.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 123: grid The_Minneapolis_Journal_1916_04_23_72.jpg, key The_Minneapolis_Journal_1916_04_30_70.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:18Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1039 values agreed, 5 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 62, loose 42, page only 26; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:21Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is the words EASTER/SUNDAY plus ornaments; clues 48-52 Misuse (ABUSE) and 53-54 Confidence (TRUST) run diagonally in the Y; clues 16 (A) and 40 (I) are one-letter words; these four clues have no A/D slot and are in notes only; reading 2: diagonal words with printed clues (SUNDAY 48-52 ABUSE, 53-54 TRUST in the Y) and single-square words (EASTER 16 A, SUNDAY 40 I) cannot be held: clues listed in notes.md; printed numbers restart in each of five sections",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: figure is the words EASTER/SUNDAY plus ornaments; clues 48-52 Misuse (ABUSE) and 53-54 Confidence (TRUST) run diagonally in the Y; clues 16 (A) and 40 (I) are one-letter words; these four clues have no A/D slot and are in notes only; reading 2: diagonal words with printed clues (SUNDAY 48-52 ABUSE, 53-54 TRUST in the Y) and single-square words (EASTER 16 A, SUNDAY 40 I) cannot be held: clues listed in notes.md; printed numbers restart in each of five sections"
+  ],
+  "waits": [
+   "clue:A97: the readings differ (not adjudicated)",
+   "clue:D39: the readings differ (not adjudicated)",
+   "clue:D53: the readings differ (not adjudicated)",
+   "clue:D63^Printed: the readings differ (not adjudicated)",
+   "clue:D67: the readings differ (not adjudicated)",
+   "clue:D63^Printed: reading 2 guessed “36-44” (blurred label; WE runs 36-44)",
+   "check labels-match: 130 clues for 133 slots; no clue for D5, D90, D106",
+   "check labels-match^Printed: ^Printed 130 clues for 133 slots; no ^Printed clue for D5, D90, D106",
+   "check no-text-twice: text twice: “An exclamation.”",
+   "no box on the page for 52 clue(s): A10, A10^Printed, A35, A35^Printed, A37, A37^Printed, A44, A44^Printed, A50, A50^Printed, A68, A68^Printed",
+   "clue:A10^Printed: reading 1 proposes '1-3' be corrected to '1-2' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A84: reading 1 proposes 'tools.' be corrected to 'foods.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D63^Printed: reading 1 proposes '36-34' be corrected to '36-44' (other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A106^Printed",
+   "clue:A111^Printed",
+   "clue:A78^Printed",
+   "clue:A79^Printed",
+   "clue:A82^Printed",
+   "clue:A87^Printed",
+   "clue:A89^Printed",
+   "clue:D108^Printed",
+   "clue:D61^Printed",
+   "clue:D62^Printed",
+   "clue:D64^Printed",
+   "clue:D65^Printed",
+   "clue:D70^Printed",
+   "clue:D71^Printed",
+   "clue:D80^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D18",
+    "printed": "exclamattion.",
+    "meant": "exclamation.",
+    "by": "reading 1",
+    "why": "misprint? double t as printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:D67",
+    "printed": "sigu",
+    "meant": "sign",
+    "by": "reading 1",
+    "why": "misprint? sigu for sign",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A10^Printed",
+    "printed": "1-3",
+    "meant": "1-2",
+    "by": "reading 1",
+    "why": "misprint? MOSES runs from square 1 to square 2 (3 is the end of 2-3 SO)",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A84",
+    "printed": "tools.",
+    "meant": "foods.",
+    "by": "reading 1",
+    "why": "misprint? answer is MENU",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D63^Printed",
+    "printed": "36-34",
+    "meant": "36-44",
+    "by": "reading 1",
+    "why": "misprint? blurred; WE runs from square 36 to square 44",
+    "class": "other: '3', other: '4'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A97",
+   "clue:D39",
+   "clue:D53",
+   "clue:D63^Printed",
+   "clue:D67"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "(see notes)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "figure is the words EASTER/SUNDAY plus ornaments; clues 48-52 Misuse (ABUSE) and 53-54 Confidence (TRUST) run diagonally in the Y; clues 16 (A) and 40 (I) are one-letter words; these four clues have no A/D slot and are in notes only"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "_ for every non-letter position",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "#",
+    "why": "figure is white squares on a solid black plate with no drawn lattice; non-letter positions written as _ not #; hand-drawn squares drift off a regular lattice, positions fixed from word crossings"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "reading": 1,
+    "where": "A10^Printed",
+    "wrote": "1-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-2",
+    "why": "misprint? MOSES runs from square 1 to square 2 (3 is the end of 2-3 SO)"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "reading": 1,
+    "where": "D63^Printed",
+    "wrote": "36-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "36-44",
+    "why": "misprint? blurred; WE runs from square 36 to square 44"
+   },
+   {
+    "value": "clue:D64^Printed",
+    "reading": 1,
+    "where": "D64^Printed",
+    "wrote": "42-43",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label heavily smeared (last line of column)"
+   },
+   {
+    "value": "clue:D108^Printed",
+    "reading": 1,
+    "where": "D108^Printed",
+    "wrote": "58-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "59-50",
+    "why": "label blurred; squares are 58 and 59"
+   },
+   {
+    "value": "clue:A115^Printed",
+    "reading": 1,
+    "where": "A115^Printed",
+    "wrote": "45-46",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "43-46",
+    "why": "blurred digit; EKE runs from 45 to 46"
+   },
+   {
+    "value": "clue:D18",
+    "reading": 1,
+    "where": "D18",
+    "wrote": "An exclamattion.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An exclamation.",
+    "why": "misprint? double t as printed"
+   },
+   {
+    "value": "clue:D67",
+    "reading": 1,
+    "where": "D67",
+    "wrote": "An abbreviation often seen on sigu posts.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An abbreviation often seen on sign posts.",
+    "why": "misprint? sigu for sign"
+   },
+   {
+    "value": "clue:A84",
+    "reading": 1,
+    "where": "A84",
+    "wrote": "A list of tools.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A list of foods.",
+    "why": "misprint? answer is MENU"
+   },
+   {
+    "value": "clue:D84",
+    "reading": 1,
+    "where": "D84",
+    "wrote": "Myself",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Myself.",
+    "why": "no period visible; may be lost in print"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 1,
+    "where": "D39",
+    "wrote": "I am",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I am.",
+    "why": "no period visible; faint print"
+   },
+   {
+    "value": "clue:A97",
+    "reading": 1,
+    "where": "A97",
+    "wrote": "Professing ignorance,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Professing ignorance.",
+    "why": "end mark looks like a comma"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 1,
+    "where": "D57",
+    "wrote": "ABAS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? key letters clear but ABAS is no Iberian river"
+   },
+   {
+    "value": "cell:r19c6",
+    "reading": 1,
+    "where": "cell r19c6",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "H",
+    "why": "middle strokes of M faint in key (UMBER)"
+   },
+   {
+    "value": "cell:r17c33",
+    "reading": 1,
+    "where": "cell r17c33",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter blotted, diamond-shaped (HOT)"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "diagonal words with printed clues (SUNDAY 48-52 ABUSE, 53-54 TRUST in the Y) and single-square words (EASTER 16 A, SUNDAY 40 I) cannot be held: clues listed in notes.md; printed numbers restart in each of five sections"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "reading": 2,
+    "where": "A10^Printed",
+    "wrote": "1-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-2",
+    "why": "misprint? word runs between squares 1 and 2"
+   },
+   {
+    "value": "clue:A84",
+    "reading": 2,
+    "where": "A84",
+    "wrote": "A list of tools.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A list of foods.",
+    "why": "misprint? answer MENU"
+   },
+   {
+    "value": "clue:D18",
+    "reading": 2,
+    "where": "D18",
+    "wrote": "An exclamattion.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An exclamation.",
+    "why": "misprint? doubled t"
+   },
+   {
+    "value": "clue:D53",
+    "reading": 2,
+    "where": "D53",
+    "wrote": "Mud.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mad.",
+    "why": "blurred vowel"
+   },
+   {
+    "value": "clue:D84",
+    "reading": 2,
+    "where": "D84",
+    "wrote": "Myself",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Myself.",
+    "why": "no period visible"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "reading": 2,
+    "where": "D63^Printed",
+    "wrote": "36-44",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "36-34",
+    "why": "blurred label; WE runs 36-44"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "reading": 2,
+    "where": "D62^Printed",
+    "wrote": "20-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 2,
+    "where": "D61^Printed",
+    "wrote": "24-25",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D70^Printed",
+    "reading": 2,
+    "where": "D70^Printed",
+    "wrote": "22-26",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "reading": 2,
+    "where": "D71^Printed",
+    "wrote": "30-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D65^Printed",
+    "reading": 2,
+    "where": "D65^Printed",
+    "wrote": "37-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D64^Printed",
+    "reading": 2,
+    "where": "D64^Printed",
+    "wrote": "42-43",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D80^Printed",
+    "reading": 2,
+    "where": "D80^Printed",
+    "wrote": "32-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A79^Printed",
+    "reading": 2,
+    "where": "A79^Printed",
+    "wrote": "31-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A78^Printed",
+    "reading": 2,
+    "where": "A78^Printed",
+    "wrote": "28-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A82^Printed",
+    "reading": 2,
+    "where": "A82^Printed",
+    "wrote": "29-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D108^Printed",
+    "reading": 2,
+    "where": "D108^Printed",
+    "wrote": "58-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "59-59",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A106^Printed",
+    "reading": 2,
+    "where": "A106^Printed",
+    "wrote": "37-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "37-38",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A111^Printed",
+    "reading": 2,
+    "where": "A111^Printed",
+    "wrote": "54-52",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "51-52",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A89^Printed",
+    "reading": 2,
+    "where": "A89^Printed",
+    "wrote": "55-53",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A87^Printed",
+    "reading": 2,
+    "where": "A87^Printed",
+    "wrote": "48-49",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "reading": 2,
+    "where": "D51^Printed",
+    "wrote": "15-16",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed in the CENTER ORNAMENT list but the word is in the left ornament (its squares 15 and 16)"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A97",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D39",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D53",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D67",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "reading 2 guessed “36-44” (blurred label; WE runs 36-44)"
+   },
+   {
+    "value": "clue:A10",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A44",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A50",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A68",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A68^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A69",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A69^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A71",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A71^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A73",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A73^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A78",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A78^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A79",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A79^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A82",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A82^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A87",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A87^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A106",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A106^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A111",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A111^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D38",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D52",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D52^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D53",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D53^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D102",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D102^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "why": "reading 1 proposes '1-3' be corrected to '1-2' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A84",
+    "why": "reading 1 proposes 'tools.' be corrected to 'foods.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "reading 1 proposes '36-34' be corrected to '36-44' (other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c14": 1,
+   "r1c17": 2,
+   "r1c18": 3,
+   "r1c20": 4,
+   "r1c22": 5,
+   "r2c17": 6,
+   "r2c22": 7,
+   "r2c24": 8,
+   "r2c27": 9,
+   "r3c2": 10,
+   "r3c3": 11,
+   "r3c6": 12,
+   "r3c9": 13,
+   "r3c11": 14,
+   "r3c15": 15,
+   "r3c27": 16,
+   "r3c29": 17,
+   "r3c32": 18,
+   "r4c8": 19,
+   "r4c12": 20,
+   "r4c14": 21,
+   "r4c17": 22,
+   "r4c24": 23,
+   "r5c3": 24,
+   "r5c14": 25,
+   "r5c19": 26,
+   "r5c27": 27,
+   "r5c29": 28,
+   "r6c6": 29,
+   "r6c11": 30,
+   "r6c23": 31,
+   "r6c32": 32,
+   "r7c2": 33,
+   "r7c18": 34,
+   "r7c28": 35,
+   "r7c32": 36,
+   "r8c17": 37,
+   "r8c19": 38,
+   "r9c16": 39,
+   "r9c20": 40,
+   "r10c8": 41,
+   "r10c9": 42,
+   "r10c13": 43,
+   "r10c16": 44,
+   "r10c19": 45,
+   "r10c23": 46,
+   "r10c26": 47,
+   "r10c27": 48,
+   "r10c28": 49,
+   "r11c6": 50,
+   "r11c7": 51,
+   "r11c12": 52,
+   "r11c14": 53,
+   "r11c22": 54,
+   "r11c24": 55,
+   "r11c27": 56,
+   "r11c29": 57,
+   "r11c30": 58,
+   "r12c5": 59,
+   "r12c11": 60,
+   "r12c15": 61,
+   "r12c16": 62,
+   "r12c20": 63,
+   "r12c21": 64,
+   "r12c25": 65,
+   "r12c27": 66,
+   "r12c31": 67,
+   "r13c5": 68,
+   "r13c11": 69,
+   "r13c17": 70,
+   "r13c19": 71,
+   "r13c27": 72,
+   "r14c6": 73,
+   "r14c12": 74,
+   "r14c22": 75,
+   "r14c27": 76,
+   "r15c8": 77,
+   "r15c16": 78,
+   "r15c19": 79,
+   "r15c20": 80,
+   "r15c26": 81,
+   "r16c16": 82,
+   "r16c18": 83,
+   "r17c1": 84,
+   "r17c4": 85,
+   "r17c17": 86,
+   "r17c28": 87,
+   "r17c29": 88,
+   "r17c32": 89,
+   "r17c33": 90,
+   "r18c4": 91,
+   "r18c6": 92,
+   "r18c9": 93,
+   "r19c2": 94,
+   "r19c11": 95,
+   "r19c12": 96,
+   "r19c14": 97,
+   "r19c15": 98,
+   "r19c21": 99,
+   "r19c24": 100,
+   "r19c26": 101,
+   "r20c1": 102,
+   "r20c4": 103,
+   "r20c12": 104,
+   "r20c13": 105,
+   "r20c23": 106,
+   "r20c27": 107,
+   "r20c31": 108,
+   "r21c1": 109,
+   "r21c12": 110,
+   "r21c30": 111,
+   "r22c6": 112,
+   "r22c14": 113,
+   "r22c21": 114,
+   "r22c26": 115,
+   "r23c11": 116,
+   "r23c17": 117
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:882d39536590036b846e6d12f572753a32efe9100c987552d5fad47662a2f761",
+  "inputs": {
+   "readings/1.xd": "sha256:cb726ec32f180643704d0818de4e7510350d407ed922adae2fbf1cbffcf403c4",
+   "readings/1.doubts.tsv": "sha256:4f0ca839dbd876d3da46138a45e70f0cc7ab421ca8e3c8b971fe78639b765993",
+   "readings/2.xd": "sha256:131279ac50d7cab8476c09f4929e3ee41ef28553cba4ea8b35838ca02847da23",
+   "readings/2.doubts.tsv": "sha256:a44f87a7e4c62231c729926825fc6aaac8c32d76d543140c2f64720a4cdc27c0",
+   "compare.json": "sha256:818fdd5777c6d750f5f2874cdc1b00a4f36fba466cfa58e5106eb0ff2cd0b38a",
+   "trace.json": "sha256:e011c680358ad12e9f016ab340df78d51bf5f4a2d03ea24b18b3b3ac3c984daf",
+   "checks.json": "sha256:9528b88f876fceae320405cee3476b9a44546e51ee889b9b9fe699fe87933968",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

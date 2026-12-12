@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:90ad6ca9faa1488e9b145509c49c0e772fc78685f9f17d052fe6dc4572f6e1bc",
+  "s2-leaf0000": "sha256:f5460428f61d77eb8125c6d4755b4626bcf1140af14d40d399efd3c3180a5311"
+ },
+ "tokens": 3266940,
+ "seconds": 211.4,
+ "made": "2026-12-12T06:56:28Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:afff60c12b1dfdf72bb25298cca423f38f9899a872f90c734566a4cca19ceecd",
+ "doubts": "sha256:2d8c63fd3329dacb0996de3cbd1dbe16639136edfa586f01311fa684e6487179",
+ "notes": "GRID: 16x16 (16 across by 16 down), a full square with a symmetric checkered pattern of black squares; no `_` positions.\nNUMBER: none\nTitle: the heading over the grid, \"Fun's Cross-Word Puzzle\". No byline or credit printed.\n\nKey used: none: the only filled figure on s2-leaf0000 (Minneapolis Journal, Aug. 20, 1916), headed \"Solution of Last Week's Puzzle\", is an irregular outline about 13-15 wide, not this 16x16 square (the puzzle page is Aug. 6, so that key is for the Aug. 13 puzzle). Every letter square is written `.` and no answers are given.\n\nClues: one printed list of 96 square-pair labels in three columns (below the grid, two columns; and to the right of the grid). Every printed pair matched a word's end squares in the grid. The lower-left column (labels 23-26 through 42-35) is very blurred; several labels there were settled by which slots were left (listed in doubts). Clue numbers are the modern numbers, computed with a small script over the grid (work/words.py), as WORLD.md asks.\n\nClue text oddities kept as printed: \"Fermened malt liquor.\", \"Female of the heart.\" (hart?), \"A neuter of pronoun.\".\nWords with no printed clue: none.\n\nSELF-CHECK: script over out.xd's grid: 48 across + 48 down = 96 slots, 96 clues, each clue's modern number matches the grid numbering and each printed pair names the slot's first and last squares; no answers to length-check (no key).\n",
+ "usage": {
+  "input": 66,
+  "output": 22676,
+  "cache_read": 3148129,
+  "cache_write": 96069
+ },
+ "dollars": 1.5638,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad24821a0a3857453.jsonl): every model call's usage, at list prices"
+}

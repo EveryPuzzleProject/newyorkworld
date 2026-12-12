@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:34Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:d1b3abd05cc63c1c28e3a818010218d36d850bdc55b2013163c181668cb152ef",
+  "readings/2.xd": "sha256:727909fbde6f22a09c150ddee9166bfb13a5df622e1a9acfe4f28b012214dcbd"
+ },
+ "counts": {
+  "values": 508,
+  "agreed": 505,
+  "differ": 3,
+  "agreement": 0.9941,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 340,
+    "agreed": 340
+   },
+   "clue": {
+    "values": 166,
+    "agreed": 163
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A74^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "61-125",
+    "2": "61-135"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D14",
+   "kind": "clue",
+   "values": {
+    "1": "To employ",
+    "2": "To employ."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D33",
+   "kind": "clue",
+   "values": {
+    "1": "Those who tame.",
+    "2": "Those who ta[unreadable]"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

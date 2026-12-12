@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:c5e5448e04ca5b2697919d99b69ee000d6a0307ed31702933a38a16371d092c0",
+  "s2-leaf0000": "sha256:287b2c4ed3d7995214e719fecf7c7badbba33482612b5f2ecf500d179c338f53"
+ },
+ "tokens": 1172060,
+ "seconds": 128.0,
+ "made": "2026-12-12T04:38:47Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0e595d1fd7b2684490dff84cb0991d44b2e215380183ff4ed92a9e261f6e952d",
+ "doubts": "sha256:5451d7e119c693376327e15ce9e0f37685b6a05121c2cd0cffd5298f833bf92e",
+ "notes": "GRID: 13x13 (across by down), a diamond with a cross-shaped open panel in the centre; 13 letter-square rows counted on leaf0000 (1, 3, 5, 7, 8, 8, 8, 8, 8, 7, 5, 3, 1 squares). Centre panel positions written `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTIONS TO LAST WEEK'S PUZZLES\" (\"The solution to last week's cross-word puzzle is shown herewith\"); its diamond-with-cross outline matches this grid square for square. (The \"Solution to Last Week's Cross-Word Puzzle\" on leaf0000 is a different puzzle and was not used.)\nPage: Minneapolis Journal, Sunday April 18, 1915, \"Puzzles and Humor\" page; key from FUN page 6.\nHeaders: Title taken from the decorative lettering \"CROSS-WORD PUZZLE\" beside the grid; no byline or credit printed.\nPrinted labels: the numbers sit in the empty positions next to each word's end squares (e.g. 27 left of LOT, 3 right of it); every printed pair matches the squares its word runs between. 32 clues printed in one list; all 32 words of the grid have a clue; the single letters C (top) and R (bottom) belong only to down words.\nModern numbers computed with a small script (work/build.py) over the grid.\nNo letters printed in the blank puzzle; no circled or shaded squares.\nSELF-CHECK: script over out.xd: 16 across + 16 down clues = 32 slots; every answer equals its slot's letters and length; every clue number matches the grid's modern numbering; no unclued words. OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 14066,
+  "cache_read": 1086881,
+  "cache_write": 71087
+ },
+ "dollars": 0.8542,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2cf27eba477b2da6.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,115 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:32Z",
+ "inputs": {
+  "readings/1.xd": "sha256:2f27c9c4fb8ff392b525f09b84b1d6473eaa7cd57c797c9b7ea9c0b5783721ae",
+  "readings/2.xd": "sha256:975ba238048266a378b13227bc479efc3cd86544c13ef54ff863564a2a09fbda",
+  "compare.json": "sha256:087a1582477956cb0950b3906ec2963d8bcdbcaa1e704bc4e5499bb7ec5da577",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:258b8b09224a7666e186e03b7be20b28a130841ce09ad3b5e1b3e480a61e7963"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (60 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 4,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "39x39"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": false,
+   "says": "69 square(s) not read ('?')"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "115 clues for 162 slots; no clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 115 clues for 162 slots; no ^Printed clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “To raise at one end.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "69 square(s) not read ('?')"
+   },
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "115 clues for 162 slots; no clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 115 clues for 162 slots; no ^Printed clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “To raise at one end.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "12 square(s) not read ('?')"
+   },
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "115 clues for 162 slots; no clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 115 clues for 162 slots; no ^Printed clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “To raise at one end.”"
+   }
+  ]
+ }
+}

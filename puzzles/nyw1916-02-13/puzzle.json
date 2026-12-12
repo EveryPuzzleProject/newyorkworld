@@ -1,0 +1,291 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-02-13",
+ "publication": "nyw",
+ "issue": "1916-02-13",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-02-13",
+   "scan": "minneapolis-journal-1916-02-13",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_02_13_48.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-02-13",
+   "page": "48",
+   "url": "https://www.newspapers.com/image/810953472/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_02_13_48.jpg is World No. 113 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; same first clue as boston-globe 1918-12-01 (automatic))"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-02-20",
+   "scan": "minneapolis-journal-1916-02-20",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_02_20_28.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-02-20",
+   "page": "28",
+   "url": "https://www.newspapers.com/image/810954208/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_02_20_28.jpg, minneapolis-journal 1916-02-20, carries a solution box (printings.tsv solution_label “Solution to Last Week's Crossword Puzzle; towers/castle shape with ENDURE and RE”), the next Sunday after The_Minneapolis_Journal_1916_02_13_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 113,
+  "date_inferred": "1916-02-13",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzles",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: towers/columns and bar sections, about 25 wide, numbered to 52",
+  "copies": [
+   "The_Minneapolis_Journal_1916_02_13_48.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_02_20_28.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_02_20_28.jpg, minneapolis-journal 1916-02-20, carries a solution box (printings.tsv solution_label “Solution to Last Week's Crossword Puzzle; towers/castle shape with ENDURE and RE”), the next Sunday after The_Minneapolis_Journal_1916_02_13_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:15Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 113: grid The_Minneapolis_Journal_1916_02_13_48.jpg, key The_Minneapolis_Journal_1916_02_20_28.jpg"
+  },
+  {
+   "at": "2026-12-12T06:55:57Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:55:57Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:01Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "271 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:02Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 7, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:02Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:02Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "check labels-match: 37 clues for 38 slots; no clue for A32",
+   "check labels-match^Printed: ^Printed 37 clues for 38 slots; no ^Printed clue for A32",
+   "clue:D24^Printed: reading 1 proposes '43-44' be corrected to '45-44' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A15"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D24^Printed",
+    "printed": "43-44",
+    "meant": "45-44",
+    "by": "reading 1",
+    "why": "misprint? TENSE runs between squares 45 and 44; 43-44 is RESCUE, which has no printed clue",
+    "class": "other: '3', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "43-44",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "45-44",
+    "why": "misprint? TENSE runs between squares 45 and 44; 43-44 is RESCUE, which has no printed clue"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 1,
+    "where": "A15",
+    "wrote": "A literary composition.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A literary composition",
+    "why": "stray mark over the line end; final period not clearly visible"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 1,
+    "where": "A17",
+    "wrote": "A substance obtained from resinous woods",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A substance obtained from resinous woods.",
+    "why": "line fills the column; no period visible"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 1,
+    "where": "D17^Printed",
+    "wrote": "33-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print on the first number"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "49-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print on the first number"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 2,
+    "where": "D24^Printed",
+    "wrote": "43-44",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "45-44",
+    "why": "misprint? the word TENSE runs between 45 and 44; 43-44 is RESCUE, which has no clue; first number blurred"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 2,
+    "where": "D17^Printed",
+    "wrote": "33-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number very faint"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "49-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number faint"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "A substance obtained from resinous woods",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A substance obtained from resinous woods.",
+    "why": "no final period visible at line end"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D24^Printed",
+    "why": "reading 1 proposes '43-44' be corrected to '45-44' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c13": 2,
+   "r3c2": 3,
+   "r3c4": 4,
+   "r3c12": 5,
+   "r3c14": 6,
+   "r4c1": 7,
+   "r4c6": 8,
+   "r4c10": 9,
+   "r5c2": 10,
+   "r5c6": 11,
+   "r5c8": 12,
+   "r5c12": 13,
+   "r7c2": 14,
+   "r7c6": 15,
+   "r7c12": 16,
+   "r9c1": 17,
+   "r9c2": 18,
+   "r9c3": 19,
+   "r9c5": 20,
+   "r9c11": 21,
+   "r9c13": 22,
+   "r9c14": 23,
+   "r9c15": 24,
+   "r10c1": 25,
+   "r10c13": 26,
+   "r11c1": 27,
+   "r11c5": 28,
+   "r11c9": 29,
+   "r11c13": 30,
+   "r13c1": 31,
+   "r13c10": 32
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:fa837e01bfd688f65ff888c5e6492cb4551f172162437590302950d206cd3ef2",
+  "inputs": {
+   "readings/1.xd": "sha256:333282f3027dc4a035c06cb9004ab5274eaada245bd6f161604de42b16e8cca0",
+   "readings/1.doubts.tsv": "sha256:4704f1f2c217156e7a9eedf665c4ca4c1a8cb8ba4c4d6188581390cb234accd6",
+   "readings/2.xd": "sha256:333282f3027dc4a035c06cb9004ab5274eaada245bd6f161604de42b16e8cca0",
+   "readings/2.doubts.tsv": "sha256:67b7e78828b81bc9ec3fdfd1d32cfd58e2010729f09c67a27d200da2346e878d",
+   "compare.json": "sha256:8c733f2905b8e447e9dff4ebbbb87526e98de8bdaf12d98a154c313d8d2cb407",
+   "trace.json": "sha256:f8796bbe7be9eeb38e8a491cd428e20733b5db854fed69476ccdfa30fded7a51",
+   "checks.json": "sha256:74b0dbc86317eaf8d1a53ac0b8b3cf586df4810c842112017b39bcc015b2d624",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-01-14",
+ "publication": "nyw",
+ "issue": "1917-01-14",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:los-angeles-tribune-1917-03-11",
+   "scan": "los-angeles-tribune-1917-03-11",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Morning_Tribune_1917_03_11_68.jpg",
+   "paper": "los-angeles-tribune",
+   "date": "1917-03-11",
+   "page": "68",
+   "url": "https://www.newspapers.com/image/1174688754/",
+   "how": "printings.tsv: Morning_Tribune_1917_03_11_68.jpg is World No. 161 (inferred: between Nos. 160 and 162 in the Los Angeles Tribune's run, 1917-03-11; Pittsburgh and Tacoma print its solution 1917-01-28)"
+  },
+  {
+   "source": "folder:pittsburgh-press-1917-01-28",
+   "scan": "pittsburgh-press-1917-01-28",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Pittsburgh_Press_1917_01_28_Page_66.jpg",
+   "paper": "pittsburgh-press",
+   "date": "1917-01-28",
+   "page": "66",
+   "url": "https://www.newspapers.com/image/144000014/",
+   "how": "links.tsv: The_Pittsburgh_Press_1917_01_28_Page_66.jpg answers Morning_Tribune_1917_03_11_68.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 161,
+  "date_inferred": "1917-01-14",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "rectangle ~20 wide x 11 rows, numbers to 112",
+  "copies": [
+   "Morning_Tribune_1917_03_11_68.jpg"
+  ],
+  "solution": "The_Pittsburgh_Press_1917_01_28_Page_66.jpg",
+  "solution_how": "links.tsv: The_Pittsburgh_Press_1917_01_28_Page_66.jpg answers Morning_Tribune_1917_03_11_68.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "located",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:19Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 161: grid Morning_Tribune_1917_03_11_68.jpg, key The_Pittsburgh_Press_1917_01_28_Page_66.jpg"
+  }
+ ]
+}

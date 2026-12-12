@@ -1,0 +1,518 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-07-11",
+ "publication": "nyw",
+ "issue": "1915-07-11",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1915-07-11",
+   "scan": "minneapolis-journal-1915-07-11",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_07_11_58.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-07-11",
+   "page": "58",
+   "url": "https://www.newspapers.com/image/810717258/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1915_07_11_58.jpg is World No. 82 (inferred: World No. = the Journal's own date. In 1915 the Journal printed the same puzzle on the same Sunday as the Milwaukee Sentinel at every overlap from 01-24 to 07-25, and the Sentinel ran FUN on the World's date; tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-07-18",
+   "scan": "milwaukee-sentinel-1915-07-18",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_07_18_63.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-07-18",
+   "page": "63",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CDB13D63EFC8AE%402420697-16CCB9854B0F26B1%4062-16CCB9854B0F26B1%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_07_18_63.png answers The_Minneapolis_Journal_1915_07_11_58.jpg (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 82,
+  "date_inferred": "1915-07-11",
+  "number_printed": "",
+  "heading": "CROSS-WORD PUZZLE (hand-lettered beside grid)",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "large diamond about 23 wide, black diagonal squares, numbered to about 123",
+  "copies": [
+   "The_Minneapolis_Journal_1915_07_11_58.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_07_18_63.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_07_18_63.png answers The_Minneapolis_Journal_1915_07_11_58.jpg (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 82: grid The_Minneapolis_Journal_1915_07_11_58.jpg, key Milwaukee_Sentinel_1915_07_18_63.png"
+  },
+  {
+   "at": "2026-12-12T04:38:57Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:58Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:48Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "758 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:51Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 79, loose 28, page only 7; squares grid page, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:51Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:51Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T04:40:12Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D38: the readings differ (not adjudicated)",
+   "no box on the page for 14 clue(s): A70, A70^Printed, D19, D19^Printed, D28, D28^Printed, D43, D43^Printed, D45, D45^Printed, D62, D62^Printed",
+   "clue:A9^Printed: reading 1 proposes '10-12' be corrected to '11-12' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D19^Printed: reading 1 proposes '20-30' be corrected to '20-31' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A9^Printed",
+    "printed": "10-12",
+    "meant": "11-12",
+    "by": "reading 1",
+    "why": "misprint? word MEAT runs between squares 11 and 12; 10 is the end of MACE",
+    "class": "other: '0', other: '1'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D19^Printed",
+    "printed": "20-30",
+    "meant": "20-31",
+    "by": "reading 1",
+    "why": "misprint? word NERO runs between squares 20 and 31; second number could be a worn 31",
+    "class": "other: '0', other: '1'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D38"
+  ],
+  "doubts": [
+   {
+    "value": "clue:A9^Printed",
+    "reading": 1,
+    "where": "A9^Printed",
+    "wrote": "10-12",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "11-12",
+    "why": "misprint? word MEAT runs between squares 11 and 12; 10 is the end of MACE"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "reading": 1,
+    "where": "D19^Printed",
+    "wrote": "20-30",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "20-31",
+    "why": "misprint? word NERO runs between squares 20 and 31; second number could be a worn 31"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 1,
+    "where": "D25^Printed",
+    "wrote": "25-49",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-49",
+    "why": "blurred first number, reads 25 or 26; word runs 25 to 49"
+   },
+   {
+    "value": "clue:D83^Printed",
+    "reading": 1,
+    "where": "D83^Printed",
+    "wrote": "66-73",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit worn at left edge of column"
+   },
+   {
+    "value": "clue:D81^Printed",
+    "reading": 1,
+    "where": "D81^Printed",
+    "wrote": "63-72",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "33-72",
+    "why": "first digit worn, looks like 3"
+   },
+   {
+    "value": "clue:D84^Printed",
+    "reading": 1,
+    "where": "D84^Printed",
+    "wrote": "67-74",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D78^Printed",
+    "reading": 1,
+    "where": "D78^Printed",
+    "wrote": "59-70",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit cut off at left"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "An adverb used with a",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "clue ends with \"a\" and no period, as printed; looks truncated"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "hand-lettered title, S drawn as long s"
+   },
+   {
+    "value": "cell:r14c3",
+    "reading": 1,
+    "where": "cell r14c3",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "key letter T of TIES faint/odd-shaped in solution"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "reading": 2,
+    "where": "A9^Printed",
+    "wrote": "10-12",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? MEAT runs between squares 11 and 12; 10 is the end of MACE"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "reading": 2,
+    "where": "D19^Printed",
+    "wrote": "20-30",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? NERO runs between squares 20 and 31; 30 is the end of HARD"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "An adverb used with a",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An adverb used with a [unreadable]",
+    "why": "clue appears to stop at 'a' with no period; possibly truncated in print"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 2,
+    "where": "D38",
+    "wrote": "To and ___.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To and--.",
+    "why": "printed as a long dash after 'and', used as a fill-in blank"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 2,
+    "where": "D25^Printed",
+    "wrote": "25-49",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-49",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "reading": 2,
+    "where": "D26^Printed",
+    "wrote": "83-92",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "reading": 2,
+    "where": "D37^Printed",
+    "wrote": "32-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "82-48",
+    "why": "this typeface's 3 looks like 8; 32 fits the word"
+   },
+   {
+    "value": "clue:A64",
+    "reading": 2,
+    "where": "A64",
+    "wrote": "Pressed wire.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "odd clue for NAIL, written as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D38",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A70",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A70^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D28",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D28^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D62",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D86",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D86^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "reading 1 proposes '10-12' be corrected to '11-12' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "why": "reading 1 proposes '20-30' be corrected to '20-31' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c12": 1,
+   "r2c11": 2,
+   "r2c13": 3,
+   "r3c10": 4,
+   "r3c14": 5,
+   "r4c9": 6,
+   "r4c15": 7,
+   "r5c8": 8,
+   "r5c13": 9,
+   "r5c16": 10,
+   "r6c7": 11,
+   "r6c12": 12,
+   "r6c14": 13,
+   "r6c17": 14,
+   "r7c6": 15,
+   "r7c11": 16,
+   "r7c13": 17,
+   "r7c15": 18,
+   "r7c18": 19,
+   "r8c5": 20,
+   "r8c10": 21,
+   "r8c14": 22,
+   "r8c16": 23,
+   "r8c19": 24,
+   "r9c4": 25,
+   "r9c9": 26,
+   "r9c13": 27,
+   "r9c15": 28,
+   "r9c17": 29,
+   "r9c20": 30,
+   "r10c3": 31,
+   "r10c8": 32,
+   "r10c12": 33,
+   "r10c14": 34,
+   "r10c16": 35,
+   "r10c18": 36,
+   "r10c21": 37,
+   "r11c2": 38,
+   "r11c7": 39,
+   "r11c11": 40,
+   "r11c13": 41,
+   "r11c15": 42,
+   "r11c17": 43,
+   "r11c19": 44,
+   "r11c22": 45,
+   "r12c1": 46,
+   "r12c6": 47,
+   "r12c10": 48,
+   "r12c16": 49,
+   "r12c20": 50,
+   "r13c2": 51,
+   "r13c5": 52,
+   "r13c7": 53,
+   "r13c9": 54,
+   "r13c11": 55,
+   "r13c15": 56,
+   "r13c19": 57,
+   "r14c3": 58,
+   "r14c6": 59,
+   "r14c8": 60,
+   "r14c10": 61,
+   "r14c14": 62,
+   "r14c18": 63,
+   "r15c4": 64,
+   "r15c7": 65,
+   "r15c9": 66,
+   "r15c11": 67,
+   "r15c13": 68,
+   "r15c17": 69,
+   "r16c5": 70,
+   "r16c8": 71,
+   "r16c10": 72,
+   "r16c12": 73,
+   "r16c16": 74,
+   "r17c6": 75,
+   "r17c9": 76,
+   "r17c11": 77,
+   "r17c15": 78,
+   "r18c7": 79,
+   "r18c10": 80,
+   "r18c14": 81,
+   "r19c8": 82,
+   "r19c11": 83,
+   "r19c13": 84,
+   "r20c9": 85,
+   "r20c12": 86,
+   "r21c10": 87,
+   "r22c11": 88
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:cf22bfe0ed2d6a9dda61d319f8ec598ab0dc2a1b3c832061ba529678ed803dc7",
+  "inputs": {
+   "readings/1.xd": "sha256:adb6959f64de1b3c3a5911efa6dc663a3a888bfe1f5c57e7fd455da9efd30e8e",
+   "readings/1.doubts.tsv": "sha256:e84ceaf5c8fa255b5e9f6a1c9b92dd67c849f47f4c14232ea023c782cbc3c3b4",
+   "readings/2.xd": "sha256:272d65ee2662fd2ed2502551e9a9d63825e654eb6587021d3114ff57583070b7",
+   "readings/2.doubts.tsv": "sha256:604e885648e9d02a104bb24529dfd7ac0487df6186dfc32101756165182028cf",
+   "compare.json": "sha256:408b85946f0761f51e8cb2be51e012d1b467a64e0c4085a3175aa037eada5320",
+   "trace.json": "sha256:2d397ac5c2a8984ac5ff14b306b219d61d1210a1a273e86c61f561b8d61ce68d",
+   "checks.json": "sha256:598eb4a65310d6d579be0bdda34b7057b9048eb75aad7a6ec63b4ecf9a2853e6",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}
