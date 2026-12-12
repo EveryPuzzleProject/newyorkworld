@@ -1,0 +1,421 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-11-11",
+ "publication": "nyw",
+ "issue": "1917-11-11",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-11-11",
+   "scan": "boston-globe-1917-11-11",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_11_11_45.jpg",
+   "paper": "boston-globe",
+   "date": "1917-11-11",
+   "page": "45",
+   "url": "https://www.newspapers.com/image/430921870/",
+   "how": "printings.tsv: The_Boston_Globe_1917_11_11_45.jpg is World No. 204 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same first clue as los-angeles-tribune 1917-12-02 (automatic)); also printed in los-angeles-tribune 1917-12-02"
+  },
+  {
+   "source": "folder:boston-globe-1917-11-18",
+   "scan": "boston-globe-1917-11-18",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_11_18_40.jpg",
+   "paper": "boston-globe",
+   "date": "1917-11-18",
+   "page": "40",
+   "url": "https://www.newspapers.com/image/430846820/",
+   "how": "the printed pointer: The_Boston_Globe_1917_11_18_40.jpg, boston-globe 1917-11-18, carries a solution box (printings.tsv solution_label “'Solution to Last Cross-Word Puzzle.' (15x15)”), the next Sunday after The_Boston_Globe_1917_11_11_45.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 204,
+  "date_inferred": "1917-11-11",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square 15x15",
+  "copies": [
+   "The_Boston_Globe_1917_11_11_45.jpg",
+   "Morning_Tribune_1917_12_02_58.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_11_18_40.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_11_18_40.jpg, boston-globe 1917-11-18, carries a solution box (printings.tsv solution_label “'Solution to Last Cross-Word Puzzle.' (15x15)”), the next Sunday after The_Boston_Globe_1917_11_11_45.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:31Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 204: grid The_Boston_Globe_1917_11_11_45.jpg, key The_Boston_Globe_1917_11_18_40.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:13Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:57Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "381 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:46:00Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 16, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:46:00Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:46:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 2 clue(s): D63, D63^Printed",
+   "clue:A31^Printed: reading 1 proposes '46-47' be corrected to '46-48' (other: '7', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D44",
+   "clue:D59",
+   "clue:D62"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A22",
+    "printed": "centimer",
+    "meant": "centimeter",
+    "by": "reading 1",
+    "why": "misprint? centimer as printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A31^Printed",
+    "printed": "46-47",
+    "meant": "46-48",
+    "by": "reading 1",
+    "why": "misprint? ARE runs from square 46 to square 48",
+    "class": "other: '7', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A31^Printed",
+    "reading": 1,
+    "where": "A31^Printed",
+    "wrote": "46-47",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "46-48",
+    "why": "misprint? ARE runs from square 46 to square 48"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 1,
+    "where": "A22",
+    "wrote": "Cubic centimer (abbreviated).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cubic centimeter (abbreviated).",
+    "why": "misprint? centimer as printed"
+   },
+   {
+    "value": "clue:A37",
+    "reading": 1,
+    "where": "A37",
+    "wrote": "Facility resulting from practice.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Facility resulting from practice",
+    "why": "period merged into final e, faint"
+   },
+   {
+    "value": "clue:A53^Printed",
+    "reading": 1,
+    "where": "A53^Printed",
+    "wrote": "86-87",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "36-87",
+    "why": "first digit faint"
+   },
+   {
+    "value": "clue:D44",
+    "reading": 1,
+    "where": "D44",
+    "wrote": "A petty officer in the U. S. Navy.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A petty [unreadable]fficer in the U. S. Navy.",
+    "why": "o of officer blotted"
+   },
+   {
+    "value": "clue:D59",
+    "reading": 1,
+    "where": "D59",
+    "wrote": "A beverage.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second a of beverage blotted"
+   },
+   {
+    "value": "clue:D62",
+    "reading": 1,
+    "where": "D62",
+    "wrote": "A prefix implying negation.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "r and m blotted (pıefix, iuplying)"
+   },
+   {
+    "value": "cell:r11c14",
+    "reading": 1,
+    "where": "cell r11c14",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "small key, letter partly worn"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 2,
+    "where": "A31^Printed",
+    "wrote": "46-47",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "46-48",
+    "why": "misprint? the word ARE runs from square 46 to square 48 (47 is its middle square)"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 2,
+    "where": "A22",
+    "wrote": "Cubic centimer (abbreviated).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cubic centimeter (abbreviated).",
+    "why": "misprint? printed \"centimer\""
+   },
+   {
+    "value": "clue:D59",
+    "reading": 2,
+    "where": "D59",
+    "wrote": "A beverage.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "letter \"a\" of beverage partly blotted"
+   },
+   {
+    "value": "clue:D62",
+    "reading": 2,
+    "where": "D62",
+    "wrote": "A prefix implying negation.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"prefix\" and \"implying\" faintly printed"
+   },
+   {
+    "value": "clue:D40",
+    "reading": 2,
+    "where": "D40",
+    "wrote": "Prefix meaning eight.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"meaning\" partly blotted"
+   },
+   {
+    "value": "clue:D44",
+    "reading": 2,
+    "where": "D44",
+    "wrote": "A petty officer in the U. S. Navy.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"officer\" first letter faint; final period at the column edge"
+   },
+   {
+    "value": "clue:A65",
+    "reading": 2,
+    "where": "A65",
+    "wrote": "POE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "POI",
+    "why": "misprint? key prints POE (crossers NIP, USE agree); the taro food is poi"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D63",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "reading 1 proposes '46-47' be corrected to '46-48' (other: '7', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c8": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r2c1": 13,
+   "r2c7": 14,
+   "r2c9": 15,
+   "r2c11": 16,
+   "r3c1": 17,
+   "r3c7": 18,
+   "r3c11": 19,
+   "r4c6": 20,
+   "r4c10": 21,
+   "r5c1": 22,
+   "r5c14": 23,
+   "r5c15": 24,
+   "r6c1": 25,
+   "r6c3": 26,
+   "r6c5": 27,
+   "r6c7": 28,
+   "r6c9": 29,
+   "r6c11": 30,
+   "r6c13": 31,
+   "r7c3": 32,
+   "r7c4": 33,
+   "r7c9": 34,
+   "r7c12": 35,
+   "r8c1": 36,
+   "r8c7": 37,
+   "r8c11": 38,
+   "r9c3": 39,
+   "r9c6": 40,
+   "r9c9": 41,
+   "r9c10": 42,
+   "r10c1": 43,
+   "r10c2": 44,
+   "r10c5": 45,
+   "r10c9": 46,
+   "r10c13": 47,
+   "r10c14": 48,
+   "r11c1": 49,
+   "r11c4": 50,
+   "r11c8": 51,
+   "r11c12": 52,
+   "r11c14": 53,
+   "r12c6": 54,
+   "r12c7": 55,
+   "r12c9": 56,
+   "r13c1": 57,
+   "r13c3": 58,
+   "r13c5": 59,
+   "r13c7": 60,
+   "r13c11": 61,
+   "r13c13": 62,
+   "r13c15": 63,
+   "r14c1": 64,
+   "r14c7": 65,
+   "r14c11": 66,
+   "r15c1": 67,
+   "r15c10": 68
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:2f8f024371eecb0855fa315639af312f16834031c6d466a98c54ccef9494bfce",
+  "inputs": {
+   "readings/1.xd": "sha256:799c8cc06baf6699fb1851c64dab32785f6e7cd19cc0e92c4dd0cbdb3ca3ff21",
+   "readings/1.doubts.tsv": "sha256:2b2b14e768a98e662dca12fba35a305423bf46408cd97a516c1ded6520dea41f",
+   "readings/2.xd": "sha256:799c8cc06baf6699fb1851c64dab32785f6e7cd19cc0e92c4dd0cbdb3ca3ff21",
+   "readings/2.doubts.tsv": "sha256:b9d14a1c5d5821d7864faba4edae46cad5772b6f56f4f4cb10c49308ba5759a2",
+   "compare.json": "sha256:eaa975132dd6979c4308410c2aaf77a13d892e56cafa9e0e7dd22e4b4b1d6fd1",
+   "trace.json": "sha256:4526b4be287ba00b3d43afb2ee052e905bb860ceaac52a165221a21ddde942a5",
+   "checks.json": "sha256:0cc3e62b386fe1dfd1d59ec707369686e4693a32173adf106a2f469fa5890353",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

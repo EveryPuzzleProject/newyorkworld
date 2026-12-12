@@ -1,0 +1,65 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:24Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:061c49729f66ee569688ed5a5c556bf97ef88182ed647912f3bc4be2f5423df6",
+  "readings/2.xd": "sha256:a9ab49f61b4cd69aff8536e2ea2af227796ab6272aff4475ff61ea96aa916f4c"
+ },
+ "counts": {
+  "values": 483,
+  "agreed": 481,
+  "differ": 2,
+  "agreement": 0.9959,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 288
+   },
+   "clue": {
+    "values": 192,
+    "agreed": 191
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r9c3",
+   "kind": "cell",
+   "values": {
+    "1": "L",
+    "2": "I"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the solution square's box is page"
+   }
+  },
+  {
+   "id": "clue:D31",
+   "kind": "clue",
+   "values": {
+    "1": "A tone.",
+    "2": "A topic."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

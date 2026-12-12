@@ -1,0 +1,1650 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-01-16",
+ "publication": "nyw",
+ "issue": "1916-01-16",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-01-16",
+   "scan": "minneapolis-journal-1916-01-16",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_01_16_42.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-01-16",
+   "page": "42",
+   "url": "https://www.newspapers.com/image/810694099/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_01_16_42.jpg is World No. 109 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-01-23",
+   "scan": "minneapolis-journal-1916-01-23",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_01_23_46.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-01-23",
+   "page": "46",
+   "url": "https://www.newspapers.com/image/810950776/",
+   "how": "links.tsv: The_Minneapolis_Journal_1916_01_23_46.jpg answers The_Minneapolis_Journal_1916_01_16_42.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 109,
+  "date_inferred": "1916-01-16",
+  "number_printed": "",
+  "heading": "FUN' CROSS-WORD PUZZLES",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: large X-like center figure (about 17 wide) plus four small separate diamonds labelled A, B, C, D, each with own clues",
+  "copies": [
+   "The_Minneapolis_Journal_1916_01_16_42.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_01_23_46.jpg",
+  "solution_how": "links.tsv: The_Minneapolis_Journal_1916_01_23_46.jpg answers The_Minneapolis_Journal_1916_01_16_42.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:15Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 109: grid The_Minneapolis_Journal_1916_01_16_42.jpg, key The_Minneapolis_Journal_1916_01_23_46.jpg"
+  },
+  {
+   "at": "2026-12-12T06:55:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:55:52Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:56:53Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "431 values agreed, 9 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:56:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 27, page only 18; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:56:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:56:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (center X, Figures A-D), each with its own printed numbering and clue list; written as one grid with _ between them; reading 2: five separate diagrams (center X plus figures A-D), each numbered from 1 with its own clue list; all put in one grid",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: five separate diagrams (center X, Figures A-D), each with its own printed numbering and clue list; written as one grid with _ between them; reading 2: five separate diagrams (center X plus figures A-D), each numbered from 1 with its own clue list; all put in one grid"
+  ],
+  "waits": [
+   "clue:A11: the readings differ (not adjudicated)",
+   "clue:A23: the readings differ (not adjudicated)",
+   "clue:A27: the readings differ (not adjudicated)",
+   "clue:A31: the readings differ (not adjudicated)",
+   "clue:A35: the readings differ (not adjudicated)",
+   "clue:A35^Printed: the readings differ (not adjudicated)",
+   "clue:A49: the readings differ (not adjudicated)",
+   "clue:D4: the readings differ (not adjudicated)",
+   "clue:D28: the readings differ (not adjudicated)",
+   "clue:A35^Printed: reading 2 guessed “1-5” (first digit worn, looks like 1; word runs 4 to 5 in figure B)",
+   "check no-text-twice: text twice: “A preposition.”",
+   "no box on the page for 36 clue(s): A23, A23^Printed, A25, A25^Printed, A27, A27^Printed, A33, A33^Printed, A34, A34^Printed, A44, A44^Printed",
+   "clue:D1^Printed: reading 1 proposes '1-2' be corrected to '1-3' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "header:Title: reading 2 proposes 'FUN'' be corrected to 'FUN'S' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r11c6",
+   "cell:r15c1",
+   "cell:r15c16",
+   "cell:r2c15",
+   "cell:r2c18",
+   "cell:r5c13",
+   "clue:A11",
+   "clue:A11^Printed",
+   "clue:A14",
+   "clue:A17",
+   "clue:A17^Printed",
+   "clue:A20",
+   "clue:A20^Printed",
+   "clue:A23",
+   "clue:A23^Printed",
+   "clue:A25^Printed",
+   "clue:A27",
+   "clue:A27^Printed",
+   "clue:A31^Printed",
+   "clue:A33",
+   "clue:A33^Printed",
+   "clue:A36",
+   "clue:A40",
+   "clue:A40^Printed",
+   "clue:A43",
+   "clue:A43^Printed",
+   "clue:A44^Printed",
+   "clue:A45",
+   "clue:A45^Printed",
+   "clue:A47^Printed",
+   "clue:A49",
+   "clue:A49^Printed",
+   "clue:A51^Printed",
+   "clue:A54",
+   "clue:A54^Printed",
+   "clue:A56^Printed",
+   "clue:A58",
+   "clue:A58^Printed",
+   "clue:A60^Printed",
+   "clue:A62",
+   "clue:A62^Printed",
+   "clue:D12",
+   "clue:D12^Printed",
+   "clue:D13",
+   "clue:D13^Printed",
+   "clue:D17",
+   "clue:D17^Printed",
+   "clue:D22",
+   "clue:D22^Printed",
+   "clue:D23",
+   "clue:D23^Printed",
+   "clue:D27",
+   "clue:D27^Printed",
+   "clue:D33",
+   "clue:D33^Printed",
+   "clue:D4",
+   "clue:D44^Printed",
+   "clue:D46",
+   "clue:D46^Printed",
+   "clue:D47^Printed",
+   "clue:D4^Printed",
+   "clue:D5",
+   "clue:D50",
+   "clue:D50^Printed",
+   "clue:D51",
+   "clue:D51^Printed",
+   "clue:D55",
+   "clue:D55^Printed",
+   "clue:D56",
+   "clue:D56^Printed",
+   "clue:D59",
+   "clue:D59^Printed",
+   "clue:D5^Printed",
+   "clue:D60",
+   "clue:D60^Printed",
+   "clue:D63",
+   "clue:D63^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A9",
+    "printed": "Sjck.",
+    "meant": "Sick.",
+    "by": "reading 1",
+    "why": "misprint? broken i printed like j",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:D10",
+    "printed": "portionof",
+    "meant": "portion of",
+    "by": "reading 2",
+    "why": "no visible space",
+    "class": "space",
+    "applies": true,
+    "unconfirmed": false
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:D1^Printed",
+    "printed": "1-2",
+    "meant": "1-3",
+    "by": "reading 1",
+    "why": "misprint? PI runs between squares printed 1 and 3 (2 is the top of MASON)",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "header:Title",
+    "printed": "FUN'",
+    "meant": "FUN'S",
+    "by": "reading 2",
+    "why": "misprint? apostrophe with no S",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A11",
+   "clue:A23",
+   "clue:A27",
+   "clue:A31",
+   "clue:A35",
+   "clue:A35^Printed",
+   "clue:A49",
+   "clue:D4",
+   "clue:D28"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D1^Printed",
+    "reading": 1,
+    "where": "D1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-3",
+    "why": "misprint? PI runs between squares printed 1 and 3 (2 is the top of MASON)"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "five figures",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "five separate diagrams (center X, Figures A-D), each with its own printed numbering and clue list; written as one grid with _ between them"
+   },
+   {
+    "value": "cell:r5c13",
+    "reading": 1,
+    "where": "cell r5c13",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "G",
+    "why": "key letter looks like G or C in heavy type; COD (A fish) and CHESTNUT (A nut)"
+   },
+   {
+    "value": "cell:r11c6",
+    "reading": 1,
+    "where": "cell r11c6",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "C",
+    "why": "key letter C/G hard to tell in heavy type; AGE (Period of time), BADINAGE"
+   },
+   {
+    "value": "cell:r15c1",
+    "reading": 1,
+    "where": "cell r15c1",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key T looks like I, top bar merged with cell border; TEAR, TO"
+   },
+   {
+    "value": "cell:r2c15",
+    "reading": 1,
+    "where": "cell r2c15",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key T looks like I, top bar merged with border; TOOT, STAID"
+   },
+   {
+    "value": "cell:r2c18",
+    "reading": 1,
+    "where": "cell r2c18",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key T looks like I; TOOT, IT"
+   },
+   {
+    "value": "cell:r1c18",
+    "reading": 1,
+    "where": "cell r1c18",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "H",
+    "why": "heavy blot in key cell"
+   },
+   {
+    "value": "clue:A9",
+    "reading": 1,
+    "where": "A9",
+    "wrote": "Sjck.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sick.",
+    "why": "misprint? broken i printed like j"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "A small Stream.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small stream.",
+    "why": "capital S in a different (bold) type"
+   },
+   {
+    "value": "clue:A35",
+    "reading": 1,
+    "where": "A35",
+    "wrote": "To carry a heavy burden,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To carry a heavy burden.",
+    "why": "end mark looks like a comma"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 1,
+    "where": "A31",
+    "wrote": "Atmospheric moisture..",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Atmospheric moisture.",
+    "why": "two periods printed"
+   },
+   {
+    "value": "clue:A36",
+    "reading": 1,
+    "where": "A36",
+    "wrote": "One who holds an office requiring no active service.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "One who holds an office requiring no activ. service.",
+    "why": "faint print; 'active' looks like 'activ.'"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "To eject.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "To eiect.",
+    "why": "j faint"
+   },
+   {
+    "value": "clue:D22",
+    "reading": 1,
+    "where": "D22",
+    "wrote": "Playful discourse.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "very faint print, 'Playful' barely legible"
+   },
+   {
+    "value": "clue:D51",
+    "reading": 1,
+    "where": "D51",
+    "wrote": "A beverage.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A b verage.",
+    "why": "letter e missing/faded after b"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "A neuter pronoun.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A neuler pronoun.",
+    "why": "faint, smudged print"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "To blow a horn",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To blow a horn.",
+    "why": "faint; no end period seen"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "Sober",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sober.",
+    "why": "faint; no end period seen"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 1,
+    "where": "A23",
+    "wrote": "A fish",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A fish.",
+    "why": "faint; no end period seen"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 1,
+    "where": "A27",
+    "wrote": "Definite article",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Definite article.",
+    "why": "faint; no end period seen"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 1,
+    "where": "A49",
+    "wrote": "Two thousand pounds",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Two thousand pounds.",
+    "why": "faint; no end period seen"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 1,
+    "where": "D28",
+    "wrote": "Used in making buttons",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Used in making buttons.",
+    "why": "no end period seen"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "To be in debt.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint print 'debt'"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "46-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "46-50",
+    "why": "faint label; second number could be 50"
+   },
+   {
+    "value": "clue:D47^Printed",
+    "reading": 1,
+    "where": "D47^Printed",
+    "wrote": "24-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint label"
+   },
+   {
+    "value": "clue:A56^Printed",
+    "reading": 1,
+    "where": "A56^Printed",
+    "wrote": "28-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint label, first number unclear"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "five figures",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "five separate diagrams (center X plus figures A-D), each numbered from 1 with its own clue list; all put in one grid"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "18x16 combined",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "figures A and D one column to the right",
+    "why": "figures A and D sit half a square off the X lattice; placed with centre column at col 9"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN' CROSS-WORD PUZZLES",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD PUZZLES",
+    "why": "misprint? apostrophe with no S"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-3",
+    "why": "misprint? word runs from square 1 to square 3"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "reading": 2,
+    "where": "A35^Printed",
+    "wrote": "1-5",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "4-5",
+    "why": "first digit worn, looks like 1; word runs 4 to 5 in figure B"
+   },
+   {
+    "value": "clue:A9",
+    "reading": 2,
+    "where": "A9",
+    "wrote": "Sjck.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sick.",
+    "why": "misprint? i printed like j"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 2,
+    "where": "D10",
+    "wrote": "A portionof land.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A portion of land.",
+    "why": "no visible space"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "A small Stream.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small stream.",
+    "why": "S looks capital"
+   },
+   {
+    "value": "clue:D51",
+    "reading": 2,
+    "where": "D51",
+    "wrote": "A beverage.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A b verage'",
+    "why": "worn print: shows A b verage with a mark"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 2,
+    "where": "A31",
+    "wrote": "Atmospheric moisture.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Atmospheric moisture..",
+    "why": "stray second dot"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "A neuter pronoun.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 2,
+    "where": "D12",
+    "wrote": "To be in debt.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "Sober.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "To blow a horn.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 2,
+    "where": "A23",
+    "wrote": "A fish.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 2,
+    "where": "A27",
+    "wrote": "Definite article.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 2,
+    "where": "A49",
+    "wrote": "Two thousand pounds.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A58",
+    "reading": 2,
+    "where": "A58",
+    "wrote": "Uppermost part of body.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D27",
+    "reading": 2,
+    "where": "D27",
+    "wrote": "Used in supporting a camera.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D56",
+    "reading": 2,
+    "where": "D56",
+    "wrote": "Any man.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D60",
+    "reading": 2,
+    "where": "D60",
+    "wrote": "A preposition.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 2,
+    "where": "D17",
+    "wrote": "Ice floating in the ocean.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A33",
+    "reading": 2,
+    "where": "A33",
+    "wrote": "Before.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 2,
+    "where": "D33",
+    "wrote": "Period of time.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "Upon.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A20",
+    "reading": 2,
+    "where": "A20",
+    "wrote": "Falsehood.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D55",
+    "reading": 2,
+    "where": "D55",
+    "wrote": "A close friend.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A62",
+    "reading": 2,
+    "where": "A62",
+    "wrote": "To choke up.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D59",
+    "reading": 2,
+    "where": "D59",
+    "wrote": "To accomplish.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D63",
+    "reading": 2,
+    "where": "D63",
+    "wrote": "To proceed.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D50",
+    "reading": 2,
+    "where": "D50",
+    "wrote": "A brother's daughter.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 2,
+    "where": "D46",
+    "wrote": "A barbarian.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A54",
+    "reading": 2,
+    "where": "A54",
+    "wrote": "What waiters expect.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "A young deer.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:D23",
+    "reading": 2,
+    "where": "D23",
+    "wrote": "A nut.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A40",
+    "reading": 2,
+    "where": "A40",
+    "wrote": "Ready or quick.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A43",
+    "reading": 2,
+    "where": "A43",
+    "wrote": "A male child.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A45",
+    "reading": 2,
+    "where": "A45",
+    "wrote": "Excavated.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "worn type; text partly faint, final period not clearly visible"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 2,
+    "where": "A25^Printed",
+    "wrote": "13-14",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 2,
+    "where": "D22^Printed",
+    "wrote": "12-25",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 2,
+    "where": "A31^Printed",
+    "wrote": "15-16",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "reading": 2,
+    "where": "A44^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "reading": 2,
+    "where": "A47^Printed",
+    "wrote": "24-25",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A51^Printed",
+    "reading": 2,
+    "where": "A51^Printed",
+    "wrote": "26-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D47^Printed",
+    "reading": 2,
+    "where": "D47^Printed",
+    "wrote": "24-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D44^Printed",
+    "reading": 2,
+    "where": "D44^Printed",
+    "wrote": "22-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A56^Printed",
+    "reading": 2,
+    "where": "A56^Printed",
+    "wrote": "28-29",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "reading": 2,
+    "where": "A60^Printed",
+    "wrote": "30-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "reading": 2,
+    "where": "D51^Printed",
+    "wrote": "26-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "reading": 2,
+    "where": "D60^Printed",
+    "wrote": "30-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D56^Printed",
+    "reading": 2,
+    "where": "D56^Printed",
+    "wrote": "28-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "36-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A11^Printed",
+    "reading": 2,
+    "where": "A11^Printed",
+    "wrote": "38-41",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 2,
+    "where": "D5^Printed",
+    "wrote": "37-41",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "reading": 2,
+    "where": "A17^Printed",
+    "wrote": "42-43",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 2,
+    "where": "D12^Printed",
+    "wrote": "39-45",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 2,
+    "where": "D13^Printed",
+    "wrote": "40-43",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "reading": 2,
+    "where": "A20^Printed",
+    "wrote": "44-45",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "reading": 2,
+    "where": "A23^Printed",
+    "wrote": "46-47",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "reading": 2,
+    "where": "A27^Printed",
+    "wrote": "48-49",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 2,
+    "where": "D17^Printed",
+    "wrote": "42-49",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "reading": 2,
+    "where": "A33^Printed",
+    "wrote": "50-51",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 2,
+    "where": "D33^Printed",
+    "wrote": "50-55",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 2,
+    "where": "D27^Printed",
+    "wrote": "48-57",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "46-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A40^Printed",
+    "reading": 2,
+    "where": "A40^Printed",
+    "wrote": "53-54",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "reading": 2,
+    "where": "A43^Printed",
+    "wrote": "55-56",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "reading": 2,
+    "where": "A45^Printed",
+    "wrote": "57-58",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A49^Printed",
+    "reading": 2,
+    "where": "A49^Printed",
+    "wrote": "59-60",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 2,
+    "where": "D46^Printed",
+    "wrote": "58-63",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A54^Printed",
+    "reading": 2,
+    "where": "A54^Printed",
+    "wrote": "61-62",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A58^Printed",
+    "reading": 2,
+    "where": "A58^Printed",
+    "wrote": "63-64",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D50^Printed",
+    "reading": 2,
+    "where": "D50^Printed",
+    "wrote": "60-69",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "reading": 2,
+    "where": "D55^Printed",
+    "wrote": "62-66",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:A62^Printed",
+    "reading": 2,
+    "where": "A62^Printed",
+    "wrote": "65-68",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D59^Printed",
+    "reading": 2,
+    "where": "D59^Printed",
+    "wrote": "64-67",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "reading": 2,
+    "where": "D63^Printed",
+    "wrote": "68-70",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label digits worn to blots; pair taken from the grid squares the word runs between"
+   },
+   {
+    "value": "cell:r5c13",
+    "reading": 2,
+    "where": "cell r5c13",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "G",
+    "why": "key letter looks like G; CHESTNUT/COD"
+   },
+   {
+    "value": "cell:r11c14",
+    "reading": 2,
+    "where": "cell r11c14",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "C/G unclear in key"
+   },
+   {
+    "value": "cell:r15c16",
+    "reading": 2,
+    "where": "cell r15c16",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted in key; PAL/CLOG"
+   },
+   {
+    "value": "cell:r15c15",
+    "reading": 2,
+    "where": "cell r15c15",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blotted in key"
+   },
+   {
+    "value": "cell:r15c18",
+    "reading": 2,
+    "where": "cell r15c18",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "blotted in key"
+   },
+   {
+    "value": "cell:r1c18",
+    "reading": 2,
+    "where": "cell r1c18",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key square blurred"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A27",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A35",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A49",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D28",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "reading 2 guessed “1-5” (first digit worn, looks like 1; word runs 4 to 5 in figure B)"
+   },
+   {
+    "value": "clue:A23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A44",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A51",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A51^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A62",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A62^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D55",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "reading 1 proposes '1-2' be corrected to '1-3' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "header:Title",
+    "why": "reading 2 proposes 'FUN'' be corrected to 'FUN'S' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c4": 2,
+   "r1c9": 3,
+   "r1c15": 4,
+   "r1c18": 5,
+   "r2c1": 6,
+   "r2c2": 7,
+   "r2c3": 8,
+   "r2c8": 9,
+   "r2c10": 10,
+   "r2c15": 11,
+   "r2c16": 12,
+   "r2c17": 13,
+   "r3c2": 14,
+   "r3c5": 15,
+   "r3c7": 16,
+   "r3c14": 17,
+   "r4c3": 18,
+   "r4c8": 19,
+   "r4c14": 20,
+   "r5c4": 21,
+   "r5c6": 22,
+   "r5c13": 23,
+   "r6c1": 24,
+   "r6c5": 25,
+   "r6c7": 26,
+   "r6c12": 27,
+   "r6c18": 28,
+   "r7c1": 29,
+   "r7c2": 30,
+   "r7c6": 31,
+   "r7c8": 32,
+   "r7c11": 33,
+   "r7c17": 34,
+   "r8c1": 35,
+   "r8c5": 36,
+   "r8c16": 37,
+   "r9c1": 38,
+   "r9c6": 39,
+   "r9c11": 40,
+   "r9c17": 41,
+   "r10c6": 42,
+   "r10c11": 43,
+   "r11c5": 44,
+   "r11c12": 45,
+   "r11c14": 46,
+   "r12c4": 47,
+   "r12c9": 48,
+   "r12c13": 49,
+   "r12c15": 50,
+   "r13c3": 51,
+   "r13c8": 52,
+   "r13c10": 53,
+   "r13c14": 54,
+   "r13c16": 55,
+   "r14c2": 56,
+   "r14c7": 57,
+   "r14c14": 58,
+   "r14c17": 59,
+   "r15c1": 60,
+   "r15c8": 61,
+   "r15c15": 62,
+   "r15c18": 63
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:1346bc0406e252da611f823d8e95dfd24179e704b03d3ae5ca7359bf2c189450",
+  "inputs": {
+   "readings/1.xd": "sha256:6cf5574eec14a16a292ad0fe2995bfc8f6a4dbac0f4d5fdf2a781b3b17247e89",
+   "readings/1.doubts.tsv": "sha256:d20d1b5f3d3165d0428bc588b23915ca577f50ac8ccbd20cac77f7755264d7b5",
+   "readings/2.xd": "sha256:984a6b268080f5630634a83d25c8bcda20f22018c1f81b95bb1804a077adadbd",
+   "readings/2.doubts.tsv": "sha256:004aa06d57c3f11b8ec9c536b7b648e9890ee6aeeb9f3c45efc9f22aa4cd6ffe",
+   "compare.json": "sha256:8da7e70ab219a62ecc93f6856a6977c051be796844e083e4c826fbdd2f45c291",
+   "trace.json": "sha256:1f5ca29101b5f02e5b8683872478f0881de7b8e654cc9ac6dcb600c9328636d6",
+   "checks.json": "sha256:ebf0beeda1c66d98378bd8188e492c007007492c7f65ce04244b693a1601499d",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

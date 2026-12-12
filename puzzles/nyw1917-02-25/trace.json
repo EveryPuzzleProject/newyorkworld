@@ -1,0 +1,6016 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-12T08:43:50Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:79031f6fd9a443a56615698d43124133c89b38ff40b03d2f4044f4279822b7aa",
+  "readings/2.xd": "sha256:ec02a50b5b6f41e75b430f81de9dfa0a7186b5d3de9499e1f611497475dcc764",
+  "puzzle.json#pages": "sha256:c7c65471728412dea84550dc840716d416cf043d02ddd13b31d0589a23cf23bd"
+ },
+ "pages": {
+  "boston-globe-1917-02-25/0": "ocr record ocr/4 713783daa2a5"
+ },
+ "counts": {
+  "clues": {
+   "tight": 47,
+   "loose": 27,
+   "page": 1
+  },
+  "headers": {
+   "tight": 1,
+   "loose": 0,
+   "page": 0
+  },
+  "squares": {
+   "grid": "tight",
+   "solution": "tight"
+  }
+ },
+ "seconds": 3.2,
+ "values": {
+  "clue:A1": {
+   "status": "high",
+   "score": 0.967,
+   "margin": 0.842,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1692,
+      3033,
+      2029,
+      3057
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. 4A cabbuge with open curled leaves.",
+   "aligned_text": "1-4 A cabbage with open curled leaves.",
+   "tightness": "tight"
+  },
+  "clue:A5": {
+   "status": "doubtful",
+   "score": 0.733,
+   "margin": 0.046,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1693,
+      3045,
+      1780,
+      3068
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1291,
+      3008,
+      1673,
+      3033
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5. 7-Par | against any attempt on the part of the",
+   "aligned_text": "5-7 Part of the verb \"to be.\"",
+   "tightness": "loose"
+  },
+  "clue:A7": {
+   "status": "none",
+   "score": 0.462,
+   "margin": 0.28,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3057,
+      2029,
+      3081
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8. 11-To | C",
+   "aligned_text": "8-11 To climb like a plant.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A10": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3074,
+      1860,
+      3100
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12. 14-An associate.",
+   "aligned_text": "12-14 An associate.",
+   "tightness": "tight"
+  },
+  "clue:A12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3090,
+      1872,
+      3112
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15- 17-A kind of door.",
+   "aligned_text": "15-17 A kind of door.",
+   "tightness": "tight"
+  },
+  "clue:A14": {
+   "status": "doubtful",
+   "score": 0.912,
+   "margin": 0.041,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1687,
+      3104,
+      1780,
+      3123
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1751,
+      3104,
+      2023,
+      3131
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-20-A p | A proeves preparatory to'spinning",
+   "aligned_text": "19-20 A process preparatory to spinning.",
+   "tightness": "loose"
+  },
+  "clue:A16": {
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.433,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3116,
+      1780,
+      3138
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      837,
+      3032,
+      905,
+      3053
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-26-Not | among",
+   "aligned_text": "22-26 Not wrong.",
+   "tightness": "loose"
+  },
+  "clue:A19": {
+   "status": "none",
+   "score": 0.581,
+   "margin": 0.331,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3112,
+      1886,
+      3155
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-32-A 5 | peace.",
+   "aligned_text": "28-32 A species of poplar.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A22": {
+   "status": "doubtful",
+   "score": 0.706,
+   "margin": 0.206,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1687,
+      3144,
+      1780,
+      3163
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "83- 35-Did",
+   "aligned_text": "33-35 Did eat.",
+   "tightness": "loose"
+  },
+  "clue:A23": {
+   "status": "high",
+   "score": 0.882,
+   "margin": 0.597,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3155,
+      1886,
+      3180
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36- 87-1n a like manner.",
+   "aligned_text": "36-37 In a like manner.",
+   "tightness": "tight"
+  },
+  "clue:A25": {
+   "status": "doubtful",
+   "score": 0.69,
+   "margin": 0.404,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1685,
+      3171,
+      1780,
+      3190
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1671,
+      3792,
+      1780,
+      3815
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "88-39-Nea | ritory from",
+   "aligned_text": "38-39 Near or by.",
+   "tightness": "loose"
+  },
+  "clue:A26": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.765,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3182,
+      1856,
+      3205
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40- 43-A short song.",
+   "aligned_text": "40-43 A short song.",
+   "tightness": "tight"
+  },
+  "clue:A27": {
+   "status": "doubtful",
+   "score": 0.684,
+   "margin": 0.384,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1685,
+      3195,
+      1780,
+      3217
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2608,
+      3499,
+      2827,
+      3520
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "44-45-A p | A reception and wed-",
+   "aligned_text": "44-45 A preposition.",
+   "tightness": "loose"
+  },
+  "clue:A29": {
+   "status": "none",
+   "score": 0.583,
+   "margin": 0.236,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46-48-The",
+   "aligned_text": "46-48 The atmosphere.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A31": {
+   "status": "none",
+   "score": 0.429,
+   "margin": -0.524,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "49- 50-1mp",
+   "aligned_text": "49-50 Impersonal pronoun.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A33": {
+   "status": "none",
+   "score": 0.439,
+   "margin": 0.217,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "The men, as was afterward proved,",
+   "aligned_text": "53-58 The men at bat.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A37": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1683,
+      3246,
+      1780,
+      3272
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      522,
+      3499,
+      588,
+      3520
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "60-61-Mor | tinued",
+   "aligned_text": "60-61 More true.",
+   "tightness": "loose"
+  },
+  "clue:A38": {
+   "status": "none",
+   "score": 0.444,
+   "margin": 0.044,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "62",
+   "aligned_text": "62-63 Big.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A39": {
+   "status": "high",
+   "score": 0.978,
+   "margin": 0.747,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3274,
+      1939,
+      3300
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6- 70-Used in making candles.",
+   "aligned_text": "65-70 Used in making candles.",
+   "tightness": "tight"
+  },
+  "clue:A43": {
+   "status": "high",
+   "score": 0.95,
+   "margin": 0.159,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3290,
+      1908,
+      3314
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "78- 74-A personal pronoun,",
+   "aligned_text": "73-74 A personal pronoun.",
+   "tightness": "tight"
+  },
+  "clue:A44": {
+   "status": "doubtful",
+   "score": 0.625,
+   "margin": 0.317,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3302,
+      1780,
+      3325
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2862,
+      1011,
+      2916,
+      1031
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "75-77-An | strip.",
+   "aligned_text": "75-77 An ostrich-like bird.",
+   "tightness": "loose"
+  },
+  "clue:A45": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": -0.2,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1740,
+      3315,
+      1870,
+      3342
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "An ejeculation.",
+   "aligned_text": "78-79 An ejaculation.",
+   "tightness": "loose"
+  },
+  "clue:A48": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1681,
+      3328,
+      1891,
+      3356
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "81- 83-More than enough.",
+   "aligned_text": "81-83 More than enough.",
+   "tightness": "tight"
+  },
+  "clue:A50": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3343,
+      1846,
+      3367
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84- 85-Conjunction.",
+   "aligned_text": "84-85 Conjunction.",
+   "tightness": "tight"
+  },
+  "clue:A51": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.219,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1681,
+      3356,
+      1881,
+      3382
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80. 87-Belonging to me.",
+   "aligned_text": "86-87 Belonging to me.",
+   "tightness": "tight"
+  },
+  "clue:A53": {
+   "status": "high",
+   "score": 0.87,
+   "margin": 0.449,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3371,
+      1780,
+      3393
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2773,
+      3380,
+      2829,
+      3403
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "88-90-A m | Anna",
+   "aligned_text": "88-90 A man's name.",
+   "tightness": "tight"
+  },
+  "clue:A55": {
+   "status": "none",
+   "score": 0.455,
+   "margin": 0.139,
+   "boxes": [],
+   "ocr": "91.95-T0 0",
+   "aligned_text": "91-95 To overpower.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A58": {
+   "status": "doubtful",
+   "score": 0.615,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1679,
+      3396,
+      1780,
+      3418
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2509,
+      3456,
+      2575,
+      3476
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "97-101-A fe | bride",
+   "aligned_text": "97-101 A fertile spot in a desert.",
+   "tightness": "loose"
+  },
+  "clue:A60": {
+   "status": "doubtful",
+   "score": 0.769,
+   "margin": 0.348,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1674,
+      3409,
+      1819,
+      3432
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1C3-1C4-A gadtly,",
+   "aligned_text": "103-104 A gadfly.",
+   "tightness": "loose"
+  },
+  "clue:A61": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1675,
+      3423,
+      1780,
+      3445
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1751,
+      3426,
+      1858,
+      3447
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "106-108-Brou | Bronght forth.",
+   "aligned_text": "106-108 Brought forth.",
+   "tightness": "tight"
+  },
+  "clue:A63": {
+   "status": "high",
+   "score": 0.958,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1673,
+      3437,
+      1920,
+      3464
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "109-111-Uproar, nojsy. revelry.",
+   "aligned_text": "109-111 Uproar, noisy revelry.",
+   "tightness": "tight"
+  },
+  "clue:A66": {
+   "status": "doubtful",
+   "score": 0.812,
+   "margin": 0.465,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1674,
+      3451,
+      1780,
+      3475
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      526,
+      3120,
+      571,
+      3141
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "112-115-Such | and",
+   "aligned_text": "112-115 Such and no more.",
+   "tightness": "loose"
+  },
+  "clue:A67": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1673,
+      3464,
+      1905,
+      3490
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "116-118-To grow old visibly.",
+   "aligned_text": "116-118 To grow old visibly.",
+   "tightness": "tight"
+  },
+  "clue:A68": {
+   "status": "doubtful",
+   "score": 0.778,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1673,
+      3478,
+      1780,
+      3502
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2501,
+      3470,
+      2567,
+      3491
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "119-122-Soon | train.",
+   "aligned_text": "119-122 Soon, straightway.",
+   "tightness": "loose"
+  },
+  "clue:D2": {
+   "status": "doubtful",
+   "score": 0.75,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1687,
+      3514,
+      1780,
+      3536
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      909,
+      2934,
+      979,
+      2955
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-12-Part | of the",
+   "aligned_text": "2-12 Part of the verb \"to be.\"",
+   "tightness": "loose"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 0.96,
+   "margin": 0.075,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3527,
+      1966,
+      3553
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "3. 13-A note in the musical scnle.",
+   "aligned_text": "3-13 A note in the musical scale.",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.833,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2076,
+      3019,
+      2333,
+      3043
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4- 25-To engrave with an acid.",
+   "aligned_text": "4-25 To engrave with an acid.",
+   "tightness": "tight"
+  },
+  "clue:D6": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2076,
+      3043,
+      2333,
+      3067
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D7": {
+   "status": "high",
+   "score": 0.895,
+   "margin": 0.713,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2078,
+      3045,
+      2296,
+      3070
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8- 29-Fragments of elotn,",
+   "aligned_text": "8-29 Fragments of cloth.",
+   "tightness": "tight"
+  },
+  "clue:D8": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.692,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2077,
+      3059,
+      2228,
+      3083
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9. 16-By or near.",
+   "aligned_text": "9-16 By or near.",
+   "tightness": "tight"
+  },
+  "clue:D9": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.778,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3071,
+      2385,
+      3101
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10- 17-An objective personal pronoun.",
+   "aligned_text": "10-17 An objective personal pronoun.",
+   "tightness": "tight"
+  },
+  "clue:D11": {
+   "status": "none",
+   "score": 0.286,
+   "margin": 0.019,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3101,
+      2385,
+      3131
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14",
+   "aligned_text": "14-36 Consumes.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2072,
+      3101,
+      2215,
+      3125
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15. 89-An insect.",
+   "aligned_text": "15-89 An insect.",
+   "tightness": "tight"
+  },
+  "clue:D13": {
+   "status": "high",
+   "score": 0.951,
+   "margin": 0.156,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3113,
+      2394,
+      3140
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18- 43-An instrument for snaring gaine.",
+   "aligned_text": "18-43 An instrument for snaring game.",
+   "tightness": "tight"
+  },
+  "clue:D15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.63,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3127,
+      2292,
+      3153
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21- 51-Afresh, over again.",
+   "aligned_text": "21-51 Afresh, over again.",
+   "tightness": "tight"
+  },
+  "clue:D17": {
+   "status": "high",
+   "score": 0.957,
+   "margin": 0.166,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3140,
+      2321,
+      3168
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23- 34-An impersona1 pronoun.",
+   "aligned_text": "23-34 An impersonal pronoun.",
+   "tightness": "tight"
+  },
+  "clue:D18": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2072,
+      3155,
+      2223,
+      3178
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24- 44-To obtain.",
+   "aligned_text": "24-44 To obtain.",
+   "tightness": "tight"
+  },
+  "clue:D20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.818,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3168,
+      2282,
+      3191
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30. 50-A cooking utensil.",
+   "aligned_text": "30-50 A cooking utensil.",
+   "tightness": "tight"
+  },
+  "clue:D21": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3180,
+      2340,
+      3206
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31- 41-Abbreviation for Edward.",
+   "aligned_text": "31-41 Abbreviation for Edward.",
+   "tightness": "tight"
+  },
+  "clue:D24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3195,
+      2208,
+      3217
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "87-55-A cereal.",
+   "aligned_text": "87-55 A cereal.",
+   "tightness": "tight"
+  },
+  "clue:D25": {
+   "status": "high",
+   "score": 0.867,
+   "margin": 0.656,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2128,
+      3208,
+      2272,
+      3236
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Part of the body.",
+   "aligned_text": "38-56 Part of the body.",
+   "tightness": "tight"
+  },
+  "clue:D28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3222,
+      2184,
+      3243
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "45. 74-Stout.",
+   "aligned_text": "45-74 Stout.",
+   "tightness": "tight"
+  },
+  "clue:D30": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.677,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3233,
+      2330,
+      3260
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "47. 76-The Mahometan religion.",
+   "aligned_text": "47-76 The Mahometan religion.",
+   "tightness": "tight"
+  },
+  "clue:D31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2072,
+      3248,
+      2241,
+      3271
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "49- 78-Empty. void.",
+   "aligned_text": "49-78 Empty, void.",
+   "tightness": "tight"
+  },
+  "clue:D32": {
+   "status": "doubtful",
+   "score": 0.824,
+   "margin": 0.613,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3260,
+      2263,
+      3285
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "52. 64-A cirenlar hody.",
+   "aligned_text": "52-64 A circular body.",
+   "tightness": "loose"
+  },
+  "clue:D34": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.939,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3274,
+      2390,
+      3301
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "54- 66-Skilful adaptation of knowledge.",
+   "aligned_text": "54-66 Skilful adaptation of knowledge.",
+   "tightness": "tight"
+  },
+  "clue:D35": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3289,
+      2248,
+      3312
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57- 69-A boy's name.",
+   "aligned_text": "57-69 A boy's name.",
+   "tightness": "tight"
+  },
+  "clue:D36": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.826,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2067,
+      3301,
+      2294,
+      3327
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "59. 71-To urge on or incite.",
+   "aligned_text": "59-71 To urge on or incite.",
+   "tightness": "tight"
+  },
+  "clue:D40": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.459,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3316,
+      2294,
+      3340
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57- 85Contraction for ever.",
+   "aligned_text": "57-85 Contraction for ever.",
+   "tightness": "tight"
+  },
+  "clue:D41": {
+   "status": "none",
+   "score": 0.286,
+   "margin": 0.171,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3340,
+      2294,
+      3364
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Superiorit",
+   "aligned_text": "68-86 Spirits obtained from sugar cane.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D42": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.7,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3343,
+      2245,
+      3367
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "72-102-In two parts.",
+   "aligned_text": "72-102 In two parts.",
+   "tightness": "tight"
+  },
+  "clue:D43": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.698,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2068,
+      3355,
+      2273,
+      3382
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Tü- 93-A garden utensil.",
+   "aligned_text": "73-93 A garden utensil.",
+   "tightness": "tight"
+  },
+  "clue:D46": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.673,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3370,
+      2212,
+      3393
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "79- 09-Possesses.",
+   "aligned_text": "79-99 Possesses.",
+   "tightness": "tight"
+  },
+  "clue:D47": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2068,
+      3382,
+      2209,
+      3405
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80-105-The final.",
+   "aligned_text": "80-105 The final.",
+   "tightness": "tight"
+  },
+  "clue:D49": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.2,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2066,
+      3393,
+      2253,
+      3421
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "92. 92-An ejaculation.",
+   "aligned_text": "92-92 An ejaculation.",
+   "tightness": "tight"
+  },
+  "clue:D50": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.64,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2067,
+      3406,
+      2198,
+      3432
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84-108—A sig,",
+   "aligned_text": "84-108 A sign.",
+   "tightness": "tight"
+  },
+  "clue:D52": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.278,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2066,
+      3421,
+      2269,
+      3447
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "87-109-Belonging to you.",
+   "aligned_text": "87-109 Belonging to you.",
+   "tightness": "tight"
+  },
+  "clue:D54": {
+   "status": "doubtful",
+   "score": 0.963,
+   "margin": 0.032,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2066,
+      3436,
+      2350,
+      3464
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "S8-100-A note in the musical scale.",
+   "aligned_text": "89-100 A note in the musical scale.",
+   "tightness": "loose"
+  },
+  "clue:D56": {
+   "status": "high",
+   "score": 0.958,
+   "margin": 0.751,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2065,
+      3449,
+      2301,
+      3478
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "94-115-Learning, instruetion.",
+   "aligned_text": "94-115 Learning, instruction.",
+   "tightness": "tight"
+  },
+  "clue:D57": {
+   "status": "none",
+   "score": 0.381,
+   "margin": -0.393,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2064,
+      3478,
+      2301,
+      3507
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "06-117",
+   "aligned_text": "96-117 A kind of deer.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D59": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2064,
+      3475,
+      2230,
+      3501
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "98-119-A continent.",
+   "aligned_text": "98-119 A continent.",
+   "tightness": "tight"
+  },
+  "clue:D61": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.278,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2059,
+      3487,
+      2205,
+      3514
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "100-113-To exist.",
+   "aligned_text": "106-113 To exist.",
+   "tightness": "tight"
+  },
+  "clue:D62": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.712,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2058,
+      3501,
+      2329,
+      3530
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "107-114-A coordinate conjumnetion.",
+   "aligned_text": "107-114 A coordinate conjunction.",
+   "tightness": "tight"
+  },
+  "clue:D64": {
+   "status": "none",
+   "score": 0.229,
+   "margin": 0.012,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2058,
+      3530,
+      2329,
+      3559
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1101",
+   "aligned_text": "110-120 In contact with the upper part.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D65": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2058,
+      3530,
+      2306,
+      3558
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "111-121-In a direction toward.",
+   "aligned_text": "111-121 In a direction toward.",
+   "tightness": "tight"
+  },
+  "header:Title": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.7,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1749,
+      2063,
+      2398,
+      2137
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "CROSS-WORD PUZZLE",
+   "aligned_text": "CROSS-WORD PUZZLE",
+   "tightness": "tight"
+  },
+  "clue:A1^Printed": {
+   "status": "high",
+   "score": 0.967,
+   "margin": 0.842,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1692,
+      3033,
+      2029,
+      3057
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. 4A cabbuge with open curled leaves.",
+   "aligned_text": "1-4 A cabbage with open curled leaves.",
+   "tightness": "tight",
+   "within": "clue:A1",
+   "from": "the line of A1: the printed label is at its start"
+  },
+  "clue:A5^Printed": {
+   "status": "doubtful",
+   "score": 0.733,
+   "margin": 0.046,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1693,
+      3045,
+      1780,
+      3068
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1291,
+      3008,
+      1673,
+      3033
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5. 7-Par | against any attempt on the part of the",
+   "aligned_text": "5-7 Part of the verb \"to be.\"",
+   "tightness": "loose",
+   "within": "clue:A5",
+   "from": "the line of A5: the printed label is at its start"
+  },
+  "clue:A7^Printed": {
+   "status": "none",
+   "score": 0.462,
+   "margin": 0.28,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3057,
+      2029,
+      3081
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8. 11-To | C",
+   "aligned_text": "8-11 To climb like a plant.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A7",
+   "from": "the line of A7: the printed label is at its start"
+  },
+  "clue:A10^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3074,
+      1860,
+      3100
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12. 14-An associate.",
+   "aligned_text": "12-14 An associate.",
+   "tightness": "tight",
+   "within": "clue:A10",
+   "from": "the line of A10: the printed label is at its start"
+  },
+  "clue:A12^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3090,
+      1872,
+      3112
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15- 17-A kind of door.",
+   "aligned_text": "15-17 A kind of door.",
+   "tightness": "tight",
+   "within": "clue:A12",
+   "from": "the line of A12: the printed label is at its start"
+  },
+  "clue:A14^Printed": {
+   "status": "doubtful",
+   "score": 0.912,
+   "margin": 0.041,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1687,
+      3104,
+      1780,
+      3123
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1751,
+      3104,
+      2023,
+      3131
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-20-A p | A proeves preparatory to'spinning",
+   "aligned_text": "19-20 A process preparatory to spinning.",
+   "tightness": "loose",
+   "within": "clue:A14",
+   "from": "the line of A14: the printed label is at its start"
+  },
+  "clue:A16^Printed": {
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.433,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1686,
+      3116,
+      1780,
+      3138
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      837,
+      3032,
+      905,
+      3053
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-26-Not | among",
+   "aligned_text": "22-26 Not wrong.",
+   "tightness": "loose",
+   "within": "clue:A16",
+   "from": "the line of A16: the printed label is at its start"
+  },
+  "clue:A19^Printed": {
+   "status": "none",
+   "score": 0.581,
+   "margin": 0.331,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3112,
+      1886,
+      3155
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-32-A 5 | peace.",
+   "aligned_text": "28-32 A species of poplar.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A19",
+   "from": "the line of A19: the printed label is at its start"
+  },
+  "clue:A22^Printed": {
+   "status": "doubtful",
+   "score": 0.706,
+   "margin": 0.206,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1687,
+      3144,
+      1780,
+      3163
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "83- 35-Did",
+   "aligned_text": "33-35 Did eat.",
+   "tightness": "loose",
+   "within": "clue:A22",
+   "from": "the line of A22: the printed label is at its start"
+  },
+  "clue:A23^Printed": {
+   "status": "high",
+   "score": 0.882,
+   "margin": 0.597,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3155,
+      1886,
+      3180
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36- 87-1n a like manner.",
+   "aligned_text": "36-37 In a like manner.",
+   "tightness": "tight",
+   "within": "clue:A23",
+   "from": "the line of A23: the printed label is at its start"
+  },
+  "clue:A25^Printed": {
+   "status": "doubtful",
+   "score": 0.69,
+   "margin": 0.404,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1685,
+      3171,
+      1780,
+      3190
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1671,
+      3792,
+      1780,
+      3815
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "88-39-Nea | ritory from",
+   "aligned_text": "38-39 Near or by.",
+   "tightness": "loose",
+   "within": "clue:A25",
+   "from": "the line of A25: the printed label is at its start"
+  },
+  "clue:A26^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.765,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3182,
+      1856,
+      3205
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40- 43-A short song.",
+   "aligned_text": "40-43 A short song.",
+   "tightness": "tight",
+   "within": "clue:A26",
+   "from": "the line of A26: the printed label is at its start"
+  },
+  "clue:A27^Printed": {
+   "status": "doubtful",
+   "score": 0.684,
+   "margin": 0.384,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1685,
+      3195,
+      1780,
+      3217
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2608,
+      3499,
+      2827,
+      3520
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "44-45-A p | A reception and wed-",
+   "aligned_text": "44-45 A preposition.",
+   "tightness": "loose",
+   "within": "clue:A27",
+   "from": "the line of A27: the printed label is at its start"
+  },
+  "clue:A29^Printed": {
+   "status": "none",
+   "score": 0.583,
+   "margin": 0.236,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46-48-The",
+   "aligned_text": "46-48 The atmosphere.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A29",
+   "from": "the line of A29: the printed label is at its start"
+  },
+  "clue:A31^Printed": {
+   "status": "none",
+   "score": 0.429,
+   "margin": -0.524,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "49- 50-1mp",
+   "aligned_text": "49-50 Impersonal pronoun.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A31",
+   "from": "the line of A31: the printed label is at its start"
+  },
+  "clue:A33^Printed": {
+   "status": "none",
+   "score": 0.439,
+   "margin": 0.217,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "The men, as was afterward proved,",
+   "aligned_text": "53-58 The men at bat.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A33",
+   "from": "the line of A33: the printed label is at its start"
+  },
+  "clue:A37^Printed": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1683,
+      3246,
+      1780,
+      3272
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      522,
+      3499,
+      588,
+      3520
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "60-61-Mor | tinued",
+   "aligned_text": "60-61 More true.",
+   "tightness": "loose",
+   "within": "clue:A37",
+   "from": "the line of A37: the printed label is at its start"
+  },
+  "clue:A38^Printed": {
+   "status": "none",
+   "score": 0.444,
+   "margin": 0.044,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3205,
+      1939,
+      3274
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "62",
+   "aligned_text": "62-63 Big.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A38",
+   "from": "the line of A38: the printed label is at its start"
+  },
+  "clue:A39^Printed": {
+   "status": "high",
+   "score": 0.978,
+   "margin": 0.747,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3274,
+      1939,
+      3300
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6- 70-Used in making candles.",
+   "aligned_text": "65-70 Used in making candles.",
+   "tightness": "tight",
+   "within": "clue:A39",
+   "from": "the line of A39: the printed label is at its start"
+  },
+  "clue:A43^Printed": {
+   "status": "high",
+   "score": 0.95,
+   "margin": 0.159,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3290,
+      1908,
+      3314
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "78- 74-A personal pronoun,",
+   "aligned_text": "73-74 A personal pronoun.",
+   "tightness": "tight",
+   "within": "clue:A43",
+   "from": "the line of A43: the printed label is at its start"
+  },
+  "clue:A44^Printed": {
+   "status": "doubtful",
+   "score": 0.625,
+   "margin": 0.317,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3302,
+      1780,
+      3325
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2862,
+      1011,
+      2916,
+      1031
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "75-77-An | strip.",
+   "aligned_text": "75-77 An ostrich-like bird.",
+   "tightness": "loose",
+   "within": "clue:A44",
+   "from": "the line of A44: the printed label is at its start"
+  },
+  "clue:A45^Printed": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": -0.2,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1740,
+      3315,
+      1870,
+      3342
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "An ejeculation.",
+   "aligned_text": "78-79 An ejaculation.",
+   "tightness": "loose",
+   "within": "clue:A45",
+   "from": "the line of A45: the printed label is at its start"
+  },
+  "clue:A48^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1681,
+      3328,
+      1891,
+      3356
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "81- 83-More than enough.",
+   "aligned_text": "81-83 More than enough.",
+   "tightness": "tight",
+   "within": "clue:A48",
+   "from": "the line of A48: the printed label is at its start"
+  },
+  "clue:A50^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3343,
+      1846,
+      3367
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84- 85-Conjunction.",
+   "aligned_text": "84-85 Conjunction.",
+   "tightness": "tight",
+   "within": "clue:A50",
+   "from": "the line of A50: the printed label is at its start"
+  },
+  "clue:A51^Printed": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.219,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1681,
+      3356,
+      1881,
+      3382
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80. 87-Belonging to me.",
+   "aligned_text": "86-87 Belonging to me.",
+   "tightness": "tight",
+   "within": "clue:A51",
+   "from": "the line of A51: the printed label is at its start"
+  },
+  "clue:A53^Printed": {
+   "status": "high",
+   "score": 0.87,
+   "margin": 0.449,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1682,
+      3371,
+      1780,
+      3393
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2773,
+      3380,
+      2829,
+      3403
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "88-90-A m | Anna",
+   "aligned_text": "88-90 A man's name.",
+   "tightness": "tight",
+   "within": "clue:A53",
+   "from": "the line of A53: the printed label is at its start"
+  },
+  "clue:A55^Printed": {
+   "status": "none",
+   "score": 0.455,
+   "margin": 0.139,
+   "boxes": [],
+   "ocr": "91.95-T0 0",
+   "aligned_text": "91-95 To overpower.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A55",
+   "from": "the line of A55: the printed label is at its start"
+  },
+  "clue:A58^Printed": {
+   "status": "doubtful",
+   "score": 0.615,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1679,
+      3396,
+      1780,
+      3418
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2509,
+      3456,
+      2575,
+      3476
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "97-101-A fe | bride",
+   "aligned_text": "97-101 A fertile spot in a desert.",
+   "tightness": "loose",
+   "within": "clue:A58",
+   "from": "the line of A58: the printed label is at its start"
+  },
+  "clue:A60^Printed": {
+   "status": "doubtful",
+   "score": 0.769,
+   "margin": 0.348,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1674,
+      3409,
+      1819,
+      3432
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1C3-1C4-A gadtly,",
+   "aligned_text": "103-104 A gadfly.",
+   "tightness": "loose",
+   "within": "clue:A60",
+   "from": "the line of A60: the printed label is at its start"
+  },
+  "clue:A61^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1675,
+      3423,
+      1780,
+      3445
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1751,
+      3426,
+      1858,
+      3447
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "106-108-Brou | Bronght forth.",
+   "aligned_text": "106-108 Brought forth.",
+   "tightness": "tight",
+   "within": "clue:A61",
+   "from": "the line of A61: the printed label is at its start"
+  },
+  "clue:A63^Printed": {
+   "status": "high",
+   "score": 0.958,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1673,
+      3437,
+      1920,
+      3464
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "109-111-Uproar, nojsy. revelry.",
+   "aligned_text": "109-111 Uproar, noisy revelry.",
+   "tightness": "tight",
+   "within": "clue:A63",
+   "from": "the line of A63: the printed label is at its start"
+  },
+  "clue:A66^Printed": {
+   "status": "doubtful",
+   "score": 0.812,
+   "margin": 0.465,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1674,
+      3451,
+      1780,
+      3475
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      526,
+      3120,
+      571,
+      3141
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "112-115-Such | and",
+   "aligned_text": "112-115 Such and no more.",
+   "tightness": "loose",
+   "within": "clue:A66",
+   "from": "the line of A66: the printed label is at its start"
+  },
+  "clue:A67^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1673,
+      3464,
+      1905,
+      3490
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "116-118-To grow old visibly.",
+   "aligned_text": "116-118 To grow old visibly.",
+   "tightness": "tight",
+   "within": "clue:A67",
+   "from": "the line of A67: the printed label is at its start"
+  },
+  "clue:A68^Printed": {
+   "status": "doubtful",
+   "score": 0.778,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1673,
+      3478,
+      1780,
+      3502
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2501,
+      3470,
+      2567,
+      3491
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "119-122-Soon | train.",
+   "aligned_text": "119-122 Soon, straightway.",
+   "tightness": "loose",
+   "within": "clue:A68",
+   "from": "the line of A68: the printed label is at its start"
+  },
+  "clue:D2^Printed": {
+   "status": "doubtful",
+   "score": 0.75,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1687,
+      3514,
+      1780,
+      3536
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      909,
+      2934,
+      979,
+      2955
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-12-Part | of the",
+   "aligned_text": "2-12 Part of the verb \"to be.\"",
+   "tightness": "loose",
+   "within": "clue:D2",
+   "from": "the line of D2: the printed label is at its start"
+  },
+  "clue:D3^Printed": {
+   "status": "high",
+   "score": 0.96,
+   "margin": 0.075,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      1684,
+      3527,
+      1966,
+      3553
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "3. 13-A note in the musical scnle.",
+   "aligned_text": "3-13 A note in the musical scale.",
+   "tightness": "tight",
+   "within": "clue:D3",
+   "from": "the line of D3: the printed label is at its start"
+  },
+  "clue:D4^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.833,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2076,
+      3019,
+      2333,
+      3043
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4- 25-To engrave with an acid.",
+   "aligned_text": "4-25 To engrave with an acid.",
+   "tightness": "tight",
+   "within": "clue:D4",
+   "from": "the line of D4: the printed label is at its start"
+  },
+  "clue:D6^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2076,
+      3043,
+      2333,
+      3067
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D6",
+   "from": "the line of D6: the printed label is at its start"
+  },
+  "clue:D7^Printed": {
+   "status": "high",
+   "score": 0.895,
+   "margin": 0.713,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2078,
+      3045,
+      2296,
+      3070
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8- 29-Fragments of elotn,",
+   "aligned_text": "8-29 Fragments of cloth.",
+   "tightness": "tight",
+   "within": "clue:D7",
+   "from": "the line of D7: the printed label is at its start"
+  },
+  "clue:D8^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.692,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2077,
+      3059,
+      2228,
+      3083
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9. 16-By or near.",
+   "aligned_text": "9-16 By or near.",
+   "tightness": "tight",
+   "within": "clue:D8",
+   "from": "the line of D8: the printed label is at its start"
+  },
+  "clue:D9^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.778,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3071,
+      2385,
+      3101
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10- 17-An objective personal pronoun.",
+   "aligned_text": "10-17 An objective personal pronoun.",
+   "tightness": "tight",
+   "within": "clue:D9",
+   "from": "the line of D9: the printed label is at its start"
+  },
+  "clue:D11^Printed": {
+   "status": "none",
+   "score": 0.286,
+   "margin": 0.019,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3101,
+      2385,
+      3131
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14",
+   "aligned_text": "14-36 Consumes.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D11",
+   "from": "the line of D11: the printed label is at its start"
+  },
+  "clue:D12^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.556,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2072,
+      3101,
+      2215,
+      3125
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15. 89-An insect.",
+   "aligned_text": "15-89 An insect.",
+   "tightness": "tight",
+   "within": "clue:D12",
+   "from": "the line of D12: the printed label is at its start"
+  },
+  "clue:D13^Printed": {
+   "status": "high",
+   "score": 0.951,
+   "margin": 0.156,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3113,
+      2394,
+      3140
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18- 43-An instrument for snaring gaine.",
+   "aligned_text": "18-43 An instrument for snaring game.",
+   "tightness": "tight",
+   "within": "clue:D13",
+   "from": "the line of D13: the printed label is at its start"
+  },
+  "clue:D15^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.63,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3127,
+      2292,
+      3153
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21- 51-Afresh, over again.",
+   "aligned_text": "21-51 Afresh, over again.",
+   "tightness": "tight",
+   "within": "clue:D15",
+   "from": "the line of D15: the printed label is at its start"
+  },
+  "clue:D17^Printed": {
+   "status": "high",
+   "score": 0.957,
+   "margin": 0.166,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3140,
+      2321,
+      3168
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23- 34-An impersona1 pronoun.",
+   "aligned_text": "23-34 An impersonal pronoun.",
+   "tightness": "tight",
+   "within": "clue:D17",
+   "from": "the line of D17: the printed label is at its start"
+  },
+  "clue:D18^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2072,
+      3155,
+      2223,
+      3178
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24- 44-To obtain.",
+   "aligned_text": "24-44 To obtain.",
+   "tightness": "tight",
+   "within": "clue:D18",
+   "from": "the line of D18: the printed label is at its start"
+  },
+  "clue:D20^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.818,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3168,
+      2282,
+      3191
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30. 50-A cooking utensil.",
+   "aligned_text": "30-50 A cooking utensil.",
+   "tightness": "tight",
+   "within": "clue:D20",
+   "from": "the line of D20: the printed label is at its start"
+  },
+  "clue:D21^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3180,
+      2340,
+      3206
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31- 41-Abbreviation for Edward.",
+   "aligned_text": "31-41 Abbreviation for Edward.",
+   "tightness": "tight",
+   "within": "clue:D21",
+   "from": "the line of D21: the printed label is at its start"
+  },
+  "clue:D24^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3195,
+      2208,
+      3217
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "87-55-A cereal.",
+   "aligned_text": "87-55 A cereal.",
+   "tightness": "tight",
+   "within": "clue:D24",
+   "from": "the line of D24: the printed label is at its start"
+  },
+  "clue:D25^Printed": {
+   "status": "high",
+   "score": 0.867,
+   "margin": 0.656,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2128,
+      3208,
+      2272,
+      3236
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Part of the body.",
+   "aligned_text": "38-56 Part of the body.",
+   "tightness": "tight",
+   "within": "clue:D25",
+   "from": "the line of D25: the printed label is at its start"
+  },
+  "clue:D28^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2071,
+      3222,
+      2184,
+      3243
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "45. 74-Stout.",
+   "aligned_text": "45-74 Stout.",
+   "tightness": "tight",
+   "within": "clue:D28",
+   "from": "the line of D28: the printed label is at its start"
+  },
+  "clue:D30^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.677,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3233,
+      2330,
+      3260
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "47. 76-The Mahometan religion.",
+   "aligned_text": "47-76 The Mahometan religion.",
+   "tightness": "tight",
+   "within": "clue:D30",
+   "from": "the line of D30: the printed label is at its start"
+  },
+  "clue:D31^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2072,
+      3248,
+      2241,
+      3271
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "49- 78-Empty. void.",
+   "aligned_text": "49-78 Empty, void.",
+   "tightness": "tight",
+   "within": "clue:D31",
+   "from": "the line of D31: the printed label is at its start"
+  },
+  "clue:D32^Printed": {
+   "status": "doubtful",
+   "score": 0.824,
+   "margin": 0.613,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3260,
+      2263,
+      3285
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "52. 64-A cirenlar hody.",
+   "aligned_text": "52-64 A circular body.",
+   "tightness": "loose",
+   "within": "clue:D32",
+   "from": "the line of D32: the printed label is at its start"
+  },
+  "clue:D34^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.939,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3274,
+      2390,
+      3301
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "54- 66-Skilful adaptation of knowledge.",
+   "aligned_text": "54-66 Skilful adaptation of knowledge.",
+   "tightness": "tight",
+   "within": "clue:D34",
+   "from": "the line of D34: the printed label is at its start"
+  },
+  "clue:D35^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3289,
+      2248,
+      3312
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57- 69-A boy's name.",
+   "aligned_text": "57-69 A boy's name.",
+   "tightness": "tight",
+   "within": "clue:D35",
+   "from": "the line of D35: the printed label is at its start"
+  },
+  "clue:D36^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.826,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2067,
+      3301,
+      2294,
+      3327
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "59. 71-To urge on or incite.",
+   "aligned_text": "59-71 To urge on or incite.",
+   "tightness": "tight",
+   "within": "clue:D36",
+   "from": "the line of D36: the printed label is at its start"
+  },
+  "clue:D40^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.459,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3316,
+      2294,
+      3340
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57- 85Contraction for ever.",
+   "aligned_text": "57-85 Contraction for ever.",
+   "tightness": "tight",
+   "within": "clue:D40",
+   "from": "the line of D40: the printed label is at its start"
+  },
+  "clue:D41^Printed": {
+   "status": "none",
+   "score": 0.286,
+   "margin": 0.171,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3340,
+      2294,
+      3364
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Superiorit",
+   "aligned_text": "68-86 Spirits obtained from sugar cane.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D41",
+   "from": "the line of D41: the printed label is at its start"
+  },
+  "clue:D42^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.7,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3343,
+      2245,
+      3367
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "72-102-In two parts.",
+   "aligned_text": "72-102 In two parts.",
+   "tightness": "tight",
+   "within": "clue:D42",
+   "from": "the line of D42: the printed label is at its start"
+  },
+  "clue:D43^Printed": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.698,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2068,
+      3355,
+      2273,
+      3382
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Tü- 93-A garden utensil.",
+   "aligned_text": "73-93 A garden utensil.",
+   "tightness": "tight",
+   "within": "clue:D43",
+   "from": "the line of D43: the printed label is at its start"
+  },
+  "clue:D46^Printed": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.673,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2069,
+      3370,
+      2212,
+      3393
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "79- 09-Possesses.",
+   "aligned_text": "79-99 Possesses.",
+   "tightness": "tight",
+   "within": "clue:D46",
+   "from": "the line of D46: the printed label is at its start"
+  },
+  "clue:D47^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2068,
+      3382,
+      2209,
+      3405
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80-105-The final.",
+   "aligned_text": "80-105 The final.",
+   "tightness": "tight",
+   "within": "clue:D47",
+   "from": "the line of D47: the printed label is at its start"
+  },
+  "clue:D49^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.2,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2066,
+      3393,
+      2253,
+      3421
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "92. 92-An ejaculation.",
+   "aligned_text": "92-92 An ejaculation.",
+   "tightness": "tight",
+   "within": "clue:D49",
+   "from": "the line of D49: the printed label is at its start"
+  },
+  "clue:D50^Printed": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.64,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2067,
+      3406,
+      2198,
+      3432
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84-108—A sig,",
+   "aligned_text": "84-108 A sign.",
+   "tightness": "tight",
+   "within": "clue:D50",
+   "from": "the line of D50: the printed label is at its start"
+  },
+  "clue:D52^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.278,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2066,
+      3421,
+      2269,
+      3447
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "87-109-Belonging to you.",
+   "aligned_text": "87-109 Belonging to you.",
+   "tightness": "tight",
+   "within": "clue:D52",
+   "from": "the line of D52: the printed label is at its start"
+  },
+  "clue:D54^Printed": {
+   "status": "doubtful",
+   "score": 0.963,
+   "margin": 0.032,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2066,
+      3436,
+      2350,
+      3464
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "S8-100-A note in the musical scale.",
+   "aligned_text": "89-100 A note in the musical scale.",
+   "tightness": "loose",
+   "within": "clue:D54",
+   "from": "the line of D54: the printed label is at its start"
+  },
+  "clue:D56^Printed": {
+   "status": "high",
+   "score": 0.958,
+   "margin": 0.751,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2065,
+      3449,
+      2301,
+      3478
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "94-115-Learning, instruetion.",
+   "aligned_text": "94-115 Learning, instruction.",
+   "tightness": "tight",
+   "within": "clue:D56",
+   "from": "the line of D56: the printed label is at its start"
+  },
+  "clue:D57^Printed": {
+   "status": "none",
+   "score": 0.381,
+   "margin": -0.393,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2064,
+      3478,
+      2301,
+      3507
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "06-117",
+   "aligned_text": "96-117 A kind of deer.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D57",
+   "from": "the line of D57: the printed label is at its start"
+  },
+  "clue:D59^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2064,
+      3475,
+      2230,
+      3501
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "98-119-A continent.",
+   "aligned_text": "98-119 A continent.",
+   "tightness": "tight",
+   "within": "clue:D59",
+   "from": "the line of D59: the printed label is at its start"
+  },
+  "clue:D61^Printed": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.278,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2059,
+      3487,
+      2205,
+      3514
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "100-113-To exist.",
+   "aligned_text": "106-113 To exist.",
+   "tightness": "tight",
+   "within": "clue:D61",
+   "from": "the line of D61: the printed label is at its start"
+  },
+  "clue:D62^Printed": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.712,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2058,
+      3501,
+      2329,
+      3530
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "107-114-A coordinate conjumnetion.",
+   "aligned_text": "107-114 A coordinate conjunction.",
+   "tightness": "tight",
+   "within": "clue:D62",
+   "from": "the line of D62: the printed label is at its start"
+  },
+  "clue:D64^Printed": {
+   "status": "none",
+   "score": 0.229,
+   "margin": 0.012,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2058,
+      3530,
+      2329,
+      3559
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1101",
+   "aligned_text": "110-120 In contact with the upper part.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D64",
+   "from": "the line of D64: the printed label is at its start"
+  },
+  "clue:D65^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.733,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-02-25/0",
+     "box": [
+      2058,
+      3530,
+      2306,
+      3558
+     ],
+     "scan": "boston-globe-1917-02-25",
+     "leaf": 0
+    }
+   ],
+   "ocr": "111-121-In a direction toward.",
+   "aligned_text": "111-121 In a direction toward.",
+   "tightness": "tight",
+   "within": "clue:D65",
+   "from": "the line of D65: the printed label is at its start"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "tight",
+   "page": {
+    "scan": "boston-globe-1917-02-25",
+    "leaf": 0
+   },
+   "black_mismatches": 0,
+   "from": "the grid finder (answer-layout stage layout/10 67a5ca034dc0): grid 13x15, every black square where the readings have one",
+   "cells": {
+    "r1c1": [
+     1700,
+     2150,
+     1757,
+     2204
+    ],
+    "r1c2": [
+     1756,
+     2150,
+     1812,
+     2204
+    ],
+    "r1c3": [
+     1812,
+     2150,
+     1868,
+     2204
+    ],
+    "r1c4": [
+     1868,
+     2149,
+     1924,
+     2204
+    ],
+    "r1c5": [
+     1924,
+     2149,
+     1980,
+     2203
+    ],
+    "r1c6": [
+     1980,
+     2149,
+     2036,
+     2203
+    ],
+    "r1c7": [
+     2036,
+     2149,
+     2093,
+     2203
+    ],
+    "r1c8": [
+     2092,
+     2148,
+     2149,
+     2203
+    ],
+    "r1c9": [
+     2149,
+     2148,
+     2205,
+     2202
+    ],
+    "r1c10": [
+     2205,
+     2148,
+     2262,
+     2202
+    ],
+    "r1c11": [
+     2261,
+     2147,
+     2318,
+     2202
+    ],
+    "r1c12": [
+     2318,
+     2147,
+     2375,
+     2201
+    ],
+    "r1c13": [
+     2375,
+     2147,
+     2432,
+     2201
+    ],
+    "r2c1": [
+     1700,
+     2204,
+     1756,
+     2258
+    ],
+    "r2c2": [
+     1756,
+     2204,
+     1812,
+     2258
+    ],
+    "r2c3": [
+     1812,
+     2204,
+     1868,
+     2258
+    ],
+    "r2c4": [
+     1867,
+     2203,
+     1924,
+     2257
+    ],
+    "r2c5": [
+     1923,
+     2203,
+     1980,
+     2257
+    ],
+    "r2c6": [
+     1979,
+     2203,
+     2036,
+     2257
+    ],
+    "r2c7": [
+     2036,
+     2203,
+     2092,
+     2257
+    ],
+    "r2c8": [
+     2092,
+     2202,
+     2149,
+     2256
+    ],
+    "r2c9": [
+     2148,
+     2202,
+     2205,
+     2256
+    ],
+    "r2c10": [
+     2205,
+     2202,
+     2261,
+     2256
+    ],
+    "r2c11": [
+     2261,
+     2201,
+     2318,
+     2256
+    ],
+    "r2c12": [
+     2318,
+     2201,
+     2375,
+     2256
+    ],
+    "r2c13": [
+     2374,
+     2201,
+     2432,
+     2255
+    ],
+    "r3c1": [
+     1700,
+     2258,
+     1756,
+     2312
+    ],
+    "r3c2": [
+     1755,
+     2258,
+     1812,
+     2311
+    ],
+    "r3c3": [
+     1811,
+     2257,
+     1867,
+     2311
+    ],
+    "r3c4": [
+     1867,
+     2257,
+     1923,
+     2311
+    ],
+    "r3c5": [
+     1923,
+     2257,
+     1979,
+     2311
+    ],
+    "r3c6": [
+     1979,
+     2257,
+     2036,
+     2311
+    ],
+    "r3c7": [
+     2035,
+     2256,
+     2092,
+     2311
+    ],
+    "r3c8": [
+     2092,
+     2256,
+     2148,
+     2310
+    ],
+    "r3c9": [
+     2148,
+     2256,
+     2205,
+     2310
+    ],
+    "r3c10": [
+     2204,
+     2256,
+     2261,
+     2310
+    ],
+    "r3c11": [
+     2261,
+     2256,
+     2318,
+     2310
+    ],
+    "r3c12": [
+     2317,
+     2255,
+     2374,
+     2310
+    ],
+    "r3c13": [
+     2374,
+     2255,
+     2431,
+     2310
+    ],
+    "r4c1": [
+     1699,
+     2311,
+     1755,
+     2365
+    ],
+    "r4c2": [
+     1755,
+     2311,
+     1811,
+     2365
+    ],
+    "r4c3": [
+     1811,
+     2311,
+     1867,
+     2365
+    ],
+    "r4c4": [
+     1867,
+     2311,
+     1923,
+     2365
+    ],
+    "r4c5": [
+     1923,
+     2311,
+     1979,
+     2365
+    ],
+    "r4c6": [
+     1979,
+     2311,
+     2035,
+     2365
+    ],
+    "r4c7": [
+     2035,
+     2310,
+     2092,
+     2364
+    ],
+    "r4c8": [
+     2091,
+     2310,
+     2148,
+     2364
+    ],
+    "r4c9": [
+     2147,
+     2310,
+     2204,
+     2364
+    ],
+    "r4c10": [
+     2204,
+     2310,
+     2261,
+     2364
+    ],
+    "r4c11": [
+     2260,
+     2310,
+     2317,
+     2364
+    ],
+    "r4c12": [
+     2317,
+     2310,
+     2374,
+     2364
+    ],
+    "r4c13": [
+     2374,
+     2309,
+     2431,
+     2364
+    ],
+    "r5c1": [
+     1699,
+     2365,
+     1755,
+     2419
+    ],
+    "r5c2": [
+     1755,
+     2365,
+     1811,
+     2419
+    ],
+    "r5c3": [
+     1811,
+     2365,
+     1867,
+     2419
+    ],
+    "r5c4": [
+     1866,
+     2365,
+     1923,
+     2419
+    ],
+    "r5c5": [
+     1922,
+     2365,
+     1979,
+     2419
+    ],
+    "r5c6": [
+     1978,
+     2364,
+     2035,
+     2418
+    ],
+    "r5c7": [
+     2035,
+     2364,
+     2091,
+     2418
+    ],
+    "r5c8": [
+     2091,
+     2364,
+     2147,
+     2418
+    ],
+    "r5c9": [
+     2147,
+     2364,
+     2204,
+     2418
+    ],
+    "r5c10": [
+     2203,
+     2364,
+     2260,
+     2418
+    ],
+    "r5c11": [
+     2260,
+     2364,
+     2317,
+     2418
+    ],
+    "r5c12": [
+     2317,
+     2364,
+     2374,
+     2418
+    ],
+    "r5c13": [
+     2373,
+     2364,
+     2430,
+     2418
+    ],
+    "r6c1": [
+     1699,
+     2419,
+     1755,
+     2472
+    ],
+    "r6c2": [
+     1754,
+     2419,
+     1811,
+     2472
+    ],
+    "r6c3": [
+     1810,
+     2419,
+     1866,
+     2472
+    ],
+    "r6c4": [
+     1866,
+     2419,
+     1922,
+     2472
+    ],
+    "r6c5": [
+     1922,
+     2418,
+     1978,
+     2472
+    ],
+    "r6c6": [
+     1978,
+     2418,
+     2035,
+     2472
+    ],
+    "r6c7": [
+     2034,
+     2418,
+     2091,
+     2472
+    ],
+    "r6c8": [
+     2090,
+     2418,
+     2147,
+     2472
+    ],
+    "r6c9": [
+     2147,
+     2418,
+     2203,
+     2472
+    ],
+    "r6c10": [
+     2203,
+     2418,
+     2260,
+     2472
+    ],
+    "r6c11": [
+     2260,
+     2418,
+     2317,
+     2472
+    ],
+    "r6c12": [
+     2316,
+     2418,
+     2373,
+     2472
+    ],
+    "r6c13": [
+     2373,
+     2418,
+     2430,
+     2472
+    ],
+    "r7c1": [
+     1698,
+     2472,
+     1754,
+     2526
+    ],
+    "r7c2": [
+     1754,
+     2472,
+     1810,
+     2526
+    ],
+    "r7c3": [
+     1810,
+     2472,
+     1866,
+     2526
+    ],
+    "r7c4": [
+     1866,
+     2472,
+     1922,
+     2526
+    ],
+    "r7c5": [
+     1922,
+     2472,
+     1978,
+     2526
+    ],
+    "r7c6": [
+     1978,
+     2472,
+     2034,
+     2526
+    ],
+    "r7c7": [
+     2034,
+     2472,
+     2090,
+     2526
+    ],
+    "r7c8": [
+     2090,
+     2472,
+     2147,
+     2526
+    ],
+    "r7c9": [
+     2146,
+     2472,
+     2203,
+     2526
+    ],
+    "r7c10": [
+     2203,
+     2472,
+     2260,
+     2526
+    ],
+    "r7c11": [
+     2259,
+     2472,
+     2316,
+     2526
+    ],
+    "r7c12": [
+     2316,
+     2472,
+     2373,
+     2526
+    ],
+    "r7c13": [
+     2372,
+     2472,
+     2430,
+     2526
+    ],
+    "r8c1": [
+     1698,
+     2526,
+     1754,
+     2580
+    ],
+    "r8c2": [
+     1754,
+     2526,
+     1810,
+     2580
+    ],
+    "r8c3": [
+     1809,
+     2526,
+     1866,
+     2580
+    ],
+    "r8c4": [
+     1865,
+     2526,
+     1922,
+     2580
+    ],
+    "r8c5": [
+     1921,
+     2526,
+     1978,
+     2580
+    ],
+    "r8c6": [
+     1977,
+     2526,
+     2034,
+     2580
+    ],
+    "r8c7": [
+     2033,
+     2526,
+     2090,
+     2580
+    ],
+    "r8c8": [
+     2090,
+     2526,
+     2146,
+     2580
+    ],
+    "r8c9": [
+     2146,
+     2526,
+     2203,
+     2580
+    ],
+    "r8c10": [
+     2202,
+     2526,
+     2259,
+     2580
+    ],
+    "r8c11": [
+     2259,
+     2526,
+     2316,
+     2580
+    ],
+    "r8c12": [
+     2315,
+     2526,
+     2372,
+     2580
+    ],
+    "r8c13": [
+     2372,
+     2526,
+     2429,
+     2580
+    ],
+    "r9c1": [
+     1698,
+     2580,
+     1754,
+     2633
+    ],
+    "r9c2": [
+     1753,
+     2580,
+     1809,
+     2633
+    ],
+    "r9c3": [
+     1809,
+     2580,
+     1865,
+     2634
+    ],
+    "r9c4": [
+     1865,
+     2580,
+     1921,
+     2634
+    ],
+    "r9c5": [
+     1921,
+     2580,
+     1977,
+     2634
+    ],
+    "r9c6": [
+     1977,
+     2580,
+     2033,
+     2634
+    ],
+    "r9c7": [
+     2033,
+     2580,
+     2090,
+     2634
+    ],
+    "r9c8": [
+     2089,
+     2580,
+     2146,
+     2634
+    ],
+    "r9c9": [
+     2146,
+     2580,
+     2202,
+     2634
+    ],
+    "r9c10": [
+     2202,
+     2580,
+     2259,
+     2634
+    ],
+    "r9c11": [
+     2258,
+     2580,
+     2315,
+     2634
+    ],
+    "r9c12": [
+     2315,
+     2580,
+     2372,
+     2634
+    ],
+    "r9c13": [
+     2372,
+     2580,
+     2429,
+     2634
+    ],
+    "r10c1": [
+     1697,
+     2633,
+     1753,
+     2687
+    ],
+    "r10c2": [
+     1753,
+     2633,
+     1809,
+     2687
+    ],
+    "r10c3": [
+     1809,
+     2633,
+     1865,
+     2687
+    ],
+    "r10c4": [
+     1865,
+     2634,
+     1921,
+     2687
+    ],
+    "r10c5": [
+     1921,
+     2634,
+     1977,
+     2688
+    ],
+    "r10c6": [
+     1977,
+     2634,
+     2033,
+     2688
+    ],
+    "r10c7": [
+     2033,
+     2634,
+     2089,
+     2688
+    ],
+    "r10c8": [
+     2089,
+     2634,
+     2146,
+     2688
+    ],
+    "r10c9": [
+     2145,
+     2634,
+     2202,
+     2688
+    ],
+    "r10c10": [
+     2202,
+     2634,
+     2258,
+     2688
+    ],
+    "r10c11": [
+     2258,
+     2634,
+     2315,
+     2688
+    ],
+    "r10c12": [
+     2315,
+     2634,
+     2372,
+     2688
+    ],
+    "r10c13": [
+     2371,
+     2634,
+     2428,
+     2689
+    ],
+    "r11c1": [
+     1697,
+     2687,
+     1753,
+     2741
+    ],
+    "r11c2": [
+     1753,
+     2687,
+     1809,
+     2741
+    ],
+    "r11c3": [
+     1808,
+     2687,
+     1865,
+     2741
+    ],
+    "r11c4": [
+     1864,
+     2687,
+     1921,
+     2741
+    ],
+    "r11c5": [
+     1920,
+     2687,
+     1977,
+     2741
+    ],
+    "r11c6": [
+     1976,
+     2688,
+     2033,
+     2742
+    ],
+    "r11c7": [
+     2032,
+     2688,
+     2089,
+     2742
+    ],
+    "r11c8": [
+     2089,
+     2688,
+     2145,
+     2742
+    ],
+    "r11c9": [
+     2145,
+     2688,
+     2202,
+     2742
+    ],
+    "r11c10": [
+     2201,
+     2688,
+     2258,
+     2742
+    ],
+    "r11c11": [
+     2258,
+     2688,
+     2315,
+     2742
+    ],
+    "r11c12": [
+     2314,
+     2688,
+     2371,
+     2743
+    ],
+    "r11c13": [
+     2371,
+     2688,
+     2428,
+     2743
+    ],
+    "r12c1": [
+     1697,
+     2741,
+     1753,
+     2794
+    ],
+    "r12c2": [
+     1752,
+     2741,
+     1808,
+     2795
+    ],
+    "r12c3": [
+     1808,
+     2741,
+     1864,
+     2795
+    ],
+    "r12c4": [
+     1864,
+     2741,
+     1920,
+     2795
+    ],
+    "r12c5": [
+     1920,
+     2741,
+     1976,
+     2795
+    ],
+    "r12c6": [
+     1976,
+     2741,
+     2032,
+     2795
+    ],
+    "r12c7": [
+     2032,
+     2742,
+     2089,
+     2796
+    ],
+    "r12c8": [
+     2088,
+     2742,
+     2145,
+     2796
+    ],
+    "r12c9": [
+     2145,
+     2742,
+     2201,
+     2796
+    ],
+    "r12c10": [
+     2201,
+     2742,
+     2258,
+     2796
+    ],
+    "r12c11": [
+     2257,
+     2742,
+     2314,
+     2796
+    ],
+    "r12c12": [
+     2314,
+     2742,
+     2371,
+     2797
+    ],
+    "r12c13": [
+     2371,
+     2743,
+     2428,
+     2797
+    ],
+    "r13c1": [
+     1696,
+     2794,
+     1752,
+     2848
+    ],
+    "r13c2": [
+     1752,
+     2794,
+     1808,
+     2848
+    ],
+    "r13c3": [
+     1808,
+     2795,
+     1864,
+     2848
+    ],
+    "r13c4": [
+     1864,
+     2795,
+     1920,
+     2849
+    ],
+    "r13c5": [
+     1919,
+     2795,
+     1976,
+     2849
+    ],
+    "r13c6": [
+     1976,
+     2795,
+     2032,
+     2849
+    ],
+    "r13c7": [
+     2032,
+     2795,
+     2088,
+     2850
+    ],
+    "r13c8": [
+     2088,
+     2796,
+     2145,
+     2850
+    ],
+    "r13c9": [
+     2144,
+     2796,
+     2201,
+     2850
+    ],
+    "r13c10": [
+     2201,
+     2796,
+     2257,
+     2850
+    ],
+    "r13c11": [
+     2257,
+     2796,
+     2314,
+     2851
+    ],
+    "r13c12": [
+     2314,
+     2796,
+     2371,
+     2851
+    ],
+    "r13c13": [
+     2370,
+     2797,
+     2427,
+     2851
+    ],
+    "r14c1": [
+     1696,
+     2848,
+     1752,
+     2902
+    ],
+    "r14c2": [
+     1752,
+     2848,
+     1808,
+     2902
+    ],
+    "r14c3": [
+     1807,
+     2848,
+     1864,
+     2902
+    ],
+    "r14c4": [
+     1863,
+     2848,
+     1919,
+     2903
+    ],
+    "r14c5": [
+     1919,
+     2849,
+     1976,
+     2903
+    ],
+    "r14c6": [
+     1975,
+     2849,
+     2032,
+     2903
+    ],
+    "r14c7": [
+     2031,
+     2849,
+     2088,
+     2903
+    ],
+    "r14c8": [
+     2087,
+     2850,
+     2144,
+     2904
+    ],
+    "r14c9": [
+     2144,
+     2850,
+     2201,
+     2904
+    ],
+    "r14c10": [
+     2200,
+     2850,
+     2257,
+     2904
+    ],
+    "r14c11": [
+     2257,
+     2850,
+     2314,
+     2905
+    ],
+    "r14c12": [
+     2313,
+     2851,
+     2370,
+     2905
+    ],
+    "r14c13": [
+     2370,
+     2851,
+     2427,
+     2905
+    ],
+    "r15c1": [
+     1696,
+     2901,
+     1752,
+     2955
+    ],
+    "r15c2": [
+     1751,
+     2902,
+     1807,
+     2956
+    ],
+    "r15c3": [
+     1807,
+     2902,
+     1863,
+     2956
+    ],
+    "r15c4": [
+     1863,
+     2902,
+     1919,
+     2956
+    ],
+    "r15c5": [
+     1919,
+     2903,
+     1975,
+     2957
+    ],
+    "r15c6": [
+     1975,
+     2903,
+     2031,
+     2957
+    ],
+    "r15c7": [
+     2031,
+     2903,
+     2087,
+     2957
+    ],
+    "r15c8": [
+     2087,
+     2903,
+     2144,
+     2958
+    ],
+    "r15c9": [
+     2143,
+     2904,
+     2200,
+     2958
+    ],
+    "r15c10": [
+     2200,
+     2904,
+     2257,
+     2958
+    ],
+    "r15c11": [
+     2256,
+     2904,
+     2313,
+     2959
+    ],
+    "r15c12": [
+     2313,
+     2905,
+     2370,
+     2959
+    ],
+    "r15c13": [
+     2369,
+     2905,
+     2427,
+     2959
+    ]
+   }
+  },
+  "solution": {
+   "tightness": "tight",
+   "page": {
+    "scan": "boston-globe-1917-03-04",
+    "leaf": 0
+   },
+   "black_mismatches": 0,
+   "from": "the grid finder (answer-layout stage layout/10 3e1e793e265c): grid 13x15, every black square where the readings have one",
+   "cells": {
+    "r1c1": [
+     1626,
+     1577,
+     1654,
+     1605
+    ],
+    "r1c2": [
+     1654,
+     1577,
+     1682,
+     1605
+    ],
+    "r1c3": [
+     1682,
+     1578,
+     1710,
+     1605
+    ],
+    "r1c4": [
+     1710,
+     1578,
+     1739,
+     1606
+    ],
+    "r1c5": [
+     1739,
+     1578,
+     1768,
+     1606
+    ],
+    "r1c6": [
+     1768,
+     1578,
+     1796,
+     1606
+    ],
+    "r1c7": [
+     1796,
+     1579,
+     1825,
+     1607
+    ],
+    "r1c8": [
+     1825,
+     1579,
+     1853,
+     1607
+    ],
+    "r1c9": [
+     1853,
+     1580,
+     1881,
+     1608
+    ],
+    "r1c10": [
+     1881,
+     1580,
+     1908,
+     1608
+    ],
+    "r1c11": [
+     1908,
+     1580,
+     1935,
+     1608
+    ],
+    "r1c12": [
+     1935,
+     1581,
+     1961,
+     1608
+    ],
+    "r1c13": [
+     1960,
+     1581,
+     1986,
+     1609
+    ],
+    "r2c1": [
+     1626,
+     1605,
+     1654,
+     1633
+    ],
+    "r2c2": [
+     1654,
+     1605,
+     1682,
+     1633
+    ],
+    "r2c3": [
+     1682,
+     1605,
+     1710,
+     1633
+    ],
+    "r2c4": [
+     1710,
+     1605,
+     1739,
+     1633
+    ],
+    "r2c5": [
+     1739,
+     1606,
+     1768,
+     1633
+    ],
+    "r2c6": [
+     1767,
+     1606,
+     1796,
+     1634
+    ],
+    "r2c7": [
+     1796,
+     1606,
+     1825,
+     1634
+    ],
+    "r2c8": [
+     1825,
+     1607,
+     1853,
+     1634
+    ],
+    "r2c9": [
+     1853,
+     1607,
+     1881,
+     1635
+    ],
+    "r2c10": [
+     1881,
+     1608,
+     1908,
+     1635
+    ],
+    "r2c11": [
+     1908,
+     1608,
+     1935,
+     1635
+    ],
+    "r2c12": [
+     1935,
+     1608,
+     1961,
+     1636
+    ],
+    "r2c13": [
+     1961,
+     1608,
+     1986,
+     1636
+    ],
+    "r3c1": [
+     1626,
+     1633,
+     1654,
+     1660
+    ],
+    "r3c2": [
+     1653,
+     1633,
+     1682,
+     1660
+    ],
+    "r3c3": [
+     1682,
+     1633,
+     1710,
+     1660
+    ],
+    "r3c4": [
+     1710,
+     1633,
+     1739,
+     1660
+    ],
+    "r3c5": [
+     1739,
+     1633,
+     1767,
+     1660
+    ],
+    "r3c6": [
+     1767,
+     1633,
+     1796,
+     1661
+    ],
+    "r3c7": [
+     1796,
+     1634,
+     1825,
+     1661
+    ],
+    "r3c8": [
+     1825,
+     1634,
+     1853,
+     1661
+    ],
+    "r3c9": [
+     1853,
+     1634,
+     1881,
+     1662
+    ],
+    "r3c10": [
+     1881,
+     1635,
+     1908,
+     1662
+    ],
+    "r3c11": [
+     1908,
+     1635,
+     1935,
+     1662
+    ],
+    "r3c12": [
+     1935,
+     1635,
+     1961,
+     1663
+    ],
+    "r3c13": [
+     1961,
+     1636,
+     1986,
+     1663
+    ],
+    "r4c1": [
+     1626,
+     1660,
+     1653,
+     1687
+    ],
+    "r4c2": [
+     1653,
+     1660,
+     1682,
+     1687
+    ],
+    "r4c3": [
+     1681,
+     1660,
+     1710,
+     1687
+    ],
+    "r4c4": [
+     1710,
+     1660,
+     1739,
+     1687
+    ],
+    "r4c5": [
+     1738,
+     1660,
+     1767,
+     1687
+    ],
+    "r4c6": [
+     1767,
+     1660,
+     1796,
+     1687
+    ],
+    "r4c7": [
+     1796,
+     1661,
+     1825,
+     1688
+    ],
+    "r4c8": [
+     1824,
+     1661,
+     1853,
+     1688
+    ],
+    "r4c9": [
+     1853,
+     1661,
+     1881,
+     1689
+    ],
+    "r4c10": [
+     1881,
+     1662,
+     1908,
+     1689
+    ],
+    "r4c11": [
+     1908,
+     1662,
+     1935,
+     1689
+    ],
+    "r4c12": [
+     1935,
+     1662,
+     1961,
+     1689
+    ],
+    "r4c13": [
+     1961,
+     1663,
+     1986,
+     1689
+    ],
+    "r5c1": [
+     1626,
+     1687,
+     1653,
+     1713
+    ],
+    "r5c2": [
+     1653,
+     1687,
+     1681,
+     1713
+    ],
+    "r5c3": [
+     1681,
+     1687,
+     1710,
+     1713
+    ],
+    "r5c4": [
+     1710,
+     1687,
+     1738,
+     1714
+    ],
+    "r5c5": [
+     1738,
+     1687,
+     1767,
+     1714
+    ],
+    "r5c6": [
+     1767,
+     1687,
+     1796,
+     1714
+    ],
+    "r5c7": [
+     1796,
+     1687,
+     1824,
+     1714
+    ],
+    "r5c8": [
+     1824,
+     1688,
+     1853,
+     1715
+    ],
+    "r5c9": [
+     1853,
+     1688,
+     1881,
+     1715
+    ],
+    "r5c10": [
+     1880,
+     1689,
+     1908,
+     1715
+    ],
+    "r5c11": [
+     1908,
+     1689,
+     1935,
+     1716
+    ],
+    "r5c12": [
+     1935,
+     1689,
+     1961,
+     1716
+    ],
+    "r5c13": [
+     1961,
+     1689,
+     1986,
+     1716
+    ],
+    "r6c1": [
+     1625,
+     1713,
+     1653,
+     1740
+    ],
+    "r6c2": [
+     1653,
+     1713,
+     1681,
+     1740
+    ],
+    "r6c3": [
+     1681,
+     1713,
+     1710,
+     1740
+    ],
+    "r6c4": [
+     1709,
+     1713,
+     1738,
+     1740
+    ],
+    "r6c5": [
+     1738,
+     1714,
+     1767,
+     1740
+    ],
+    "r6c6": [
+     1767,
+     1714,
+     1796,
+     1741
+    ],
+    "r6c7": [
+     1795,
+     1714,
+     1824,
+     1741
+    ],
+    "r6c8": [
+     1824,
+     1714,
+     1853,
+     1741
+    ],
+    "r6c9": [
+     1852,
+     1715,
+     1880,
+     1742
+    ],
+    "r6c10": [
+     1880,
+     1715,
+     1908,
+     1742
+    ],
+    "r6c11": [
+     1908,
+     1715,
+     1935,
+     1742
+    ],
+    "r6c12": [
+     1935,
+     1716,
+     1961,
+     1742
+    ],
+    "r6c13": [
+     1961,
+     1716,
+     1986,
+     1742
+    ],
+    "r7c1": [
+     1625,
+     1740,
+     1653,
+     1766
+    ],
+    "r7c2": [
+     1653,
+     1740,
+     1681,
+     1766
+    ],
+    "r7c3": [
+     1681,
+     1740,
+     1709,
+     1766
+    ],
+    "r7c4": [
+     1709,
+     1740,
+     1738,
+     1767
+    ],
+    "r7c5": [
+     1738,
+     1740,
+     1767,
+     1767
+    ],
+    "r7c6": [
+     1767,
+     1740,
+     1795,
+     1767
+    ],
+    "r7c7": [
+     1795,
+     1741,
+     1824,
+     1768
+    ],
+    "r7c8": [
+     1824,
+     1741,
+     1852,
+     1768
+    ],
+    "r7c9": [
+     1852,
+     1741,
+     1880,
+     1768
+    ],
+    "r7c10": [
+     1880,
+     1742,
+     1908,
+     1768
+    ],
+    "r7c11": [
+     1908,
+     1742,
+     1935,
+     1769
+    ],
+    "r7c12": [
+     1934,
+     1742,
+     1961,
+     1769
+    ],
+    "r7c13": [
+     1960,
+     1742,
+     1986,
+     1769
+    ],
+    "r8c1": [
+     1625,
+     1766,
+     1653,
+     1793
+    ],
+    "r8c2": [
+     1653,
+     1766,
+     1681,
+     1793
+    ],
+    "r8c3": [
+     1681,
+     1766,
+     1709,
+     1793
+    ],
+    "r8c4": [
+     1709,
+     1766,
+     1738,
+     1793
+    ],
+    "r8c5": [
+     1738,
+     1767,
+     1767,
+     1793
+    ],
+    "r8c6": [
+     1766,
+     1767,
+     1795,
+     1794
+    ],
+    "r8c7": [
+     1795,
+     1767,
+     1824,
+     1794
+    ],
+    "r8c8": [
+     1824,
+     1768,
+     1852,
+     1794
+    ],
+    "r8c9": [
+     1852,
+     1768,
+     1880,
+     1795
+    ],
+    "r8c10": [
+     1880,
+     1768,
+     1908,
+     1795
+    ],
+    "r8c11": [
+     1907,
+     1768,
+     1934,
+     1795
+    ],
+    "r8c12": [
+     1934,
+     1769,
+     1960,
+     1795
+    ],
+    "r8c13": [
+     1960,
+     1769,
+     1986,
+     1795
+    ],
+    "r9c1": [
+     1625,
+     1793,
+     1653,
+     1820
+    ],
+    "r9c2": [
+     1653,
+     1793,
+     1681,
+     1820
+    ],
+    "r9c3": [
+     1680,
+     1793,
+     1709,
+     1820
+    ],
+    "r9c4": [
+     1709,
+     1793,
+     1738,
+     1820
+    ],
+    "r9c5": [
+     1737,
+     1793,
+     1766,
+     1820
+    ],
+    "r9c6": [
+     1766,
+     1793,
+     1795,
+     1820
+    ],
+    "r9c7": [
+     1795,
+     1794,
+     1824,
+     1821
+    ],
+    "r9c8": [
+     1823,
+     1794,
+     1852,
+     1821
+    ],
+    "r9c9": [
+     1852,
+     1794,
+     1880,
+     1821
+    ],
+    "r9c10": [
+     1880,
+     1795,
+     1907,
+     1822
+    ],
+    "r9c11": [
+     1907,
+     1795,
+     1934,
+     1822
+    ],
+    "r9c12": [
+     1934,
+     1795,
+     1960,
+     1822
+    ],
+    "r9c13": [
+     1960,
+     1795,
+     1985,
+     1822
+    ],
+    "r10c1": [
+     1625,
+     1820,
+     1653,
+     1846
+    ],
+    "r10c2": [
+     1652,
+     1820,
+     1680,
+     1846
+    ],
+    "r10c3": [
+     1680,
+     1820,
+     1709,
+     1846
+    ],
+    "r10c4": [
+     1709,
+     1820,
+     1737,
+     1847
+    ],
+    "r10c5": [
+     1737,
+     1820,
+     1766,
+     1847
+    ],
+    "r10c6": [
+     1766,
+     1820,
+     1795,
+     1847
+    ],
+    "r10c7": [
+     1794,
+     1820,
+     1823,
+     1848
+    ],
+    "r10c8": [
+     1823,
+     1821,
+     1852,
+     1848
+    ],
+    "r10c9": [
+     1851,
+     1821,
+     1880,
+     1848
+    ],
+    "r10c10": [
+     1879,
+     1821,
+     1907,
+     1848
+    ],
+    "r10c11": [
+     1907,
+     1822,
+     1934,
+     1849
+    ],
+    "r10c12": [
+     1934,
+     1822,
+     1960,
+     1849
+    ],
+    "r10c13": [
+     1960,
+     1822,
+     1985,
+     1849
+    ],
+    "r11c1": [
+     1625,
+     1846,
+     1652,
+     1873
+    ],
+    "r11c2": [
+     1652,
+     1846,
+     1680,
+     1873
+    ],
+    "r11c3": [
+     1680,
+     1846,
+     1709,
+     1873
+    ],
+    "r11c4": [
+     1708,
+     1846,
+     1737,
+     1874
+    ],
+    "r11c5": [
+     1737,
+     1847,
+     1766,
+     1874
+    ],
+    "r11c6": [
+     1766,
+     1847,
+     1794,
+     1874
+    ],
+    "r11c7": [
+     1794,
+     1847,
+     1823,
+     1875
+    ],
+    "r11c8": [
+     1823,
+     1848,
+     1851,
+     1875
+    ],
+    "r11c9": [
+     1851,
+     1848,
+     1879,
+     1875
+    ],
+    "r11c10": [
+     1879,
+     1848,
+     1907,
+     1875
+    ],
+    "r11c11": [
+     1906,
+     1848,
+     1934,
+     1876
+    ],
+    "r11c12": [
+     1933,
+     1849,
+     1960,
+     1876
+    ],
+    "r11c13": [
+     1959,
+     1849,
+     1985,
+     1876
+    ],
+    "r12c1": [
+     1625,
+     1873,
+     1652,
+     1901
+    ],
+    "r12c2": [
+     1652,
+     1873,
+     1680,
+     1901
+    ],
+    "r12c3": [
+     1680,
+     1873,
+     1708,
+     1901
+    ],
+    "r12c4": [
+     1708,
+     1873,
+     1737,
+     1901
+    ],
+    "r12c5": [
+     1737,
+     1874,
+     1766,
+     1901
+    ],
+    "r12c6": [
+     1765,
+     1874,
+     1794,
+     1901
+    ],
+    "r12c7": [
+     1794,
+     1874,
+     1823,
+     1902
+    ],
+    "r12c8": [
+     1822,
+     1875,
+     1851,
+     1902
+    ],
+    "r12c9": [
+     1851,
+     1875,
+     1879,
+     1902
+    ],
+    "r12c10": [
+     1879,
+     1875,
+     1906,
+     1903
+    ],
+    "r12c11": [
+     1906,
+     1875,
+     1933,
+     1903
+    ],
+    "r12c12": [
+     1933,
+     1876,
+     1959,
+     1903
+    ],
+    "r12c13": [
+     1959,
+     1876,
+     1985,
+     1903
+    ],
+    "r13c1": [
+     1625,
+     1901,
+     1652,
+     1928
+    ],
+    "r13c2": [
+     1652,
+     1901,
+     1680,
+     1928
+    ],
+    "r13c3": [
+     1680,
+     1901,
+     1708,
+     1928
+    ],
+    "r13c4": [
+     1708,
+     1901,
+     1737,
+     1929
+    ],
+    "r13c5": [
+     1737,
+     1901,
+     1765,
+     1929
+    ],
+    "r13c6": [
+     1765,
+     1901,
+     1794,
+     1929
+    ],
+    "r13c7": [
+     1794,
+     1901,
+     1822,
+     1929
+    ],
+    "r13c8": [
+     1822,
+     1902,
+     1851,
+     1930
+    ],
+    "r13c9": [
+     1850,
+     1902,
+     1879,
+     1930
+    ],
+    "r13c10": [
+     1878,
+     1902,
+     1906,
+     1930
+    ],
+    "r13c11": [
+     1906,
+     1903,
+     1933,
+     1930
+    ],
+    "r13c12": [
+     1933,
+     1903,
+     1959,
+     1930
+    ],
+    "r13c13": [
+     1959,
+     1903,
+     1985,
+     1930
+    ],
+    "r14c1": [
+     1625,
+     1928,
+     1652,
+     1956
+    ],
+    "r14c2": [
+     1652,
+     1928,
+     1680,
+     1956
+    ],
+    "r14c3": [
+     1680,
+     1928,
+     1708,
+     1956
+    ],
+    "r14c4": [
+     1708,
+     1928,
+     1737,
+     1956
+    ],
+    "r14c5": [
+     1736,
+     1929,
+     1765,
+     1957
+    ],
+    "r14c6": [
+     1765,
+     1929,
+     1794,
+     1957
+    ],
+    "r14c7": [
+     1794,
+     1929,
+     1822,
+     1957
+    ],
+    "r14c8": [
+     1822,
+     1929,
+     1850,
+     1958
+    ],
+    "r14c9": [
+     1850,
+     1930,
+     1878,
+     1958
+    ],
+    "r14c10": [
+     1878,
+     1930,
+     1906,
+     1958
+    ],
+    "r14c11": [
+     1906,
+     1930,
+     1933,
+     1958
+    ],
+    "r14c12": [
+     1932,
+     1930,
+     1959,
+     1958
+    ],
+    "r14c13": [
+     1959,
+     1930,
+     1984,
+     1958
+    ],
+    "r15c1": [
+     1625,
+     1956,
+     1652,
+     1985
+    ],
+    "r15c2": [
+     1652,
+     1956,
+     1680,
+     1985
+    ],
+    "r15c3": [
+     1680,
+     1956,
+     1708,
+     1985
+    ],
+    "r15c4": [
+     1708,
+     1956,
+     1736,
+     1985
+    ],
+    "r15c5": [
+     1736,
+     1956,
+     1765,
+     1985
+    ],
+    "r15c6": [
+     1765,
+     1957,
+     1794,
+     1985
+    ],
+    "r15c7": [
+     1793,
+     1957,
+     1822,
+     1986
+    ],
+    "r15c8": [
+     1822,
+     1957,
+     1850,
+     1986
+    ],
+    "r15c9": [
+     1850,
+     1958,
+     1878,
+     1986
+    ],
+    "r15c10": [
+     1878,
+     1958,
+     1906,
+     1987
+    ],
+    "r15c11": [
+     1905,
+     1958,
+     1932,
+     1987
+    ],
+    "r15c12": [
+     1932,
+     1958,
+     1959,
+     1987
+    ],
+    "r15c13": [
+     1958,
+     1958,
+     1984,
+     1987
+    ]
+   }
+  }
+ }
+}

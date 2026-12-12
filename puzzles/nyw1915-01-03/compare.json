@@ -1,0 +1,84 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:13Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:b9bb7ae72e5ad052bea39f48b44cf54d1def5e3f57326878313887f55d45904e",
+  "readings/2.xd": "sha256:d73c39687f23f41f47a8b35f1cb8596669f1306d143298cfae052897093f5853"
+ },
+ "counts": {
+  "values": 1561,
+  "agreed": 1556,
+  "differ": 5,
+  "agreement": 0.9968,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 1521,
+    "agreed": 1518
+   },
+   "clue": {
+    "values": 36,
+    "agreed": 35
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "Paul West, author of the famous \"Bill\" stories, contributes today's cross word puzzle.",
+    "2": "Paul West, author of the famous \"Bill\" stories, contributes oday's cross word puzzle."
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r21c2",
+   "kind": "cell",
+   "values": {
+    "1": "P",
+    "2": "F"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r21c28",
+   "kind": "cell",
+   "values": {
+    "1": "E",
+    "2": "R"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r23c19",
+   "kind": "cell",
+   "values": {
+    "1": "D",
+    "2": "O"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A52",
+   "kind": "clue",
+   "values": {
+    "1": "Fruit of a citrus tree.",
+    "2": "Fruit of a citrus tree"
+   },
+   "settled": null
+  }
+ ]
+}

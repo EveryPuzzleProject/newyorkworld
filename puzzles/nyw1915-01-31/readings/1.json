@@ -1,0 +1,27 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:44db5abf9ae188e034e2f727a2915082144f14b7a9d4c7df97f909914caf43fa"
+ },
+ "tokens": 1444794,
+ "seconds": 233.3,
+ "made": "2026-12-12T04:38:36Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:39da0519a4b47e9f44c77e0485f476b387530ee0092cbece056201ea6c6be388",
+ "doubts": "sha256:1299d2998c8c1aa131c1b234eefa577ca3166db8d77f0c337a4179289d01f819",
+ "notes": "GRID: 14x14 (73 letter squares), counted from the scan after rotating the diamond lattice 45 degrees clockwise.\nNUMBER: none\nKey used: none: no solution page in the folder (the text says the solution comes after the \"N\" chapter); every letter square is `.`.\n\n- The puzzle is the \"U\" of a three-week \"F-U-N\" series; the grid is a U of diamond-shaped squares with a panel lettered FUN'S / CROSS / WORD / PUZZLE / CAN / YOU / SOLVE / IT? inside the U.\n- Words run diagonally on the page. Clues read from lower-left to upper-right (e.g. 3-2, 5-4) or from upper-left to lower-right (e.g. 1-6, 3-8). I rotated the page 45 degrees clockwise so both read normally: up-right words are Across, down-right words are Down. Another reader may have the transpose.\n- The shaded half-diamonds at the frame's edges (and under the panel) are not squares; written `_`. The panel's area is `_`.\n- Mapped each printed number to its square by its position on the page; every printed pair names the two ends of exactly one word, and every word has a clue. No unclued words.\n- Printed numbers 3 and 9 in this face look like 8; read as 3 / 9 by position (3-2, 3-8, 9-40).\n- No byline.\n- Numbering checked with a script (work/check.py), modern numbering per WORLD.md.\n\nSELF-CHECK: grid 14x14 rectangular; 34 slots (17 across, 17 down) = 34 clues, each clue label matches a slot start in the modern numbering, each has a ^Printed line; no answers (no key).\n",
+ "usage": {
+  "input": 30,
+  "output": 23028,
+  "cache_read": 1344098,
+  "cache_write": 77638
+ },
+ "dollars": 1.1177,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abeb54f60e17feaad.jsonl): every model call's usage, at list prices"
+}

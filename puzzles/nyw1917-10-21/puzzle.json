@@ -1,0 +1,327 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-10-21",
+ "publication": "nyw",
+ "issue": "1917-10-21",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-10-21",
+   "scan": "boston-globe-1917-10-21",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_10_21_58.jpg",
+   "paper": "boston-globe",
+   "date": "1917-10-21",
+   "page": "58",
+   "url": "https://www.newspapers.com/image/430918356/",
+   "how": "printings.tsv: The_Boston_Globe_1917_10_21_58.jpg is World No. 201 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); )"
+  },
+  {
+   "source": "folder:boston-globe-1917-10-28",
+   "scan": "boston-globe-1917-10-28",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_10_28_59.jpg",
+   "paper": "boston-globe",
+   "date": "1917-10-28",
+   "page": "59",
+   "url": "https://www.newspapers.com/image/430919167/",
+   "how": "links.tsv: The_Boston_Globe_1917_10_28_59.jpg answers The_Boston_Globe_1917_10_21_58.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 201,
+  "date_inferred": "1917-10-21",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: 3 sections (upper, middle, lower) of separate cross/plus-shaped word units joined by rows",
+  "copies": [
+   "The_Boston_Globe_1917_10_21_58.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_10_28_59.jpg",
+  "solution_how": "links.tsv: The_Boston_Globe_1917_10_28_59.jpg answers The_Boston_Globe_1917_10_21_58.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:30Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 201: grid The_Boston_Globe_1917_10_21_58.jpg, key The_Boston_Globe_1917_10_28_59.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:47Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "500 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:50Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 32, loose 28, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:50Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:50Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is three sections (Upper, Middle, Lower), each numbered from 1 and clued in its own list; printed numbers repeat across sections, so the ^Printed pairs are only unique within a section",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: figure is three sections (Upper, Middle, Lower), each numbered from 1 and clued in its own list; printed numbers repeat across sections, so the ^Printed pairs are only unique within a section"
+  ],
+  "waits": [
+   "no box on the page for 4 clue(s): A34, A34^Printed, D22, D22^Printed",
+   "clue:A15: reading 1 proposes 'devoir.' be corrected to 'devour.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r1c21"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A15",
+    "printed": "devoir.",
+    "meant": "devour.",
+    "by": "reading 1",
+    "why": "misprint? 'devoir' clearly printed; answer EAT",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r10c4",
+    "reading": 1,
+    "where": "cell r10c4",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A",
+    "why": "misprint? key prints BAR for 'Bleat.' (BAA); R is clear in the key"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 1,
+    "where": "A15",
+    "wrote": "To devoir.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To devour.",
+    "why": "misprint? 'devoir' clearly printed; answer EAT"
+   },
+   {
+    "value": "cell:r1c21",
+    "reading": 1,
+    "where": "cell r1c21",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "letter blotted in key; B fits BEAMING"
+   },
+   {
+    "value": "clue:A56^Printed",
+    "reading": 1,
+    "where": "A56^Printed",
+    "wrote": "27-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "27-23",
+    "why": "last digit of label smudged"
+   },
+   {
+    "value": "clue:A19^Printed",
+    "reading": 1,
+    "where": "A19^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label faint, last digit broken"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "22x17",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "figure is three sections (Upper, Middle, Lower), each numbered from 1 and clued in its own list; printed numbers repeat across sections, so the ^Printed pairs are only unique within a section"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 2,
+    "where": "A15",
+    "wrote": "To devoir.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To devour.",
+    "why": "misprint?"
+   },
+   {
+    "value": "cell:r10c4",
+    "reading": 2,
+    "where": "cell r10c4",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A",
+    "why": "misprint? key prints BAR for \"Bleat.\" (BAA); cell is the last letter of D29"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A15",
+    "why": "reading 1 proposes 'devoir.' be corrected to 'devour.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c6": 2,
+   "r1c10": 3,
+   "r1c11": 4,
+   "r1c12": 5,
+   "r1c17": 6,
+   "r1c21": 7,
+   "r2c1": 8,
+   "r2c5": 9,
+   "r2c11": 10,
+   "r2c16": 11,
+   "r2c20": 12,
+   "r3c11": 13,
+   "r4c1": 14,
+   "r4c5": 15,
+   "r4c10": 16,
+   "r4c16": 17,
+   "r4c20": 18,
+   "r6c1": 19,
+   "r6c5": 20,
+   "r6c9": 21,
+   "r6c10": 22,
+   "r6c13": 23,
+   "r6c16": 24,
+   "r6c20": 25,
+   "r7c10": 26,
+   "r7c11": 27,
+   "r7c12": 28,
+   "r8c4": 29,
+   "r8c9": 30,
+   "r8c19": 31,
+   "r9c1": 32,
+   "r9c16": 33,
+   "r10c9": 34,
+   "r10c11": 35,
+   "r10c12": 36,
+   "r11c2": 37,
+   "r11c6": 38,
+   "r11c10": 39,
+   "r11c17": 40,
+   "r11c21": 41,
+   "r12c1": 42,
+   "r12c5": 43,
+   "r12c9": 44,
+   "r12c13": 45,
+   "r12c16": 46,
+   "r12c20": 47,
+   "r14c1": 48,
+   "r14c5": 49,
+   "r14c10": 50,
+   "r14c11": 51,
+   "r14c12": 52,
+   "r14c16": 53,
+   "r14c20": 54,
+   "r15c11": 55,
+   "r16c1": 56,
+   "r16c5": 57,
+   "r16c11": 58,
+   "r16c16": 59,
+   "r16c20": 60,
+   "r17c10": 61
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:57ee25e255569af165218b97f02c3f334360b2cf56cc5c4485399d186d0b7741",
+  "inputs": {
+   "readings/1.xd": "sha256:9fb17590117d10144453eb91ab3b730cf1d8b687007c002ae6820f9c9b5092c7",
+   "readings/1.doubts.tsv": "sha256:84a5785925c2e4792d205f05d32d31ea8f1a5a89ffa68913de16d758b9ca6c2e",
+   "readings/2.xd": "sha256:9fb17590117d10144453eb91ab3b730cf1d8b687007c002ae6820f9c9b5092c7",
+   "readings/2.doubts.tsv": "sha256:b09678d59d823954e17313cdba090edae01a3744a26d231b0cb35b462bdc48fa",
+   "compare.json": "sha256:7c7428f4008de4bf375a9981508fd4627cf6f5014b74a739ed42d4436c655eb6",
+   "trace.json": "sha256:440de7d7f543a34d84c4035e795e426d087d0992c0e30c28ef7ae6cd26e01a77",
+   "checks.json": "sha256:85fadcb35b5dce1dd81e4a5f1a8300955bfed114512ae342a5cea7ba7ccd7435",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

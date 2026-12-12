@@ -1,0 +1,411 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-12-30",
+ "publication": "nyw",
+ "issue": "1917-12-30",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-12-30",
+   "scan": "boston-globe-1917-12-30",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_12_30_38.jpg",
+   "paper": "boston-globe",
+   "date": "1917-12-30",
+   "page": "38",
+   "url": "https://www.newspapers.com/image/430843318/",
+   "how": "printings.tsv: The_Boston_Globe_1917_12_30_38.jpg is World No. 211 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); )"
+  },
+  {
+   "source": "folder:boston-globe-1918-01-06",
+   "scan": "boston-globe-1918-01-06",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1918_01_06_38.jpg",
+   "paper": "boston-globe",
+   "date": "1918-01-06",
+   "page": "38",
+   "url": "https://www.newspapers.com/image/430646928/",
+   "how": "the printed pointer: The_Boston_Globe_1918_01_06_38.jpg, boston-globe 1918-01-06, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE; 15 wide”), the next Sunday after The_Boston_Globe_1917_12_30_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 211,
+  "date_inferred": "1917-12-30",
+  "number_printed": "",
+  "heading": "CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square, diamond-style 15 wide x 15 tall",
+  "copies": [
+   "The_Boston_Globe_1917_12_30_38.jpg"
+  ],
+  "solution": "The_Boston_Globe_1918_01_06_38.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1918_01_06_38.jpg, boston-globe 1918-01-06, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE; 15 wide”), the next Sunday after The_Boston_Globe_1917_12_30_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:33Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 211: grid The_Boston_Globe_1917_12_30_38.jpg, key The_Boston_Globe_1918_01_06_38.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:22Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:46:23Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "375 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:46:27Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 54, loose 20, page only 0; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:46:27Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:46:27Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-12T09:00:15Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1917-12-30 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1917; edition made, manifest held (not-published: the edition of the batch nyw-1917 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "cell:r4c7",
+   "clue:A27"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A19",
+    "printed": "negatvie",
+    "meant": "negative",
+    "by": "reading 1",
+    "why": "misprint? letters transposed as printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "A negatvie answer.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A negative answer.",
+    "why": "misprint? letters transposed as printed"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 1,
+    "where": "A27",
+    "wrote": "Substance which composes a tree.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Suostance which composes a tree.",
+    "why": "broken type: the b prints like o, only a faint trace of its stem"
+   },
+   {
+    "value": "cell:r4c7",
+    "reading": 1,
+    "where": "cell r4c7",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter damaged, prints like a + ; NAILING and RAIN"
+   },
+   {
+    "value": "cell:r8c4",
+    "reading": 1,
+    "where": "cell r8c4",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter blotted (GILT)"
+   },
+   {
+    "value": "cell:r2c9",
+    "reading": 1,
+    "where": "cell r2c9",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter faint (RAT)"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "A negatvie answer.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A negative answer.",
+    "why": "misprint? letters printed \"negatvie\""
+   },
+   {
+    "value": "clue:A27",
+    "reading": 2,
+    "where": "A27",
+    "wrote": "Substance which composes a tree.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Suostance which composes a tree.",
+    "why": "third letter prints like \"o\" (broken b without ascender?)"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 2,
+    "where": "A34",
+    "wrote": "Sorrowful.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "u of \"ful\" broken/smudged"
+   },
+   {
+    "value": "cell:r4c7",
+    "reading": 2,
+    "where": "cell r4c7",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "T",
+    "why": "key letter blotted, prints like \"+\""
+   },
+   {
+    "value": "cell:r8c4",
+    "reading": 2,
+    "where": "cell r8c4",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter blotted (\"T.\")"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c8": 5,
+   "r1c11": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r2c1": 11,
+   "r2c7": 12,
+   "r2c9": 13,
+   "r2c12": 14,
+   "r3c1": 15,
+   "r3c6": 16,
+   "r3c10": 17,
+   "r3c13": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c11": 21,
+   "r4c14": 22,
+   "r5c4": 23,
+   "r5c9": 24,
+   "r5c12": 25,
+   "r6c3": 26,
+   "r6c10": 27,
+   "r6c13": 28,
+   "r7c2": 29,
+   "r7c8": 30,
+   "r7c11": 31,
+   "r7c14": 32,
+   "r8c1": 33,
+   "r8c7": 34,
+   "r8c12": 35,
+   "r9c2": 36,
+   "r9c5": 37,
+   "r9c11": 38,
+   "r10c3": 39,
+   "r10c6": 40,
+   "r10c10": 41,
+   "r11c1": 42,
+   "r11c4": 43,
+   "r11c7": 44,
+   "r11c9": 45,
+   "r11c15": 46,
+   "r12c1": 47,
+   "r12c2": 48,
+   "r12c5": 49,
+   "r12c8": 50,
+   "r12c14": 51,
+   "r13c1": 52,
+   "r13c3": 53,
+   "r13c6": 54,
+   "r13c13": 55,
+   "r14c1": 56,
+   "r14c4": 57,
+   "r14c7": 58,
+   "r14c12": 59,
+   "r15c1": 60,
+   "r15c11": 61
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:abed95672b9a3be65ae81cf1e91e567d2c0c899ee1aa7fcb285eae39caa8ded5",
+  "inputs": {
+   "readings/1.xd": "sha256:09f2b98206e6d65b789e3d5f74bb70bd092f19a114dc1a2b48ce2d0d0c0741b1",
+   "readings/1.doubts.tsv": "sha256:afaf2a7e95ba0db6091bbe6d953ce29abc7a2719552853cb299fb7f226a6ecf6",
+   "readings/2.xd": "sha256:09f2b98206e6d65b789e3d5f74bb70bd092f19a114dc1a2b48ce2d0d0c0741b1",
+   "readings/2.doubts.tsv": "sha256:d41cb5d3a1c6da4f8449b9b54a8b8704834850af43918294a8d48492c3a2dc92",
+   "compare.json": "sha256:311c25555c9d6590196b43fc791bd74a472ca78235b803d7c86c57c52019316b",
+   "trace.json": "sha256:a821fdd5269381bf7e7a1cd5598a5b3957bf25e4cbb86f1b6eb80a3ec3207b6c",
+   "checks.json": "sha256:43761898773c85a4dbe0d88148fc1bb8954d53401fca57d455e40b5e3bdf78a8",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-12T09:00:15Z",
+  "xdid": "nyw1917-12-30",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "nyw-1917",
+  "xd": "xd/nyw1917-12-30.xd",
+  "xd_sha256": "sha256:32614982d9bb0c30c2f4c9b207d5736bb608f13274173296719f6c2de088a384",
+  "xd_fp": "0e32331fd033",
+  "transcription": "sha256:abed95672b9a3be65ae81cf1e91e567d2c0c899ee1aa7fcb285eae39caa8ded5",
+  "headers": [
+   {
+    "header": "Title",
+    "value": "FUN's Cross-Word Puzzle",
+    "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+   },
+   {
+    "header": "Copyright",
+    "value": "New York World",
+    "from": "the series (FUN, the New York World's Sunday supplement)"
+   },
+   {
+    "header": "Date",
+    "value": "1917-12-30",
+    "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+   },
+   {
+    "header": "Number",
+    "value": "211",
+    "from": "printings.tsv world_no (the World's series number)"
+   },
+   {
+    "header": "Description",
+    "value": "Square, diamond-style 15 wide x 15 tall.",
+    "from": "printings.tsv shape (hand-indexed from the page)"
+   },
+   {
+    "header": "Source",
+    "value": "Boston Globe, 1917-12-30, p. 38",
+    "from": "puzzle.json pages: the grid page (pages/The_Boston_Globe_1917_12_30_38.jpg)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "Boston Globe, 1918-01-06, p. 38",
+    "from": "puzzle.json pages: the solution page (pages/The_Boston_Globe_1918_01_06_38.jpg)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/nyw1917-12-30.xd",
+   "sha256": "32614982d9bb0c30c2f4c9b207d5736bb608f13274173296719f6c2de088a384",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch nyw-1917 has not been published",
+   "updated_at": "2026-12-12"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g062d10b",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
+}

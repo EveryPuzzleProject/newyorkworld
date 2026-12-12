@@ -1,0 +1,115 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T06:57:13Z",
+ "inputs": {
+  "readings/1.xd": "sha256:ea1ed99f43e0d72fb1856020821e8a1b25f9c9831b6d2015fc4d0190f7a835b0",
+  "readings/2.xd": "sha256:512e6152cb58d707775bf9bf6db7322a5472f0b53dc3c201f461df55c9dd8849",
+  "compare.json": "sha256:826c42902db21abdcc3331ca1c5876ab689037ec0e8ab76ee9ff3915d95981ac",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:3212099b73e80d7258197ea6791049fe044d60b68f3aa8a9acb4a157debf14ac"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (4 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 4,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "33 clues for 34 slots; no clue for D3"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 33 clues for 34 slots; no ^Printed clue for D3"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A girl's name.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "33 clues for 34 slots; no clue for D3"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 33 clues for 34 slots; no ^Printed clue for D3"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "33 clues for 34 slots; no clue for D11"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 33 clues for 34 slots; no ^Printed clue for D11"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

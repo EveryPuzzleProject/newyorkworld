@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:43:25Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:9665f5c86c9e1dc6dc68d7bdaca7aaee9e337e86247e4c274d29d8b0c1145258",
+  "readings/2.xd": "sha256:19e678e7d871d1591c490a0756acdded19789f3edf3cb0dfec4f11bfb56b7977"
+ },
+ "counts": {
+  "values": 555,
+  "agreed": 552,
+  "differ": 3,
+  "agreement": 0.9946,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 361,
+    "agreed": 361
+   },
+   "clue": {
+    "values": 192,
+    "agreed": 189
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A50",
+   "kind": "clue",
+   "values": {
+    "1": "A resemblance.",
+    "2": "A sycophant."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:A64",
+   "kind": "clue",
+   "values": {
+    "1": "Worn on arms and ankles.",
+    "2": "Wore on arms and ankles."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:A80",
+   "kind": "clue",
+   "values": {
+    "1": "A pause.",
+    "2": "A name."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

@@ -1,0 +1,6940 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-12T08:44:52Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:570cc05df834b23ed9d3e105cb3f48e99f174bc334d849e1d861702eaf55b0f1",
+  "readings/2.xd": "sha256:73edc5feb385a04642af0716508c17811e08b409fc885b5cc19c194b07bce2d2",
+  "puzzle.json#pages": "sha256:da2827d9a3478a70828b623a562321f115d4d12ad3eb790a79a5a3675ec72908"
+ },
+ "pages": {
+  "boston-globe-1917-07-08/0": "ocr record ocr/4 8dfdd8dba1aa"
+ },
+ "counts": {
+  "clues": {
+   "tight": 109,
+   "loose": 30,
+   "page": 1
+  },
+  "headers": {
+   "tight": 1,
+   "loose": 0,
+   "page": 0
+  },
+  "squares": {
+   "grid": "page",
+   "solution": "page"
+  }
+ },
+ "seconds": 5.11,
+ "values": {
+  "clue:A1": {
+   "status": "none",
+   "score": 0.5,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "12",
+   "aligned_text": "1-2 Past.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A3": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.317,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2224,
+      2961,
+      2335,
+      2981
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "The whole.",
+   "aligned_text": "3-4 The whole.",
+   "tightness": "tight"
+  },
+  "clue:A5": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.673,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2224,
+      2977,
+      2398,
+      2997
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "To bark as a dog.",
+   "aligned_text": "5-6 To bark as a dog.",
+   "tightness": "tight"
+  },
+  "clue:A7": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.511,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2222,
+      2991,
+      2330,
+      3018
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A sphere.",
+   "aligned_text": "7-8 A sphere.",
+   "tightness": "tight"
+  },
+  "clue:A9": {
+   "status": "high",
+   "score": 0.959,
+   "margin": 0.093,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2218,
+      3001,
+      2560,
+      3044
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A rule of action established by | authority.",
+   "aligned_text": "9-10 A rule of action established by authority.",
+   "tightness": "tight"
+  },
+  "clue:A11": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3036,
+      2354,
+      3061
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11-12 | To feel pain.",
+   "aligned_text": "11-12 To feel pain.",
+   "tightness": "tight"
+  },
+  "clue:A12": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3051,
+      2364,
+      3076
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13-14 | Frozen water.",
+   "aligned_text": "13-14 Frozen water.",
+   "tightness": "tight"
+  },
+  "clue:A13": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3067,
+      2326,
+      3092
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-16 | A melody.",
+   "aligned_text": "15-16 A melody.",
+   "tightness": "loose"
+  },
+  "clue:A14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3083,
+      2407,
+      3106
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17-18 | A tailless monkey.",
+   "aligned_text": "17-18 A tailless monkey.",
+   "tightness": "tight"
+  },
+  "clue:A15": {
+   "status": "doubtful",
+   "score": 0.918,
+   "margin": 0.019,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3099,
+      2558,
+      3122
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-21 | Abbreviation of the name of a",
+   "aligned_text": "19-21 Abbreviation of the name of a State.",
+   "tightness": "loose"
+  },
+  "clue:A17": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3127,
+      2448,
+      3154
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-24 | To chew and swallow.",
+   "aligned_text": "22-24 To chew and swallow.",
+   "tightness": "tight"
+  },
+  "clue:A19": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3141,
+      2215,
+      3165
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2223,
+      3145,
+      2384,
+      3164
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25-27 | Somewhat dark.",
+   "aligned_text": "25-27 Somewhat dark.",
+   "tightness": "tight"
+  },
+  "clue:A21": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3159,
+      2348,
+      3179
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-30 | To instigate.",
+   "aligned_text": "28-30 To instigate.",
+   "tightness": "tight"
+  },
+  "clue:A23": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3175,
+      2367,
+      3195
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31-33 | A conjunction.",
+   "aligned_text": "31-33 A conjunction.",
+   "tightness": "tight"
+  },
+  "clue:A25": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3188,
+      2365,
+      3211
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "34-36 | A girl's name.",
+   "aligned_text": "34-36 A girl's name.",
+   "tightness": "tight"
+  },
+  "clue:A27": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3206,
+      2381,
+      3226
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37-39 | To lay a wager.",
+   "aligned_text": "37-39 To lay a wager.",
+   "tightness": "tight"
+  },
+  "clue:A29": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3221,
+      2412,
+      3245
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40-42 | A domestic animal.",
+   "aligned_text": "40-42 A domestic animal.",
+   "tightness": "tight"
+  },
+  "clue:A31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.05,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3234,
+      2556,
+      3272
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "43-45 | A texture of threads or thread- | like materials.",
+   "aligned_text": "43-45 A texture of threads or thread-like materials.",
+   "tightness": "tight"
+  },
+  "clue:A33": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.625,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2168,
+      3265,
+      2337,
+      3290
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46-48 | To hoot at.",
+   "aligned_text": "46-48 To hoot at.",
+   "tightness": "tight"
+  },
+  "clue:A35": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2168,
+      3280,
+      2391,
+      3304
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "49-50 | Self, personality.",
+   "aligned_text": "49-50 Self, personality.",
+   "tightness": "loose"
+  },
+  "clue:A36": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3297,
+      2354,
+      3318
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "51-52 | One or some.",
+   "aligned_text": "51-52 One or some.",
+   "tightness": "loose"
+  },
+  "clue:A37": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3312,
+      2215,
+      3333
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2224,
+      3313,
+      2389,
+      3332
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "53-54 | Reverential fear.",
+   "aligned_text": "53-54 Reverential fear.",
+   "tightness": "tight"
+  },
+  "clue:A38": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.105,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3323,
+      2478,
+      3351
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "55-56 | Part of the verb \"to be.\"",
+   "aligned_text": "55-56 Part of the verb \"to be.\"",
+   "tightness": "tight"
+  },
+  "clue:A39": {
+   "status": "none",
+   "score": 0.485,
+   "margin": 0.218,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3351,
+      2478,
+      3379
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57-59 | Two or",
+   "aligned_text": "57-59 To cry or bleat as a sheep.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A41": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3357,
+      2401,
+      3381
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "60-62 | To yelp as a dog.",
+   "aligned_text": "60-62 To yelp as a dog.",
+   "tightness": "tight"
+  },
+  "clue:A43": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3374,
+      2407,
+      3397
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "63-65 | The extreme limit.",
+   "aligned_text": "63-65 The extreme limit.",
+   "tightness": "tight"
+  },
+  "clue:A45": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3390,
+      2370,
+      3413
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "66-68 | A gentle blow.",
+   "aligned_text": "66-68 A gentle blow.",
+   "tightness": "tight"
+  },
+  "clue:A47": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3406,
+      2340,
+      3428
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "69-71 | In addition.",
+   "aligned_text": "69-71 In addition.",
+   "tightness": "tight"
+  },
+  "clue:A49": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3421,
+      2308,
+      3442
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "72-74 | Suitable.",
+   "aligned_text": "72-74 Suitable.",
+   "tightness": "tight"
+  },
+  "clue:A51": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3434,
+      2405,
+      3458
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "75-77 | A river in Ireland.",
+   "aligned_text": "75-77 A river in Ireland.",
+   "tightness": "loose"
+  },
+  "clue:A53": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.125,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3449,
+      2405,
+      3473
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "78-80 | To be indebted to.",
+   "aligned_text": "78-80 To be indebted to.",
+   "tightness": "tight"
+  },
+  "clue:A55": {
+   "status": "high",
+   "score": 0.918,
+   "margin": 0.076,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3464,
+      2557,
+      3492
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "81-83 | Not paired or matched with an-",
+   "aligned_text": "81-83 Not paired or matched with another.",
+   "tightness": "tight"
+  },
+  "clue:A57": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.1,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2165,
+      3496,
+      2445,
+      3517
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84-86 | A resinous substance.",
+   "aligned_text": "84-86 A resinous substance.",
+   "tightness": "tight"
+  },
+  "clue:A59": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3511,
+      2371,
+      3534
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "87-88 | A girl's name.",
+   "aligned_text": "87-88 A girl's name.",
+   "tightness": "loose"
+  },
+  "clue:A60": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3527,
+      2555,
+      3550
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "89-90 | A. pointed instrument for piercing.",
+   "aligned_text": "89-90 A pointed instrument for piercing.",
+   "tightness": "loose"
+  },
+  "clue:A61": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3543,
+      2337,
+      3566
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "91-92 | A pronoun.",
+   "aligned_text": "91-92 A pronoun.",
+   "tightness": "loose"
+  },
+  "clue:A62": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3559,
+      2275,
+      3580
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "93-94 | Cold.",
+   "aligned_text": "93-94 Cold.",
+   "tightness": "loose"
+  },
+  "clue:A63": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.075,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2163,
+      3575,
+      2392,
+      3598
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "96-97 | Part of the foot.",
+   "aligned_text": "95-97 Part of the foot.",
+   "tightness": "tight"
+  },
+  "clue:A65": {
+   "status": "high",
+   "score": 0.853,
+   "margin": 0.082,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3590,
+      2557,
+      3613
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "98-100 | A contest between States carrled",
+   "aligned_text": "98-100 A contest between States carried on by force.",
+   "tightness": "tight"
+  },
+  "clue:A67": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2159,
+      3623,
+      2226,
+      3643
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2219,
+      3623,
+      2389,
+      3643
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "101-103 | To cease to live.",
+   "aligned_text": "101-103 To cease to live.",
+   "tightness": "tight"
+  },
+  "clue:A69": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.05,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3636,
+      2415,
+      3659
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "104-106 A children's game.",
+   "aligned_text": "104-106 A children's game.",
+   "tightness": "tight"
+  },
+  "clue:A71": {
+   "status": "high",
+   "score": 0.921,
+   "margin": 0.642,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3652,
+      2558,
+      3677
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "107-109 A | measure | formerly | used for",
+   "aligned_text": "107-109 A measure formerly used for cloth.",
+   "tightness": "tight"
+  },
+  "clue:A73": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3682,
+      2302,
+      3707
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "110-112 Not on.",
+   "aligned_text": "110-112 Not on.",
+   "tightness": "tight"
+  },
+  "clue:A75": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.15,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3700,
+      2227,
+      3721
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2214,
+      3696,
+      2433,
+      3725
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "113-115 | The process of doing.",
+   "aligned_text": "113-115 The process of doing.",
+   "tightness": "tight"
+  },
+  "clue:A77": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2159,
+      3716,
+      2225,
+      3736
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2217,
+      3717,
+      2307,
+      3737
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "116-118 | A fairy.",
+   "aligned_text": "116-118 A fairy.",
+   "tightness": "tight"
+  },
+  "clue:A79": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.188,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2159,
+      3732,
+      2332,
+      3752
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "119-121 Not many.",
+   "aligned_text": "119-121 Not many.",
+   "tightness": "tight"
+  },
+  "clue:A81": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.077,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3745,
+      2333,
+      3769
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "122-124 A number.",
+   "aligned_text": "122-124 A number.",
+   "tightness": "tight"
+  },
+  "clue:A83": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3760,
+      2308,
+      3785
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "125-126 To Join.",
+   "aligned_text": "125-126 To join.",
+   "tightness": "loose"
+  },
+  "clue:A84": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.062,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3776,
+      2359,
+      3800
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "127-128 Same as over.",
+   "aligned_text": "127-128 Same as over.",
+   "tightness": "tight"
+  },
+  "clue:A85": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.062,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3792,
+      2365,
+      3816
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "129-130 Anger; wrath.",
+   "aligned_text": "129-130 Anger; wrath.",
+   "tightness": "tight"
+  },
+  "clue:A86": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2158,
+      3809,
+      2222,
+      3830
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2216,
+      3808,
+      2370,
+      3833
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "131-132 | A girl's name.",
+   "aligned_text": "131-132 A girl's name.",
+   "tightness": "tight"
+  },
+  "clue:A87": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3823,
+      2343,
+      3848
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "133-135 | To set free.",
+   "aligned_text": "133-135 To set free.",
+   "tightness": "tight"
+  },
+  "clue:A89": {
+   "status": "doubtful",
+   "score": 0.969,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3840,
+      2227,
+      3864
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2216,
+      3840,
+      2557,
+      3894
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "186-138 | A large inclosure in which Hive | animals are kept for public ex- | hibition.",
+   "aligned_text": "136-138 A large inclosure in which live animals are kept for public exhibition.",
+   "tightness": "loose"
+  },
+  "clue:A91": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.771,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3886,
+      2527,
+      3912
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "139-141 To furnish or fit with rigging.",
+   "aligned_text": "139-141 To furnish or fit with rigging.",
+   "tightness": "tight"
+  },
+  "clue:A93": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3901,
+      2223,
+      3924
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3611,
+      2799,
+      3634
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "142-144 | A period of time.",
+   "aligned_text": "142-144 A period of time.",
+   "tightness": "tight"
+  },
+  "clue:A95": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2154,
+      3917,
+      2554,
+      3943
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "145-147 A weapon for discharging arrows.",
+   "aligned_text": "145-147 A weapon for discharging arrows.",
+   "tightness": "tight"
+  },
+  "clue:A97": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.087,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3932,
+      2243,
+      3955
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2238,
+      3936,
+      2434,
+      3956
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "148-150 A | small social insect.",
+   "aligned_text": "148-150 A small social insect.",
+   "tightness": "tight"
+  },
+  "clue:A99": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.042,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3949,
+      2222,
+      3970
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2215,
+      3948,
+      2465,
+      3972
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "151-153 | The main vein of a leaf.",
+   "aligned_text": "151-153 The main vein of a leaf.",
+   "tightness": "loose"
+  },
+  "clue:A101": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3965,
+      2220,
+      3985
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2215,
+      3964,
+      2445,
+      3989
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "154-156 | To extend or lengthen.",
+   "aligned_text": "154-156 To extend or lengthen.",
+   "tightness": "tight"
+  },
+  "clue:A103": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.097,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3980,
+      2554,
+      4005
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "157-159 | A large tree valued for its timber.",
+   "aligned_text": "157-159 A large tree valued for its timber.",
+   "tightness": "tight"
+  },
+  "clue:A105": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3997,
+      2222,
+      4017
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2215,
+      3996,
+      2400,
+      4020
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "160-162 | To urge or solicit.",
+   "aligned_text": "160-162 To urge or solicit.",
+   "tightness": "tight"
+  },
+  "clue:A107": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2154,
+      4010,
+      2496,
+      4037
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "163-164 | A clinging evergreen plant.",
+   "aligned_text": "163-164 A clinging evergreen plant.",
+   "tightness": "loose"
+  },
+  "clue:A108": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.579,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2154,
+      4027,
+      2332,
+      4050
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "165-166 | Bad or evil.",
+   "aligned_text": "165-166 Bad or evil.",
+   "tightness": "tight"
+  },
+  "clue:A109": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.097,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2153,
+      4041,
+      2502,
+      4066
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "167-168 To possess or hold by right.",
+   "aligned_text": "167-168 To possess or hold by right.",
+   "tightness": "tight"
+  },
+  "clue:A110": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2557,
+      2919,
+      2770,
+      2944
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "169-170 A boy's name.",
+   "aligned_text": "169-170 A boy's name.",
+   "tightness": "loose"
+  },
+  "clue:A111": {
+   "status": "doubtful",
+   "score": 0.957,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2565,
+      2937,
+      2631,
+      2957
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2620,
+      2935,
+      2835,
+      2960
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "171-172 | Contraction or even.",
+   "aligned_text": "171-172 Contraction of even.",
+   "tightness": "loose"
+  },
+  "clue:A112": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2563,
+      2950,
+      2766,
+      2975
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "173-174 To flow back.",
+   "aligned_text": "173-174 To flow back.",
+   "tightness": "loose"
+  },
+  "clue:A113": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2563,
+      2964,
+      2746,
+      2991
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "175-176 Knowledge.",
+   "aligned_text": "175-176 Knowledge.",
+   "tightness": "tight"
+  },
+  "clue:A114": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2564,
+      2983,
+      2631,
+      3003
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2621,
+      2981,
+      2965,
+      3008
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "177-178 | A point or top of anything small.",
+   "aligned_text": "177-178 A point or top of anything small.",
+   "tightness": "loose"
+  },
+  "clue:A115": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2563,
+      2999,
+      2631,
+      3019
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      2997,
+      2965,
+      3038
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "179-180 | To dress skins, to make them | into leather.",
+   "aligned_text": "179-180 To dress skins, to make them into leather.",
+   "tightness": "loose"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 0.967,
+   "margin": 0.887,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2626,
+      3060,
+      2964,
+      3104
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "An exclamation expressive of sat- | isfaction or irony.",
+   "aligned_text": "1-19 An exclamation expressive of satisfaction or irony.",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.077,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3091,
+      2762,
+      3118
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-21 | A large tree.",
+   "aligned_text": "2-21 A large tree.",
+   "tightness": "tight"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 0.88,
+   "margin": 0.527,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3108,
+      2777,
+      3133
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A malt liquor.",
+   "aligned_text": "3-22 A malt liquor.",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.086,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3122,
+      2827,
+      3146
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-24 | Past tense of light.",
+   "aligned_text": "4-24 Past tense of light.",
+   "tightness": "tight"
+  },
+  "clue:D5": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.051,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3137,
+      2957,
+      3162
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-25 | An article of domestic furniture",
+   "aligned_text": "5-25 An article of domestic furniture",
+   "tightness": "tight"
+  },
+  "clue:D6": {
+   "status": "high",
+   "score": 0.919,
+   "margin": 0.386,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3154,
+      2841,
+      3176
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A large edible tuber.",
+   "aligned_text": "6-27 A large edible tuber.",
+   "tightness": "tight"
+  },
+  "clue:D7": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.032,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2580,
+      3167,
+      2962,
+      3192
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2643,
+      3183,
+      2853,
+      3208
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7-28 | Metal as extracted from the earth | in its natural state.",
+   "aligned_text": "7-28 Metal as extracted from the earth in its natural state.",
+   "tightness": "loose"
+  },
+  "clue:D8": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3198,
+      2707,
+      3219
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-30 | A sack.",
+   "aligned_text": "8-30 A sack.",
+   "tightness": "tight"
+  },
+  "clue:D9": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2579,
+      3213,
+      2737,
+      3237
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9-31 | A meadow.",
+   "aligned_text": "9-31 A meadow.",
+   "tightness": "tight"
+  },
+  "clue:D10": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.1,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3229,
+      2885,
+      3254
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-33 | A slang term for money.",
+   "aligned_text": "10-33 A slang term for money.",
+   "tightness": "tight"
+  },
+  "clue:D16": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.081,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3243,
+      2847,
+      3270
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-35 | The male of a sheep.",
+   "aligned_text": "20-35 The male of a sheep.",
+   "tightness": "tight"
+  },
+  "clue:D18": {
+   "status": "none",
+   "score": 0.4,
+   "margin": 0.114,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3270,
+      2847,
+      3333
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23-8",
+   "aligned_text": "23-38 Devoured.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D20": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.024,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3272,
+      2964,
+      3328
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-41 | A universal language claimed to | have the virtues of Volapuk and | Esperanto without their faults.",
+   "aligned_text": "26-41 A universal language claimed to have the virtues of Volapuk and Esperanto without their faults.",
+   "tightness": "loose"
+  },
+  "clue:D22": {
+   "status": "none",
+   "score": 0.474,
+   "margin": 0.34,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3270,
+      2847,
+      3333
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29-44 | To      ht | now",
+   "aligned_text": "29-44 To turn or guide to the right.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.105,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3333,
+      2621,
+      3354
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3333,
+      2862,
+      3358
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32-47 | A prefix meaning new.",
+   "aligned_text": "32-47 A prefix meaning new.",
+   "tightness": "tight"
+  },
+  "clue:D25": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3347,
+      2903,
+      3374
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "34-57 | A white priestly vestment.",
+   "aligned_text": "34-57 A white priestly vestment.",
+   "tightness": "tight"
+  },
+  "clue:D26": {
+   "status": "doubtful",
+   "score": 0.727,
+   "margin": 0.182,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3364,
+      2621,
+      3385
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36-59",
+   "aligned_text": "36-59 Yes.",
+   "tightness": "loose"
+  },
+  "clue:D27": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.75,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3378,
+      2762,
+      3403
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37-60 | A young lad.",
+   "aligned_text": "37-60 A young lad.",
+   "tightness": "tight"
+  },
+  "clue:D28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3391,
+      2896,
+      3420
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "39-62 | To strike or touch lightly.",
+   "aligned_text": "39-62 To strike or touch lightly.",
+   "tightness": "tight"
+  },
+  "clue:D29": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.125,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3410,
+      2622,
+      3430
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2627,
+      3408,
+      2814,
+      3436
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40-63 | To stain or color.",
+   "aligned_text": "40-63 To stain or color.",
+   "tightness": "tight"
+  },
+  "clue:D30": {
+   "status": "high",
+   "score": 0.906,
+   "margin": 0.073,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3420,
+      2966,
+      3454
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42-65 | To roam about in a purposeless",
+   "aligned_text": "42-65 To roam about in a purposeless manner.",
+   "tightness": "tight"
+  },
+  "clue:D31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3455,
+      2730,
+      3478
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "43-66 | To marry.",
+   "aligned_text": "43-66 To marry.",
+   "tightness": "tight"
+  },
+  "clue:D32": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2570,
+      3468,
+      2819,
+      3494
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "45-68 | Short for Barbara.",
+   "aligned_text": "45-68 Short for Barbara.",
+   "tightness": "tight"
+  },
+  "clue:D33": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.047,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3482,
+      2967,
+      3512
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2641,
+      3499,
+      2836,
+      3525
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46-69 | A Governor of a district in the | Turkish dominions.",
+   "aligned_text": "46-69 A Governor of a district in the Turkish dominions.",
+   "tightness": "loose"
+  },
+  "clue:D34": {
+   "status": "high",
+   "score": 0.914,
+   "margin": 0.405,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3514,
+      2874,
+      3556
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "48-71 | A grassy plant, the | which is used for food.",
+   "aligned_text": "48-71 A grassy plant, the grain of which is used for food.",
+   "tightness": "tight"
+  },
+  "clue:D40": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.071,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3545,
+      2964,
+      3574
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "58-73 | A small venomous snake of Egypt.",
+   "aligned_text": "58-73 A small venomous snake of Egypt.",
+   "tightness": "tight"
+  },
+  "clue:D42": {
+   "status": "high",
+   "score": 0.938,
+   "margin": 0.08,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2570,
+      3561,
+      2785,
+      3586
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "01-76 | Hail! Farewell.",
+   "aligned_text": "61-76 Hail! Farewell.",
+   "tightness": "tight"
+  },
+  "clue:D44": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3577,
+      2827,
+      3603
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "64-79 | At the present time.",
+   "aligned_text": "64-79 At the present time.",
+   "tightness": "tight"
+  },
+  "clue:D46": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3592,
+      2728,
+      3617
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "67-82 | To assist.",
+   "aligned_text": "67-82 To assist.",
+   "tightness": "loose"
+  },
+  "clue:D48": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": -0.2,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2213,
+      3902,
+      2395,
+      3927
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A perlod of time.",
+   "aligned_text": "70-85 A period of time.",
+   "tightness": "loose"
+  },
+  "clue:D49": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3625,
+      2681,
+      3646
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "72-95 | Skill.",
+   "aligned_text": "72-95 Skill.",
+   "tightness": "tight"
+  },
+  "clue:D50": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3639,
+      2763,
+      3666
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "74-97 | Used in golf.",
+   "aligned_text": "74-97 Used in golf.",
+   "tightness": "tight"
+  },
+  "clue:D51": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.074,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3655,
+      2927,
+      3682
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "75-98 | Condensed atmospheric vapor.",
+   "aligned_text": "75-98 Condensed atmospheric vapor.",
+   "tightness": "tight"
+  },
+  "clue:D52": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.128,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3671,
+      2628,
+      3692
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      3670,
+      2849,
+      3698
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "77-100 | The organ of hearing.",
+   "aligned_text": "77-100 The organ of hearing.",
+   "tightness": "tight"
+  },
+  "clue:D53": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3686,
+      2687,
+      3709
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "78-101 | Aged.",
+   "aligned_text": "78-101 Aged.",
+   "tightness": "tight"
+  },
+  "clue:D54": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3702,
+      2628,
+      3722
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      3701,
+      2822,
+      3726
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80-103 | The organ of sight.",
+   "aligned_text": "80-103 The organ of sight.",
+   "tightness": "tight"
+  },
+  "clue:D55": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.647,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3717,
+      2628,
+      3738
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2622,
+      3716,
+      2742,
+      3741
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "81-104 | Not within.",
+   "aligned_text": "81-104 Not within.",
+   "tightness": "tight"
+  },
+  "clue:D56": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.095,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3733,
+      2629,
+      3753
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      3731,
+      2857,
+      3757
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "83-106 | To work with a spade.",
+   "aligned_text": "83-106 To work with a spade.",
+   "tightness": "tight"
+  },
+  "clue:D57": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.098,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2569,
+      3746,
+      2829,
+      3772
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84-107 An alkaline solution.",
+   "aligned_text": "84-107 An alkaline solution.",
+   "tightness": "tight"
+  },
+  "clue:D58": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2570,
+      3761,
+      2964,
+      3800
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "86-109 Abbreviation for the name of a | State.",
+   "aligned_text": "86-109 Abbreviation for the name of a State.",
+   "tightness": "tight"
+  },
+  "clue:D64": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.758,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2569,
+      3791,
+      2892,
+      3821
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "96-111 A big, hulking, idle fellow.",
+   "aligned_text": "96-111 A big, hulking, idle fellow.",
+   "tightness": "tight"
+  },
+  "clue:D66": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2568,
+      3807,
+      2764,
+      3835
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "99-114 A curved line.",
+   "aligned_text": "99-114 A curved line.",
+   "tightness": "tight"
+  },
+  "clue:D68": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2560,
+      3823,
+      2965,
+      3864
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "102-117 Abbreviation for the name of a | State.",
+   "aligned_text": "102-117 Abbreviation for the name of a State.",
+   "tightness": "tight"
+  },
+  "clue:D70": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2561,
+      3854,
+      2672,
+      3880
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "105-120 Yes.",
+   "aligned_text": "105-120 Yes.",
+   "tightness": "tight"
+  },
+  "clue:D72": {
+   "status": "high",
+   "score": 0.972,
+   "margin": 0.782,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2555,
+      3870,
+      2962,
+      3911
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "108-123 The side toward which the win1 | blows.",
+   "aligned_text": "108-123 The side toward which the wind blows.",
+   "tightness": "tight"
+  },
+  "clue:D73": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.107,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2562,
+      3904,
+      2630,
+      3924
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2621,
+      3903,
+      2951,
+      3930
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "110-133 | An implement for rowing a boat.",
+   "aligned_text": "110-133 An implement for rowing a boat.",
+   "tightness": "tight"
+  },
+  "clue:D74": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.125,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      3916,
+      2829,
+      3947
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "112-135 A pet idea or hobby.",
+   "aligned_text": "112-135 A pet idea or hobby.",
+   "tightness": "tight"
+  },
+  "clue:D75": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2562,
+      3935,
+      2628,
+      3955
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2622,
+      3934,
+      2768,
+      3959
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "113-136 | A cutting tool.",
+   "aligned_text": "113-136 A cutting tool.",
+   "tightness": "tight"
+  },
+  "clue:D76": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.176,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2560,
+      3948,
+      2720,
+      3975
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "115-138 Likewise.",
+   "aligned_text": "115-138 Likewise.",
+   "tightness": "tight"
+  },
+  "clue:D77": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.704,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      3964,
+      2819,
+      3991
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "116-139 To commit an error.",
+   "aligned_text": "116-139 To commit an error.",
+   "tightness": "tight"
+  },
+  "clue:D78": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.704,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2557,
+      3980,
+      2821,
+      4008
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "118-141 A pear-shaped fruit.",
+   "aligned_text": "118-141 A pear-shaped fruit.",
+   "tightness": "tight"
+  },
+  "clue:D79": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.692,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      3996,
+      2812,
+      4024
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "119-142 Supplied with food.",
+   "aligned_text": "119-142 Supplied with food.",
+   "tightness": "tight"
+  },
+  "clue:D80": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.273,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      4012,
+      2701,
+      4038
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "121-144 A road.",
+   "aligned_text": "121-144 A road.",
+   "tightness": "tight"
+  },
+  "clue:D81": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.429,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      4027,
+      2690,
+      4053
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "122-145 A tag.",
+   "aligned_text": "122-145 A tag.",
+   "tightness": "tight"
+  },
+  "clue:D82": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.739,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2556,
+      4044,
+      2785,
+      4069
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "124-147 Recent in origin.",
+   "aligned_text": "124-147 Recent in origin.",
+   "tightness": "tight"
+  },
+  "clue:D88": {
+   "status": "high",
+   "score": 0.974,
+   "margin": 0.788,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2971,
+      3326,
+      3359,
+      3369
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "144-149 A house for the reception of trav- | elors.",
+   "aligned_text": "144-149 A house for the reception of travelers.",
+   "tightness": "tight"
+  },
+  "clue:D90": {
+   "status": "high",
+   "score": 0.944,
+   "margin": 0.754,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3356,
+      3361,
+      3400
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "187-152 A kind of sash worn by Japaneso | women.",
+   "aligned_text": "137-152 A kind of sash worn by Japanese women.",
+   "tightness": "tight"
+  },
+  "clue:D92": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.697,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2971,
+      3389,
+      3276,
+      3418
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "140-155 A fluid used for writing.",
+   "aligned_text": "140-155 A fluid used for writing.",
+   "tightness": "tight"
+  },
+  "clue:D94": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.267,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3408,
+      3040,
+      3428
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3408,
+      3184,
+      3432
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "143-158 | A boy's name.",
+   "aligned_text": "143-158 A boy's name.",
+   "tightness": "tight"
+  },
+  "clue:D96": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3424,
+      3039,
+      3443
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3422,
+      3171,
+      3448
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "146-161 | A night bird.",
+   "aligned_text": "146-161 A night bird.",
+   "tightness": "tight"
+  },
+  "clue:D97": {
+   "status": "high",
+   "score": 0.982,
+   "margin": 0.12,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2973,
+      3436,
+      3324,
+      3461
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "148-171 | tool used for cutting wood.",
+   "aligned_text": "148-171 A tool used for cutting wood.",
+   "tightness": "tight"
+  },
+  "clue:D98": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2975,
+      3453,
+      3040,
+      3473
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3452,
+      3260,
+      3476
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "150-172 | A silvery white metal.",
+   "aligned_text": "150-172 A silvery white metal.",
+   "tightness": "tight"
+  },
+  "clue:D99": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.056,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2973,
+      3467,
+      3041,
+      3490
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3031,
+      3467,
+      3194,
+      3492
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "151-173 | A hardy cereal.",
+   "aligned_text": "151-173 A hardy cereal.",
+   "tightness": "tight"
+  },
+  "clue:D100": {
+   "status": "doubtful",
+   "score": 0.808,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3480,
+      3358,
+      3506
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3052,
+      3500,
+      3202,
+      3524
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "153-174 A piece of cloth placed under an | infant's | chn",
+   "aligned_text": "153-174 A piece of cloth placed under an infant's chin to protect its clothes.",
+   "tightness": "loose"
+  },
+  "clue:D101": {
+   "status": "none",
+   "score": 0.308,
+   "margin": -0.415,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3492,
+      3194,
+      3544
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "134135",
+   "aligned_text": "154-175 A very large deer.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D102": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.529,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3544,
+      3041,
+      3564
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3545,
+      3113,
+      3565
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "156-176 | An age.",
+   "aligned_text": "156-176 An age.",
+   "tightness": "tight"
+  },
+  "clue:D103": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.054,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3556,
+      3358,
+      3598
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "157-177 The abbreviation of a province | of the Dominion of Canada.",
+   "aligned_text": "157-177 The abbreviation of a province of the Dominion of Canada.",
+   "tightness": "tight"
+  },
+  "clue:D104": {
+   "status": "none",
+   "score": 0.208,
+   "margin": 0.004,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3598,
+      3358,
+      3640
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15 | 16 | 7 | 18",
+   "aligned_text": "159-178 The untanned skin of a calf or small cattle.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D105": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3620,
+      3041,
+      3639
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3030,
+      3616,
+      3358,
+      3646
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "160-179 | A light, quick blow with the hand.",
+   "aligned_text": "160-179 A light, quick blow with the hand.",
+   "tightness": "tight"
+  },
+  "clue:D106": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.68,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2971,
+      3632,
+      3191,
+      3660
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "162-180 To steer wildly.",
+   "aligned_text": "162-180 To steer wildly.",
+   "tightness": "tight"
+  },
+  "header:Title": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2164,
+      2083,
+      2976,
+      2154
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "CROSS-WORD | PUZZLE",
+   "aligned_text": "CROSS-WORD PUZZLE",
+   "tightness": "tight"
+  },
+  "clue:A1^Printed": {
+   "status": "none",
+   "score": 0.5,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "12",
+   "aligned_text": "1-2 Past.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A1",
+   "from": "the line of A1: the printed label is at its start"
+  },
+  "clue:A3^Printed": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.317,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2224,
+      2961,
+      2335,
+      2981
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "The whole.",
+   "aligned_text": "3-4 The whole.",
+   "tightness": "tight",
+   "within": "clue:A3",
+   "from": "the line of A3: the printed label is at its start"
+  },
+  "clue:A5^Printed": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.673,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2224,
+      2977,
+      2398,
+      2997
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "To bark as a dog.",
+   "aligned_text": "5-6 To bark as a dog.",
+   "tightness": "tight",
+   "within": "clue:A5",
+   "from": "the line of A5: the printed label is at its start"
+  },
+  "clue:A7^Printed": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.511,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2222,
+      2991,
+      2330,
+      3018
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A sphere.",
+   "aligned_text": "7-8 A sphere.",
+   "tightness": "tight",
+   "within": "clue:A7",
+   "from": "the line of A7: the printed label is at its start"
+  },
+  "clue:A9^Printed": {
+   "status": "high",
+   "score": 0.959,
+   "margin": 0.093,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2218,
+      3001,
+      2560,
+      3044
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A rule of action established by | authority.",
+   "aligned_text": "9-10 A rule of action established by authority.",
+   "tightness": "tight",
+   "within": "clue:A9",
+   "from": "the line of A9: the printed label is at its start"
+  },
+  "clue:A11^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3036,
+      2354,
+      3061
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11-12 | To feel pain.",
+   "aligned_text": "11-12 To feel pain.",
+   "tightness": "tight",
+   "within": "clue:A11",
+   "from": "the line of A11: the printed label is at its start"
+  },
+  "clue:A12^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3051,
+      2364,
+      3076
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13-14 | Frozen water.",
+   "aligned_text": "13-14 Frozen water.",
+   "tightness": "tight",
+   "within": "clue:A12",
+   "from": "the line of A12: the printed label is at its start"
+  },
+  "clue:A13^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3067,
+      2326,
+      3092
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-16 | A melody.",
+   "aligned_text": "15-16 A melody.",
+   "tightness": "loose",
+   "within": "clue:A13",
+   "from": "the line of A13: the printed label is at its start"
+  },
+  "clue:A14^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3083,
+      2407,
+      3106
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17-18 | A tailless monkey.",
+   "aligned_text": "17-18 A tailless monkey.",
+   "tightness": "tight",
+   "within": "clue:A14",
+   "from": "the line of A14: the printed label is at its start"
+  },
+  "clue:A15^Printed": {
+   "status": "doubtful",
+   "score": 0.918,
+   "margin": 0.019,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3099,
+      2558,
+      3122
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-21 | Abbreviation of the name of a",
+   "aligned_text": "19-21 Abbreviation of the name of a State.",
+   "tightness": "loose",
+   "within": "clue:A15",
+   "from": "the line of A15: the printed label is at its start"
+  },
+  "clue:A17^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3127,
+      2448,
+      3154
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22-24 | To chew and swallow.",
+   "aligned_text": "22-24 To chew and swallow.",
+   "tightness": "tight",
+   "within": "clue:A17",
+   "from": "the line of A17: the printed label is at its start"
+  },
+  "clue:A19^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3141,
+      2215,
+      3165
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2223,
+      3145,
+      2384,
+      3164
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25-27 | Somewhat dark.",
+   "aligned_text": "25-27 Somewhat dark.",
+   "tightness": "tight",
+   "within": "clue:A19",
+   "from": "the line of A19: the printed label is at its start"
+  },
+  "clue:A21^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3159,
+      2348,
+      3179
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-30 | To instigate.",
+   "aligned_text": "28-30 To instigate.",
+   "tightness": "tight",
+   "within": "clue:A21",
+   "from": "the line of A21: the printed label is at its start"
+  },
+  "clue:A23^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3175,
+      2367,
+      3195
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31-33 | A conjunction.",
+   "aligned_text": "31-33 A conjunction.",
+   "tightness": "tight",
+   "within": "clue:A23",
+   "from": "the line of A23: the printed label is at its start"
+  },
+  "clue:A25^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3188,
+      2365,
+      3211
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "34-36 | A girl's name.",
+   "aligned_text": "34-36 A girl's name.",
+   "tightness": "tight",
+   "within": "clue:A25",
+   "from": "the line of A25: the printed label is at its start"
+  },
+  "clue:A27^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3206,
+      2381,
+      3226
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37-39 | To lay a wager.",
+   "aligned_text": "37-39 To lay a wager.",
+   "tightness": "tight",
+   "within": "clue:A27",
+   "from": "the line of A27: the printed label is at its start"
+  },
+  "clue:A29^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3221,
+      2412,
+      3245
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40-42 | A domestic animal.",
+   "aligned_text": "40-42 A domestic animal.",
+   "tightness": "tight",
+   "within": "clue:A29",
+   "from": "the line of A29: the printed label is at its start"
+  },
+  "clue:A31^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.05,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3234,
+      2556,
+      3272
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "43-45 | A texture of threads or thread- | like materials.",
+   "aligned_text": "43-45 A texture of threads or thread-like materials.",
+   "tightness": "tight",
+   "within": "clue:A31",
+   "from": "the line of A31: the printed label is at its start"
+  },
+  "clue:A33^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.625,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2168,
+      3265,
+      2337,
+      3290
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46-48 | To hoot at.",
+   "aligned_text": "46-48 To hoot at.",
+   "tightness": "tight",
+   "within": "clue:A33",
+   "from": "the line of A33: the printed label is at its start"
+  },
+  "clue:A35^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2168,
+      3280,
+      2391,
+      3304
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "49-50 | Self, personality.",
+   "aligned_text": "49-50 Self, personality.",
+   "tightness": "loose",
+   "within": "clue:A35",
+   "from": "the line of A35: the printed label is at its start"
+  },
+  "clue:A36^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3297,
+      2354,
+      3318
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "51-52 | One or some.",
+   "aligned_text": "51-52 One or some.",
+   "tightness": "loose",
+   "within": "clue:A36",
+   "from": "the line of A36: the printed label is at its start"
+  },
+  "clue:A37^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3312,
+      2215,
+      3333
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2224,
+      3313,
+      2389,
+      3332
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "53-54 | Reverential fear.",
+   "aligned_text": "53-54 Reverential fear.",
+   "tightness": "tight",
+   "within": "clue:A37",
+   "from": "the line of A37: the printed label is at its start"
+  },
+  "clue:A38^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.105,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3323,
+      2478,
+      3351
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "55-56 | Part of the verb \"to be.\"",
+   "aligned_text": "55-56 Part of the verb \"to be.\"",
+   "tightness": "tight",
+   "within": "clue:A38",
+   "from": "the line of A38: the printed label is at its start"
+  },
+  "clue:A39^Printed": {
+   "status": "none",
+   "score": 0.485,
+   "margin": 0.218,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3351,
+      2478,
+      3379
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57-59 | Two or",
+   "aligned_text": "57-59 To cry or bleat as a sheep.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A39",
+   "from": "the line of A39: the printed label is at its start"
+  },
+  "clue:A41^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3357,
+      2401,
+      3381
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "60-62 | To yelp as a dog.",
+   "aligned_text": "60-62 To yelp as a dog.",
+   "tightness": "tight",
+   "within": "clue:A41",
+   "from": "the line of A41: the printed label is at its start"
+  },
+  "clue:A43^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3374,
+      2407,
+      3397
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "63-65 | The extreme limit.",
+   "aligned_text": "63-65 The extreme limit.",
+   "tightness": "tight",
+   "within": "clue:A43",
+   "from": "the line of A43: the printed label is at its start"
+  },
+  "clue:A45^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.154,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3390,
+      2370,
+      3413
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "66-68 | A gentle blow.",
+   "aligned_text": "66-68 A gentle blow.",
+   "tightness": "tight",
+   "within": "clue:A45",
+   "from": "the line of A45: the printed label is at its start"
+  },
+  "clue:A47^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3406,
+      2340,
+      3428
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "69-71 | In addition.",
+   "aligned_text": "69-71 In addition.",
+   "tightness": "tight",
+   "within": "clue:A47",
+   "from": "the line of A47: the printed label is at its start"
+  },
+  "clue:A49^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3421,
+      2308,
+      3442
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "72-74 | Suitable.",
+   "aligned_text": "72-74 Suitable.",
+   "tightness": "tight",
+   "within": "clue:A49",
+   "from": "the line of A49: the printed label is at its start"
+  },
+  "clue:A51^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3434,
+      2405,
+      3458
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "75-77 | A river in Ireland.",
+   "aligned_text": "75-77 A river in Ireland.",
+   "tightness": "loose",
+   "within": "clue:A51",
+   "from": "the line of A51: the printed label is at its start"
+  },
+  "clue:A53^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.125,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3449,
+      2405,
+      3473
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "78-80 | To be indebted to.",
+   "aligned_text": "78-80 To be indebted to.",
+   "tightness": "tight",
+   "within": "clue:A53",
+   "from": "the line of A53: the printed label is at its start"
+  },
+  "clue:A55^Printed": {
+   "status": "high",
+   "score": 0.918,
+   "margin": 0.076,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3464,
+      2557,
+      3492
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "81-83 | Not paired or matched with an-",
+   "aligned_text": "81-83 Not paired or matched with another.",
+   "tightness": "tight",
+   "within": "clue:A55",
+   "from": "the line of A55: the printed label is at its start"
+  },
+  "clue:A57^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.1,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2165,
+      3496,
+      2445,
+      3517
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84-86 | A resinous substance.",
+   "aligned_text": "84-86 A resinous substance.",
+   "tightness": "tight",
+   "within": "clue:A57",
+   "from": "the line of A57: the printed label is at its start"
+  },
+  "clue:A59^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3511,
+      2371,
+      3534
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "87-88 | A girl's name.",
+   "aligned_text": "87-88 A girl's name.",
+   "tightness": "loose",
+   "within": "clue:A59",
+   "from": "the line of A59: the printed label is at its start"
+  },
+  "clue:A60^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3527,
+      2555,
+      3550
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "89-90 | A. pointed instrument for piercing.",
+   "aligned_text": "89-90 A pointed instrument for piercing.",
+   "tightness": "loose",
+   "within": "clue:A60",
+   "from": "the line of A60: the printed label is at its start"
+  },
+  "clue:A61^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3543,
+      2337,
+      3566
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "91-92 | A pronoun.",
+   "aligned_text": "91-92 A pronoun.",
+   "tightness": "loose",
+   "within": "clue:A61",
+   "from": "the line of A61: the printed label is at its start"
+  },
+  "clue:A62^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2166,
+      3559,
+      2275,
+      3580
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "93-94 | Cold.",
+   "aligned_text": "93-94 Cold.",
+   "tightness": "loose",
+   "within": "clue:A62",
+   "from": "the line of A62: the printed label is at its start"
+  },
+  "clue:A63^Printed": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.075,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2163,
+      3575,
+      2392,
+      3598
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "96-97 | Part of the foot.",
+   "aligned_text": "95-97 Part of the foot.",
+   "tightness": "tight",
+   "within": "clue:A63",
+   "from": "the line of A63: the printed label is at its start"
+  },
+  "clue:A65^Printed": {
+   "status": "high",
+   "score": 0.853,
+   "margin": 0.082,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2167,
+      3590,
+      2557,
+      3613
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "98-100 | A contest between States carrled",
+   "aligned_text": "98-100 A contest between States carried on by force.",
+   "tightness": "tight",
+   "within": "clue:A65",
+   "from": "the line of A65: the printed label is at its start"
+  },
+  "clue:A67^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2159,
+      3623,
+      2226,
+      3643
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2219,
+      3623,
+      2389,
+      3643
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "101-103 | To cease to live.",
+   "aligned_text": "101-103 To cease to live.",
+   "tightness": "tight",
+   "within": "clue:A67",
+   "from": "the line of A67: the printed label is at its start"
+  },
+  "clue:A69^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.05,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3636,
+      2415,
+      3659
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "104-106 A children's game.",
+   "aligned_text": "104-106 A children's game.",
+   "tightness": "tight",
+   "within": "clue:A69",
+   "from": "the line of A69: the printed label is at its start"
+  },
+  "clue:A71^Printed": {
+   "status": "high",
+   "score": 0.921,
+   "margin": 0.642,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3652,
+      2558,
+      3677
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "107-109 A | measure | formerly | used for",
+   "aligned_text": "107-109 A measure formerly used for cloth.",
+   "tightness": "tight",
+   "within": "clue:A71",
+   "from": "the line of A71: the printed label is at its start"
+  },
+  "clue:A73^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3682,
+      2302,
+      3707
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "110-112 Not on.",
+   "aligned_text": "110-112 Not on.",
+   "tightness": "tight",
+   "within": "clue:A73",
+   "from": "the line of A73: the printed label is at its start"
+  },
+  "clue:A75^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.15,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3700,
+      2227,
+      3721
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2214,
+      3696,
+      2433,
+      3725
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "113-115 | The process of doing.",
+   "aligned_text": "113-115 The process of doing.",
+   "tightness": "tight",
+   "within": "clue:A75",
+   "from": "the line of A75: the printed label is at its start"
+  },
+  "clue:A77^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2159,
+      3716,
+      2225,
+      3736
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2217,
+      3717,
+      2307,
+      3737
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "116-118 | A fairy.",
+   "aligned_text": "116-118 A fairy.",
+   "tightness": "tight",
+   "within": "clue:A77",
+   "from": "the line of A77: the printed label is at its start"
+  },
+  "clue:A79^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.188,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2159,
+      3732,
+      2332,
+      3752
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "119-121 Not many.",
+   "aligned_text": "119-121 Not many.",
+   "tightness": "tight",
+   "within": "clue:A79",
+   "from": "the line of A79: the printed label is at its start"
+  },
+  "clue:A81^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.077,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3745,
+      2333,
+      3769
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "122-124 A number.",
+   "aligned_text": "122-124 A number.",
+   "tightness": "tight",
+   "within": "clue:A81",
+   "from": "the line of A81: the printed label is at its start"
+  },
+  "clue:A83^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3760,
+      2308,
+      3785
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "125-126 To Join.",
+   "aligned_text": "125-126 To join.",
+   "tightness": "loose",
+   "within": "clue:A83",
+   "from": "the line of A83: the printed label is at its start"
+  },
+  "clue:A84^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.062,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3776,
+      2359,
+      3800
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "127-128 Same as over.",
+   "aligned_text": "127-128 Same as over.",
+   "tightness": "tight",
+   "within": "clue:A84",
+   "from": "the line of A84: the printed label is at its start"
+  },
+  "clue:A85^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.062,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3792,
+      2365,
+      3816
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "129-130 Anger; wrath.",
+   "aligned_text": "129-130 Anger; wrath.",
+   "tightness": "tight",
+   "within": "clue:A85",
+   "from": "the line of A85: the printed label is at its start"
+  },
+  "clue:A86^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2158,
+      3809,
+      2222,
+      3830
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2216,
+      3808,
+      2370,
+      3833
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "131-132 | A girl's name.",
+   "aligned_text": "131-132 A girl's name.",
+   "tightness": "tight",
+   "within": "clue:A86",
+   "from": "the line of A86: the printed label is at its start"
+  },
+  "clue:A87^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3823,
+      2343,
+      3848
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "133-135 | To set free.",
+   "aligned_text": "133-135 To set free.",
+   "tightness": "tight",
+   "within": "clue:A87",
+   "from": "the line of A87: the printed label is at its start"
+  },
+  "clue:A89^Printed": {
+   "status": "doubtful",
+   "score": 0.969,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3840,
+      2227,
+      3864
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2216,
+      3840,
+      2557,
+      3894
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "186-138 | A large inclosure in which Hive | animals are kept for public ex- | hibition.",
+   "aligned_text": "136-138 A large inclosure in which live animals are kept for public exhibition.",
+   "tightness": "loose",
+   "within": "clue:A89",
+   "from": "the line of A89: the printed label is at its start"
+  },
+  "clue:A91^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.771,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3886,
+      2527,
+      3912
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "139-141 To furnish or fit with rigging.",
+   "aligned_text": "139-141 To furnish or fit with rigging.",
+   "tightness": "tight",
+   "within": "clue:A91",
+   "from": "the line of A91: the printed label is at its start"
+  },
+  "clue:A93^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.4,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3901,
+      2223,
+      3924
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3611,
+      2799,
+      3634
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "142-144 | A period of time.",
+   "aligned_text": "142-144 A period of time.",
+   "tightness": "tight",
+   "within": "clue:A93",
+   "from": "the line of A93: the printed label is at its start"
+  },
+  "clue:A95^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2154,
+      3917,
+      2554,
+      3943
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "145-147 A weapon for discharging arrows.",
+   "aligned_text": "145-147 A weapon for discharging arrows.",
+   "tightness": "tight",
+   "within": "clue:A95",
+   "from": "the line of A95: the printed label is at its start"
+  },
+  "clue:A97^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.087,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3932,
+      2243,
+      3955
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2238,
+      3936,
+      2434,
+      3956
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "148-150 A | small social insect.",
+   "aligned_text": "148-150 A small social insect.",
+   "tightness": "tight",
+   "within": "clue:A97",
+   "from": "the line of A97: the printed label is at its start"
+  },
+  "clue:A99^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.042,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3949,
+      2222,
+      3970
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2215,
+      3948,
+      2465,
+      3972
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "151-153 | The main vein of a leaf.",
+   "aligned_text": "151-153 The main vein of a leaf.",
+   "tightness": "loose",
+   "within": "clue:A99",
+   "from": "the line of A99: the printed label is at its start"
+  },
+  "clue:A101^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3965,
+      2220,
+      3985
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2215,
+      3964,
+      2445,
+      3989
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "154-156 | To extend or lengthen.",
+   "aligned_text": "154-156 To extend or lengthen.",
+   "tightness": "tight",
+   "within": "clue:A101",
+   "from": "the line of A101: the printed label is at its start"
+  },
+  "clue:A103^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.097,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2157,
+      3980,
+      2554,
+      4005
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "157-159 | A large tree valued for its timber.",
+   "aligned_text": "157-159 A large tree valued for its timber.",
+   "tightness": "tight",
+   "within": "clue:A103",
+   "from": "the line of A103: the printed label is at its start"
+  },
+  "clue:A105^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2156,
+      3997,
+      2222,
+      4017
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2215,
+      3996,
+      2400,
+      4020
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "160-162 | To urge or solicit.",
+   "aligned_text": "160-162 To urge or solicit.",
+   "tightness": "tight",
+   "within": "clue:A105",
+   "from": "the line of A105: the printed label is at its start"
+  },
+  "clue:A107^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2154,
+      4010,
+      2496,
+      4037
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "163-164 | A clinging evergreen plant.",
+   "aligned_text": "163-164 A clinging evergreen plant.",
+   "tightness": "loose",
+   "within": "clue:A107",
+   "from": "the line of A107: the printed label is at its start"
+  },
+  "clue:A108^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.579,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2154,
+      4027,
+      2332,
+      4050
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "165-166 | Bad or evil.",
+   "aligned_text": "165-166 Bad or evil.",
+   "tightness": "tight",
+   "within": "clue:A108",
+   "from": "the line of A108: the printed label is at its start"
+  },
+  "clue:A109^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.097,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2153,
+      4041,
+      2502,
+      4066
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "167-168 To possess or hold by right.",
+   "aligned_text": "167-168 To possess or hold by right.",
+   "tightness": "tight",
+   "within": "clue:A109",
+   "from": "the line of A109: the printed label is at its start"
+  },
+  "clue:A110^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2557,
+      2919,
+      2770,
+      2944
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "169-170 A boy's name.",
+   "aligned_text": "169-170 A boy's name.",
+   "tightness": "loose",
+   "within": "clue:A110",
+   "from": "the line of A110: the printed label is at its start"
+  },
+  "clue:A111^Printed": {
+   "status": "doubtful",
+   "score": 0.957,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2565,
+      2937,
+      2631,
+      2957
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2620,
+      2935,
+      2835,
+      2960
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "171-172 | Contraction or even.",
+   "aligned_text": "171-172 Contraction of even.",
+   "tightness": "loose",
+   "within": "clue:A111",
+   "from": "the line of A111: the printed label is at its start"
+  },
+  "clue:A112^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2563,
+      2950,
+      2766,
+      2975
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "173-174 To flow back.",
+   "aligned_text": "173-174 To flow back.",
+   "tightness": "loose",
+   "within": "clue:A112",
+   "from": "the line of A112: the printed label is at its start"
+  },
+  "clue:A113^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2563,
+      2964,
+      2746,
+      2991
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "175-176 Knowledge.",
+   "aligned_text": "175-176 Knowledge.",
+   "tightness": "tight",
+   "within": "clue:A113",
+   "from": "the line of A113: the printed label is at its start"
+  },
+  "clue:A114^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2564,
+      2983,
+      2631,
+      3003
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2621,
+      2981,
+      2965,
+      3008
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "177-178 | A point or top of anything small.",
+   "aligned_text": "177-178 A point or top of anything small.",
+   "tightness": "loose",
+   "within": "clue:A114",
+   "from": "the line of A114: the printed label is at its start"
+  },
+  "clue:A115^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2563,
+      2999,
+      2631,
+      3019
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      2997,
+      2965,
+      3038
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "179-180 | To dress skins, to make them | into leather.",
+   "aligned_text": "179-180 To dress skins, to make them into leather.",
+   "tightness": "loose",
+   "within": "clue:A115",
+   "from": "the line of A115: the printed label is at its start"
+  },
+  "clue:D1^Printed": {
+   "status": "high",
+   "score": 0.967,
+   "margin": 0.887,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2626,
+      3060,
+      2964,
+      3104
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "An exclamation expressive of sat- | isfaction or irony.",
+   "aligned_text": "1-19 An exclamation expressive of satisfaction or irony.",
+   "tightness": "tight",
+   "within": "clue:D1",
+   "from": "the line of D1: the printed label is at its start"
+  },
+  "clue:D2^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.077,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3091,
+      2762,
+      3118
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-21 | A large tree.",
+   "aligned_text": "2-21 A large tree.",
+   "tightness": "tight",
+   "within": "clue:D2",
+   "from": "the line of D2: the printed label is at its start"
+  },
+  "clue:D3^Printed": {
+   "status": "high",
+   "score": 0.88,
+   "margin": 0.527,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3108,
+      2777,
+      3133
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A malt liquor.",
+   "aligned_text": "3-22 A malt liquor.",
+   "tightness": "tight",
+   "within": "clue:D3",
+   "from": "the line of D3: the printed label is at its start"
+  },
+  "clue:D4^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.086,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3122,
+      2827,
+      3146
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-24 | Past tense of light.",
+   "aligned_text": "4-24 Past tense of light.",
+   "tightness": "tight",
+   "within": "clue:D4",
+   "from": "the line of D4: the printed label is at its start"
+  },
+  "clue:D5^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.051,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3137,
+      2957,
+      3162
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-25 | An article of domestic furniture",
+   "aligned_text": "5-25 An article of domestic furniture",
+   "tightness": "tight",
+   "within": "clue:D5",
+   "from": "the line of D5: the printed label is at its start"
+  },
+  "clue:D6^Printed": {
+   "status": "high",
+   "score": 0.919,
+   "margin": 0.386,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3154,
+      2841,
+      3176
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A large edible tuber.",
+   "aligned_text": "6-27 A large edible tuber.",
+   "tightness": "tight",
+   "within": "clue:D6",
+   "from": "the line of D6: the printed label is at its start"
+  },
+  "clue:D7^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.032,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2580,
+      3167,
+      2962,
+      3192
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2643,
+      3183,
+      2853,
+      3208
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7-28 | Metal as extracted from the earth | in its natural state.",
+   "aligned_text": "7-28 Metal as extracted from the earth in its natural state.",
+   "tightness": "loose",
+   "within": "clue:D7",
+   "from": "the line of D7: the printed label is at its start"
+  },
+  "clue:D8^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2581,
+      3198,
+      2707,
+      3219
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-30 | A sack.",
+   "aligned_text": "8-30 A sack.",
+   "tightness": "tight",
+   "within": "clue:D8",
+   "from": "the line of D8: the printed label is at its start"
+  },
+  "clue:D9^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2579,
+      3213,
+      2737,
+      3237
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9-31 | A meadow.",
+   "aligned_text": "9-31 A meadow.",
+   "tightness": "tight",
+   "within": "clue:D9",
+   "from": "the line of D9: the printed label is at its start"
+  },
+  "clue:D10^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.1,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3229,
+      2885,
+      3254
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-33 | A slang term for money.",
+   "aligned_text": "10-33 A slang term for money.",
+   "tightness": "tight",
+   "within": "clue:D10",
+   "from": "the line of D10: the printed label is at its start"
+  },
+  "clue:D16^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.081,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3243,
+      2847,
+      3270
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-35 | The male of a sheep.",
+   "aligned_text": "20-35 The male of a sheep.",
+   "tightness": "tight",
+   "within": "clue:D16",
+   "from": "the line of D16: the printed label is at its start"
+  },
+  "clue:D18^Printed": {
+   "status": "none",
+   "score": 0.4,
+   "margin": 0.114,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3270,
+      2847,
+      3333
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23-8",
+   "aligned_text": "23-38 Devoured.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D18",
+   "from": "the line of D18: the printed label is at its start"
+  },
+  "clue:D20^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.024,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3272,
+      2964,
+      3328
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-41 | A universal language claimed to | have the virtues of Volapuk and | Esperanto without their faults.",
+   "aligned_text": "26-41 A universal language claimed to have the virtues of Volapuk and Esperanto without their faults.",
+   "tightness": "loose",
+   "within": "clue:D20",
+   "from": "the line of D20: the printed label is at its start"
+  },
+  "clue:D22^Printed": {
+   "status": "none",
+   "score": 0.474,
+   "margin": 0.34,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3270,
+      2847,
+      3333
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29-44 | To      ht | now",
+   "aligned_text": "29-44 To turn or guide to the right.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D22",
+   "from": "the line of D22: the printed label is at its start"
+  },
+  "clue:D24^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.105,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3333,
+      2621,
+      3354
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2628,
+      3333,
+      2862,
+      3358
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32-47 | A prefix meaning new.",
+   "aligned_text": "32-47 A prefix meaning new.",
+   "tightness": "tight",
+   "within": "clue:D24",
+   "from": "the line of D24: the printed label is at its start"
+  },
+  "clue:D25^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3347,
+      2903,
+      3374
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "34-57 | A white priestly vestment.",
+   "aligned_text": "34-57 A white priestly vestment.",
+   "tightness": "tight",
+   "within": "clue:D25",
+   "from": "the line of D25: the printed label is at its start"
+  },
+  "clue:D26^Printed": {
+   "status": "doubtful",
+   "score": 0.727,
+   "margin": 0.182,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3364,
+      2621,
+      3385
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "36-59",
+   "aligned_text": "36-59 Yes.",
+   "tightness": "loose",
+   "within": "clue:D26",
+   "from": "the line of D26: the printed label is at its start"
+  },
+  "clue:D27^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.75,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3378,
+      2762,
+      3403
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37-60 | A young lad.",
+   "aligned_text": "37-60 A young lad.",
+   "tightness": "tight",
+   "within": "clue:D27",
+   "from": "the line of D27: the printed label is at its start"
+  },
+  "clue:D28^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3391,
+      2896,
+      3420
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "39-62 | To strike or touch lightly.",
+   "aligned_text": "39-62 To strike or touch lightly.",
+   "tightness": "tight",
+   "within": "clue:D28",
+   "from": "the line of D28: the printed label is at its start"
+  },
+  "clue:D29^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.125,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3410,
+      2622,
+      3430
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2627,
+      3408,
+      2814,
+      3436
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40-63 | To stain or color.",
+   "aligned_text": "40-63 To stain or color.",
+   "tightness": "tight",
+   "within": "clue:D29",
+   "from": "the line of D29: the printed label is at its start"
+  },
+  "clue:D30^Printed": {
+   "status": "high",
+   "score": 0.906,
+   "margin": 0.073,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2574,
+      3420,
+      2966,
+      3454
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42-65 | To roam about in a purposeless",
+   "aligned_text": "42-65 To roam about in a purposeless manner.",
+   "tightness": "tight",
+   "within": "clue:D30",
+   "from": "the line of D30: the printed label is at its start"
+  },
+  "clue:D31^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3455,
+      2730,
+      3478
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "43-66 | To marry.",
+   "aligned_text": "43-66 To marry.",
+   "tightness": "tight",
+   "within": "clue:D31",
+   "from": "the line of D31: the printed label is at its start"
+  },
+  "clue:D32^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2570,
+      3468,
+      2819,
+      3494
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "45-68 | Short for Barbara.",
+   "aligned_text": "45-68 Short for Barbara.",
+   "tightness": "tight",
+   "within": "clue:D32",
+   "from": "the line of D32: the printed label is at its start"
+  },
+  "clue:D33^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.047,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3482,
+      2967,
+      3512
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2641,
+      3499,
+      2836,
+      3525
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46-69 | A Governor of a district in the | Turkish dominions.",
+   "aligned_text": "46-69 A Governor of a district in the Turkish dominions.",
+   "tightness": "loose",
+   "within": "clue:D33",
+   "from": "the line of D33: the printed label is at its start"
+  },
+  "clue:D34^Printed": {
+   "status": "high",
+   "score": 0.914,
+   "margin": 0.405,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2573,
+      3514,
+      2874,
+      3556
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "48-71 | A grassy plant, the | which is used for food.",
+   "aligned_text": "48-71 A grassy plant, the grain of which is used for food.",
+   "tightness": "tight",
+   "within": "clue:D34",
+   "from": "the line of D34: the printed label is at its start"
+  },
+  "clue:D40^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.071,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3545,
+      2964,
+      3574
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "58-73 | A small venomous snake of Egypt.",
+   "aligned_text": "58-73 A small venomous snake of Egypt.",
+   "tightness": "tight",
+   "within": "clue:D40",
+   "from": "the line of D40: the printed label is at its start"
+  },
+  "clue:D42^Printed": {
+   "status": "high",
+   "score": 0.938,
+   "margin": 0.08,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2570,
+      3561,
+      2785,
+      3586
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "01-76 | Hail! Farewell.",
+   "aligned_text": "61-76 Hail! Farewell.",
+   "tightness": "tight",
+   "within": "clue:D42",
+   "from": "the line of D42: the printed label is at its start"
+  },
+  "clue:D44^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3577,
+      2827,
+      3603
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "64-79 | At the present time.",
+   "aligned_text": "64-79 At the present time.",
+   "tightness": "tight",
+   "within": "clue:D44",
+   "from": "the line of D44: the printed label is at its start"
+  },
+  "clue:D46^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3592,
+      2728,
+      3617
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "67-82 | To assist.",
+   "aligned_text": "67-82 To assist.",
+   "tightness": "loose",
+   "within": "clue:D46",
+   "from": "the line of D46: the printed label is at its start"
+  },
+  "clue:D48^Printed": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": -0.2,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2213,
+      3902,
+      2395,
+      3927
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A perlod of time.",
+   "aligned_text": "70-85 A period of time.",
+   "tightness": "loose",
+   "within": "clue:D48",
+   "from": "the line of D48: the printed label is at its start"
+  },
+  "clue:D49^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3625,
+      2681,
+      3646
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "72-95 | Skill.",
+   "aligned_text": "72-95 Skill.",
+   "tightness": "tight",
+   "within": "clue:D49",
+   "from": "the line of D49: the printed label is at its start"
+  },
+  "clue:D50^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3639,
+      2763,
+      3666
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "74-97 | Used in golf.",
+   "aligned_text": "74-97 Used in golf.",
+   "tightness": "tight",
+   "within": "clue:D50",
+   "from": "the line of D50: the printed label is at its start"
+  },
+  "clue:D51^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.074,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3655,
+      2927,
+      3682
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "75-98 | Condensed atmospheric vapor.",
+   "aligned_text": "75-98 Condensed atmospheric vapor.",
+   "tightness": "tight",
+   "within": "clue:D51",
+   "from": "the line of D51: the printed label is at its start"
+  },
+  "clue:D52^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.128,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2572,
+      3671,
+      2628,
+      3692
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      3670,
+      2849,
+      3698
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "77-100 | The organ of hearing.",
+   "aligned_text": "77-100 The organ of hearing.",
+   "tightness": "tight",
+   "within": "clue:D52",
+   "from": "the line of D52: the printed label is at its start"
+  },
+  "clue:D53^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3686,
+      2687,
+      3709
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "78-101 | Aged.",
+   "aligned_text": "78-101 Aged.",
+   "tightness": "tight",
+   "within": "clue:D53",
+   "from": "the line of D53: the printed label is at its start"
+  },
+  "clue:D54^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3702,
+      2628,
+      3722
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      3701,
+      2822,
+      3726
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80-103 | The organ of sight.",
+   "aligned_text": "80-103 The organ of sight.",
+   "tightness": "tight",
+   "within": "clue:D54",
+   "from": "the line of D54: the printed label is at its start"
+  },
+  "clue:D55^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.647,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3717,
+      2628,
+      3738
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2622,
+      3716,
+      2742,
+      3741
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "81-104 | Not within.",
+   "aligned_text": "81-104 Not within.",
+   "tightness": "tight",
+   "within": "clue:D55",
+   "from": "the line of D55: the printed label is at its start"
+  },
+  "clue:D56^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.095,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2571,
+      3733,
+      2629,
+      3753
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2623,
+      3731,
+      2857,
+      3757
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "83-106 | To work with a spade.",
+   "aligned_text": "83-106 To work with a spade.",
+   "tightness": "tight",
+   "within": "clue:D56",
+   "from": "the line of D56: the printed label is at its start"
+  },
+  "clue:D57^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.098,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2569,
+      3746,
+      2829,
+      3772
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "84-107 An alkaline solution.",
+   "aligned_text": "84-107 An alkaline solution.",
+   "tightness": "tight",
+   "within": "clue:D57",
+   "from": "the line of D57: the printed label is at its start"
+  },
+  "clue:D58^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2570,
+      3761,
+      2964,
+      3800
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "86-109 Abbreviation for the name of a | State.",
+   "aligned_text": "86-109 Abbreviation for the name of a State.",
+   "tightness": "tight",
+   "within": "clue:D58",
+   "from": "the line of D58: the printed label is at its start"
+  },
+  "clue:D64^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.758,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2569,
+      3791,
+      2892,
+      3821
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "96-111 A big, hulking, idle fellow.",
+   "aligned_text": "96-111 A big, hulking, idle fellow.",
+   "tightness": "tight",
+   "within": "clue:D64",
+   "from": "the line of D64: the printed label is at its start"
+  },
+  "clue:D66^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2568,
+      3807,
+      2764,
+      3835
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "99-114 A curved line.",
+   "aligned_text": "99-114 A curved line.",
+   "tightness": "tight",
+   "within": "clue:D66",
+   "from": "the line of D66: the printed label is at its start"
+  },
+  "clue:D68^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2560,
+      3823,
+      2965,
+      3864
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "102-117 Abbreviation for the name of a | State.",
+   "aligned_text": "102-117 Abbreviation for the name of a State.",
+   "tightness": "tight",
+   "within": "clue:D68",
+   "from": "the line of D68: the printed label is at its start"
+  },
+  "clue:D70^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.333,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2561,
+      3854,
+      2672,
+      3880
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "105-120 Yes.",
+   "aligned_text": "105-120 Yes.",
+   "tightness": "tight",
+   "within": "clue:D70",
+   "from": "the line of D70: the printed label is at its start"
+  },
+  "clue:D72^Printed": {
+   "status": "high",
+   "score": 0.972,
+   "margin": 0.782,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2555,
+      3870,
+      2962,
+      3911
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "108-123 The side toward which the win1 | blows.",
+   "aligned_text": "108-123 The side toward which the wind blows.",
+   "tightness": "tight",
+   "within": "clue:D72",
+   "from": "the line of D72: the printed label is at its start"
+  },
+  "clue:D73^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.107,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2562,
+      3904,
+      2630,
+      3924
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2621,
+      3903,
+      2951,
+      3930
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "110-133 | An implement for rowing a boat.",
+   "aligned_text": "110-133 An implement for rowing a boat.",
+   "tightness": "tight",
+   "within": "clue:D73",
+   "from": "the line of D73: the printed label is at its start"
+  },
+  "clue:D74^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.125,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      3916,
+      2829,
+      3947
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "112-135 A pet idea or hobby.",
+   "aligned_text": "112-135 A pet idea or hobby.",
+   "tightness": "tight",
+   "within": "clue:D74",
+   "from": "the line of D74: the printed label is at its start"
+  },
+  "clue:D75^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.667,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2562,
+      3935,
+      2628,
+      3955
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2622,
+      3934,
+      2768,
+      3959
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "113-136 | A cutting tool.",
+   "aligned_text": "113-136 A cutting tool.",
+   "tightness": "tight",
+   "within": "clue:D75",
+   "from": "the line of D75: the printed label is at its start"
+  },
+  "clue:D76^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.176,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2560,
+      3948,
+      2720,
+      3975
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "115-138 Likewise.",
+   "aligned_text": "115-138 Likewise.",
+   "tightness": "tight",
+   "within": "clue:D76",
+   "from": "the line of D76: the printed label is at its start"
+  },
+  "clue:D77^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.704,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      3964,
+      2819,
+      3991
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "116-139 To commit an error.",
+   "aligned_text": "116-139 To commit an error.",
+   "tightness": "tight",
+   "within": "clue:D77",
+   "from": "the line of D77: the printed label is at its start"
+  },
+  "clue:D78^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.704,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2557,
+      3980,
+      2821,
+      4008
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "118-141 A pear-shaped fruit.",
+   "aligned_text": "118-141 A pear-shaped fruit.",
+   "tightness": "tight",
+   "within": "clue:D78",
+   "from": "the line of D78: the printed label is at its start"
+  },
+  "clue:D79^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.692,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      3996,
+      2812,
+      4024
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "119-142 Supplied with food.",
+   "aligned_text": "119-142 Supplied with food.",
+   "tightness": "tight",
+   "within": "clue:D79",
+   "from": "the line of D79: the printed label is at its start"
+  },
+  "clue:D80^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.273,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      4012,
+      2701,
+      4038
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "121-144 A road.",
+   "aligned_text": "121-144 A road.",
+   "tightness": "tight",
+   "within": "clue:D80",
+   "from": "the line of D80: the printed label is at its start"
+  },
+  "clue:D81^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.429,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2558,
+      4027,
+      2690,
+      4053
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "122-145 A tag.",
+   "aligned_text": "122-145 A tag.",
+   "tightness": "tight",
+   "within": "clue:D81",
+   "from": "the line of D81: the printed label is at its start"
+  },
+  "clue:D82^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.739,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2556,
+      4044,
+      2785,
+      4069
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "124-147 Recent in origin.",
+   "aligned_text": "124-147 Recent in origin.",
+   "tightness": "tight",
+   "within": "clue:D82",
+   "from": "the line of D82: the printed label is at its start"
+  },
+  "clue:D88^Printed": {
+   "status": "high",
+   "score": 0.974,
+   "margin": 0.788,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2971,
+      3326,
+      3359,
+      3369
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "144-149 A house for the reception of trav- | elors.",
+   "aligned_text": "144-149 A house for the reception of travelers.",
+   "tightness": "tight",
+   "within": "clue:D88",
+   "from": "the line of D88: the printed label is at its start"
+  },
+  "clue:D90^Printed": {
+   "status": "high",
+   "score": 0.944,
+   "margin": 0.754,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3356,
+      3361,
+      3400
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "187-152 A kind of sash worn by Japaneso | women.",
+   "aligned_text": "137-152 A kind of sash worn by Japanese women.",
+   "tightness": "tight",
+   "within": "clue:D90",
+   "from": "the line of D90: the printed label is at its start"
+  },
+  "clue:D92^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.697,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2971,
+      3389,
+      3276,
+      3418
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "140-155 A fluid used for writing.",
+   "aligned_text": "140-155 A fluid used for writing.",
+   "tightness": "tight",
+   "within": "clue:D92",
+   "from": "the line of D92: the printed label is at its start"
+  },
+  "clue:D94^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.267,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3408,
+      3040,
+      3428
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3408,
+      3184,
+      3432
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "143-158 | A boy's name.",
+   "aligned_text": "143-158 A boy's name.",
+   "tightness": "tight",
+   "within": "clue:D94",
+   "from": "the line of D94: the printed label is at its start"
+  },
+  "clue:D96^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.636,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3424,
+      3039,
+      3443
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3422,
+      3171,
+      3448
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "146-161 | A night bird.",
+   "aligned_text": "146-161 A night bird.",
+   "tightness": "tight",
+   "within": "clue:D96",
+   "from": "the line of D96: the printed label is at its start"
+  },
+  "clue:D97^Printed": {
+   "status": "high",
+   "score": 0.982,
+   "margin": 0.12,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2973,
+      3436,
+      3324,
+      3461
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "148-171 | tool used for cutting wood.",
+   "aligned_text": "148-171 A tool used for cutting wood.",
+   "tightness": "tight",
+   "within": "clue:D97",
+   "from": "the line of D97: the printed label is at its start"
+  },
+  "clue:D98^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2975,
+      3453,
+      3040,
+      3473
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3452,
+      3260,
+      3476
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "150-172 | A silvery white metal.",
+   "aligned_text": "150-172 A silvery white metal.",
+   "tightness": "tight",
+   "within": "clue:D98",
+   "from": "the line of D98: the printed label is at its start"
+  },
+  "clue:D99^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.056,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2973,
+      3467,
+      3041,
+      3490
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3031,
+      3467,
+      3194,
+      3492
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "151-173 | A hardy cereal.",
+   "aligned_text": "151-173 A hardy cereal.",
+   "tightness": "tight",
+   "within": "clue:D99",
+   "from": "the line of D99: the printed label is at its start"
+  },
+  "clue:D100^Printed": {
+   "status": "doubtful",
+   "score": 0.808,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3480,
+      3358,
+      3506
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3052,
+      3500,
+      3202,
+      3524
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "153-174 A piece of cloth placed under an | infant's | chn",
+   "aligned_text": "153-174 A piece of cloth placed under an infant's chin to protect its clothes.",
+   "tightness": "loose",
+   "within": "clue:D100",
+   "from": "the line of D100: the printed label is at its start"
+  },
+  "clue:D101^Printed": {
+   "status": "none",
+   "score": 0.308,
+   "margin": -0.415,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3492,
+      3194,
+      3544
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "134135",
+   "aligned_text": "154-175 A very large deer.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D101",
+   "from": "the line of D101: the printed label is at its start"
+  },
+  "clue:D102^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.529,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3544,
+      3041,
+      3564
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3032,
+      3545,
+      3113,
+      3565
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "156-176 | An age.",
+   "aligned_text": "156-176 An age.",
+   "tightness": "tight",
+   "within": "clue:D102",
+   "from": "the line of D102: the printed label is at its start"
+  },
+  "clue:D103^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.054,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3556,
+      3358,
+      3598
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "157-177 The abbreviation of a province | of the Dominion of Canada.",
+   "aligned_text": "157-177 The abbreviation of a province of the Dominion of Canada.",
+   "tightness": "tight",
+   "within": "clue:D103",
+   "from": "the line of D103: the printed label is at its start"
+  },
+  "clue:D104^Printed": {
+   "status": "none",
+   "score": 0.208,
+   "margin": 0.004,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2970,
+      3598,
+      3358,
+      3640
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15 | 16 | 7 | 18",
+   "aligned_text": "159-178 The untanned skin of a calf or small cattle.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D104",
+   "from": "the line of D104: the printed label is at its start"
+  },
+  "clue:D105^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2974,
+      3620,
+      3041,
+      3639
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    },
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      3030,
+      3616,
+      3358,
+      3646
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "160-179 | A light, quick blow with the hand.",
+   "aligned_text": "160-179 A light, quick blow with the hand.",
+   "tightness": "tight",
+   "within": "clue:D105",
+   "from": "the line of D105: the printed label is at its start"
+  },
+  "clue:D106^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.68,
+   "boxes": [
+    {
+     "page": "boston-globe-1917-07-08/0",
+     "box": [
+      2971,
+      3632,
+      3191,
+      3660
+     ],
+     "scan": "boston-globe-1917-07-08",
+     "leaf": 0
+    }
+   ],
+   "ocr": "162-180 To steer wildly.",
+   "aligned_text": "162-180 To steer wildly.",
+   "tightness": "tight",
+   "within": "clue:D106",
+   "from": "the line of D106: the printed label is at its start"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "page",
+   "page": {
+    "scan": "boston-globe-1917-07-08",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (answer-layout stage layout/10 fa292acb4f1c)"
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "boston-globe-1917-07-15",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (answer-layout stage layout/10 ed5eeb97c8da)"
+  }
+ }
+}

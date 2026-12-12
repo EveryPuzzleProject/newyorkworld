@@ -1,0 +1,65 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:44:55Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:4a0c7970b8ae1a774ccf56ea54d887e2f0de50c2441be3b65cd9d856029b8d6b",
+  "readings/2.xd": "sha256:b5571afd1d17116db6dcffbeb4267e1af4e373c2573e0c472fb664bee0777dc8"
+ },
+ "counts": {
+  "values": 375,
+  "agreed": 373,
+  "differ": 2,
+  "agreement": 0.9947,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 148,
+    "agreed": 146
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D48",
+   "kind": "clue",
+   "values": {
+    "1": "Larvae of several species of gadfly.",
+    "2": "Larvae of several species of gad-fly."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D53^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "31-34",
+    "2": "21-34"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

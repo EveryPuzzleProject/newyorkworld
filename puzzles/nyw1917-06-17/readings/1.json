@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:2e6b34d3426e42b9cef61700c3aa0239a49c75691a5531fe34075edeb3e60fc5",
+  "s2-leaf0000": "sha256:2dabadc875cf7c6095a75b943d15c788c8b35a5ec30ca895f71947aaaf2b93ec"
+ },
+ "tokens": 2179359,
+ "seconds": 173.1,
+ "made": "2026-12-12T08:42:50Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:16cac2e98539b349d5061d8aae2d40e04973ac16abb5e7e42c84fd14bfa78af1",
+ "doubts": "sha256:32f6471f66fa7186dede5abbdf60ffa13e77b00eda9ecb4acd9a5c9e4c55556c",
+ "notes": "GRID: 13x13 (counted 13 squares across, 13 down; symmetric lattice, all positions are squares).\nNUMBER: none\nKey used: s2-leaf0000.jpg: June 17. (under \"Cross-Word Puzzle Solutions\"; its 13x13 outline and black squares match this puzzle exactly; the \"July 1.\" and \"June 10.\" keys there have other shapes.)\nPuzzle page: New Orleans States 1917-07-01; solution page: Tacoma Sunday News-Ledger 1917-07-22.\nClues printed as HORIZONTAL and VERTICAL lists with square-pair labels; vertical list is not in numerical order (20-33 after 12-14, etc.). \"74 75\" printed with a space.\nThe right edge of the page scan is cut: the title's final \"?\" and the end of the byline, and words in D52 (\"t...\") and D53 (\"Protesta...\") are clipped; completed from context and listed in doubts.\nPrinted pair misprints: 0-28 (should be 10-28), 12-14 (should be 12-44); 3?-61 has a blotted digit (35).\nNo words without clues. No special squares. No letters printed in the blank grid.\nModern numbering computed by script over the grid; printed pairs checked against a script numbering of word-end squares (92 squares, matches the printed 1-92).\nSELF-CHECK: 32 across + 32 down clues = 32 + 32 slots; every answer taken from its slot (lengths match); modern clue numbers match grid numbering; all printed pairs consistent with the grid except the two misprints listed.\n",
+ "usage": {
+  "input": 44,
+  "output": 18304,
+  "cache_read": 2076691,
+  "cache_write": 84320
+ },
+ "dollars": 1.2032,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a9a29299cd4ad982a.jsonl): every model call's usage, at list prices"
+}

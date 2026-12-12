@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:02Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:2e519a13b8d0578337871212ae90531261b465bfbac38bf232066eefcc7e62c7",
+  "readings/2.xd": "sha256:aafad4ebe3e1d12e2fd3967cc9f477394f0caf4c7d600d46fbb3b93e3e59c797"
+ },
+ "counts": {
+  "values": 421,
+  "agreed": 420,
+  "differ": 1,
+  "agreement": 0.9976,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 289
+   },
+   "clue": {
+    "values": 130,
+    "agreed": 129
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D14^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "43-44",
+    "2": "43-54"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  }
+ ]
+}

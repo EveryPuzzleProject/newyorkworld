@@ -1,0 +1,407 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-09-23",
+ "publication": "nyw",
+ "issue": "1917-09-23",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-09-23",
+   "scan": "boston-globe-1917-09-23",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_09_23_40.jpg",
+   "paper": "boston-globe",
+   "date": "1917-09-23",
+   "page": "40",
+   "url": "https://www.newspapers.com/image/430220119/",
+   "how": "printings.tsv: The_Boston_Globe_1917_09_23_40.jpg is World No. 197 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same first clue as new-orleans-states 1917-10-07, salt-lake-telegram 1917-10-07 (automatic)); also printed in new-orleans-states 1917-10-07, salt-lake-telegram 1917-10-07"
+  },
+  {
+   "source": "folder:boston-globe-1917-09-30",
+   "scan": "boston-globe-1917-09-30",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_09_30_53.jpg",
+   "paper": "boston-globe",
+   "date": "1917-09-30",
+   "page": "53",
+   "url": "https://www.newspapers.com/image/430223369/",
+   "how": "the printed pointer: The_Boston_Globe_1917_09_30_53.jpg, boston-globe 1917-09-30, carries a solution box (printings.tsv solution_label “'Answer to Last Cross-Word Puzzle' (15x15 square)”), the next Sunday after The_Boston_Globe_1917_09_23_40.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 197,
+  "date_inferred": "1917-09-23",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square 15x15",
+  "copies": [
+   "The_Boston_Globe_1917_09_23_40.jpg",
+   "New_Orleans_States_1917_10_07_44.jpg",
+   "Salt_Lake_Telegram_1917_10_07_38.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_09_30_53.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_09_30_53.jpg, boston-globe 1917-09-30, carries a solution box (printings.tsv solution_label “'Answer to Last Cross-Word Puzzle' (15x15 square)”), the next Sunday after The_Boston_Globe_1917_09_23_40.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:29Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 197: grid The_Boston_Globe_1917_09_23_40.jpg, key The_Boston_Globe_1917_09_30_53.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:06Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:26Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "391 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 45, loose 31, page only 6; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:29Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:32Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:33Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 12 clue(s): A32, A32^Printed, A34, A34^Printed, A55, A55^Printed, D7, D7^Printed, D17, D17^Printed, D32, D32^Printed",
+   "clue:A27^Printed: reading 1 proposes '44-68' be corrected to '44-69' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D32^Printed: reading 1 proposes '6-7' be corrected to '5-7' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r15c1",
+   "cell:r1c8",
+   "clue:D46^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A27^Printed",
+    "printed": "44-68",
+    "meant": "44-69",
+    "by": "reading 1",
+    "why": "misprint?: EAGLE runs between squares 44 and 69, not 68",
+    "class": "other: '8', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D32^Printed",
+    "printed": "6-7",
+    "meant": "5-7",
+    "by": "reading 1",
+    "why": "misprint?: NIT runs between squares 5 and 7; 6-7 clearly printed",
+    "class": "other: '5', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r15c1",
+    "reading": 1,
+    "where": "cell r15c1",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "R",
+    "why": "key letter blotted: bowl of P/R with a smudge where an R leg would be; POT (Vessel) and DIP (To immerse) fit P"
+   },
+   {
+    "value": "cell:r1c8",
+    "reading": 1,
+    "where": "cell r1c8",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square blotted with an ink mark; reads as I, CARIBOU"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "reading": 1,
+    "where": "A27^Printed",
+    "wrote": "44-68",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "44-69",
+    "why": "misprint?: EAGLE runs between squares 44 and 69, not 68"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "reading": 1,
+    "where": "D32^Printed",
+    "wrote": "6-7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5-7",
+    "why": "misprint?: NIT runs between squares 5 and 7; 6-7 clearly printed"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 1,
+    "where": "D46^Printed",
+    "wrote": "29-30",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit broken in print; OAF runs between squares 29 and 30"
+   },
+   {
+    "value": "cell:r15c1",
+    "reading": 2,
+    "where": "cell r15c1",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "R",
+    "why": "key letter smudged below its bowl, reads like R; P fits Vessel (POT) and immerse (DIP)"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "reading": 2,
+    "where": "A27^Printed",
+    "wrote": "44-68",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "44-69",
+    "why": "misprint? EAGLE runs between printed squares 44 and 69 (68 is TIED's first square, two rows up)"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "reading": 2,
+    "where": "D32^Printed",
+    "wrote": "6-7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5-7",
+    "why": "misprint? NIT runs between printed squares 5 and 7"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 2,
+    "where": "D46^Printed",
+    "wrote": "29-30",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit faint, only a trace of the 2; 29 is the square starting OAF"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A55",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A55^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "reading 1 proposes '44-68' be corrected to '44-69' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "why": "reading 1 proposes '6-7' be corrected to '5-7' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c9": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c13": 9,
+   "r1c14": 10,
+   "r1c15": 11,
+   "r2c1": 12,
+   "r2c4": 13,
+   "r2c9": 14,
+   "r2c12": 15,
+   "r2c14": 16,
+   "r3c3": 17,
+   "r3c8": 18,
+   "r3c10": 19,
+   "r3c13": 20,
+   "r4c2": 21,
+   "r4c7": 22,
+   "r4c9": 23,
+   "r4c11": 24,
+   "r4c14": 25,
+   "r5c1": 26,
+   "r5c6": 27,
+   "r5c12": 28,
+   "r6c5": 29,
+   "r6c7": 30,
+   "r6c11": 31,
+   "r7c1": 32,
+   "r7c2": 33,
+   "r7c13": 34,
+   "r7c14": 35,
+   "r7c15": 36,
+   "r8c1": 37,
+   "r8c4": 38,
+   "r8c14": 39,
+   "r9c1": 40,
+   "r9c13": 41,
+   "r10c7": 42,
+   "r10c9": 43,
+   "r11c1": 44,
+   "r11c2": 45,
+   "r11c3": 46,
+   "r11c4": 47,
+   "r11c6": 48,
+   "r11c12": 49,
+   "r11c13": 50,
+   "r11c14": 51,
+   "r12c2": 52,
+   "r12c5": 53,
+   "r12c7": 54,
+   "r12c11": 55,
+   "r13c1": 56,
+   "r13c3": 57,
+   "r13c6": 58,
+   "r13c10": 59,
+   "r13c15": 60,
+   "r14c1": 61,
+   "r14c2": 62,
+   "r14c4": 63,
+   "r14c7": 64,
+   "r14c9": 65,
+   "r14c14": 66,
+   "r15c1": 67,
+   "r15c5": 68,
+   "r15c13": 69
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:683e8c38a54b3b93715fc4be8eae09cf2c14a8aadc1a56b1f17629bf395e267e",
+  "inputs": {
+   "readings/1.xd": "sha256:62e6471d40d1dbdb7bf20e1b3e867cc5241be168fe3646e8139b216fa8d63673",
+   "readings/1.doubts.tsv": "sha256:4e6aae7ccd9c1590f9e252e689ffa47715469ebf92f89fa5df80e6e8515ae88e",
+   "readings/2.xd": "sha256:62e6471d40d1dbdb7bf20e1b3e867cc5241be168fe3646e8139b216fa8d63673",
+   "readings/2.doubts.tsv": "sha256:22028925e02286a90dd8a50b0ecea918c2dd68156024aa9db3a4ac758d4bba83",
+   "compare.json": "sha256:fa5d6a956e9e21a1ae018e50f7c67e31524c0aae8a2cd80af47de0301625b900",
+   "trace.json": "sha256:cf38c5294a97c46669b09b4bfd080523373f072cf26b59c70670838d6755e31a",
+   "checks.json": "sha256:155e22d455cd96e67988e65fc38aa0c9cdc3e5e936d4ba5bd39bc97edb9a7b37",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

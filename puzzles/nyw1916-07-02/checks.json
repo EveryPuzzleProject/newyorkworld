@@ -1,0 +1,105 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T06:57:42Z",
+ "inputs": {
+  "readings/1.xd": "sha256:52ecac6a96b3958f13f45c11af9c99b77648e11ccef9c68f30f0a227998c09e3",
+  "readings/2.xd": "sha256:ad5aa5e933c2fa08126e791df92d2dbea99454581971351b78b2ac6715d60ebc",
+  "compare.json": "sha256:42262cee7ae4145ce8b85fce216ee8be8194ecd2d82162a4bf652552eefb4283",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:b58b4771d8123e5660036d40929bdf79396dc8aba196b181efa4dc76f8d4f274"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "22x17"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "56 clues for 62 slots; no clue for D37, D38, D40, D41, D51, D52"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 56 clues for 62 slots; no ^Printed clue for D37, D38, D40, D41, D51, D52"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "56 clues for 62 slots; no clue for D37, D38, D40, D41, D51, D52"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 56 clues for 62 slots; no ^Printed clue for D37, D38, D40, D41, D51, D52"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "56 clues for 62 slots; no clue for D37, D38, D40, D41, D51, D52"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 56 clues for 62 slots; no ^Printed clue for D37, D38, D40, D41, D51, D52"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

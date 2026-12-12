@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:45:50Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:106a15066f6f58ff668dbec7cbe47ac5452a33b9ef72f19eb10eac8303f1c45c",
+  "readings/2.xd": "sha256:2253d07c928d20625ac911e21a32ef4c5a7ca70a71fd766645e39a487ea486ce"
+ },
+ "counts": {
+  "values": 627,
+  "agreed": 626,
+  "differ": 1,
+  "agreement": 0.9984,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 361,
+    "agreed": 361
+   },
+   "clue": {
+    "values": 264,
+    "agreed": 263
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D78",
+   "kind": "clue",
+   "values": {
+    "1": "A large Eastern city in U. S. A.",
+    "2": "A large Eastern city in the U. S. A."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

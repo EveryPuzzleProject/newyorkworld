@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:691dd449434a82eb98011e910c53f2ccc96a87a4022a680657aa5f7ed75f5cde",
+  "s2-leaf0000": "sha256:e7aabfee5a0589ec2dbc06b6c5fb21ba93a0b2fec692939db830d76ab542ee28"
+ },
+ "tokens": 2113152,
+ "seconds": 125.5,
+ "made": "2026-12-12T08:42:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9fd82fb4af4212f1a2624ce3a3044ae8d241121349c63748bdf4f391f3d692fc",
+ "doubts": "sha256:980b1e0aac882ed1bebf901179d53e95b726acbca33d83ef11d851f169fad75a",
+ "notes": "GRID: 13x13 (across by down), a diamond outline with a solid black cross in the centre; 72 letter squares.\nNUMBER: none (the central black cross carries no number).\nKey used: s2-leaf0000: Solution to Last Week's Cross-Word Puzzle. (right column; its diamond-with-cross outline and the BAA/MINCE/TURKEYS rows match this grid; the other filled figure on leaf0000 is a different puzzle's solution)\nTitle: \"CROSS WORD PUZZLE\" box heading over the grid on leaf0000 (Minneapolis Journal, 1916-12-31). No credit line printed.\nBlack squares inside the outline: the centre cross (written #). Positions outside the diamond are _.\nNo circled or shaded letter squares; no letters printed in the blank grid.\nAll words have printed clues.\nD4 \"Gentle.\" answers MURE in the key; the letters are crossed by TURKEYS and LARD, so written as printed.\nD17 (22-32): the first word of the clue is blotted; only \"herrings.\" is readable.\nPrinted labels 3-2 and 12-10 give the pair in reverse order; written as printed.\nNumbering checked with a script (work/build.py): modern numbers computed from the grid.\nSELF-CHECK: script over out.xd: 16 across and 16 down clues = 16 across and 16 down slots; every answer length matches its slot; clue numbers match the grid's numbering; each printed pair names the word's end squares in the printed grid.\n",
+ "usage": {
+  "input": 46,
+  "output": 12110,
+  "cache_read": 2029583,
+  "cache_write": 71413
+ },
+ "dollars": 1.0054,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7bba1295c8e5914e.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,573 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-05-23",
+ "publication": "nyw",
+ "issue": "1915-05-23",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1915-05-23",
+   "scan": "minneapolis-journal-1915-05-23",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_05_23_77.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-05-23",
+   "page": "77",
+   "url": "https://www.newspapers.com/image/810712670/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1915_05_23_77.jpg is World No. 75 (inferred: World No. = the Journal's own date. In 1915 the Journal printed the same puzzle on the same Sunday as the Milwaukee Sentinel at every overlap from 01-24 to 07-25, and the Sentinel ran FUN on the World's date; tools/world_dates_1915.py)"
+  }
+ ],
+ "world": {
+  "number": 75,
+  "date_inferred": "1915-05-23",
+  "number_printed": "",
+  "heading": "CROSS-WORD PUZZLE (no PUZZLES banner; placed in the classified-ads page, top right)",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "large diamond ~25 wide with black-square diamond centre; two sets of clues: INNER PART (1-28) and OUTER PART (1-68)",
+  "copies": [
+   "The_Minneapolis_Journal_1915_05_23_77.jpg"
+  ],
+  "solution": null,
+  "solution_how": "no page with this puzzle's solution: no printing records it, no link, no next-Sunday solution box saved"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 75: grid The_Minneapolis_Journal_1915_05_23_77.jpg, no key found"
+  },
+  {
+   "at": "2026-12-12T04:38:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:33Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "618 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:37Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 10, page only 4; squares grid page, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: grid carries two independent sets of printed numbers (INNER PART 1-28 and OUTER PART 1-68), so printed numbers repeat; the clues' printed pairs refer to one set or the other",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 2: grid carries two independent sets of printed numbers (INNER PART 1-28 and OUTER PART 1-68), so printed numbers repeat; the clues' printed pairs refer to one set or the other"
+  ],
+  "waits": [
+   "clue:A30: the readings differ (not adjudicated)",
+   "no box on the page for 8 clue(s): D14, D14^Printed, D20, D20^Printed, D29, D29^Printed, D45, D45^Printed",
+   "clue:D24^Printed: reading 1 proposes '22-40' be corrected to '22-46' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A32^Printed",
+   "clue:A57^Printed",
+   "clue:A61",
+   "clue:D2",
+   "clue:D20",
+   "clue:D25^Printed",
+   "clue:D26^Printed",
+   "clue:D4",
+   "clue:D41",
+   "clue:D60"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D24^Printed",
+    "printed": "22-40",
+    "meant": "22-46",
+    "by": "reading 1",
+    "why": "misprint? the word runs between squares 22 and 46 (or a blurred 6)",
+    "class": "other: '0', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A30"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "A small flat-bottomed boat.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A small flat-bott[unreadable]",
+    "why": "\"omed boat\" blotted ink; only faint traces of the letters"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "A network of threads.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"threads\" heavily blotted"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 1,
+    "where": "D20",
+    "wrote": "A drinking flask used by soldiers.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"flask used by\" heavily blotted"
+   },
+   {
+    "value": "clue:D41",
+    "reading": 1,
+    "where": "D41",
+    "wrote": "An exclamation of sorrow.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"of sorrow\" blotted"
+   },
+   {
+    "value": "clue:D60",
+    "reading": 1,
+    "where": "D60",
+    "wrote": "The curved handle of a bench plane.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "The curved handle of the bench plane.",
+    "why": "\"of a\" blotted at line end"
+   },
+   {
+    "value": "clue:A61",
+    "reading": 1,
+    "where": "A61",
+    "wrote": "An artificial water course.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"course\" blotted at line end"
+   },
+   {
+    "value": "clue:A64",
+    "reading": 1,
+    "where": "A64",
+    "wrote": "One who performs deeds.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"deeds\" smudged"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "A prison.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A-prison.",
+    "why": "a mark like a hyphen between \"A\" and \"prison\", probably a speck"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 1,
+    "where": "A30",
+    "wrote": "Where to keep your money,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Where to keep your money.",
+    "why": "end mark looks like a comma; may be a damaged period"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "22-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-46",
+    "why": "misprint? the word runs between squares 22 and 46 (or a blurred 6)"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 1,
+    "where": "D25^Printed",
+    "wrote": "23-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "28-39",
+    "why": "bold blurred type, 3 and 8 alike; the word runs between squares 23 and 39"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "reading": 1,
+    "where": "D26^Printed",
+    "wrote": "5-19",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "6-19",
+    "why": "bold blurred type, 5 and 6 alike; the word runs between squares 5 and 19"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS WORD PUZZLE",
+    "why": "hand-lettered heading with long-s style S's"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "A small flat-bottomed boat.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A small flat-bottom boat.",
+    "why": "\"bottomed boat\" mostly a heavy ink blot; only \"flat-bot\" clear"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "A network of threads.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "last word blotted; only a \"thre\" trace and word length visible"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 2,
+    "where": "D20",
+    "wrote": "A drinking flask used by soldiers.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"by\" smeared into a blot at line end"
+   },
+   {
+    "value": "clue:D60",
+    "reading": 2,
+    "where": "D60",
+    "wrote": "The curved handle of a bench plane.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "The curved handle of the bench plane.",
+    "why": "\"of a\" smeared into a blot at line end"
+   },
+   {
+    "value": "clue:D41",
+    "reading": 2,
+    "where": "D41",
+    "wrote": "An exclamation of sorrow.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"of sorrow\" overprinted with smear; end punctuation hidden"
+   },
+   {
+    "value": "clue:A61",
+    "reading": 2,
+    "where": "A61",
+    "wrote": "An artificial water course.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An artificial watercourse.",
+    "why": "end of \"course\" and its period blotted"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 2,
+    "where": "A30",
+    "wrote": "Where to keep your money.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Where to keep your money,",
+    "why": "end mark looks like a comma; heavy ink"
+   },
+   {
+    "value": "clue:A68",
+    "reading": 2,
+    "where": "A68",
+    "wrote": "A natural substance.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A natural substance,",
+    "why": "end mark looks like a comma; heavy ink"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "On all trees.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "On all trees,",
+    "why": "end mark looks like a comma; heavy ink"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 2,
+    "where": "D30",
+    "wrote": "A large snake.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A large snake,",
+    "why": "end mark looks like a comma; heavy ink"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 2,
+    "where": "D19",
+    "wrote": "The God of Love.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The God of Love,",
+    "why": "end mark looks like a comma; heavy ink"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "A prison.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A-prison.",
+    "why": "a dash-like mark between \"A\" and \"prison\", probably a speck"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 2,
+    "where": "D24^Printed",
+    "wrote": "22-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-46",
+    "why": "misprint? the word runs from 22 to 46 (col 18, rows 8-14); 40 is elsewhere"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 2,
+    "where": "D25^Printed",
+    "wrote": "23-39",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "28-30",
+    "why": "blurred digits (3/8, 9/0); the word runs 23 to 39"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "reading": 2,
+    "where": "A57^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "28-24",
+    "why": "inner part; first digit blurred (3/8)"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "reading": 2,
+    "where": "A32^Printed",
+    "wrote": "9-10",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "8-10",
+    "why": "inner part; first digit blurred"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "(two numbering sets)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "grid carries two independent sets of printed numbers (INNER PART 1-28 and OUTER PART 1-68), so printed numbers repeat; the clues' printed pairs refer to one set or the other"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A30",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D29",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D29^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "reading 1 proposes '22-40' be corrected to '22-46' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c11": 1,
+   "r2c10": 2,
+   "r2c12": 3,
+   "r3c9": 4,
+   "r3c13": 5,
+   "r4c8": 6,
+   "r4c14": 7,
+   "r5c7": 8,
+   "r5c12": 9,
+   "r5c15": 10,
+   "r6c6": 11,
+   "r6c11": 12,
+   "r6c13": 13,
+   "r6c16": 14,
+   "r7c5": 15,
+   "r7c10": 16,
+   "r7c12": 17,
+   "r7c14": 18,
+   "r7c17": 19,
+   "r8c4": 20,
+   "r8c9": 21,
+   "r8c13": 22,
+   "r8c15": 23,
+   "r8c18": 24,
+   "r9c3": 25,
+   "r9c8": 26,
+   "r9c14": 27,
+   "r9c16": 28,
+   "r9c19": 29,
+   "r10c2": 30,
+   "r10c7": 31,
+   "r10c12": 32,
+   "r10c15": 33,
+   "r10c17": 34,
+   "r10c20": 35,
+   "r11c1": 36,
+   "r11c6": 37,
+   "r11c13": 38,
+   "r11c18": 39,
+   "r12c2": 40,
+   "r12c5": 41,
+   "r12c7": 42,
+   "r12c10": 43,
+   "r12c12": 44,
+   "r12c17": 45,
+   "r13c3": 46,
+   "r13c6": 47,
+   "r13c8": 48,
+   "r13c11": 49,
+   "r13c16": 50,
+   "r14c4": 51,
+   "r14c7": 52,
+   "r14c9": 53,
+   "r14c15": 54,
+   "r15c5": 55,
+   "r15c8": 56,
+   "r15c10": 57,
+   "r15c14": 58,
+   "r16c6": 59,
+   "r16c9": 60,
+   "r16c13": 61,
+   "r17c7": 62,
+   "r17c10": 63,
+   "r17c12": 64,
+   "r18c8": 65,
+   "r18c11": 66,
+   "r19c9": 67,
+   "r20c10": 68
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:83d83bbd65453ae93f2b2e22a235fe349e4329454d1258bb21601ebd06ee08aa",
+  "inputs": {
+   "readings/1.xd": "sha256:77fa32ca62c4e7463461605960816e2aec92fbe2174e5a7432c673260355a2e0",
+   "readings/1.doubts.tsv": "sha256:46be7a01bd9e6740da9c2486e58b8db080c1b5400731aa38a7ae3438e94f1c2e",
+   "readings/2.xd": "sha256:1e57cfe3aeabe4972454b4123553b053ce1900c1a3ea9c9749917e47a8b8e0c7",
+   "readings/2.doubts.tsv": "sha256:becaee004a1c3f10736905c31d740854017658d9195ab9615e00bbb60494b9aa",
+   "compare.json": "sha256:a897f33ff5cdb597cf89065bbe4e1d96610971f3d9cf2705e72faa86a2a0fe38",
+   "trace.json": "sha256:357317b6fa9cbf7a28fab17a8e8dba9d8fb4fdcfbc36e6dc8f5272d73065844a",
+   "checks.json": "sha256:29068c8dfa4c47acd6fff847c959c4be0f98ed41f31ffd1336e9d8e3ff047239",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:33Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b54287b3f32266c45416a5eda7df7d1a25a21348971cf19a4df5cfe7c5a825e7",
+  "readings/2.xd": "sha256:6e6118bd9c43c44ba62ae15a9a0232e0e43d79fcb078ae8827733f298312ce88",
+  "compare.json": "sha256:c2b5fda811451f5dc8eb9fcc72394a06632b45cad3bcee21714aff262d7a62d0",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:6c96cea50fb0784568d7c7018781731ae98f9b5aa76de603be30271cf64a6a8c"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (101 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 1,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "23x9"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "32 clues for 32 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 32 clues for 32 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

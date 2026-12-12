@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:89f58391a5993eab56232287376fba117e369ce593018f2715c02b0db99e1c41",
+  "s2-leaf0000": "sha256:e2e20f5ccf706ccffde852423e7e33105998f57aeb7d40b7759d7630130e7b41"
+ },
+ "tokens": 3158403,
+ "seconds": 183.3,
+ "made": "2026-12-12T06:56:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:26a04b16924804857dca2f542f339a6d6300e3c5a02547838a70f0ccea60f082",
+ "doubts": "sha256:e0a2ca4881e170dfb13ce0b81b810ce6f6dd41dd8e4207008d37d2109ab1a1f3",
+ "notes": "# Notes\n\nGRID: 14x14 (14 across by 14 down), a full rectangle with black squares in a symmetric pattern; no `_` positions.\nNUMBER: none (heading \"CROSS WORD PUZZLE\"; no puzzle number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S PUZZLE\" (Minneapolis Journal, Nov. 26, 1916). Its 14x14 outline and black squares match this puzzle's grid square for square, and its words fit this puzzle's clues. (The small filled figure on leaf0000 is the previous puzzle's solution and was not used; the new grid on s2 is the next puzzle.)\n\n- No byline or author printed.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- Every word in the grid has a printed clue (44 horizontal, 44 vertical).\n- Key square r13c2 is damaged: it looks like a U with a mark over it. Written O (SOB / SON fit the clues \"A convulsive sigh.\" and \"A male child.\"); listed as a doubt.\n- Clue type is very small and blurred; digits 3/8 and 5/6 are hard to tell apart in the printed pairs. Pairs were written as printed where readable and checked against the grid's printed square numbers; only 3-10 (looks like 8-10) is listed as doubtful.\n- Possible misprints kept as printed: \"raipdly\", \"Rubiaiyat\", \"Oposite\", \"A rote of the musical scale\"; \"prefix\" partly blotted.\n- Clue numbering (modern A/D numbers) was computed with a small script over the grid.\n\nSELF-CHECK: script over out.xd: grid 14x14 rows equal length; 88 slots (44 across, 44 down) = 88 clues (44 A, 44 D); every clue label matches a slot start number; every answer matches its slot's letters and length; every ^Printed pair matches the printed numbers in the slot's end squares.\n",
+ "usage": {
+  "input": 60,
+  "output": 18967,
+  "cache_read": 3042752,
+  "cache_write": 96624
+ },
+ "dollars": 1.4713,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a44bd54699e980877.jsonl): every model call's usage, at list prices"
+}

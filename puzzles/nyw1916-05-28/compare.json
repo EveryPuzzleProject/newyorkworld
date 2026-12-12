@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:57:29Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:c4086c67b3c92144d68295f8eb881561d5057b12ba3da1505e8a89fce6501ca1",
+  "readings/2.xd": "sha256:fb25a079aebebf50c99c12eeb1e06573129530fbaf4404275d6958f3447e08e4"
+ },
+ "counts": {
+  "values": 371,
+  "agreed": 369,
+  "differ": 2,
+  "agreement": 0.9946,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 144,
+    "agreed": 142
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A13",
+   "kind": "clue",
+   "values": {
+    "1": "A collection of tents.",
+    "2": "A collection of teuts."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A33",
+   "kind": "clue",
+   "values": {
+    "1": "A vehicle,",
+    "2": "A vehicle."
+   },
+   "settled": null
+  }
+ ]
+}

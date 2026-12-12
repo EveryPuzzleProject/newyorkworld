@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:2251bfd911ce9ee8b9c1896958607f765568d6a45941fd3c31f4743846f229af",
+  "s2-leaf0000": "sha256:4f49f1ed8350fc130d9aae36baded6799426f89e160e06b92aaab8d6e5768023"
+ },
+ "tokens": 7194123,
+ "seconds": 387.2,
+ "made": "2026-12-12T06:56:23Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:261883a4b82ed8eb7805e5fd09a472cea354a3c6f3dcb5e00a9c30076f5b9233",
+ "doubts": "sha256:a7ff16d76b855e197709cf568345a5a13bbe92b8b7b42e27da98a102bbd7ce0e",
+ "notes": "GRID: 21x21 (counted on the puzzle grid on leaf0000: 21 squares across, 21 down; a full square with black squares, no positions outside the figure)\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" (Minneapolis Journal 1916-07-16, FUN and PUZZLES page). Its black-square pattern matches this puzzle's grid square for square (rows EBB#FAIL#SHY#PROP#TEA ... WET#BABE#ORE#NEED#RET). The large grid at the top of that page is the next week's new puzzle and was not used.\n\n- Title as printed over the grid: \"Fun's Cross-Word Puzzle\". No byline or constructor printed.\n- Clue list is in three columns: two below the grid (1-2 .. 77-78; 79-80 .. 151-152 and 1-19) and one beside the grid (153-57 .. 184-152). All 152 words have a printed clue; no unclued words.\n- The left edge of the first clue column is in the dark page gutter: the first numbers of labels 1-2 through 19-20 are partly lost (listed in doubts).\n- The type is worn: 3 and 8 look alike throughout the labels (e.g. 33-34 reads like 88-34); where a label's 3/8 was ambiguous I wrote the number the grid gives, with a doubt when the other reading was a different real label.\n- The key is small and smudged in places (r12c1, r12c11, r17c17, r21c1); those letters were confirmed from crossing words and are in doubts.\n- Line printed across \"165-166 A personal pronoun.\" (a printer's rule), text still readable.\n- Modern numbering computed with a script over my grid (work/build.py); each word's printed end-square numbers were matched to the clue labels by script.\n\nSELF-CHECK: script over out.xd: 76 across + 76 down = 152 clues = 152 slots; every answer length matches its slot; clue numbers match the grid's modern numbering; every printed label but D14 (173-32 printed, 179-32 in grid) names the word's two end squares.\n",
+ "usage": {
+  "input": 124,
+  "output": 41492,
+  "cache_read": 7030976,
+  "cache_write": 121531
+ },
+ "dollars": 2.8442,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae48b94c9bfb82c43.jsonl): every model call's usage, at list prices"
+}

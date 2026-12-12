@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3889277f7f8094a8bea986bcd683b463bd36fefdeb064c672b982bf9c44fe7bd",
+  "s2-leaf0000": "sha256:0d22ea85fc17e9e272f0b8fee4b3ab1d38a202e816688a3c1be84586b6bd1fcc"
+ },
+ "tokens": 1208060,
+ "seconds": 138.7,
+ "made": "2026-12-12T04:39:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c05efc4844d1a96074693f3af989af802f714ff9d57e4a428e84753905f77908",
+ "doubts": "sha256:41cd5e43d9fb76dd998e5c2c9c3947064ccc8a273dd1a6f0608fd797107d0db6",
+ "notes": "GRID: 12x12 (across by down), a cross/diamond figure with four small corner pieces; 104 letter squares, 4 shaded squares (r5c5, r5c8, r8c5, r8c8) written as #; positions outside the outline are _.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (lower left; outline matches this grid square for square). The new puzzle on that page (Louis Lang) is a different figure.\nTitle printed with a final period (\"FUN'S CROSS-WORD PUZZLE.\"), written without it.\nByline is the first sentence of the paragraph under the grid; Author is the two names in it.\n\nLayout: rows 6 and 7 and columns 6 and 7 are unbroken 12-letter runs that the printed clues split into three words each (no black squares between them). Standard numbering does not reach the starts of STOP/AREA, IONA/KIND, ASIA, TONY, CLAP, so clue numbers here number every square where a printed word starts (left to right, top to bottom); checked with a script. Shape doubt listed.\nSingleton letter squares not in any word in that direction: r3c1 D, r3c12 P, r10c1 R, r10c12 T, r12c3 N, r12c10 T (each is part of a clued word the other way).\nWords with no printed clue: none.\nPrinted label oddities: \"63-63\" (word runs 63-68), \"67-71\" (runs 69-71), \"74-76\" (blurred; runs 74-72); \"73-71 A liar.\" answer DEN (lair?); \"Enlongated fish.\"\nSELF-CHECK: script over out.xd: 28 across + 28 down clues = 56 printed-word slots; every answer length matches its slot; clue numbers match the printed-word-start numbering (48 starts; mechanical numbering has 42, differing only at the 6 split-run starts); grid rows all 12 wide.\n",
+ "usage": {
+  "input": 26,
+  "output": 15226,
+  "cache_read": 1119583,
+  "cache_write": 73225
+ },
+ "dollars": 0.8947,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab91ea46f4b01b238.jsonl): every model call's usage, at list prices"
+}

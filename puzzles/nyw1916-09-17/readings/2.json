@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:5ed8603fc4e37bef1687af2f4c15b4b7a41f6540dd46cef17333e7b5d3ad60a1",
+  "s2-leaf0000": "sha256:18cc90baa0e88c200991e2e8964093e20205d7d60a0356a08843c75450baba05"
+ },
+ "tokens": 3332340,
+ "seconds": 247.5,
+ "made": "2026-12-12T06:56:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ac73f2cf1a6001f275500d66446e7ac4b80f64c37636120bc10c2a175ca60dea",
+ "doubts": "sha256:e400bc6374bf1764dc1bef2e9ff6c4ab56d7308dd9c33ed375f30fa04c6b2d68",
+ "notes": "GRID: 17x17 (across by down), a regular lattice of diagonal black squares; every position is a square (no `_`).\nNUMBER: none (heading \"Fun's Cross-Word Puzzle\", Minneapolis Journal, Sunday, September 17, 1916; no byline).\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (bottom right). Its 17x17 outline and black squares match this puzzle's grid square for square, and its words fit the clue list. The page's other figure (\"Cross-Word Puzzle\", a pyramid) is the new puzzle, not used. \"Solution of Last Week's Puzzle\" on leaf0000 is another puzzle's key, not used.\nKey misprint?: r4c5 prints B (RABID / down PIB), while clues 34-36 \"Very swift.\" and 31-35 \"A seed.\" point to P (RAPID / PIP). Written as printed, listed in doubts.\nClue list: one list of 114 square-pair clues in four column runs (two under the grid, two to its right); every word in the grid has a clue; no unclued words. Single-letter runs between black squares are not words.\nHard parts: the clue type is small and worn; several labels under the grid (13-21, 14-20) are inked solid and were matched to their words by the grid's printed numbers. Printed labels that look wrong (18-20, 78-85, 101-118) are written as seen and doubted. Clue 15-18's first word is blotted.\nNumbering: modern numbers computed with a script from the grid and checked; printed square numbers transcribed from the grid image and used to match every printed pair to its word.\nSELF-CHECK: script over out.xd: 17 rows x 17 cols all equal length; 57 across + 57 down = 114 slots, 114 clue lines, each answer equals its slot's letters and length; clue numbers equal the grid's modern numbering; every printed pair (except the 3 doubted ones) names the word's end squares.\n",
+ "usage": {
+  "input": 62,
+  "output": 27664,
+  "cache_read": 3200259,
+  "cache_write": 104355
+ },
+ "dollars": 1.7154,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abbd7473a93771e44.jsonl): every model call's usage, at list prices"
+}

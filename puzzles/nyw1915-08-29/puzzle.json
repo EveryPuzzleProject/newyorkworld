@@ -1,0 +1,334 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-08-29",
+ "publication": "nyw",
+ "issue": "1915-08-29",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-29",
+   "scan": "milwaukee-sentinel-1915-08-29",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_29_66.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-29",
+   "page": "66",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCBAC1A04C9A37%402420739-16CC41B8D84D4FCC%4065-16CC41B8D84D4FCC%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_08_29_66.png is World No. 89 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-09-05",
+   "scan": "milwaukee-sentinel-1915-09-05",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_09_05_64.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-09-05",
+   "page": "64",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCCE5A310B819C%402420746-16CC41AF6030A9BA%4063-16CC41AF6030A9BA%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_09_05_64.png answers Milwaukee_Sentinel_1915_08_29_66.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 89,
+  "date_inferred": "1915-08-29",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE. (title partly smudged)",
+  "credit": "furnished by E. H. Sheppard of Somerville, N. J.",
+  "copyright_line": "",
+  "shape": "irregular: about nine small cross-shaped pieces arranged in a larger cross, ~17 wide",
+  "copies": [
+   "Milwaukee_Sentinel_1915_08_29_66.png"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_09_05_64.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_09_05_64.png answers Milwaukee_Sentinel_1915_08_29_66.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 89: grid Milwaukee_Sentinel_1915_08_29_66.png, key Milwaukee_Sentinel_1915_09_05_64.png"
+  },
+  {
+   "at": "2026-12-12T04:39:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:43:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:43:20Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "341 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:43:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 36, loose 14, page only 6; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:43:21Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:43:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:57:16Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 12 clue(s): A14, A14^Printed, A23, A23^Printed, A45, A45^Printed, D20, D20^Printed, D21, D21^Printed, D39, D39^Printed"
+  ],
+  "solved_not_read": [
+   "header:Title"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A23",
+    "printed": "gorl's",
+    "meant": "girl's",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:D8",
+    "printed": "mik.",
+    "meant": "milk.",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word smeared/overprinted in the heading"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 1,
+    "where": "D8",
+    "wrote": "Gives us mik.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Gives us milk.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 1,
+    "where": "A23",
+    "wrote": "A gorl's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A girl's name.",
+    "why": "misprint?"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "last word blotted (struck-through/smudged print); P..ZZLE traces visible"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 2,
+    "where": "A23",
+    "wrote": "A gorl's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A girl's name.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 2,
+    "where": "D8",
+    "wrote": "Gives us mik.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Gives us milk.",
+    "why": "misprint?"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c13": 2,
+   "r2c2": 3,
+   "r2c4": 4,
+   "r2c7": 5,
+   "r2c8": 6,
+   "r2c9": 7,
+   "r2c12": 8,
+   "r2c14": 9,
+   "r3c1": 10,
+   "r3c7": 11,
+   "r3c11": 12,
+   "r4c2": 13,
+   "r4c7": 14,
+   "r4c12": 15,
+   "r5c6": 16,
+   "r5c10": 17,
+   "r6c5": 18,
+   "r6c9": 19,
+   "r7c2": 20,
+   "r7c3": 21,
+   "r7c4": 22,
+   "r7c12": 23,
+   "r7c13": 24,
+   "r7c14": 25,
+   "r8c2": 26,
+   "r8c12": 27,
+   "r9c2": 28,
+   "r9c6": 29,
+   "r9c10": 30,
+   "r9c12": 31,
+   "r10c5": 32,
+   "r10c9": 33,
+   "r11c3": 34,
+   "r11c13": 35,
+   "r12c2": 36,
+   "r12c4": 37,
+   "r12c7": 38,
+   "r12c8": 39,
+   "r12c9": 40,
+   "r12c12": 41,
+   "r12c14": 42,
+   "r13c1": 43,
+   "r13c7": 44,
+   "r13c11": 45,
+   "r14c2": 46,
+   "r14c7": 47,
+   "r14c12": 48
+  },
+  "transcription": "sha256:e88c6b741521692464ffeb2ec98e0bf17b374a5e18c74e6c5d763545eb241e5b",
+  "inputs": {
+   "readings/1.xd": "sha256:692e3393f9cd59bef8936d70a34a538d88fe6c773347c99c248eeb7cab2507ab",
+   "readings/1.doubts.tsv": "sha256:deff4b9705ce2dfd4045768b0e9bf996e386b001d5a79c33cf30eadbbe0b30c3",
+   "readings/2.xd": "sha256:692e3393f9cd59bef8936d70a34a538d88fe6c773347c99c248eeb7cab2507ab",
+   "readings/2.doubts.tsv": "sha256:735225e2ea0716ac5544ab9caeb168d5e8754ce3e4666dd74094a8bec98b04dd",
+   "compare.json": "sha256:82c72389e6a779f824c17e245ae5c77a665c5746267cd7f5f3ecfc7a12cf0d9b",
+   "trace.json": "sha256:76c189fa79e946ab845543c3a4a819466bf83f003d2786e77a58e59180877027",
+   "checks.json": "sha256:a00080243a818a6188d777a4fd8c116d31e00c667d16ebf93c298ec2e047f868",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

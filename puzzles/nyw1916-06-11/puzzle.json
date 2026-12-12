@@ -1,0 +1,409 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-06-11",
+ "publication": "nyw",
+ "issue": "1916-06-11",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-06-11",
+   "scan": "minneapolis-journal-1916-06-11",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_06_11_14.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-06-11",
+   "page": "14",
+   "url": "https://www.newspapers.com/image/810991363/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_06_11_14.jpg is World No. 130 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in pittsburgh-press 1916-06-18"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-06-18",
+   "scan": "minneapolis-journal-1916-06-18",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_06_18_42.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-06-18",
+   "page": "42",
+   "url": "https://www.newspapers.com/image/810993015/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_06_18_42.jpg, minneapolis-journal 1916-06-18, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle.; tilted 45-degree lattice with black ”), the next Sunday after The_Minneapolis_Journal_1916_06_11_14.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 130,
+  "date_inferred": "1916-06-11",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: tilted 45-degree lattice with black diamonds, about 9 cells per side, numbers 1-36",
+  "copies": [
+   "The_Minneapolis_Journal_1916_06_11_14.jpg",
+   "The_Pittsburgh_Press_1916_06_18_Page_71.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_06_18_42.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_06_18_42.jpg, minneapolis-journal 1916-06-18, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle.; tilted 45-degree lattice with black ”), the next Sunday after The_Minneapolis_Journal_1916_06_11_14.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 130: grid The_Minneapolis_Journal_1916_06_11_14.jpg, key The_Minneapolis_Journal_1916_06_18_42.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:33Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "279 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 23, loose 3, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:34Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:35Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as incomplete",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-12T07:01:46Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1916-06-11 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1916; edition made, manifest held (not-published: the edition of the batch nyw-1916 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "incomplete",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "clue:A17",
+   "clue:D6"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A22",
+    "reading": 1,
+    "where": "A22",
+    "wrote": "The seventh letter of the Greek alphab[unreadable]",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The seventh letter of the Greek alphabet.",
+    "why": "end of line covered by an ink blot; \"Greek\" worn"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "reading": 1,
+    "where": "D6^Printed",
+    "wrote": "30-31",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "30-51",
+    "why": "second number worn, could be read 51; word runs between 30 and 31 in the grid"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "A place from which sand has been excavated.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"a\" of sand blotted"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "reading": 1,
+    "where": "D14^Printed",
+    "wrote": "23-25",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-25",
+    "why": "first number smudged"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 1,
+    "where": "A17",
+    "wrote": "A supreme being.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"e\" of being smudged"
+   },
+   {
+    "value": "clue:A4",
+    "reading": 1,
+    "where": "A4",
+    "wrote": "A form of pork.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "end of \"pork\" and period under a blot"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "The condition of being incapable of harmonizing.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "worn type in \"harmonizing\""
+   },
+   {
+    "value": "clue:A4",
+    "reading": 2,
+    "where": "A4",
+    "wrote": "A form of pork.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A form of pork",
+    "why": "blot over the end of \"pork\"; final period not visible"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 2,
+    "where": "A22",
+    "wrote": "The seventh letter of the Greek alphab[unreadable]",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The seventh letter of the Greek alphabet.",
+    "why": "end of the clue covered by an ink blot"
+   },
+   {
+    "value": "clue:A9",
+    "reading": 2,
+    "where": "A9",
+    "wrote": "Excited action",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Excited action.",
+    "why": "no period visible after \"action\"; faint print"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "A supreme being.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudge in \"being\""
+   },
+   {
+    "value": "clue:A17^Printed",
+    "reading": 2,
+    "where": "A17^Printed",
+    "wrote": "24-25",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "21-25",
+    "why": "first pair blurred; word runs 24 to 25"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "reading": 2,
+    "where": "D14^Printed",
+    "wrote": "23-25",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "reading": 2,
+    "where": "D6^Printed",
+    "wrote": "30-31",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "30-51",
+    "why": "smudged; separator and 3 of 31 blotted"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 2,
+    "where": "D2^Printed",
+    "wrote": "2-6",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit faint"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "3-7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit faint"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c8": 1,
+   "r2c7": 2,
+   "r2c9": 3,
+   "r3c6": 4,
+   "r4c7": 5,
+   "r5c6": 6,
+   "r5c10": 7,
+   "r6c3": 8,
+   "r6c5": 9,
+   "r6c13": 10,
+   "r7c2": 11,
+   "r7c4": 12,
+   "r7c12": 13,
+   "r7c14": 14,
+   "r8c1": 15,
+   "r9c2": 16,
+   "r9c12": 17,
+   "r10c5": 18,
+   "r12c7": 19,
+   "r12c9": 20,
+   "r13c6": 21,
+   "r14c7": 22
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:3fe1e323ea65e7d7eeca02058d1cb2413a884f7e557ee66a2c30cad7c736b4b1",
+  "inputs": {
+   "readings/1.xd": "sha256:6e6c1ae9dc7ce19903368168aa27422a6a75fe4f216145e8b54960584cadf106",
+   "readings/1.doubts.tsv": "sha256:9d782ebea1a160a0a6d5d6dccdd6a1edc55e44fe369b525b6f966097ffc59e69",
+   "readings/2.xd": "sha256:6e6c1ae9dc7ce19903368168aa27422a6a75fe4f216145e8b54960584cadf106",
+   "readings/2.doubts.tsv": "sha256:0150b9bc10255d87d79e6a9742a35a0c3af58ce2dd7ad507e2fbcc49498baeb8",
+   "compare.json": "sha256:9b55548cee66aed169b8ac6a6dce7de56fc5f6a87e9148cda7b4745af0fc0131",
+   "trace.json": "sha256:b88c973dc5e67f55f585c488af64b5ba6368b6b4754f0724c5c956c2c29e81ed",
+   "checks.json": "sha256:08beb1ec7f1f726012c1a090405af32c2204a068ececf0d1346e02b207ce6be0",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-12T07:01:45Z",
+  "xdid": "nyw1916-06-11",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "nyw-1916",
+  "xd": "xd/nyw1916-06-11.xd",
+  "xd_sha256": "sha256:6d05a013b21c2b281fc5f181397e7a52d6f8d571abd21fb5457817cdcaad6d33",
+  "xd_fp": "4dafb412adab",
+  "transcription": "sha256:3fe1e323ea65e7d7eeca02058d1cb2413a884f7e557ee66a2c30cad7c736b4b1",
+  "headers": [
+   {
+    "header": "Title",
+    "value": "FUN's Cross-Word Puzzle",
+    "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+   },
+   {
+    "header": "Copyright",
+    "value": "New York World",
+    "from": "the series (FUN, the New York World's Sunday supplement)"
+   },
+   {
+    "header": "Date",
+    "value": "1916-06-11",
+    "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+   },
+   {
+    "header": "Number",
+    "value": "130",
+    "from": "printings.tsv world_no (the World's series number)"
+   },
+   {
+    "header": "Description",
+    "value": "Irregular: tilted 45-degree lattice with black diamonds, about 9 cells per side, numbers 1-36; the squares shown as _ are not part of the puzzle (the outside of the figure, and any open panel in it).",
+    "from": "printings.tsv shape (hand-indexed from the page), and the grid's _ squares"
+   },
+   {
+    "header": "Source",
+    "value": "Minneapolis Journal, 1916-06-11, p. 14",
+    "from": "puzzle.json pages: the grid page (pages/The_Minneapolis_Journal_1916_06_11_14.jpg)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "Minneapolis Journal, 1916-06-18, p. 42",
+    "from": "puzzle.json pages: the solution page (pages/The_Minneapolis_Journal_1916_06_18_42.jpg)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/nyw1916-06-11.xd",
+   "sha256": "6d05a013b21c2b281fc5f181397e7a52d6f8d571abd21fb5457817cdcaad6d33",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch nyw-1916 has not been published",
+   "updated_at": "2026-12-12"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g68dffe4",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "incomplete"
+ }
+}

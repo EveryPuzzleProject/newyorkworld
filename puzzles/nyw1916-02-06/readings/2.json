@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:89886e37b45789dc3400ecb7d09c13ab4c94568150e4a8d8bd2b7c7863805ee6",
+  "s2-leaf0000": "sha256:65509cc1b7d62d719ed78339afbeb07a049280797f81d95fe126250b570d68b3"
+ },
+ "tokens": 4054752,
+ "seconds": 352.3,
+ "made": "2026-12-12T06:55:56Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5e718b7e5377e81c57049ade90f63615daab51ed6db6f7386bd077a42bc39cc3",
+ "doubts": "sha256:592886bd2fb7988633057bd0b12a12caad7c56f6c28677126941c81c51b79c63",
+ "notes": "GRID: 23x23 (across by down). A large X-and-cross figure: an UPPER, LOWER, LEFT and RIGHT cross along row 12 / column 12, a CENTER cross, and four tilted diamonds labelled A (top left), B (top right), C (bottom right), D (bottom left). Each section has its own printed numbering and its own clue list (UPPER CROSS, LOWER CROSS, LEFT CROSS, RIGHT CROSS, CENTER CROSS, CROSS A-D), so printed pairs repeat across sections.\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (same outline, A/B/C/D and UPPER/LOWER marks; every answer fits its printed clue).\nHeavy bars: row 12 is one unbroken run of 23 letters, printed as three words BLESSED (23-24), CHRISTIAN (center 3-4), CONCEAL (35-36) with heavy rules between c7|c8 and c16|c17; column 12 likewise is PORTION (upper 5-6), JERUSALEM (center 1-2), REENTER (lower 41-42) with heavy rules between r7/r8 and r16/r17. I numbered treating those bars as word ends (shape doubt). Strict numbering would merge each into one 23-letter slot and shift every number from A29 on.\nNumbering checked with a script (work/build.py, work/check.py).\nClues are printed in section order; out.xd lists them in modern order with each printed pair kept.\nMisprints?: Upper 5-6 \"A snare.\" (PORTION; share?), Lower 38-46 \"spouse\" (spruce?), Cross D \"1-11. Jokes.\" (JESTS runs 2-11).\nHard: the key is tiny (about 8 px per square at full scan); letters were readable but r22c11 (M of MES/GLOAM) is unclear. Several clue end-periods are too faint to see.\nNo circled or shaded squares; no starter letters.\nSELF-CHECK: with bar-aware numbering, 106 slots (53 across, 53 down), 106 clues, all answer lengths and letters match slots, every slot has a clue. With strict (no-bar) numbering 102 slots and most labels from A29 on disagree, as expected.\n",
+ "usage": {
+  "input": 72,
+  "output": 38987,
+  "cache_read": 3895333,
+  "cache_write": 120360
+ },
+ "dollars": 2.1609,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a23fce63ebcffb306.jsonl): every model call's usage, at list prices"
+}

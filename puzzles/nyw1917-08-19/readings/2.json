@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:4205f3a80ef8c033eaaf3afc74d74967144fa17f6d1c6ef1681f4f1071dbb09a",
+  "s2-leaf0000": "sha256:ef157fe1e558d9306ec3310bf53019b4d54caa18749cfa2db287235a486d7dc1"
+ },
+ "tokens": 1462291,
+ "seconds": 129.3,
+ "made": "2026-12-12T08:43:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e08f4ce436f81e8b6523c7ee52747cdedaf29d47c78cd12dd440df5257a8d7f8",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "# Notes\n\n- Page: The Boston Sunday Globe, August 19, 1917, p. 41 (\"CROSS-WORD PUZZLE\", centre column). Key on the Globe of August 26, 1917, p. 43.\n- GRID: 15x15 (counted on the puzzle grid; printed numbers run 1-112). Rectangular lattice, no centre panel, no outline positions (no `_`).\n- NUMBER: none\n- Key used: s2-leaf0000.jpg: SOLUTION TO LAST CROSS-WORD PUZZLE (its black-square pattern and numbering match this grid square for square; the other filled figure on leaf0000 is the previous week's key and does not match).\n- No byline or credit line printed. No circled or shaded squares. No letters printed in the blank grid.\n- Clues: one HORIZONTAL list (39) and one VERTICAL list (41); each labelled with a printed square pair, all of which run between the right squares. Modern numbers computed with a script.\n- Line-end hyphens removed: \"is-land\" (D22) and \"habitu-ated\" (D6).\n- Single unchecked letters in rows 6 and 10 (e.g. r6c4 T, r10c8 Z) are parts of down words only; no grid word lacks a clue.\n- Key letter r9c15 is P (zoomed; PRATTLE), not D as it first looked at low resolution.\n- SELF-CHECK: script over out.xd: 15 rows x 15 cols; 80 clue lines = 80 slots (39 across, 41 down); every clue label matches the modern numbering and every answer matches its slot's letters and length; no unclued slots.\n",
+ "usage": {
+  "input": 32,
+  "output": 14348,
+  "cache_read": 1376604,
+  "cache_write": 71307
+ },
+ "dollars": 0.9189,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a85fe6acd21caeb9a.jsonl): every model call's usage, at list prices"
+}

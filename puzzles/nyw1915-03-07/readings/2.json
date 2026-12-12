@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d11d0efa51b0dca851475869531c55617c3bfbce7344059f87977662c8665cd3",
+  "s2-leaf0000": "sha256:911f032a1f496fa01235073b01211c0ddbfda03c2a6b6b1ab0d9643c4bae35b2"
+ },
+ "tokens": 1013391,
+ "seconds": 92.5,
+ "made": "2026-12-12T04:38:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f65b2c5f533218425a3d9c231216604dfc441fc4c125c2a5fc8ce42c5fca85dc",
+ "doubts": "sha256:1dd1898531479d3697e850b6027fe3277e724ad87b5a9e8de6d6eec85d884b72",
+ "notes": "GRID: 13x13 (diamond outline; 72 letter squares counted, including the single squares numbered 33 at top and 36 at bottom). The centre is a blank cross-shaped hole (written `_`); no number is printed in it.\nNUMBER: none\n\nKey used: s2-leaf0000.jpg: \"SOLUTIONS TO LAST WEEK'S PUZZLES.\" -- the filled diamond (B / PEG / BEARD / PICTURE ... EGG / O). Its outline matches this puzzle's grid square for square, and its words fit the clues (e.g. 1-2 A wooden nail = PEG, 27-28 Dried sweet grapes = RAISINS). It is the only filled figure on that page.\n\n- No letters printed in the blank puzzle.\n- Clue labels are the printed square pairs; modern A/D numbers were computed by a script over my grid (checked).\n- The single squares at top (B, square 33) and bottom (O, square 36) start no across word of their own; they are only parts of the downs 33-34 BEAT and 35-36 SAGO. No grid word lacks a printed clue.\n- Printed \"25-36\" for Granulated palm juice: the word SAGO runs from 35 to 36 (misprint?, in doubts).\n- \"3-4\" label is worn; the 4 is faint.\n- Clue \"To seach for.\" printed so (misprint? for search).\n- Byline: the credit sentence continues past the address; I wrote the whole first sentence. \"Reading\" is partly overstruck by a stray line.\n\nSELF-CHECK: script over out.xd: 32 slots, 32 clues (16 across, 16 down); every answer matches its slot length and letters; clue numbers match the grid's modern numbering: OK.\n",
+ "usage": {
+  "input": 22,
+  "output": 10249,
+  "cache_read": 932730,
+  "cache_write": 70390
+ },
+ "dollars": 0.7436,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6378f0641e52b060.jsonl): every model call's usage, at list prices"
+}

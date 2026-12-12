@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:acc6ac6cda971c27bd8bcddb0957679912ab50cdeaccea0d89f1a976a6976466",
+  "s2-leaf0000": "sha256:2251bfd911ce9ee8b9c1896958607f765568d6a45941fd3c31f4743846f229af"
+ },
+ "tokens": 2764051,
+ "seconds": 278.8,
+ "made": "2026-12-12T06:56:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:52ecac6a96b3958f13f45c11af9c99b77648e11ccef9c68f30f0a227998c09e3",
+ "doubts": "sha256:8938ef41159bad71f36115a3b3f2315febd7972b213b8183da233784d517a481",
+ "notes": "GRID: 22x17 (across by down), 176 letter squares.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS WORD PUZZLE\" (Minneapolis Journal 1916-07-09). Its outline (three bands of four crosses, central frame blocks, long rows with black squares) matches this puzzle's grid square for square.\n\nLayout: the figure is printed in three sections (UPPER, MIDDLE, LOWER), each numbered from 1, and the clue list is split under those headings; the printed pairs therefore repeat between sections. Modern numbering is over the whole grid; I checked it with a script. The black squares in the three long rows (rows 4, 9, 14) are printed solid black and written `#`; everything outside the crosses is `_`.\n\nWords with no printed clue (the list ends at LOWER 39-42; no down clues are printed for the lower section): D37 QUARTER (printed 1-37), D38 CANELLA (2-38), D40 JUMPING (3-43), D41 COMMUTE (4-44), D51 ONCE (18-40), D52 LOON (19-41).\n\nKey is small and blurred; letters doubted are in doubts.tsv. Two key letters look like misprints: B at the top of 2-42 (STEAMER) and R at the foot of 9-19 \"Bleat.\" (BAA); written as they appear.\n\nSELF-CHECK: script over out.xd: 62 slots (42 across, 20 down); 56 clue lines (42 A, 14 D) each match a slot by modern number and answer length; 6 down slots unclued as listed; all grid rows 22 wide.\n",
+ "usage": {
+  "input": 54,
+  "output": 29174,
+  "cache_read": 2636509,
+  "cache_write": 98314
+ },
+ "dollars": 1.6026,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a731134f3e9b2df77.jsonl): every model call's usage, at list prices"
+}

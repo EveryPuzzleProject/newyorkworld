@@ -1,0 +1,387 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-09-09",
+ "publication": "nyw",
+ "issue": "1917-09-09",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-09-09",
+   "scan": "boston-globe-1917-09-09",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_09_09_50.jpg",
+   "paper": "boston-globe",
+   "date": "1917-09-09",
+   "page": "50",
+   "url": "https://www.newspapers.com/image/430895112/",
+   "how": "printings.tsv: The_Boston_Globe_1917_09_09_50.jpg is World No. 195 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); ); also printed in new-orleans-states 1917-09-23"
+  },
+  {
+   "source": "folder:boston-globe-1917-09-23",
+   "scan": "boston-globe-1917-09-23",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_09_23_40.jpg",
+   "paper": "boston-globe",
+   "date": "1917-09-23",
+   "page": "40",
+   "url": "https://www.newspapers.com/image/430220119/",
+   "how": "links.tsv: The_Boston_Globe_1917_09_23_40.jpg answers The_Boston_Globe_1917_09_09_50.jpg (dated, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 195,
+  "date_inferred": "1917-09-09",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square ~21 wide x ~17 tall, checkerboard, numbers to ~157+",
+  "copies": [
+   "The_Boston_Globe_1917_09_09_50.jpg",
+   "New_Orleans_States_1917_09_23_39.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_09_23_40.jpg",
+  "solution_how": "links.tsv: The_Boston_Globe_1917_09_23_40.jpg answers The_Boston_Globe_1917_09_09_50.jpg (dated, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:29Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 195: grid The_Boston_Globe_1917_09_09_50.jpg, key The_Boston_Globe_1917_09_23_40.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:03Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:03Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:19Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "511 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 62, loose 44, page only 4; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:29Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 8 clue(s): A24, A24^Printed, D87, D87^Printed, D89, D89^Printed, D91, D91^Printed",
+   "clue:D46^Printed: reading 1 proposes '68-83' be corrected to '69-83' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r11c1"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D46^Printed",
+    "printed": "68-83",
+    "meant": "69-83",
+    "by": "reading 1",
+    "why": "misprint? EGO runs between printed squares 69 and 83; square 68 is the end of TAG (50-68)",
+    "class": "other: '8', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D46^Printed",
+    "reading": 1,
+    "where": "D46^Printed",
+    "wrote": "68-83",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "69-83",
+    "why": "misprint? EGO runs between printed squares 69 and 83; square 68 is the end of TAG (50-68)"
+   },
+   {
+    "value": "cell:r11c1",
+    "reading": 1,
+    "where": "cell r11c1",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "key letter faint, lower bar barely visible; EMBARGO (87-138)"
+   },
+   {
+    "value": "clue:A39",
+    "reading": 1,
+    "where": "A39",
+    "wrote": "Abbreviation for name of a Southern State.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation for ,name of a Southern State.",
+    "why": "speck before \"name\" read as ink, not a comma"
+   },
+   {
+    "value": "clue:A84",
+    "reading": 1,
+    "where": "A84",
+    "wrote": "Smooth floors on which people skate.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Smooth floors' on which people skate.",
+    "why": "speck after \"floors\" read as ink, not an apostrophe"
+   },
+   {
+    "value": "cell:r8c5",
+    "reading": 2,
+    "where": "cell r8c5",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "key letter broken at top (SECT), reads like I"
+   },
+   {
+    "value": "cell:r11c1",
+    "reading": 2,
+    "where": "cell r11c1",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "blotted key square, lower bar faint"
+   },
+   {
+    "value": "clue:A68",
+    "reading": 2,
+    "where": "A68",
+    "wrote": "To perform on an instrument of music.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "ot",
+    "why": "last letter of \"of\" broken, looks like t"
+   },
+   {
+    "value": "clue:A39",
+    "reading": 2,
+    "where": "A39",
+    "wrote": "Abbreviation for name of a Southern State.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": ".name",
+    "why": "speck before \"name\", taken as dirt"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D87",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D87^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D89",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D89^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "why": "reading 1 proposes '68-83' be corrected to '69-83' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c9": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r1c17": 14,
+   "r2c1": 15,
+   "r2c8": 16,
+   "r2c10": 17,
+   "r2c12": 18,
+   "r3c1": 19,
+   "r3c7": 20,
+   "r3c11": 21,
+   "r3c13": 22,
+   "r4c1": 23,
+   "r4c6": 24,
+   "r4c12": 25,
+   "r4c14": 26,
+   "r5c1": 27,
+   "r5c5": 28,
+   "r5c8": 29,
+   "r5c12": 30,
+   "r5c13": 31,
+   "r5c15": 32,
+   "r6c1": 33,
+   "r6c4": 34,
+   "r6c7": 35,
+   "r6c11": 36,
+   "r6c14": 37,
+   "r6c16": 38,
+   "r7c3": 39,
+   "r7c6": 40,
+   "r7c10": 41,
+   "r7c14": 42,
+   "r7c15": 43,
+   "r8c2": 44,
+   "r8c5": 45,
+   "r8c9": 46,
+   "r8c13": 47,
+   "r8c16": 48,
+   "r9c1": 49,
+   "r9c8": 50,
+   "r9c12": 51,
+   "r10c2": 52,
+   "r10c7": 53,
+   "r10c11": 54,
+   "r10c13": 55,
+   "r11c1": 56,
+   "r11c3": 57,
+   "r11c6": 58,
+   "r11c10": 59,
+   "r11c12": 60,
+   "r11c14": 61,
+   "r11c17": 62,
+   "r12c1": 63,
+   "r12c2": 64,
+   "r12c4": 65,
+   "r12c5": 66,
+   "r12c9": 67,
+   "r12c11": 68,
+   "r12c13": 69,
+   "r12c16": 70,
+   "r13c1": 71,
+   "r13c3": 72,
+   "r13c5": 73,
+   "r13c8": 74,
+   "r13c10": 75,
+   "r13c12": 76,
+   "r13c15": 77,
+   "r14c1": 78,
+   "r14c4": 79,
+   "r14c6": 80,
+   "r14c7": 81,
+   "r14c11": 82,
+   "r14c14": 83,
+   "r15c1": 84,
+   "r15c5": 85,
+   "r15c7": 86,
+   "r15c13": 87,
+   "r16c1": 88,
+   "r16c6": 89,
+   "r16c8": 90,
+   "r16c12": 91,
+   "r17c1": 92,
+   "r17c11": 93
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:88962cd57747e93cf66192124941b05496e9b1b8840b666d9baaf4beacfc0c1a",
+  "inputs": {
+   "readings/1.xd": "sha256:a7f5c1651f90bf3edb8bcd9bef7800bc5eb7072f4c0bca12df8963fda1ab2752",
+   "readings/1.doubts.tsv": "sha256:36a7bb2b217c90b05bc85395e16af466fd39542cad6c4cc348273e2d647de613",
+   "readings/2.xd": "sha256:a7f5c1651f90bf3edb8bcd9bef7800bc5eb7072f4c0bca12df8963fda1ab2752",
+   "readings/2.doubts.tsv": "sha256:225bb986c43a8134fd07504f2e6dd16ed6397e1e44b324c50e5979cc74b5ad3e",
+   "compare.json": "sha256:e3f5c41fe67eb79ac6ce9f179872d7a7760af14db937b275296b5ffe7b20659d",
+   "trace.json": "sha256:7e2b6fa7b7d3234d76ffc820fadf348488a4c104f6aad7db0feb9c08ccc19e3b",
+   "checks.json": "sha256:a7859f43707f695dd09854c71eeb11f7123fb1cbf08d3f7d6764cab253cd6dc0",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

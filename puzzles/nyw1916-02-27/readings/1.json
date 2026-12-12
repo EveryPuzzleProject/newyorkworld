@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:89be77bd617dace28baed2b87984f29629b766639bc8c477c5e17f9710cfce6e",
+  "s2-leaf0000": "sha256:37cac8ace63dbb992f176ffa49feb909a074658d13df593ce3f1142ca6a8dc2b"
+ },
+ "tokens": 1064826,
+ "seconds": 95.7,
+ "made": "2026-12-12T06:55:59Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:af56550c8516794bc0656f9e15ecf7d0056f0e903c1232716f27a5ab190ae654",
+ "doubts": "sha256:7247d64a5d42755bc4c9f83d4cd2f9b9a098b56a4e947305c7b0aaa0e2ac52bf",
+ "notes": "GRID: 13x13 (13 across by 13 down; 4 positions outside the outline, written `_`: r1c7, r7c1, r7c13, r13c7 — notches at the middle of each side; 124 letter squares).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (Minneapolis Journal, March 5, 1916). Its outline (13x13, same black-square pattern, same four edge notches) matches this puzzle's grid on leaf0000 exactly; the other filled figure on leaf0000 is the previous puzzle's key, not used.\nTitle: \"FUN'S CROSS-WORD PUZZLE\" printed over the grid (leaf0000, Minneapolis Journal, Feb. 27, 1916). No byline or credit line printed.\nSpecial squares: none. No letters printed in the blank grid.\nWords with no printed clue: none (all 56 words of 2+ letters are clued; single unchecked letters are not words).\nPrinted pair separators: \"62- 63\" and \"69 70\" print an odd separator; written 62-63 and 69-70. All printed pairs name the squares their words run between.\nModern numbering computed with a script over out.xd's grid (work/build.py) and checked.\nSELF-CHECK: 28 across + 28 down clues = 28 + 28 slots; every answer length equals its slot length; clue numbers match the modern numbering of the grid; each printed pair maps to its slot in order.\n",
+ "usage": {
+  "input": 24,
+  "output": 10108,
+  "cache_read": 990450,
+  "cache_write": 64244
+ },
+ "dollars": 0.7216,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0b7947c84220527b.jsonl): every model call's usage, at list prices"
+}

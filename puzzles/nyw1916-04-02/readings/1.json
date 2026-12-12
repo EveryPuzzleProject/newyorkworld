@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:68273a9226ee4de655a3949c899d197ca94a07547aa775aea905af2fb608b023",
+  "s2-leaf0000": "sha256:40ea67cb91835e54eedc2d1f20cdb8596e01fc352cfc2bb1cc6e81f0e379add1"
+ },
+ "tokens": 1549310,
+ "seconds": 140.5,
+ "made": "2026-12-12T06:56:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8543c6235d909b8dcbdd1ef2d5a3a826183e56907da7c6a5dd696008bb79f74a",
+ "doubts": "sha256:32772fc9c9438cda667fa38dcee87eff8e5f58b2c89f3dac300ee0f8b53df70c",
+ "notes": "GRID: 11x11 (counted on the puzzle grid on leaf0000; diamond-patterned lattice, every position a square or black square, no `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (11x11, black squares match this puzzle's grid exactly; the large figure on that page is the new week's puzzle, not used).\n\n- Title is the heading \"FUN'S CROSS-WORD PUZZLE\". The intro says it was \"offered by a 13-year-old boy\"; no name is printed, so no Author; I left Byline out as it names no one.\n- Clues are printed in groups (LARGE CENTRE FIGURE, SMALL CENTRE FIGURE, UPPER RIGHT/LEFT, LOWER RIGHT/LEFT HAND CORNER); group headings are not written.\n- Single-letter squares that are not part of any clued word in one direction (e.g. r1c6 across, r5c6 across, r6c5 down) are lone letters, not words.\n- Clue 55-53 \"A contest.\" names square 53, but GAME runs 55 to 58: listed as misprint.\n- Labels numbered with a script (modern numbering) and each printed pair matched to its slot by the printed squares' positions; I did that check with a script.\n- Answer key is clean; r8c3 T has a stray slash mark across it in the key.\n- Several clue numbers are in worn type (see doubts).\n\nSELF-CHECK: script over out.xd: 27 across + 27 down slots, 54 clues, every slot has one clue, every answer length matches its slot, numbering matches the grid's modern numbering. OK.\n",
+ "usage": {
+  "input": 34,
+  "output": 15235,
+  "cache_read": 1457267,
+  "cache_write": 76774
+ },
+ "dollars": 0.9802,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac4c66a8ad07738f1.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:6deabc0a09c853639bb6a7ec453e2877823cf939e3147b5905a08d70a07f6d6b",
+  "s2-leaf0000": "sha256:3d77a2dd4d22e224059ab13539adf96cb211ff18f5b0c04592a022137df4b364"
+ },
+ "tokens": 2526289,
+ "seconds": 188.2,
+ "made": "2026-12-12T08:43:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:eeef12fe5eb2341af1ca0de3df35fdde66c755313e7b146c22abd59e95753ded",
+ "doubts": "sha256:619fdf544db3ea0ba0a707f4667d554fae8a6dce9b426c8016078210405a11ad",
+ "notes": "GRID: 15x15 (counted on leaf0000: 15 columns, 15 rows; cell classification checked against grid lines).\nNUMBER: none\nTitle: \"CROSS-WORD PUZZLE\" printed over the grid (Boston Sunday Globe, Dec 2, 1917, p. 45). No credit line printed, so no Byline/Author.\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE (bottom middle of the page; its outline matches this grid exactly). The other figure on s2 (CROSS-WORD PUZZLE, large) is the new week's puzzle, not used.\nThe \"SOLUTION OF LAST WEEK'S\" figure on leaf0000 is another puzzle's key, not used.\nKey notes: r8 \"LIRA\" looks like \"LIIRA\" in the key because a cell line runs beside the I; it is four cells. r6c1 N is smudged in the key. r3c15 S has a stray mark.\nSingle-letter runs (no clue, not words): r3c5 T, r3c8 C, r3c11 M, r1c6 T, r1c10 T, r7c1 T, r7c8 A, r8c2 L, r8c3 I, r8c7 S, r8c14 D, r9c1 D, r9c8 S, r9c15 S, r13c5 N, r13c8 A, r13c10 M, r13c11 E, r15c6 G, r15c10 T (only as across/down letters of other words, or isolated in one direction).\nColumn 8 runs the full height: 6-95 INCOMPASSIONATE (15 letters).\nClues \"Our source of light and heat\" (72-73) and \"A small insect\" (76-77) are printed without a final period.\nModern numbering computed with a script (work/build.py); printed pairs kept as ^Printed lines; all printed pairs agree with the end squares' printed numbers.\nSELF-CHECK: work/check.py over out.xd: 15x15, all rows equal length; 74 slots (41 across, 33 down), 74 clues; every clue label matches a slot by modern numbering and every answer equals its slot's letters; no mismatches.\n",
+ "usage": {
+  "input": 52,
+  "output": 18898,
+  "cache_read": 2425822,
+  "cache_write": 81517
+ },
+ "dollars": 1.2709,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae843ec5a51ac8431.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,337 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-03-21",
+ "publication": "nyw",
+ "issue": "1915-03-21",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-03-21",
+   "scan": "milwaukee-sentinel-1915-03-21",
+   "leaf": 1,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_03_21_67.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-03-21",
+   "page": "67",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCFA440728D589%402420578-16CCF0AB318711B2%4066",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_03_21_67.png is World No. 66 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-03-21"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-03-28",
+   "scan": "milwaukee-sentinel-1915-03-28",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_03_28_68.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-03-28",
+   "page": "68",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCFA956FC0E463%402420585-16CC41A69C9FDF29%4067-16CC41A69C9FDF29%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_03_28_68.png answers Milwaukee_Sentinel_1915_03_21_67.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 66,
+  "date_inferred": "1915-03-21",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE (lettering) / \"Can you solve it?\" in grid centre",
+  "credit": "Today's cross-word puzzle was submitted by Al J. Hemer of No. 1249 Madison street, Brooklyn, N. Y.",
+  "copyright_line": "",
+  "shape": "diamond about 15 wide x 15 rows, open centre (lettering \"Can you solve it?\", no shaded cross), pair-numbered clues",
+  "copies": [
+   "Milwaukee_Sentinel_1915_03_21_67.png",
+   "The_Minneapolis_Journal_1915_03_21_63.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_03_28_68.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_03_28_68.png answers Milwaukee_Sentinel_1915_03_21_67.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:11Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 66: grid Milwaukee_Sentinel_1915_03_21_67.png, key Milwaukee_Sentinel_1915_03_28_68.png"
+  },
+  {
+   "at": "2026-12-12T04:38:43Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:43Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:22Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "309 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:22Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 3, page only 4; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:23Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:56:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:56:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 8 clue(s): D6, D6^Printed, D7, D7^Printed, D26, D26^Printed, D27, D27^Printed",
+   "clue:D5^Printed: reading 1 proposes '24-43' be corrected to '27-43' (other: '4', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D10"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D5^Printed",
+    "printed": "24-43",
+    "meant": "27-43",
+    "by": "reading 1",
+    "why": "misprint? the word (SIRE) runs between squares 27 and 43; first digit printed looks like 4, worn",
+    "class": "other: '4', other: '7'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D5^Printed",
+    "reading": 1,
+    "where": "D5^Printed",
+    "wrote": "24-43",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "27-43",
+    "why": "misprint? the word (SIRE) runs between squares 27 and 43; first digit printed looks like 4, worn"
+   },
+   {
+    "value": "cell:r15c8",
+    "reading": 1,
+    "where": "cell r15c8",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "bottom square of the key is cut off; only the lower part of the letter shows, fits REAL"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Al J. Hemer",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Al J. Hemar",
+    "why": "small worn type on the surname"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "Today's cross-word puzzle was submitted by Al J. Hemer of No. 1249 Madison street, Brooklyn, N. Y.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Hemar; 1349",
+    "why": "worn type in surname and house number"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 2,
+    "where": "D5^Printed",
+    "wrote": "24-43",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "27-43",
+    "why": "misprint? the word SIRE runs between squares 27 and 43; 24 is the end of 43-24 (ELLS)"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "reading": 2,
+    "where": "A4^Printed",
+    "wrote": "3-27",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-27",
+    "why": "worn type, first digit reads like 8; square 3 starts SITES"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "3-31",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "3-81",
+    "why": "worn type, second number reads like 81"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 2,
+    "where": "D10",
+    "wrote": "The acme of polish--or grace.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint, cut at column edge: only \"o\" and a mark visible for \"or\""
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "It flies and never returns.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "fl ligature smudged"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Al J. Hemer",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Al J. Herner",
+    "why": "small type, m vs rn"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "reading 1 proposes '24-43' be corrected to '27-43' (other: '4', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c8": 1,
+   "r2c7": 2,
+   "r2c9": 3,
+   "r3c6": 4,
+   "r3c10": 5,
+   "r4c5": 6,
+   "r4c11": 7,
+   "r5c4": 8,
+   "r5c9": 9,
+   "r5c12": 10,
+   "r6c3": 11,
+   "r6c10": 12,
+   "r6c13": 13,
+   "r7c2": 14,
+   "r7c11": 15,
+   "r7c14": 16,
+   "r8c1": 17,
+   "r8c12": 18,
+   "r9c2": 19,
+   "r9c5": 20,
+   "r9c11": 21,
+   "r10c3": 22,
+   "r10c6": 23,
+   "r10c10": 24,
+   "r11c4": 25,
+   "r11c7": 26,
+   "r11c9": 27,
+   "r12c5": 28,
+   "r12c8": 29,
+   "r13c6": 30,
+   "r14c7": 31
+  },
+  "transcription": "sha256:1988ec362c9a50b2d8fc9ee12921dd00f98163f6c47cc7b8fac4bc8f6e5882b3",
+  "inputs": {
+   "readings/1.xd": "sha256:ac368e72a8bd8d5c35e59308ac4b4edc9e5830a21a9a4711fda4154760a521a9",
+   "readings/1.doubts.tsv": "sha256:8b385513f295d7c60e4b768593a6efb558180da4ddae4570bb8277ce282ee96a",
+   "readings/2.xd": "sha256:ac368e72a8bd8d5c35e59308ac4b4edc9e5830a21a9a4711fda4154760a521a9",
+   "readings/2.doubts.tsv": "sha256:e0361a6b1958c7cd97cf270f82359cc07c74bcb13692241c6659809e64831ca1",
+   "compare.json": "sha256:dba01efdac4f37e47fc0b4d4d42827126e89f2840c76cd1a363e2be0966d9e13",
+   "trace.json": "sha256:c8a17d403da254bc0f7bea6ddb505b0aa9272ff9d9ff94212f73c64dde0fce60",
+   "checks.json": "sha256:6711c1e9192331eae86e8c7598b123574dfcacf87ca679054fceeaaacfa03532",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9d368a66825fc198eba1cb03c417ed0e8d1dd89607f5ca782583913694edb1e8",
+  "s2-leaf0000": "sha256:72424239bd7dd9f1f76b76594f29ebce743705d54fe16ae6251c22471c510c04"
+ },
+ "tokens": 2994846,
+ "seconds": 185.4,
+ "made": "2026-12-12T08:43:19Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:505ee3ca0d1499e7459782e38f8242057c9e7584a5bdd47c2a8cdc252fcd6dff",
+ "doubts": "sha256:33b0e51505c565182b90687a7358a467da1fc45c7659a7cb01c654dc95ba3ec7",
+ "notes": "# Notes\n\n- GRID: 14x14 (across by down), counted from the blank figure on leaf0000 (Boston Sunday Globe, Dec 16, 1917, p. 51): a full square lattice, no `_` positions, symmetric black squares.\n- NUMBER: none (no puzzle number printed in or over the grid; heading is \"CROSS-WORD PUZZLE\"). No byline printed.\n- Key used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" (the left one, beside the new \"CROSS-WORD PUZZLE\" on the Dec 23, 1917 page). Its outline and black squares match this grid exactly, and its words fit the clues (TURKEY, DISMAL, LONDON, MUTTON). The other \"Solution of last week's\" figure on leaf0000 is a different puzzle's key and was not used.\n- Clue labels: modern numbers computed with a script over my grid; each printed pair written as `^Printed:`. All printed pairs end on the right squares except \"50-53 Abbreviation for horsepower.\" (word HP runs 53-59; see doubts).\n- The square printed with the number for 65 (row 9, col 11) actually shows \"68\" in the blank grid; the clue list uses 65 (65-66, 47-65). Not part of out.xd; noted here.\n- The clue list prints two lines labeled 79-80: \"To strike quickly.\" (repeating 77-78) and \"Boy's name.\"; only \"Boy's name.\" (SAM) is used. \"91-92 A coon.\" answers PEN (likely a misprint for \"coop\").\n- Key cell r3c14 blotted (C vs O); CONE decides C.\n- No circled/shaded squares, no letters printed in the blank grid, no unclued words.\n- SELF-CHECK: script over out.xd: 14x14, every row same length; 42 across and 38 down slots, 42 across and 38 down clues; every answer matches its slot's letters and length; numbering matches; no unclued slots.\n",
+ "usage": {
+  "input": 60,
+  "output": 20116,
+  "cache_read": 2887495,
+  "cache_write": 87175
+ },
+ "dollars": 1.4159,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6443472cd174f059.jsonl): every model call's usage, at list prices"
+}

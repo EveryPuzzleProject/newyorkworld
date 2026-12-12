@@ -1,0 +1,344 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-06-03",
+ "publication": "nyw",
+ "issue": "1917-06-03",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-06-03",
+   "scan": "boston-globe-1917-06-03",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_06_03_62.jpg",
+   "paper": "boston-globe",
+   "date": "1917-06-03",
+   "page": "62",
+   "url": "https://www.newspapers.com/image/430632929/",
+   "how": "printings.tsv: The_Boston_Globe_1917_06_03_62.jpg is World No. 181 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same first clue as tacoma-daily-ledger 1917-06-17 (automatic)); also printed in pittsburgh-press 1917-06-17, tacoma-daily-ledger 1917-06-17"
+  },
+  {
+   "source": "folder:boston-globe-1917-06-10",
+   "scan": "boston-globe-1917-06-10",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_06_10_54.jpg",
+   "paper": "boston-globe",
+   "date": "1917-06-10",
+   "page": "54",
+   "url": "https://www.newspapers.com/image/430633317/",
+   "how": "the printed pointer: The_Boston_Globe_1917_06_10_54.jpg, boston-globe 1917-06-10, carries a solution box (printings.tsv solution_label “Answer to Last Week's Puzzle; concentric-diamond filled grid”), the next Sunday after The_Boston_Globe_1917_06_03_62.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 181,
+  "date_inferred": "1917-06-03",
+  "number_printed": "",
+  "heading": "CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square 15 with a concentric-diamond black pattern, hand-lettered numbers 1-96",
+  "copies": [
+   "The_Boston_Globe_1917_06_03_62.jpg",
+   "The_Pittsburgh_Press_1917_06_17_Page_63.jpg",
+   "The_Tacoma_Daily_Ledger_1917_06_17_41.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_06_10_54.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_06_10_54.jpg, boston-globe 1917-06-10, carries a solution box (printings.tsv solution_label “Answer to Last Week's Puzzle; concentric-diamond filled grid”), the next Sunday after The_Boston_Globe_1917_06_03_62.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:25Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 181: grid The_Boston_Globe_1917_06_03_62.jpg, key The_Boston_Globe_1917_06_10_54.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:47Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:48Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:36Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "374 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:38Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 45, loose 25, page only 4; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:59:08Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:09Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D59: the readings differ (the text's box is page)",
+   "no box on the page for 8 clue(s): A1, A1^Printed, A6, A6^Printed, D25, D25^Printed, D59, D59^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r3c15"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D5",
+    "printed": "supress.",
+    "meant": "suppress.",
+    "by": "reading 2",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:D59",
+    "printed": "Snort",
+    "meant": "Short",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D59"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r3c15",
+    "reading": 1,
+    "where": "cell r3c15",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D",
+    "why": "key letter blurred; bowl may run to the bottom like D (D10 Gentle heat = TEPOR)"
+   },
+   {
+    "value": "clue:D59",
+    "reading": 1,
+    "where": "D59",
+    "wrote": "Snort name for mother.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Short name for mother.",
+    "why": "misprint?"
+   },
+   {
+    "value": "cell:r2c15",
+    "reading": 2,
+    "where": "cell r2c15",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter at right edge, bottom bar merged into heavy border"
+   },
+   {
+    "value": "cell:r3c15",
+    "reading": 2,
+    "where": "cell r3c15",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "key letter at right edge, bowl large and blurred into border; looks D-like"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "To supress.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To suppress.",
+    "why": "misprint?"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D59",
+    "why": "the readings differ (the text's box is page)"
+   },
+   {
+    "value": "clue:A1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D25",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D59",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D59^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c8": 5,
+   "r1c11": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r2c1": 11,
+   "r2c7": 12,
+   "r2c9": 13,
+   "r2c12": 14,
+   "r3c1": 15,
+   "r3c6": 16,
+   "r3c10": 17,
+   "r3c13": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c11": 21,
+   "r4c14": 22,
+   "r5c4": 23,
+   "r5c9": 24,
+   "r5c12": 25,
+   "r6c3": 26,
+   "r6c10": 27,
+   "r6c13": 28,
+   "r7c2": 29,
+   "r7c8": 30,
+   "r7c11": 31,
+   "r7c14": 32,
+   "r8c1": 33,
+   "r8c7": 34,
+   "r8c12": 35,
+   "r9c2": 36,
+   "r9c5": 37,
+   "r9c11": 38,
+   "r10c3": 39,
+   "r10c6": 40,
+   "r10c10": 41,
+   "r11c1": 42,
+   "r11c4": 43,
+   "r11c7": 44,
+   "r11c9": 45,
+   "r11c15": 46,
+   "r12c1": 47,
+   "r12c2": 48,
+   "r12c5": 49,
+   "r12c8": 50,
+   "r12c14": 51,
+   "r13c1": 52,
+   "r13c3": 53,
+   "r13c6": 54,
+   "r13c13": 55,
+   "r14c1": 56,
+   "r14c4": 57,
+   "r14c7": 58,
+   "r14c12": 59,
+   "r15c1": 60,
+   "r15c11": 61
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:3607e727e29efe3f3358d8444284a66c0ae281ac066bddf6343fa757438c1a5b",
+  "inputs": {
+   "readings/1.xd": "sha256:7d44753ca1ea649689bebcf28c09e24578071795ad8e01d6c05e71e34bd6e123",
+   "readings/1.doubts.tsv": "sha256:a398690fee857e1a9e7cfbbc29fb847a42526247ec1afe1089b77508594a76e4",
+   "readings/2.xd": "sha256:2448a6434beb0997c5b6fba7ec4c4260aa6d4735d86ce341a8467c8adf0472a0",
+   "readings/2.doubts.tsv": "sha256:b81a8283709cdb1616a3d7e4e2923c5bf54a8806f39d1165ea5e676f9b8bad18",
+   "compare.json": "sha256:8358ac109d3ae3afac664833eb4137308c4a338c23da7b6d2b32252751039fd2",
+   "trace.json": "sha256:a6667058ba3bbc73a6341fae20d7cbc0314634520def902fb495d7bdb7c0fe17",
+   "checks.json": "sha256:67693941bbfaeed413d5c17f18cfcdbbd8ed9fe7df3199b4da3ce135dddc7874",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0001": "sha256:e631a798e0d9f315db088b84f9f737b6eac8215850605764c5377d2e51596f78",
+  "s2-leaf0001": "sha256:821e2c03294cfc90c07ee996187233ce9740a982d33093e046fc799685e50ddb"
+ },
+ "tokens": 1310280,
+ "seconds": 183.5,
+ "made": "2026-12-12T04:38:39Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:dd38a801d150e0643709730bcb70d1f0495e364af56688ea5e8016ea87ee865f",
+ "doubts": "sha256:d8526a6143508f3cc0054f50999a4e73f642701d0cb244cd7971b5d8f6e8c6d9",
+ "notes": "# Notes\n\n- PUZZLE: \"FUN'S PENTACLE PUZZLE\" on leaf0001 (top centre), described in its text as \"a new kind of cross-word puzzle\": a five-pointed star of 35 circles; five 9-letter words, each running point to point (1 to 2, 2 to 3, 3 to 4, 4 to 5, 5 to 1). Point numbers 1-5 are printed in the five tip circles. The same page also has \"A SEASONABLE SQUARE-WORD PUZZLE\" (MARCH word square), which is not this task's puzzle.\n- GRID: 9x12 (across by down) as I drew it; 35 letter squares (circles) counted on the scan: 9 on the horizontal 1-2 line, 26 more on the four diagonal arms (5 tips + 5 inner crossings + 5x5 others = 35).\n- Form: only 1-2 (YEARNINGS) runs left to right. The other four words run diagonally; xd cannot hold diagonal slots. I placed each circle on a lattice approximating its position in the drawing (one column per circle pitch of the horizontal line, mirror-symmetric), so the grid is a picture of the star, not a working crossword grid. The placement produces spurious across/down runs (BIRE, PRIN, EA, GO, RE, GS, APR, ILE, PE, SL) that are not words of the puzzle and have no clues.\n- Labels: A3 is the real across word with its modern number in this grid. The four diagonal words are labelled D (no other letter is allowed) with numbers 12-15 that I assigned, continuing after the grid's own numbering (1-11), in row-major order of each word's first square in clue direction: D12 = 4 to 5 (starts r1c5), D13 = 2 to 3 (r4c9), D14 = 3 to 4 (r12c2, runs upward), D15 = 5 to 1 (r12c8, runs upward). Paths (1-based r,c) are in work/check.py.\n- Every square is a circle (the puzzle is drawn in circles); none is singled out, so no Special header.\n- Key used: s2-leaf0001.jpg: \"SOLUTIONS TO LAST WEEK'S PUZZLES.\" (the star figure; its text names \"last week's pentacle and square word puzzles\"). Its outline is a five-pointed star with the same five words; letters at all ten shared points agree (R, I, R, G, T at the inner crossings; S, Y, S, S, Y at the tips).\n- NUMBER: none.\n- No byline or author printed.\n- Words with no printed clue: none (the spurious runs above are artefacts of the drawing).\n- Clue text read clearly; no [unreadable]. The intro text's typos (\"starx\", \"lits of clews\") are not part of any clue.\n- SELF-CHECK: numbering checked with a script (work/check.py): A3 YEARNINGS matches its across slot; D12-D15 match their diagonal paths letter for letter; 35 letters; 5 clues for 5 puzzle words. A standard across/down check fails by construction: the grid has 10 extra across/down runs with no clue and the four diagonal words have no across/down slot (see shape doubt).\n",
+ "usage": {
+  "input": 28,
+  "output": 18642,
+  "cache_read": 1216473,
+  "cache_write": 75137
+ },
+ "dollars": 0.9919,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8cf93fc1aef80246.jsonl): every model call's usage, at list prices"
+}

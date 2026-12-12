@@ -1,0 +1,120 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T06:56:57Z",
+ "inputs": {
+  "readings/1.xd": "sha256:f064cfa47ae8b46bf821029097be82f7f86708b43489658c72fc4512ebdf7547",
+  "readings/2.xd": "sha256:cda9cefbfe116763a68da5ba6b6a676beea25e78a8f3c8e6044123f3d1a59f8e",
+  "compare.json": "sha256:1587a01c04651aa70473fae07368e5cc4e0e2b74a631be97783e8f3fc8c84e43",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:700fbd406691c7b8894ae571f32d6c4863e9ec87bd2f83ddc2bb2fb7144b4346"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (128 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 4,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "10x28"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "36 clues for 72 slots; no clue for D1, D2, D3, D4, D7, D8, D9, D10, D11, D12, D18, D19"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 36 clues for 72 slots; no ^Printed clue for D1, D2, D3, D4, D7, D8, D9, D10, D11, D12, D18, D19"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A7, A17, A22, A32, A37, A47, A52, A62; reading 2: answer not the slot's: A7, A15, A16, A17, A20, A29, A30, A35, A36, A37, A43, A44"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "36 clues for 72 slots; no clue for D1, D2, D3, D4, D7, D8, D9, D10, D11, D12, D18, D19"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 36 clues for 72 slots; no ^Printed clue for D1, D2, D3, D4, D7, D8, D9, D10, D11, D12, D18, D19"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A7, A17, A22, A32, A37, A47, A52, A62"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "52 clues for 72 slots; no clue for A13, A14, A21, A22, A28, A31, A32, A46, A47, A50, A51, A52; no slot for A10, A11, A18, A19, A23, A24, A25, A26, A34, A38, A39, A42"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 52 clues for 72 slots; no ^Printed clue for A13, A14, A21, A22, A28, A31, A32, A46, A47, A50, A51, A52; no slot for A10, A11, A18, A19, A23, A24, A25, A26, A34, A38, A39, A42"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A7, A15, A16, A17, A20, A29, A30, A35, A36, A37, A43, A44"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

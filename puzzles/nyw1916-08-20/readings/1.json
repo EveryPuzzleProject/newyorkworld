@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:f5460428f61d77eb8125c6d4755b4626bcf1140af14d40d399efd3c3180a5311",
+  "s2-leaf0000": "sha256:00c370d75840285872cf07462bdf14509017d98d5b30d5f393896bc6fa453695"
+ },
+ "tokens": 2235268,
+ "seconds": 219.1,
+ "made": "2026-12-12T06:56:29Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2e519a13b8d0578337871212ae90531261b465bfbac38bf232066eefcc7e62c7",
+ "doubts": "sha256:6689e703649de6e472e7a7cba8c06a97826a0f3dd2c3993dedf6198f274cab70",
+ "notes": "GRID: 17x17 (across by down), a symmetrical figure: arms top and bottom, wings left and right, and a central 5x5 word square inside a solid black frame one square wide.\nNUMBER: none\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle. (outline matches this puzzle's figure exactly; the other grid on that page is the new week's puzzle)\nTitle is the heading printed over the grid (\"Fun's Cross-Word Puzzle\"); no credit line is printed, so no Byline/Author.\nThe black frame around the central word square is drawn as a solid band without cell lines; written as # (one-square-wide black lattice), plus single black squares at r5c5, r5c13, r13c5, r13c13.\nWords with no printed clue: the five down words of the central word square (HEART, EMBER, ABUSE, RESIN, TREND, modern D24-D28); the list prints only the five across clues under \"CENTRAL WORD SQUARE\".\nThe clue list is in one run in two places (below the grid, and a column to the right of the drawing); labels in the lower right column are very blurred, see doubts.\nGrid number in square r5c4 prints only \"4\" (presumably 45; LATH is 41-45). Square r7c3 reads 54.\nModern numbering computed with a small script over the grid.\nSELF-CHECK: script over out.xd: all 65 answers match slot lengths and grid letters; clue numbers match modern numbering; 35 across clues = 35 across slots; 30 down clues vs 35 down slots (5 unclued central-square downs listed above).\n",
+ "usage": {
+  "input": 46,
+  "output": 23021,
+  "cache_read": 2126004,
+  "cache_write": 86197
+ },
+ "dollars": 1.3168,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a94e445c746c02a12.jsonl): every model call's usage, at list prices"
+}

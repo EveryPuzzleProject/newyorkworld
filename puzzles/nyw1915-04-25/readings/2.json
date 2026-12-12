@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0001": "sha256:64e06bfe1f614e322563ae4e6bd1540b15369eb260985b13e41c90baccb469f2",
+  "s2-leaf0000": "sha256:4eb371164ec2db085bcbc2badd997d90eb758e196c92f1de8fbc9b8cff7a1f2a"
+ },
+ "tokens": 777750,
+ "seconds": 70.4,
+ "made": "2026-12-12T04:38:48Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:db12235a1cd1b1a3097a9ef8a95ee3b86ac2322ef510b1585dde26d811e44920",
+ "doubts": "sha256:462ffd9fb5ec9758d9419995a4a34172d20697439e668fb7618697049ca7adad",
+ "notes": "GRID: 13x13 (diamond outline; widest row 13 squares, 13 rows), 112 letter squares.\nNUMBER: none (the central shaded cross is blank; written as `_`).\nKey used: s2-leaf0000.jpg: SOLUTIONS TO LAST WEEK'S PUZZLES (the filled diamond under \"The solutions to last week's cross-word puzzle is shown herewith.\"). Its outline (diamond with hollow cross centre, single squares at top/bottom/left/right points) matches this puzzle's grid square for square; every printed clue pair checks against it.\nSpecial squares: none. No letters printed in the blank puzzle.\nWords with no printed clue: none (the single squares at the far left and right of row 7 and top/bottom points only form across/down words already clued).\nLayout: clues are one list of square pairs in two columns; directions taken from the printed square positions in the grid. In the blank grid the label at row 8 col 5 looks like \"35\" (worn) but the clue list has 18-33 and 33-15 for it, and 35 is at row 6 col 5; printed pairs all agree with the grid.\nModern numbering computed with a small script (work/build.py) over the grid.\nSELF-CHECK: script checked every answer length = slot length, clue numbers = grid numbering, 16 across + 16 down clues = 32 slots, every slot clued once: all pass.\n",
+ "usage": {
+  "input": 18,
+  "output": 7814,
+  "cache_read": 705796,
+  "cache_write": 64122
+ },
+ "dollars": 0.6181,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a62ad51ed15c35766.jsonl): every model call's usage, at list prices"
+}

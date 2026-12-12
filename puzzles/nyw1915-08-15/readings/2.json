@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3889277f7f8094a8bea986bcd683b463bd36fefdeb064c672b982bf9c44fe7bd",
+  "s2-leaf0000": "sha256:0d22ea85fc17e9e272f0b8fee4b3ab1d38a202e816688a3c1be84586b6bd1fcc"
+ },
+ "tokens": 1577613,
+ "seconds": 141.2,
+ "made": "2026-12-12T04:39:03Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:834d90c080ec725e68c7e508954d2e027a2731797459cb49fd3f0f8b0cd70068",
+ "doubts": "sha256:afdc682c38fa13c51ef3a39207de8a231b780c3bc6c65acd8f337965742cda3e",
+ "notes": "GRID: 12x12 (across by down), a cross-shaped figure with four small corner pieces; 80 numbered squares, 4 hatched black squares (r5c5, r5c8, r8c5, r8c8) written `#`. Positions outside the outline are `_`.\nNUMBER: none\nTitle: \"FUN'S CROSS-WORD PUZZLE.\" printed over the grid on leaf0000.\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (bottom left; same cross outline with corner pieces and the same four black squares; the other figure on that page, by Louis Lang, is the new puzzle and was not used.)\nByline/Author: the credit is the opening sentence of the paragraph under the grid; it names two people, both written in Author.\nSpecial squares: none (no circles or shading).\nLayout: rows 6 and 7 are full 12-letter runs and columns 6 and 7 are full 12-square runs with no black square or bar, but the printed clues treat each as three 4-letter words (17-18 AUTO / 27-28 STOP / 37-38 AREA; 19-20 WREN / 29-30 IONA / 39-40 KIND; 2-10 OMEN / 25-31 ATOM / 46-54 ASIA; 3-11 PINE / 26-32 TONY / 47-55 CLAP). I numbered with implied breaks there (see shape doubt). The whole 12-letter runs have no clue.\nClue printed labels: several small digits are worn (6/8, 2/3, 5/6 hard to tell); listed in doubts. Clues \"A liar.\" (DEN) and \"Enlongated fish.\" written as printed.\nWords with no printed clue: none apart from the 12-letter runs noted above.\nSELF-CHECK: script over out.xd with the implied breaks: 56 slots, 56 clues (28 across, 28 down), every answer length matches its slot, clue numbers match the computed numbering (checked by script). Under plain numbering without the implied breaks the check fails (rows 6-7, cols 6-7 become single 12-letter slots), which is why the shape doubt is listed.\n",
+ "usage": {
+  "input": 34,
+  "output": 15559,
+  "cache_read": 1489511,
+  "cache_write": 72509
+ },
+ "dollars": 0.9718,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a26bb7b74cd0d99ae.jsonl): every model call's usage, at list prices"
+}

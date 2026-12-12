@@ -1,0 +1,347 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-03-14",
+ "publication": "nyw",
+ "issue": "1915-03-14",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-03-14",
+   "scan": "milwaukee-sentinel-1915-03-14",
+   "leaf": 1,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_03_14_67.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-03-14",
+   "page": "67",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCF9B0929CA727%402420571-16CCEE350512C663%4066-16CCEE350512C663%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_03_14_67.png is World No. 65 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-03-14"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-03-21",
+   "scan": "milwaukee-sentinel-1915-03-21",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_03_21_66.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-03-21",
+   "page": "66",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCFA440728D589%402420578-16CC419DEFB09156%4065-16CC419DEFB09156%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_03_21_66.png answers Milwaukee_Sentinel_1915_03_14_67.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 65,
+  "date_inferred": "1915-03-14",
+  "number_printed": "",
+  "heading": "FUN'S CROSS WORD PUZZLE.",
+  "credit": "Today's cross word puzzle, sent in by Miss Mamie Bergen of Lakeside avenue, Orange, N. J.",
+  "copyright_line": "",
+  "shape": "irregular plus/cross layout of horizontal bars, ~13 wide, 60 numbers, shaded cross blocks; 5-letter words chain (last letter begins next word)",
+  "copies": [
+   "Milwaukee_Sentinel_1915_03_14_67.png",
+   "The_Minneapolis_Journal_1915_03_14_66.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_03_21_66.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_03_21_66.png answers Milwaukee_Sentinel_1915_03_14_67.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:11Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 65: grid Milwaukee_Sentinel_1915_03_14_67.png, key Milwaukee_Sentinel_1915_03_21_66.png"
+  },
+  {
+   "at": "2026-12-12T04:38:41Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:42Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:21Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "275 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:22Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 44, loose 5, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:22Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: printed words overlap inside one run (TIGER/REINS/SPOON etc.); I numbered every square where a printed word starts, so mid-run starts (e.g. r3c5) get numbers the strict rule would not give; reading 2: rows 3, 7, 11 and columns 3, 7, 11 are 13-letter runs printed as three overlapping 5-letter words (last letter of one is first of next); standard numbering gives one slot per run, so I numbered every square that starts a puzzle word, in reading order",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: printed words overlap inside one run (TIGER/REINS/SPOON etc.); I numbered every square where a printed word starts, so mid-run starts (e.g. r3c5) get numbers the strict rule would not give; reading 2: rows 3, 7, 11 and columns 3, 7, 11 are 13-letter runs printed as three overlapping 5-letter words (last letter of one is first of next); standard numbering gives one slot per run, so I numbered every square that starts a puzzle word, in reading order"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "clue:D24^Printed: the readings differ (not adjudicated)",
+   "check labels-match: 52 clues for 42 slots; no clue for A16, A18, A20, A21, A22, A24, A31, A32, A33, D14, D15, D25; no slot for A15, A19, A25, A27, A29, A34, A36, A38, A40, A41, A42, A43",
+   "check labels-match^Printed: ^Printed 52 clues for 42 slots; no ^Printed clue for A16, A18, A20, A21, A22, A24, A31, A32, A33, D14, D15, D25; no slot for A15, A19, A25, A27, A29, A34, A36, A38, A40, A41, A42, A43",
+   "check answers-fit: reading 1: answer not the slot's: A10, A11, A12, A13, A14, A23, A26, A28, A30, D1, D2, D3; reading 2: answer not the slot's: A10, A11, A12, A13, A14, A23, A26, A28, A30, D1, D2, D3",
+   "no box on the page for 6 clue(s): A41, A41^Printed, D9, D9^Printed, D39, D39^Printed",
+   "clue:A38^Printed: reading 1 proposes '54-56' be corrected to '55-56' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D18",
+   "clue:D39"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A38^Printed",
+    "printed": "54-56",
+    "meant": "55-56",
+    "by": "reading 1",
+    "why": "misprint? CAT runs between squares 55 and 56; 54 is the start of the down word 54-60 (RACES), which has no clue",
+    "class": "other: '4', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "clue:D24^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "three 13-square runs across (rows 3, 7, 11) and down (cols 3, 7, 11), each made of three printed 5-letter words sharing end squares",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "strict run numbering: one 13-letter slot per run, which cannot carry three clues",
+    "why": "printed words overlap inside one run (TIGER/REINS/SPOON etc.); I numbered every square where a printed word starts, so mid-run starts (e.g. r3c5) get numbers the strict rule would not give"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "four stippled crosses centred on r5c5, r5c9, r9c5, r9c9 written as _",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "#",
+    "why": "stippled decorative crosses with no letters and no number in them; WORLD.md says shaded centre panels are _"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "reading": 1,
+    "where": "A38^Printed",
+    "wrote": "54-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "55-56",
+    "why": "misprint? CAT runs between squares 55 and 56; 54 is the start of the down word 54-60 (RACES), which has no clue"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "Today's cross word puzzle, sent in by Miss Mamie Bergen of Lakeside avenue, Orange, N. J.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Bergeu",
+    "why": "last letter of the surname is broken (n or u); credit is part of a longer sentence, cut after the address"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Mamie Bergen",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mamie Bergeu",
+    "why": "last letter of surname broken in print"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "13x13 cross lattice, 5-letter words chained",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "rows 3, 7, 11 and columns 3, 7, 11 are 13-letter runs printed as three overlapping 5-letter words (last letter of one is first of next); standard numbering gives one slot per run, so I numbered every square that starts a puzzle word, in reading order"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "reading": 2,
+    "where": "A38^Printed",
+    "wrote": "54-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint?: CAT runs between squares 55 and 56; 54 is the top of the 54-60 down word (RACES)"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 2,
+    "where": "D24^Printed",
+    "wrote": "30-53",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "50-53",
+    "why": "misprint?: LOW runs between squares 50 and 53; first digit prints as 3"
+   },
+   {
+    "value": "clue:D18",
+    "reading": 2,
+    "where": "D18",
+    "wrote": "Not at all.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Not at sll.",
+    "why": "worn type: the a of \"all\" prints like an s"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 2,
+    "where": "D39",
+    "wrote": "Add \"e\" and it means you.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Add \"e\" aud it means you.",
+    "why": "worn type: n of \"and\" looks like u"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Mamie Bergen",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mamie Bergeu",
+    "why": "last letter of Bergen worn, looks like u"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A41",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A41^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "reading 1 proposes '54-56' be corrected to '55-56' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c7": 2,
+   "r1c11": 3,
+   "r2c2": 4,
+   "r2c4": 5,
+   "r2c6": 6,
+   "r2c8": 7,
+   "r2c10": 8,
+   "r2c12": 9,
+   "r3c1": 10,
+   "r4c2": 11,
+   "r4c6": 12,
+   "r4c10": 13,
+   "r6c2": 14,
+   "r6c4": 15,
+   "r6c6": 16,
+   "r6c8": 17,
+   "r6c10": 18,
+   "r6c12": 19,
+   "r7c1": 20,
+   "r8c2": 21,
+   "r8c6": 22,
+   "r8c10": 23,
+   "r10c2": 24,
+   "r10c4": 25,
+   "r10c6": 26,
+   "r10c8": 27,
+   "r10c10": 28,
+   "r10c12": 29,
+   "r11c1": 30,
+   "r12c2": 31,
+   "r12c6": 32,
+   "r12c10": 33
+  },
+  "transcription": "sha256:6b728064d80e640e0c5c7114bb3d419c5c2269892b869e69c05b83954e4ab122",
+  "inputs": {
+   "readings/1.xd": "sha256:ab9fb1bbb83c1d4a61abdaa0d8b88a5b1df7ea2f642d391a2203d37fcf1d1579",
+   "readings/1.doubts.tsv": "sha256:8180be419853e29e519750390ed63a6e68077a0743008c75bbc67fd8b7b8d432",
+   "readings/2.xd": "sha256:b1221a01213367be960255f321958a995169fff3c8f773e5620106b451896fce",
+   "readings/2.doubts.tsv": "sha256:77ae75d268c0c296039cf59a8411aa168bbb7b23ac4c6b993c0ebeb4aacb48c9",
+   "compare.json": "sha256:61e8e7cf930e69804e8e3e26884d2f8a3a44888c30bf194b09883e3131a90f55",
+   "trace.json": "sha256:c2010b366b5b8761e4fe08e83ed585529a4fdfd7312e1dd8a3ccdfe78058c1c1",
+   "checks.json": "sha256:5aa7253da61748152f905409cb96fd9965641e54f1d96c127ba14b3ebb53c728",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

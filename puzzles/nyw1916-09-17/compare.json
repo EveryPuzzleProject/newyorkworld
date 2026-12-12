@@ -1,0 +1,117 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:13Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:43e2c0e1c8e102a0ab20cd61a9921d834c2f45ff3e48df0398aaabdd9ae7dfd9",
+  "readings/2.xd": "sha256:ac73f2cf1a6001f275500d66446e7ac4b80f64c37636120bc10c2a175ca60dea"
+ },
+ "counts": {
+  "values": 519,
+  "agreed": 515,
+  "differ": 4,
+  "agreement": 0.9923,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 289
+   },
+   "clue": {
+    "values": 228,
+    "agreed": 224
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A22^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "19-20",
+    "2": "18-20"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:A52",
+   "kind": "clue",
+   "values": {
+    "1": "To hinder.",
+    "2": "To hinder"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:A94",
+   "kind": "clue",
+   "values": {
+    "1": "A hog's thigh.",
+    "2": "A hog's thigh"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "A hog's thigh.",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:40332f705cbb174daba7b75f8b7ad9b1e81ba37bff09c93792f5ef98efc0efba"
+   }
+  },
+  {
+   "id": "clue:D63^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "101-113",
+    "2": "101-118"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 431052,
+  "seconds": 12.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 12,
+   "output": 948,
+   "cache_read": 391218,
+   "cache_write": 38874
+  },
+  "dollars": 0.2916,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a2e86d4f6159a7c87.jsonl): every model call's usage, at list prices"
+ }
+}

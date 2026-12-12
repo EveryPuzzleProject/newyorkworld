@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3a9c37dfaf7a201b3cb7e7173b46cee628986c859763244a7761b87e32fcd560",
+  "s2-leaf0000": "sha256:380c5f8290edbbc613f918fd577d0b4b1e869ad72d662e7a8047ad3ada8e0c92"
+ },
+ "tokens": 4293689,
+ "seconds": 443.5,
+ "made": "2026-12-12T04:39:07Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3bcfdabbb88040333e76f2685100ef2956329acdcd2c5e695909e53aaf521911",
+ "doubts": "sha256:2689707bafa504312ced8743f70ff5ea1d08d7f8116e28f51b2d41e151c0806c",
+ "notes": "# Notes: FUN'S Crossword Puzzle (Minneapolis Journal, Sunday, November 21, 1915)\n\nGRID: 21x18 (across by down), as counted on leaf0000: a pagoda/arch figure. The top is a stepped triangle (rows 1-9) with a hollow centre. Under it are three separate blocks: a left block, a diamond in the centre with the 35-46 column through it, and a right block. 153 letter squares.\nNUMBER: none (the heading box over the grid reads \"FUN'S -:-:-:- Crossword Puzzle\"; no number is printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (bottom left of the Nov. 28, 1915 page). Its outline matches this puzzle's figure square for square. The larger grid on that page (\"FUN'S CROSS-WORD PUZZLE\") is the new week's puzzle and was not used.\n\nSpecial squares: two black blocks, each an L of 3 squares: rows 14-15, cols 4-5 (left) and cols 17-18 (right). Written as `#`. There are no circled or shaded letter squares.\nTitle: the decorative \"-:-:-:-\" between FUN'S and Crossword is left out.\nNo byline is printed.\n\nWords with no printed clue: none. Every slot of length 2 or more has a clue.\n\nWhat was hard:\n- The clue list on leaf0000 is printed very faintly, worst in its first column. Most of the printed number pairs in column 1 (2-3 through 30-33) and many in column 2 are blotted. I wrote those pairs from the word's end squares in the printed grid and listed each one as a ^Printed doubt.\n- Seven clue texts are partly [unreadable]: 4-5, 29-30, 31-34, 1-7, 2-10, 6-14, 11-21.\n- The answer key is small and heavily inked, so several key squares are blotted (see doubts.tsv). The letters for those squares were decided with help from the crossing words and the clues, and are listed with how=context.\n- The printed clue \"Used in printnig.\" (93-100) is written as printed and flagged as a misprint.\n- I checked the modern numbering with a script (work/make.py, work/check.py).\n\nSELF-CHECK: work/check.py over out.xd: grid 21x18, all rows the same length; 38 across clues for 38 across slots and 38 down clues for 38 down slots; every answer matches its slot's letters and length; clue numbers match the grid's numbering: OK.\n",
+ "usage": {
+  "input": 70,
+  "output": 49057,
+  "cache_read": 4111428,
+  "cache_write": 133134
+ },
+ "dollars": 2.4694,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-acfdf259db615302e.jsonl): every model call's usage, at list prices"
+}

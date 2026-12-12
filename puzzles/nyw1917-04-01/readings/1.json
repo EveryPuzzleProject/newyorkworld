@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:8059e51cf7a2d8068461318722ba44986bf15ba7b65d362288ccdcc788dbb3b7",
+  "s2-leaf0000": "sha256:8fd4ab5025490d9448c9c17ac13d6300358dfecbc8b761d4e65f6585022cc8e2"
+ },
+ "tokens": 1434228,
+ "seconds": 100.1,
+ "made": "2026-12-12T08:42:38Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:acd21ade965ca1a61ae9ccd725e8c0f5ee55e2e4752576a695d79ebb667646e1",
+ "doubts": "sha256:c96ada044a2d7c098d4c37d7f24f474a43806f782659310c6b78982574648b6e",
+ "notes": "GRID: 14x14 (14 across by 14 down), symmetric lattice, no outline shape; no unused positions.\nNUMBER: none\nTitle: \"CROSS-WORD PUZZLE\" printed over the grid (Boston Sunday Globe, April 1, 1917, p. 47). No byline printed.\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" (April 8, 1917, p. 43, below that week's new puzzle). Its black-square pattern matches this grid square for square, and every printed pair in the clue list lands on a word of that key.\nNo circled or shaded squares; no letters printed in the blank grid.\nAll 80 slots (40 across, 40 down) have a printed clue; no unclued words.\nClues printed in one Horizontal list and one Vertical list continued into a second column; D38 (38-44) reads \"name of continent\" without \"a\", written as printed.\nModern numbering checked with a script (work/build.py): each printed pair's end squares equal the slot's start and end in the grid.\nSELF-CHECK: script over out.xd: 80 clues for 80 slots (40 A, 40 D), every answer length matches its slot, every modern label matches the grid's numbering, all printed pairs match their slot's end squares; no ? squares, no [unreadable].\n",
+ "usage": {
+  "input": 32,
+  "output": 11367,
+  "cache_read": 1354736,
+  "cache_write": 68093
+ },
+ "dollars": 0.8389,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aeff68486c9de68cb.jsonl): every model call's usage, at list prices"
+}

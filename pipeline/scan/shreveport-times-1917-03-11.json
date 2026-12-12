@@ -1,0 +1,56 @@
+{
+ "scan:shreveport-times-1917-03-11/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:64636478415229c47234432909257679ba15dc8902a17afc05f7724b22931d7a"
+   },
+   "made": "2026-12-12T03:11:03+00:00",
+   "output": "sha256:d68afe3af1ef2627feb7640bf3b6ef67ef7fa38cba60ed19a62a005884eabed9",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T03:11:02+00:00",
+   "output": "sha256:64636478415229c47234432909257679ba15dc8902a17afc05f7724b22931d7a",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:64636478415229c47234432909257679ba15dc8902a17afc05f7724b22931d7a"
+   },
+   "made": "2026-12-12T03:11:02+00:00",
+   "output": "sha256:d68afe3af1ef2627feb7640bf3b6ef67ef7fa38cba60ed19a62a005884eabed9",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:64636478415229c47234432909257679ba15dc8902a17afc05f7724b22931d7a"
+   },
+   "made": "2026-12-12T03:11:19+00:00",
+   "output": "sha256:110cc6dc8c7c8e17fa6cd263136f20a20973c0af524cc05a593eae67251c3469",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

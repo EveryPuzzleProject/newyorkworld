@@ -1,0 +1,130 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:20Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:b035d5d2a3b52ba631ad7f541bbbe22271cbb5f68dcce9cac75da9be3f46f469",
+  "readings/2.xd": "sha256:9621bd3dedb235d3ed74377a6b61b22a656efc1bb14971003b977a4185b192cf"
+ },
+ "counts": {
+  "values": 684,
+  "agreed": 677,
+  "differ": 7,
+  "agreement": 0.9898,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 484,
+    "agreed": 483
+   },
+   "clue": {
+    "values": 198,
+    "agreed": 192
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r7c10",
+   "kind": "cell",
+   "values": {
+    "1": "Y",
+    "2": "V"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the solution square's box is page"
+   }
+  },
+  {
+   "id": "clue:D6^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "6-132",
+    "2": "6-152"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D12",
+   "kind": "clue",
+   "values": {
+    "1": "A prison official.",
+    "2": "A [unreadable] official."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D18^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "109-27",
+    "2": "108-27"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D43^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "108-46",
+    "2": "106-46"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D44^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "106-111",
+    "2": "109-111"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D74^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "113-118",
+    "2": "113-115"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  }
+ ]
+}

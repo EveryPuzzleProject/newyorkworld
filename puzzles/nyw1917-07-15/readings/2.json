@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:bd4b37569e20f326ee34871d0151ed3b847755c55769da95ac18bc92b1d3f164",
+  "s2-leaf0000": "sha256:43eb8524243a4e9559baa3df0d5bf9d622435fc851ba9c4092dd46dfd6326a05"
+ },
+ "tokens": 1702086,
+ "seconds": 166.2,
+ "made": "2026-12-12T08:42:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ac70eb536c3014c4a6696c4c805549520362a266f4fa157c32a15da96e472996",
+ "doubts": "sha256:342dc8cc1e2679ad04fc5363aeb4ebf8778e7a785de26706eb8c1d9d56eca200",
+ "notes": "GRID: 15x15 (across by down), counted from the printed puzzle grid on leaf0000 (Boston Sunday Globe, July 15, 1917, \"CROSS-WORD PUZZLE\").\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST CROSS-WORD PUZZLE\" (bottom left, July 22, 1917); its outline (BAN/BET, BALED/BUTEO, ARROW C GUILT, ... SAD/PAR) matches this grid square for square. The other filled figure on leaf0000 (\"ANSWER TO LAST CROSS-WORD PUZZLE\") is the previous puzzle's key and was not used.\n\n- The puzzle is printed as a full 15x15 square with black corners; the key draws only the figure (a rounded cross shape), so black areas connected to the border are written `_` and interior black squares `#`.\n- No title beyond \"CROSS-WORD PUZZLE\", no byline.\n- Single unchecked letters (C, E, S, D in column 8, rows 3/7/9/13) belong only to the down word 24-25 (COMPENSATED); no across word there.\n- All grid words have a printed clue. Vertical clues 84-85, 86-87, 88-76, 89-79 and others are printed at the top of the next column, after the horizontal list's continuation.\n- \"56-62 A pronoun.\": the down word in column 1 rows 10-12 is SHE, starting at square 50; printed label's first number looks like 56 (could be a broken 50). See doubts.\n- Key letters blurred in BUTEO (O looks like C), GUILT (G looks like S), THEME, STATE, UNTIL.\n- Numbering checked with a script (work/build.py): modern numbers computed from the grid.\n\nSELF-CHECK: script over out.xd: 35 across slots / 35 across clues, 35 down slots / 35 down clues; every answer taken from its slot so lengths match; every printed pair maps to a slot whose first square holds the first printed number (except D37, noted); no unclued words.\n",
+ "usage": {
+  "input": 36,
+  "output": 17888,
+  "cache_read": 1602415,
+  "cache_write": 81747
+ },
+ "dollars": 1.0871,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab518ec99860d0634.jsonl): every model call's usage, at list prices"
+}

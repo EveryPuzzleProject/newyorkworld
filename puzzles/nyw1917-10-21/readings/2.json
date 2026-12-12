@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:29adf2e94d2e0562fa72794a8cdc9bbb9b58e3a989f85d11a0c914a881604800",
+  "s2-leaf0000": "sha256:377ccad13e7b034e750a76d61bcb07de5d94caed682c6e558868ddcf5823e311"
+ },
+ "tokens": 2107080,
+ "seconds": 222.2,
+ "made": "2026-12-12T08:43:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9fb17590117d10144453eb91ab3b730cf1d8b687007c002ae6820f9c9b5092c7",
+ "doubts": "sha256:b09678d59d823954e17313cdba090edae01a3744a26d231b0cb35b462bdc48fa",
+ "notes": "# Notes\n\n- Page: The Boston Sunday Globe, October 21, 1917, p. 58: \"CROSS-WORD PUZZLE\" (a reprint of the World's FUN puzzle). No byline or credit line printed. NUMBER: none.\n- GRID: 22x17 (across by down), counted from leaf0000_full.jpg. 176 letter squares. The figure is three sections with their own printed numbering (UPPER SECTION, MIDDLE SECTION, LOWER SECTION clue lists, numbers restart at 1 in each): upper rows 1-7 (four crosses plus a central T-shaped block), middle rows 6-12 (central lozenge with two long across bars, CLEANSE and ZEALOUS, and small crosses on them), lower rows 11-17 (mirror of the upper). The shaded bars linking the pieces in rows 4, 9 and 14 are written `#`; everything else outside the squares is `_`.\n- Key used: s2-leaf0000.jpg: \"ANSWER TO LAST WEEK'S CROSS-WORD PUZZLE\" (Boston Sunday Globe, Oct 28, 1917). Its outline matches this grid square for square (TALE = 3-6 \"A story\", etc.). The other filled figure on that page (\"SOLUTION TO CROSS-WORD PUZZLE OF OCT 14\") is a different puzzle and was not used.\n- Every slot has a printed clue; no unclued words. No circled or shaded letter squares; no letters printed in the blank grid.\n- Key prints BAR for middle 9-19 \"Bleat.\" (BAA expected): written as printed, doubt listed. Clue upper 23-24 printed \"To devoir.\" (devour), written as printed.\n- Printed grid label for lower 5 looks like \"8\" (smudge); the clue list's \"5-6\" was used as the printed label.\n- Clue labels: A/D numbers are modern numbering over the whole 22x17 grid, checked with a script; each clue has its printed section pair on the ^Printed line.\nSELF-CHECK: script over out.xd: 62 slots (42 across, 20 down), 62 clues (42 A, 20 D); every answer matches its slot's letters and length; clue numbers match the grid's modern numbering; no unclued slots.\n",
+ "usage": {
+  "input": 42,
+  "output": 23282,
+  "cache_read": 1997875,
+  "cache_write": 85881
+ },
+ "dollars": 1.2948,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5a8ad325f4f148b4.jsonl): every model call's usage, at list prices"
+}

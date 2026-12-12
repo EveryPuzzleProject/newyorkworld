@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d11d0efa51b0dca851475869531c55617c3bfbce7344059f87977662c8665cd3",
+  "s2-leaf0000": "sha256:911f032a1f496fa01235073b01211c0ddbfda03c2a6b6b1ab0d9643c4bae35b2"
+ },
+ "tokens": 1162720,
+ "seconds": 77.9,
+ "made": "2026-12-12T04:38:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f65b2c5f533218425a3d9c231216604dfc441fc4c125c2a5fc8ce42c5fca85dc",
+ "doubts": "sha256:05d0d3b4bfdaf55fb2dceb746786233b2799278801173df542d39dd5bf183ac8",
+ "notes": "# Notes\n\nGRID: 13x13 (across by down): a diamond, row widths 1,3,5,7,9,11,13,11,9,7,5,3,1, with a stepped cross-shaped open panel in the centre (written `_`). 88 letter squares counted on the puzzle grid; the key has the same outline.\nNUMBER: none (nothing printed in or over the grid; centre panel is blank).\nKey used: s2-leaf0000.jpg: \"SOLUTIONS TO LAST WEEK'S PUZZLES.\" (the filled diamond; its outline and center panel match this puzzle's grid square for square, and its words fit every printed clue pair).\n\n- Title is the grid's heading \"FUN'S CROSS-WORD PUZZLES\" (FUN'S in display lettering beside the grid).\n- Byline: the full sentence crediting George L. Mengel; \"Reading\" has a scratch line through it but is legible.\n- All 32 grid words have a printed clue; no unclued words. No circled/shaded squares, no letters printed in the blank grid.\n- Printed pair \"25-36\" (Granulated palm juice, SAGO) should be 35-36; \"3-4\" has a worn 4. \"To seach for.\" written as printed (misprint of \"search\").\n- Modern numbering checked with a script (work/build.py).\n\nSELF-CHECK: script work/check.py: 16 across + 16 down clues = 32 slots; every clue label matches a modern slot number; every answer's letters and length match its slot in the grid: OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 8380,
+  "cache_read": 1089483,
+  "cache_write": 64831
+ },
+ "dollars": 0.7098,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a15954f1e4d92c70c.jsonl): every model call's usage, at list prices"
+}

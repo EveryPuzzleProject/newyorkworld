@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:377ccad13e7b034e750a76d61bcb07de5d94caed682c6e558868ddcf5823e311",
+  "s2-leaf0000": "sha256:980d592f191c4fc64ee2690ee86c43b99cf10869e6cea47e525dd888794fb09d"
+ },
+ "tokens": 5495867,
+ "seconds": 346.2,
+ "made": "2026-12-12T08:43:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:106a15066f6f58ff668dbec7cbe47ac5452a33b9ef72f19eb10eac8303f1c45c",
+ "doubts": "sha256:43229f1346772c19d67a93fbf04e75335e96d9484c18127835e9fe0a2ae32875",
+ "notes": "GRID: 19x19 (rectangular, 180-degree symmetric black-square lattice; no shaded centre panel)\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE (19x19 filled figure; outline and black squares match this grid, and 1-2 OPHELIA fits the first clue)\n\n- Title is the heading \"CROSS-WORD PUZZLE\" printed over the grid. No byline printed.\n- Clues: HORIZONTAL list (1-2 .. 131-132) and VERTICAL list (133-134 .. 195-196), the vertical list continuing at the top of the next column (186-187 .. 195-196).\n- Every printed pair checked against the numbers printed in the grid squares; all name the true ends of their words.\n- No special (circled/shaded) squares; no letters printed in the blank grid; every grid word has a clue.\n- Key is small (about 18 px per square at full resolution); r8c7 (SAP / ESPY) reads like D or P; written P.\n- Modern numbering computed with a small script over the grid.\n\nSELF-CHECK: script over out.xd: 19 rows of 19; 66 across slots / 66 across clues, 66 down slots / 66 down clues; every answer equals its slot's letters (lengths match); clue labels equal the script's modern numbering; each slot used once.\n",
+ "usage": {
+  "input": 98,
+  "output": 35275,
+  "cache_read": 5350051,
+  "cache_write": 110443
+ },
+ "dollars": 2.3281,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a532ca9a4365017df.jsonl): every model call's usage, at list prices"
+}

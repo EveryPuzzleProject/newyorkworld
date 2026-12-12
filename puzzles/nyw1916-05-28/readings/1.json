@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0e52b167cd0b62fbd91b7b90c0a30c6e9193715227f508e159abe6afb529b728",
+  "s2-leaf0000": "sha256:dbe683b82bd3024f34f4088ab8a08f02c6d5e34880e3ecbfe28d4f8e82e4f21a"
+ },
+ "tokens": 3325419,
+ "seconds": 239.2,
+ "made": "2026-12-12T06:56:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c4086c67b3c92144d68295f8eb881561d5057b12ba3da1505e8a89fce6501ca1",
+ "doubts": "sha256:8ceb3b03733aa113b487cbcdb9ce58d863a379d6352592eda0a8cb3ef4ec4a27",
+ "notes": "# Notes\n\nGRID: 15x15 (across by down), as written: four separate blocks, each in a 7x7 box, arranged two over two with a gap of about one square between them (row 8 and column 8 are all `_`). Every non-square position is `_`; there are no black squares.\n\nSquare count by block (from the puzzle grid, matched to the key): 35 in each block; 140 letter squares in all.\n\nNUMBER: none (no puzzle number printed in or over the grid).\n\nOrientation: on leaf0000 the grid (with its \"FUN'S CROSS-WORD PUZZLE\" heading box) is printed upside down; its numbers read upright only when the grid is turned 180 degrees. I transcribed it in that upright orientation, which matches the key on s2-leaf0000 (printed upright).\n\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (Minneapolis Journal, June 4, 1916). Its four-block outline and word positions match this grid's printed number pairs (e.g. 1-5 PLATE, 87-86 SEWER, 96-100 CREED). Not the new puzzle on that page (a different, diamond-centred figure).\n\nHeaders: Title is the heading over the grid. No byline: the intro says only \"HERE'S another Cross Word Puzzle by a wily contributor\", no name, so Author and Byline are left out.\n\nClue lists are printed as \"HORIZONTAL WORDS.\" and \"VERTICAL WORDS.\"; every grid word has a clue (36 across, 36 down). The top-left SO (A18, 16-21) and bottom-left SO (A52, 60-63) are distinct slots.\n\nPrinted labels: 87-86 (SEWER) is printed in that order and matches the grid (87 at the left end, 86 at the right). 17-21 for ADO looks misprinted (the word runs 17-24); listed as a doubt.\n\nHard parts: the type is worn; the \"20-26\" label and \"remembers\" in 6-7 are blotted; \"statement\" in 96-100 has a missing e. A tear/smudge over the top-right block of the puzzle grid hides some lines (around squares 41-42 and below 46), so that block's outline was checked against the key.\n\nNumbering checked with a small script (work/check.py): modern numbers computed from the grid.\n\nSELF-CHECK: script over out.xd: grid 15x15, 36 across clues for 36 across slots, 36 down clues for 36 down slots, every answer matches its slot's letters and length, clue numbers match the grid numbering: OK.\n",
+ "usage": {
+  "input": 66,
+  "output": 24405,
+  "cache_read": 3209200,
+  "cache_write": 91748
+ },
+ "dollars": 1.5889,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5e2c338ecd70a756.jsonl): every model call's usage, at list prices"
+}

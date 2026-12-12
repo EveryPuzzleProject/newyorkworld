@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:48Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:adb6959f64de1b3c3a5911efa6dc663a3a888bfe1f5c57e7fd455da9efd30e8e",
+  "readings/2.xd": "sha256:272d65ee2662fd2ed2502551e9a9d63825e654eb6587021d3114ff57583070b7"
+ },
+ "counts": {
+  "values": 759,
+  "agreed": 758,
+  "differ": 1,
+  "agreement": 0.9987,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 529,
+    "agreed": 529
+   },
+   "clue": {
+    "values": 228,
+    "agreed": 227
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D38",
+   "kind": "clue",
+   "values": {
+    "1": "To and --.",
+    "2": "To and ___."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

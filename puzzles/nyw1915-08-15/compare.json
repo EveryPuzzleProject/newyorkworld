@@ -1,0 +1,75 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:54Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:c05efc4844d1a96074693f3af989af802f714ff9d57e4a428e84753905f77908",
+  "readings/2.xd": "sha256:834d90c080ec725e68c7e508954d2e027a2731797459cb49fd3f0f8b0cd70068"
+ },
+ "counts": {
+  "values": 260,
+  "agreed": 256,
+  "differ": 4,
+  "agreement": 0.9846,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 144,
+    "agreed": 144
+   },
+   "clue": {
+    "values": 112,
+    "agreed": 110
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "FUN'S CROSS-WORD PUZZLE",
+    "2": "FUN'S CROSS-WORD PUZZLE."
+   },
+   "settled": null
+  },
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": "Take it from the gentlemen themselves, it took William N. Williams and Edward Salmonsen of No. 104 Harrison Avenue, Schenectady, \"hours of study\" to prepare the cross-word puzzle that is printed today.",
+    "2": "Take it from the gentlemen themselves, it took William N. Williams and Edward Salmonsen of No. 104 Harrison Avenue. Schenectady, \"hours of study\" to prepare the cross-word puzzle that is printed today."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D7^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "74-76",
+    "2": "74-75"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D43^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "63-63",
+    "2": "63-68"
+   },
+   "settled": null
+  }
+ ]
+}

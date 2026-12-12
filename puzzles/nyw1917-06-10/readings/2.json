@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:7089b9c426d576da793dbe04f8878a63d4fc0b5f8608eb1bc8490e94522da7b3",
+  "s2-leaf0000": "sha256:2dabadc875cf7c6095a75b943d15c788c8b35a5ec30ca895f71947aaaf2b93ec"
+ },
+ "tokens": 3464577,
+ "seconds": 167.3,
+ "made": "2026-12-12T08:42:49Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b451ef37fb03023725dabe30b2f820dcd12e0234e67a9b76ecd1c018074d2591",
+ "doubts": "sha256:d8c6480aca4f02a1543c32183f8b60f0d1f802ca638642ce768d75f83a57c2e4",
+ "notes": "# Notes\n\nGRID: 17x17 (counted on leaf0000: 17 squares across, 17 rows down), symmetric outline with a solid black centre panel.\nNUMBER: none (the centre panel is plain black; the heading is \"CROSS-WORD PUZZLE\" with no number).\nKey used: s2-leaf0000.jpg: \"June 10.\" (under \"Cross-Word Puzzle Solutions\"; the puzzle page is the Boston Sunday Globe of June 10, 1917, and the June 10 figure's outline and black squares match this grid square for square).\n\n- The puzzle page also prints \"Answer to Last Week's Puzzle\" (another puzzle's key); not used.\n- No byline or credit line is printed with this puzzle, so no Author/Byline.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- Clue labels: one printed list headed HORIZONTAL and VERTICAL; each pair was mapped to the slot whose end squares carry those printed numbers. Modern numbers were computed with a script over the grid (checked).\n- Printed label \"27-38\" (An exclamation of surprise or pain.) names square 27, which is not on that word; the word OH runs between 37 and 38. Written as printed; doubt listed.\n- Every word in the grid has a printed clue (100 slots, 100 clues).\n- Clue 3-4 has an ink spot over the \"e\" of \"connected\".\n\nSELF-CHECK: script over out.xd: grid 17x17 with equal rows; 100 slots (50 across, 50 down), 100 clues (50 A, 50 D); every clue's modern number matches a slot; every answer equals its slot's letters (no length mismatches); no slot unclued.\n",
+ "usage": {
+  "input": 70,
+  "output": 17007,
+  "cache_read": 3364618,
+  "cache_write": 82882
+ },
+ "dollars": 1.4278,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab289ec2b83af6e38.jsonl): every model call's usage, at list prices"
+}

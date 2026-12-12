@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:980d592f191c4fc64ee2690ee86c43b99cf10869e6cea47e525dd888794fb09d",
+  "s2-leaf0000": "sha256:9fb2c14449a1cb5e057dbb068effb2638ecf7d5c23cf2487cbcc337d4bcad86a"
+ },
+ "tokens": 1350222,
+ "seconds": 97.9,
+ "made": "2026-12-12T08:43:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8c905d8dd58c0103f7950c0849f43bf9fba877578a21e745d2b3fea80eb0b2de",
+ "doubts": "sha256:fa8a1babba625bb736cb1debac75b467d9e91bdeb3fff5bb3b4e37eaf6a52990",
+ "notes": "GRID: 13x11 (13 across by 11 down), counted from the blank puzzle on leaf0000; symmetric rectangle with black squares, no _ positions.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE (Boston Sunday Globe, Nov. 11, 1917; its outline and black squares match this grid square for square).\nPage: Boston Sunday Globe, Nov. 4, 1917, p. 50 (a reprint of the World puzzle). Clues are printed in two lists, HORIZONTAL and VERTICAL, labeled by square pairs; the VERTICAL list continues in the next column (40-52 to 48-62).\nNo byline printed. No circled or shaded squares. No letters printed in the blank puzzle.\nEvery grid word has a printed clue; all printed pairs name the squares their words run between.\nModern numbering computed with a script (work/build.py), which also matched each clue to its slot by the key's letters.\nSELF-CHECK: script over out.xd: 19 across slots / 19 across clues, 21 down slots / 21 down clues; every answer's length matches its slot; clue numbers match the grid's modern numbering; no unclued slots.\n",
+ "usage": {
+  "input": 30,
+  "output": 10300,
+  "cache_read": 1272440,
+  "cache_write": 67452
+ },
+ "dollars": 0.7979,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a438006117b88a85b.jsonl): every model call's usage, at list prices"
+}

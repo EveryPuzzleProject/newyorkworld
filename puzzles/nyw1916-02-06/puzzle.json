@@ -1,0 +1,748 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-02-06",
+ "publication": "nyw",
+ "issue": "1916-02-06",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-02-06",
+   "scan": "minneapolis-journal-1916-02-06",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_02_06_44.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-02-06",
+   "page": "44",
+   "url": "https://www.newspapers.com/image/810952671/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_02_06_44.jpg is World No. 112 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-02-13",
+   "scan": "minneapolis-journal-1916-02-13",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_02_13_48.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-02-13",
+   "page": "48",
+   "url": "https://www.newspapers.com/image/810953472/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_02_13_48.jpg, minneapolis-journal 1916-02-13, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; snowflake of nine lozenge sections (C”), the next Sunday after The_Minneapolis_Journal_1916_02_06_44.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 112,
+  "date_inferred": "1916-02-06",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzles",
+  "credit": "'contributed by an educator who appreciates the value of teaching pupils to use the dictionary'",
+  "copyright_line": "",
+  "shape": "snowflake: nine small diamond/lozenge sections (Upper, Lower, Left, Right, Center Cross plus A-D), about 30 wide",
+  "copies": [
+   "The_Minneapolis_Journal_1916_02_06_44.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_02_13_48.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_02_13_48.jpg, minneapolis-journal 1916-02-13, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; snowflake of nine lozenge sections (C”), the next Sunday after The_Minneapolis_Journal_1916_02_06_44.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:15Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 112: grid The_Minneapolis_Journal_1916_02_06_44.jpg, key The_Minneapolis_Journal_1916_02_13_48.jpg"
+  },
+  {
+   "at": "2026-12-12T06:55:56Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:55:56Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:56:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "740 values agreed, 4 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 53, loose 32, page only 21; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:01Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:01Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the long middle row (BLESSED|CHRISTIAN|CONCEAL) and the centre column (PORTION|JERUSALEM|REENTER) are unbroken runs of letters split only by heavy bars; xd has no bars, so numbering treats the bars as word ends (see notes); reading 2: Row 12 (BLESSED|CHRISTIAN|CONCEAL) and column 12 (PORTION|JERUSALEM|REENTER) are unbroken runs split into three printed words each by heavy bars, which xd cannot hold; numbered treating the bars as word ends (A46/A47/A48, D1/D28/D65)",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: the long middle row (BLESSED|CHRISTIAN|CONCEAL) and the centre column (PORTION|JERUSALEM|REENTER) are unbroken runs of letters split only by heavy bars; xd has no bars, so numbering treats the bars as word ends (see notes); reading 2: Row 12 (BLESSED|CHRISTIAN|CONCEAL) and column 12 (PORTION|JERUSALEM|REENTER) are unbroken runs split into three printed words each by heavy bars, which xd cannot hold; numbered treating the bars as word ends (A46/A47/A48, D1/D28/D65)"
+  ],
+  "waits": [
+   "clue:A23: the readings differ (not adjudicated)",
+   "clue:A59: the readings differ (not adjudicated)",
+   "clue:A66: the readings differ (not adjudicated)",
+   "clue:A68: the readings differ (not adjudicated)",
+   "check labels-match: 106 clues for 102 slots; no clue for A28, A30, A33, A35, A37, A39, A41, A43, A45, A53, A58, A65; no slot for A29, A32, A34, A36, A38, A40, A42, A44, A50, A52, A57, A66",
+   "check labels-match^Printed: ^Printed 106 clues for 102 slots; no ^Printed clue for A28, A30, A33, A35, A37, A39, A41, A43, A45, A53, A58, A65; no slot for A29, A32, A34, A36, A38, A40, A42, A44, A50, A52, A57, A66",
+   "check answers-fit: reading 1: answer not the slot's: A31, A46, A47, A48, A49, A51, A54, A56, A59, A61, A62, A64; reading 2: answer not the slot's: A31, A46, A47, A48, A49, A51, A54, A56, A59, A61, A62, A64",
+   "no box on the page for 42 clue(s): A6, A6^Printed, A10, A10^Printed, A24, A24^Printed, A31, A31^Printed, A32, A32^Printed, A46, A46^Printed",
+   "clue:A47: reading 1 proposes 'Followers' be corrected to 'Follower' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A82: reading 1 proposes 'spouse.' be corrected to 'spruce.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D57^Printed: reading 2 proposes '1-11' be corrected to '2-11' (other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r22c11",
+   "clue:A6^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D1",
+    "printed": "snare.",
+    "meant": "share.",
+    "by": "reading 1",
+    "why": "misprint? answer PORTION fits 'share'; print shows n",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A47",
+    "printed": "Followers",
+    "meant": "Follower",
+    "by": "reading 1",
+    "why": "misprint? plural clue, answer CHRISTIAN",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A82",
+    "printed": "spouse.",
+    "meant": "spruce.",
+    "by": "reading 1",
+    "why": "misprint? 'spouse' as printed, 'spruce' makes sense",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D57^Printed",
+    "printed": "1-11",
+    "meant": "2-11",
+    "by": "reading 2",
+    "why": "misprint? JESTS runs between squares 2 and 11 of Cross D",
+    "class": "other: '1', other: '2'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A23",
+   "clue:A59",
+   "clue:A66",
+   "clue:A68"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "bars",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the long middle row (BLESSED|CHRISTIAN|CONCEAL) and the centre column (PORTION|JERUSALEM|REENTER) are unbroken runs of letters split only by heavy bars; xd has no bars, so numbering treats the bars as word ends (see notes)"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "A snare.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A share.",
+    "why": "misprint? answer PORTION fits 'share'; print shows n"
+   },
+   {
+    "value": "clue:A82",
+    "reading": 1,
+    "where": "A82",
+    "wrote": "Neatly fine, spouse.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Neatly fine, spruce.",
+    "why": "misprint? 'spouse' as printed, 'spruce' makes sense"
+   },
+   {
+    "value": "clue:A47",
+    "reading": 1,
+    "where": "A47",
+    "wrote": "Followers of Christ.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Follower of Christ.",
+    "why": "misprint? plural clue, answer CHRISTIAN"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "Fearful.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "rearful.",
+    "why": "first letter faint"
+   },
+   {
+    "value": "clue:A81",
+    "reading": 1,
+    "where": "A81",
+    "wrote": "A prefix meaning \"not",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A prefix meaning \"not.\"",
+    "why": "closing quote/period not visible, faint end of line"
+   },
+   {
+    "value": "clue:A84",
+    "reading": 1,
+    "where": "A84",
+    "wrote": "A Greek prefix meaning middle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A Greek prefix meaning middle:",
+    "why": "end punctuation blurred"
+   },
+   {
+    "value": "clue:D45",
+    "reading": 1,
+    "where": "D45",
+    "wrote": "Depressed in spirit.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Deprèssed in spirit.",
+    "why": "speck over the e"
+   },
+   {
+    "value": "clue:D57^Printed",
+    "reading": 1,
+    "where": "D57^Printed",
+    "wrote": "1-11",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? JESTS runs between squares 2 and 11 of Cross D"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "reading": 1,
+    "where": "A6^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label nearly invisible; BEG runs between squares 2 and 3 of Cross A"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "reading": 1,
+    "where": "A12^Printed",
+    "wrote": "4-5",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-5",
+    "why": "first digit faint"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "reading": 1,
+    "where": "A32^Printed",
+    "wrote": "14-15",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "19-15",
+    "why": "first number blotted"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "HERE'S another Crossword Puzzle, contributed by an educator who appreciates the value of teaching pupils to use the dictionary.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "intro sentence names no person; may not count as a credit line"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "heavy bars",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "number strictly: row 12 and column 12 as single 23-letter words",
+    "why": "Row 12 (BLESSED|CHRISTIAN|CONCEAL) and column 12 (PORTION|JERUSALEM|REENTER) are unbroken runs split into three printed words each by heavy bars, which xd cannot hold; numbered treating the bars as word ends (A46/A47/A48, D1/D28/D65)"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "A snare.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A share.",
+    "why": "misprint? answer PORTION suggests \"share\""
+   },
+   {
+    "value": "clue:A82",
+    "reading": 2,
+    "where": "A82",
+    "wrote": "Neatly fine, spouse.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Neatly fine, spruce.",
+    "why": "misprint? print reads \"spouse\""
+   },
+   {
+    "value": "clue:D57^Printed",
+    "reading": 2,
+    "where": "D57^Printed",
+    "wrote": "1-11",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "2-11",
+    "why": "misprint? JESTS runs between squares 2 and 11 of Cross D"
+   },
+   {
+    "value": "clue:A81",
+    "reading": 2,
+    "where": "A81",
+    "wrote": "A prefix meaning \"not",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A prefix meaning \"not.\"",
+    "why": "closing quote and period not visible, faint print"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 2,
+    "where": "A23",
+    "wrote": "A sour fruit",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A sour fruit.",
+    "why": "no period visible"
+   },
+   {
+    "value": "clue:A59",
+    "reading": 2,
+    "where": "A59",
+    "wrote": "A young dog",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A young dog.",
+    "why": "no period visible, faint"
+   },
+   {
+    "value": "clue:A66",
+    "reading": 2,
+    "where": "A66",
+    "wrote": "Makes muddy",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Makes muddy.",
+    "why": "no period visible, faint"
+   },
+   {
+    "value": "clue:A68",
+    "reading": 2,
+    "where": "A68",
+    "wrote": "Markets",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Markets.",
+    "why": "no period visible"
+   },
+   {
+    "value": "clue:A61",
+    "reading": 2,
+    "where": "A61",
+    "wrote": "A city in British India.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A city in British India;",
+    "why": "end mark faint"
+   },
+   {
+    "value": "clue:A84",
+    "reading": 2,
+    "where": "A84",
+    "wrote": "A Greek prefix meaning middle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A Greek prefix meaning middle!",
+    "why": "end mark smudged"
+   },
+   {
+    "value": "cell:r22c11",
+    "reading": 2,
+    "where": "cell r22c11",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "H",
+    "why": "tiny key letter; GLOAM (Twilight) confirms M"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "HERE'S another Crossword Puzzle, contributed by an educator who appreciates the value of teaching pupils to use the dictionary.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "credit is the intro sentence; no person named, so no Author"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A59",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A66",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A68",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A10",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A46",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A62",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A62^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A66",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A66^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A71",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A71^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D30",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D30^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D59",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D59^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D64",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D64^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D72",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D73",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D73^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47",
+    "why": "reading 1 proposes 'Followers' be corrected to 'Follower' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A82",
+    "why": "reading 1 proposes 'spouse.' be corrected to 'spruce.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D57^Printed",
+    "why": "reading 2 proposes '1-11' be corrected to '2-11' (other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c12": 1,
+   "r2c4": 2,
+   "r2c11": 3,
+   "r2c13": 4,
+   "r2c20": 5,
+   "r3c3": 6,
+   "r3c5": 7,
+   "r3c10": 8,
+   "r3c14": 9,
+   "r3c19": 10,
+   "r3c21": 11,
+   "r4c2": 12,
+   "r4c6": 13,
+   "r4c9": 14,
+   "r4c18": 15,
+   "r5c3": 16,
+   "r5c7": 17,
+   "r5c10": 18,
+   "r5c17": 19,
+   "r6c4": 20,
+   "r6c8": 21,
+   "r6c11": 22,
+   "r6c16": 23,
+   "r7c5": 24,
+   "r7c9": 25,
+   "r7c15": 26,
+   "r8c6": 27,
+   "r8c14": 28,
+   "r9c4": 29,
+   "r9c7": 30,
+   "r9c15": 31,
+   "r9c20": 32,
+   "r10c3": 33,
+   "r10c5": 34,
+   "r10c11": 35,
+   "r10c13": 36,
+   "r10c19": 37,
+   "r10c21": 38,
+   "r11c2": 39,
+   "r11c6": 40,
+   "r11c10": 41,
+   "r11c14": 42,
+   "r11c18": 43,
+   "r11c22": 44,
+   "r12c1": 45,
+   "r13c2": 46,
+   "r13c10": 47,
+   "r13c18": 48,
+   "r14c3": 49,
+   "r14c8": 50,
+   "r14c11": 51,
+   "r14c16": 52,
+   "r14c19": 53,
+   "r15c7": 54,
+   "r15c9": 55,
+   "r15c15": 56,
+   "r15c17": 57,
+   "r16c6": 58,
+   "r16c14": 59,
+   "r16c18": 60,
+   "r17c5": 61,
+   "r17c15": 62,
+   "r17c19": 63,
+   "r18c4": 64,
+   "r18c11": 65,
+   "r18c13": 66,
+   "r18c16": 67,
+   "r18c20": 68,
+   "r19c3": 69,
+   "r19c10": 70,
+   "r19c14": 71,
+   "r19c17": 72,
+   "r19c21": 73,
+   "r20c2": 74,
+   "r20c9": 75,
+   "r20c18": 76,
+   "r21c3": 77,
+   "r21c10": 78,
+   "r21c19": 79,
+   "r22c11": 80
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:3da71f964ec1e50076d4e6ec14a67c168d1aa4e69ed2c74dd1cf789bcb256957",
+  "inputs": {
+   "readings/1.xd": "sha256:7edbaeee865253dcfebbf7aab6a52ffa8ce463add22ba72462b35c737897ee2f",
+   "readings/1.doubts.tsv": "sha256:60c6520e8b3eda5e056c74c995044605fb5da0206859c2826e504ae28dcfa486",
+   "readings/2.xd": "sha256:5e718b7e5377e81c57049ade90f63615daab51ed6db6f7386bd077a42bc39cc3",
+   "readings/2.doubts.tsv": "sha256:592886bd2fb7988633057bd0b12a12caad7c56f6c28677126941c81c51b79c63",
+   "compare.json": "sha256:b764b12f0ad38ce5cfb4f6c2b880b5a98807c108d85a107c357159ed246f5d2c",
+   "trace.json": "sha256:166e5ac50f8ca2265ce25c621ac7a2c6a99108e2a3966ca5d2024872c4fea10f",
+   "checks.json": "sha256:90f276dab546dd6f569ab8ece6aff3375626ae812e9506fa6037c48aa4e4fa46",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

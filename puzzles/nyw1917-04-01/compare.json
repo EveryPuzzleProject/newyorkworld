@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:44:04Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:acd21ade965ca1a61ae9ccd725e8c0f5ee55e2e4752576a695d79ebb667646e1",
+  "readings/2.xd": "sha256:e6ed633769fc90c8f23cf12226db48a8d9fd6cacf081cb059ba16162d2d2774a"
+ },
+ "counts": {
+  "values": 358,
+  "agreed": 357,
+  "differ": 1,
+  "agreement": 0.9972,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 196,
+    "agreed": 196
+   },
+   "clue": {
+    "values": 160,
+    "agreed": 159
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D37",
+   "kind": "clue",
+   "values": {
+    "1": "Abbreviation for the name of continent.",
+    "2": "Abbreviation for the name of a continent."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

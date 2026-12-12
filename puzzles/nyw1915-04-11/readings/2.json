@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:55a63ca292781ad33c9ae85f96fe8d2d1b5c9caed1e77834d899eec4c2ae7c24",
+  "s2-leaf0000": "sha256:c5e5448e04ca5b2697919d99b69ee000d6a0307ed31702933a38a16371d092c0"
+ },
+ "tokens": 1784469,
+ "seconds": 131.5,
+ "made": "2026-12-12T04:38:46Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d3b172fcded464ed5a38e1c8269bee6e4e91f601c74d4947c26eb2ddaace0d0a",
+ "doubts": "sha256:5323b2e665811fccafc5f3e055c26f95dba11190f15c5c3d0dcb7f3bb2ec710d",
+ "notes": "GRID: 13x13 (across by down). An X-shaped figure with a separate column on each side (79-87 left, 88-96 right) and blocks at top (70-78) and bottom (97-105). Every square carries a printed number, 1-105. Non-squares written `_`.\nNUMBER: none (no puzzle number printed in or over the grid).\nTitle: the drawn heading \"CROSS-WORD PUZZLE\" over the grid. No byline printed.\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (Minneapolis Journal, April 18, 1915). Its outline matches this grid square for square (checked per row).\nNo circled/shaded squares; no letters printed in the blank grid.\nSingle-letter runs (not words, no clue): r1c5 down (L), r1c9 down (R), r3c7 across (S), r7c3 down (S), r7c11 down (T), r11c7 across (P), r13c5 down (M), r13c9 down (R), r5c1/r9c1/r5c13/r9c13 across. All words of 2+ letters have a printed clue (66 slots, 66 clues).\nPrinted label oddities: \"81-39\" for ACE (runs 31-39); \"89-?1\" for LEA (runs 89-94, digit blotted); \"8?-96\" for BOATS (88-96). Clue \"More than mine.\" printed for TEN.\nModern numbers computed with a script over the grid, as WORLD.md asks.\nSELF-CHECK: script over out.xd: 66 slots, 66 clues (33 across, 33 down); every answer length matches its slot; labels match the script's numbering; every printed pair maps to its slot's end squares except the three noted above.\n",
+ "usage": {
+  "input": 36,
+  "output": 14180,
+  "cache_read": 1683153,
+  "cache_write": 87100
+ },
+ "dollars": 1.0559,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4ff0c40fd0d9dd06.jsonl): every model call's usage, at list prices"
+}

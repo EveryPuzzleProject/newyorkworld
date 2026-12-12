@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:6e5f120826f28d6b2cfca6a4650fc57145e5d58ed600a0fabf8cc945815104d9",
+  "s2-leaf0000": "sha256:9a5f96356e74d9da6837b1d0d5c56e24d3d5dfdcb06a942b83c14d48a5a85995"
+ },
+ "tokens": 4199114,
+ "seconds": 244.7,
+ "made": "2026-12-12T08:43:03Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a7f5c1651f90bf3edb8bcd9bef7800bc5eb7072f4c0bca12df8963fda1ab2752",
+ "doubts": "sha256:225bb986c43a8134fd07504f2e6dd16ed6397e1e44b324c50e5979cc74b5ad3e",
+ "notes": "GRID: 17x17 (counted on leaf0000: 17 squares across, 17 down; symmetric diamond-lattice of black squares, no `_` positions).\nNUMBER: none (heading is just \"CROSS-WORD PUZZLE\"; no number printed in or over the grid).\n\n- Page is THE BOSTON SUNDAY GLOBE, September 9, 1917, p. 50 (a reprint of the World-style puzzle). No byline printed.\n- Key used: s2-leaf0000.jpg: \"SOLUTION OF PUZZLE SEPT 9\" (Boston Sunday Globe, Sept 23, 1917). Its 17x17 outline and black-square pattern match this grid exactly. The other filled figure on that page (\"SOLUTION OF PUZZLE OF SEPT 16\") is a diamond and is not this puzzle; the \"ANSWER TO LAST CROSS-WORD PUZZLE\" on leaf0000 is another puzzle's key.\n- Clues: one HORIZONTAL list (55) and one VERTICAL list (55), each in printed square-pair form; all pairs match the word's end squares as numbered in the printed grid.\n- Odd printed grid numbers: r6c13 is printed \"153\" (out of sequence; clue \"43-153\" uses it, so the pair matches the grid as printed). r12c11's \"103\" is printed so that it looks like \"163\"; clues 84-103 and 103-105 read 103. r9c17 printed number is unclear (78 or 79, crowded by the border); the clue reads 78-79 (SADDEN), so the clue label is unaffected.\n- Key: r13c8 is O (OAR), r11c17 C has a small mark under it (looks like a cedilla), written C. r8c5 (T of SECT) and r11c1 (E of EMBARGO) are damaged; see doubts.\n- No circled or shaded squares; no words without clues.\n- Modern numbering checked with a small script over out.xd.\n\nSELF-CHECK: script over out.xd: grid 17x17, 55 across + 55 down slots, 110 clue lines, every clue's modern number matches a slot start and every answer equals its slot's letters (0 mismatches).\n",
+ "usage": {
+  "input": 78,
+  "output": 25766,
+  "cache_read": 4068498,
+  "cache_write": 104772
+ },
+ "dollars": 1.8532,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5d2680f788442059.jsonl): every model call's usage, at list prices"
+}

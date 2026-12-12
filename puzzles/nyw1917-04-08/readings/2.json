@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:8fd4ab5025490d9448c9c17ac13d6300358dfecbc8b761d4e65f6585022cc8e2",
+  "s2-leaf0000": "sha256:fede767ea32f2ace05fa5252c3be4fe30c390b842c50c5fd9ef4c9b226c3cad9"
+ },
+ "tokens": 2231462,
+ "seconds": 167.6,
+ "made": "2026-12-12T08:42:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d5801c8ec0fc8a87eff1896fa78a80ab04d046792bdbb1728d9c748573c749ff",
+ "doubts": "sha256:8688c908bc211a955c6f929158a3c00f8a2d22f321f30adbf70ff53a8f6eca97",
+ "notes": "GRID: 17x17 (across by down), counted from the blank figure on leaf0000 and matched cell for cell by the key.\nNUMBER: none\nSource page: Boston Sunday Globe, April 8, 1917, p. 43 (reprint of the World puzzle), \"CROSS-WORD PUZZLE\" in the middle column. No byline or credit line printed.\nKey used: s2-leaf0000.jpg: no heading printed over it (filled 17x17 figure set in the clue list of the April 15 puzzle, right column). Its black-square pattern matches this puzzle's figure exactly, and every printed number pair in the clue list fits it; the small filled figure on leaf0000 headed \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" is a different (earlier) puzzle and was not used.\nGrid: plain rectangle, symmetric; no circled or shaded letter squares, no centre panel, no letters printed in the blank puzzle.\nClues: one HORIZONTAL list (41) and one VERTICAL list (45); every slot has a clue; every printed pair names the end squares of its word (checked by script against the printed grid numbers I read from the figure).\nKey letter r11c1 is a serifed I that resembles the T's in the same row.\nClue text: line-end hyphens removed in \"ob-jects\", \"dis-pensed\", \"serv-ices\", \"Co-lumbia\". \"Agirl's name.\" (125-67) is printed without a visible space.\nNumbering: modern numbers computed with a small script over my grid.\nSELF-CHECK: script over out.xd: 86 slots, 86 clues (41 A, 45 D); every answer matches its slot's letters and length; clue numbers match the grid numbering; no missing or extra clues.\n",
+ "usage": {
+  "input": 46,
+  "output": 18514,
+  "cache_read": 2129195,
+  "cache_write": 83707
+ },
+ "dollars": 1.2148,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa00a41f8bcad4300.jsonl): every model call's usage, at list prices"
+}

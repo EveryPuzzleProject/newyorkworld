@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:980d592f191c4fc64ee2690ee86c43b99cf10869e6cea47e525dd888794fb09d",
+  "s2-leaf0000": "sha256:9fb2c14449a1cb5e057dbb068effb2638ecf7d5c23cf2487cbcc337d4bcad86a"
+ },
+ "tokens": 1250905,
+ "seconds": 99.5,
+ "made": "2026-12-12T08:43:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f9364a986b3fb11e1aa2fca03878e50f1778f27ffab3b232f3b59b9c507927f7",
+ "doubts": "sha256:445e297acf1c8436ab1010dd9b9389df083576bac6d1049d79541901b1f7b822",
+ "notes": "GRID: 13x11 (13 across by 11 down), counted from the puzzle grid on leaf0000; rectangular outline, no `_` positions, 180-degree symmetric.\nNUMBER: none\nTitle: \"CROSS-WORD PUZZLE\" printed over the grid (page is the Boston Sunday Globe, November 4, 1917, p. 50). No byline or credit line.\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" (Boston Sunday Globe, Nov 11, 1917). Its outline and black squares match this puzzle's grid square for square, and every printed pair-label word fits it. All key letters were clearly legible.\nThe other small filled figure on leaf0000 (solution of last week's puzzle) is a different puzzle and was not used.\nClue labels: World-style pairs; HORIZONTAL list mapped to A, VERTICAL to D. Modern numbers assigned with a script over my grid; every printed pair was checked to run between the start and end squares of its slot (no mismatches).\nNo special (circled/shaded) squares; no letters printed in the blank grid. No unclued words.\nA24 \"thap\": printed as read (likely a broken \"n\"); listed as misprint?.\nSELF-CHECK: script over out.xd grid: 40 slots (19 across, 21 down), 40 clues (19 A, 21 D); every answer length matches its slot; clue numbers match the grid's modern numbering; every printed pair matches its slot's end squares.\n",
+ "usage": {
+  "input": 28,
+  "output": 10176,
+  "cache_read": 1174943,
+  "cache_write": 65758
+ },
+ "dollars": 0.7674,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aab5ed0aab0e7a655.jsonl): every model call's usage, at list prices"
+}

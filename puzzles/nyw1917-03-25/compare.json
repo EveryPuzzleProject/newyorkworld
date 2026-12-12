@@ -1,0 +1,97 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:44:01Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:7494275f15de0ae8269017388281d198e04726239e9ca9f0029498305fbee32a",
+  "readings/2.xd": "sha256:3e2f898986aaeb5888958bb1ad0da1d6ec8c2c5ab7b4936a064021bcb37a8e82"
+ },
+ "counts": {
+  "values": 254,
+  "agreed": 252,
+  "differ": 2,
+  "agreement": 0.9921,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 144,
+    "agreed": 144
+   },
+   "clue": {
+    "values": 108,
+    "agreed": 106
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A30^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "50-55",
+    "2": "50-53"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "50-53",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:8528352a7ba4128171416ad3ff53e1c506c8107fb975b8358a982bded606c41c"
+   }
+  },
+  {
+   "id": "clue:D18",
+   "kind": "clue",
+   "values": {
+    "1": "A coarse grass growing in marsh places.",
+    "2": "A coarse grass growing in marshy places."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "A coarse grass growing in marshy places.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:cf9d41afe1fc0e78ea7338f1ef7fcbdf2932ddb953f62985eb932faede02b411"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 578840,
+  "seconds": 18.3,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 16,
+   "output": 1392,
+   "cache_read": 538157,
+   "cache_write": 39275
+  },
+  "dollars": 0.3319,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a26a2b89d0941f6eb.jsonl): every model call's usage, at list prices"
+ }
+}

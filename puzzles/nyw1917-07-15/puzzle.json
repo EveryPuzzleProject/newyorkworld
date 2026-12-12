@@ -1,0 +1,706 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-07-15",
+ "publication": "nyw",
+ "issue": "1917-07-15",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-07-15",
+   "scan": "boston-globe-1917-07-15",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_07_15_38.jpg",
+   "paper": "boston-globe",
+   "date": "1917-07-15",
+   "page": "38",
+   "url": "https://www.newspapers.com/image/430626825/",
+   "how": "printings.tsv: The_Boston_Globe_1917_07_15_38.jpg is World No. 187 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); ); also printed in pittsburgh-press 1917-07-29, tacoma-daily-ledger 1917-07-29"
+  },
+  {
+   "source": "folder:boston-globe-1917-07-22",
+   "scan": "boston-globe-1917-07-22",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_07_22_37.jpg",
+   "paper": "boston-globe",
+   "date": "1917-07-22",
+   "page": "37",
+   "url": "https://www.newspapers.com/image/431218519/",
+   "how": "the printed pointer: The_Boston_Globe_1917_07_22_37.jpg, boston-globe 1917-07-22, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST CROSS-WORD PUZZLE; irregular octagonal/diamond grid, top row BA”), the next Sunday after The_Boston_Globe_1917_07_15_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 187,
+  "date_inferred": "1917-07-15",
+  "number_printed": "",
+  "heading": "CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "roughly square 15 wide with black corners and cross pattern, numbers 1-89",
+  "copies": [
+   "The_Boston_Globe_1917_07_15_38.jpg",
+   "The_Pittsburgh_Press_1917_07_29_Page_65.jpg",
+   "The_Tacoma_Daily_Ledger_1917_07_29_36.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_07_22_37.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_07_22_37.jpg, boston-globe 1917-07-22, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST CROSS-WORD PUZZLE; irregular octagonal/diamond grid, top row BA”), the next Sunday after The_Boston_Globe_1917_07_15_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:26Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 187: grid The_Boston_Globe_1917_07_15_38.jpg, key The_Boston_Globe_1917_07_22_37.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:53Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:54Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:52Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "325 values agreed, 42 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 52, loose 14, page only 4; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 44 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 42 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:59:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 44 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r1c1: the readings differ (the solution square's box is page)",
+   "cell:r1c2: the readings differ (the solution square's box is page)",
+   "cell:r1c3: the readings differ (the solution square's box is page)",
+   "cell:r1c7: the readings differ (the solution square's box is page)",
+   "cell:r1c8: the readings differ (the solution square's box is page)",
+   "cell:r1c9: the readings differ (the solution square's box is page)",
+   "cell:r1c13: the readings differ (the solution square's box is page)",
+   "cell:r1c14: the readings differ (the solution square's box is page)",
+   "cell:r1c15: the readings differ (the solution square's box is page)",
+   "cell:r2c1: the readings differ (the solution square's box is page)",
+   "cell:r2c2: the readings differ (the solution square's box is page)",
+   "cell:r2c8: the readings differ (the solution square's box is page)",
+   "cell:r2c14: the readings differ (the solution square's box is page)",
+   "cell:r2c15: the readings differ (the solution square's box is page)",
+   "cell:r3c1: the readings differ (the solution square's box is page)",
+   "cell:r3c15: the readings differ (the solution square's box is page)",
+   "cell:r7c1: the readings differ (the solution square's box is page)",
+   "cell:r7c15: the readings differ (the solution square's box is page)",
+   "cell:r8c1: the readings differ (the solution square's box is page)",
+   "cell:r8c2: the readings differ (the solution square's box is page)",
+   "cell:r8c3: the readings differ (the solution square's box is page)",
+   "cell:r8c13: the readings differ (the solution square's box is page)",
+   "cell:r8c14: the readings differ (the solution square's box is page)",
+   "cell:r8c15: the readings differ (the solution square's box is page)",
+   "cell:r9c1: the readings differ (the solution square's box is page)",
+   "cell:r9c15: the readings differ (the solution square's box is page)",
+   "cell:r13c1: the readings differ (the solution square's box is page)",
+   "cell:r13c15: the readings differ (the solution square's box is page)",
+   "cell:r14c1: the readings differ (the solution square's box is page)",
+   "cell:r14c2: the readings differ (the solution square's box is page)",
+   "cell:r14c8: the readings differ (the solution square's box is page)",
+   "cell:r14c14: the readings differ (the solution square's box is page)",
+   "cell:r14c15: the readings differ (the solution square's box is page)",
+   "cell:r15c1: the readings differ (the solution square's box is page)",
+   "cell:r15c2: the readings differ (the solution square's box is page)",
+   "cell:r15c3: the readings differ (the solution square's box is page)",
+   "cell:r15c7: the readings differ (the solution square's box is page)",
+   "cell:r15c8: the readings differ (the solution square's box is page)",
+   "cell:r15c9: the readings differ (the solution square's box is page)",
+   "cell:r15c13: the readings differ (the solution square's box is page)",
+   "cell:r15c14: the readings differ (the solution square's box is page)",
+   "cell:r15c15: the readings differ (the solution square's box is page)",
+   "no box on the page for 8 clue(s): A17, A17^Printed, A57, A57^Printed, D33, D33^Printed, D36, D36^Printed",
+   "clue:D37^Printed: reading 1 proposes '56-62' be corrected to '50-62' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r2c13",
+   "cell:r3c10",
+   "cell:r7c13",
+   "cell:r7c2",
+   "cell:r9c12",
+   "cell:r9c13"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D37^Printed",
+    "printed": "56-62",
+    "meant": "50-62",
+    "by": "reading 1",
+    "why": "misprint? the down word in the grid runs from 50 to 62 (SHE, 3 squares); the printed pair 56-62 covers only HE",
+    "class": "other: '0', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r1c1",
+   "cell:r1c2",
+   "cell:r1c3",
+   "cell:r1c7",
+   "cell:r1c8",
+   "cell:r1c9",
+   "cell:r1c13",
+   "cell:r1c14",
+   "cell:r1c15",
+   "cell:r2c1",
+   "cell:r2c2",
+   "cell:r2c8",
+   "cell:r2c14",
+   "cell:r2c15",
+   "cell:r3c1",
+   "cell:r3c15",
+   "cell:r7c1",
+   "cell:r7c15",
+   "cell:r8c1",
+   "cell:r8c2",
+   "cell:r8c3",
+   "cell:r8c13",
+   "cell:r8c14",
+   "cell:r8c15",
+   "cell:r9c1",
+   "cell:r9c15",
+   "cell:r13c1",
+   "cell:r13c15",
+   "cell:r14c1",
+   "cell:r14c2",
+   "cell:r14c8",
+   "cell:r14c14",
+   "cell:r14c15",
+   "cell:r15c1",
+   "cell:r15c2",
+   "cell:r15c3",
+   "cell:r15c7",
+   "cell:r15c8",
+   "cell:r15c9",
+   "cell:r15c13",
+   "cell:r15c14",
+   "cell:r15c15"
+  ],
+  "doubts": [
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "corner areas as #",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "_ (outside the figure)",
+    "why": "the puzzle is a full 15x15 frame with solid black corners; the answer key prints only the letter squares, so the corners could be read as outside the figure"
+   },
+   {
+    "value": "cell:r2c13",
+    "reading": 1,
+    "where": "cell r2c13",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "C",
+    "why": "last letter of BUTEO in the key is blurred, looks like C or G; O fits 17-43 OLIVET and the clue"
+   },
+   {
+    "value": "cell:r3c10",
+    "reading": 1,
+    "where": "cell r3c10",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "S",
+    "why": "first letter of GUILT in the key is blurred and could be read as S"
+   },
+   {
+    "value": "cell:r7c2",
+    "reading": 1,
+    "where": "cell r7c2",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first letter of THEME in the key is damaged, only a stroke visible; T fits AUDIT"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "reading": 1,
+    "where": "D37^Printed",
+    "wrote": "56-62",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "50-62",
+    "why": "misprint? the down word in the grid runs from 50 to 62 (SHE, 3 squares); the printed pair 56-62 covers only HE"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 1,
+    "where": "D2^Printed",
+    "wrote": "10-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "10-8",
+    "why": "second number blotted, looks like 9; ALOE runs from 10 to 9"
+   },
+   {
+    "value": "cell:r2c13",
+    "reading": 2,
+    "where": "cell r2c13",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "C",
+    "why": "key letter blurred, looks like C; BUTEO (genus of hawk) and OLIVET crossing"
+   },
+   {
+    "value": "cell:r3c10",
+    "reading": 2,
+    "where": "cell r3c10",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "key letter reads much like S; GUILT (Wickedness), BUG crossing"
+   },
+   {
+    "value": "cell:r7c2",
+    "reading": 2,
+    "where": "cell r7c2",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter blotted at left edge of figure; THEME, AUDIT crossing"
+   },
+   {
+    "value": "cell:r7c13",
+    "reading": 2,
+    "where": "cell r7c13",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter blotted; STATE, OLIVET crossing"
+   },
+   {
+    "value": "cell:r9c12",
+    "reading": 2,
+    "where": "cell r9c12",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letters smudged; UNTIL, PASTE crossing"
+   },
+   {
+    "value": "cell:r9c13",
+    "reading": 2,
+    "where": "cell r9c13",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter smudged; UNTIL, INTERN crossing"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "reading": 2,
+    "where": "D37^Printed",
+    "wrote": "56-62",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "50-62",
+    "why": "second digit of first number broken (6 or 0); word SHE runs from square 50 to 62, so 56 would be a misprint"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 2,
+    "where": "D2^Printed",
+    "wrote": "10-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second number small and broken"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "reading": 2,
+    "where": "D32^Printed",
+    "wrote": "46-68",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "16-68",
+    "why": "first digit faint"
+   },
+   {
+    "value": "clue:A44",
+    "reading": 2,
+    "where": "A44",
+    "wrote": "A sailor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A saflor.",
+    "why": "i in sailor blotted"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "black corner/edge regions as _",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "#",
+    "why": "puzzle prints a square frame with black corners; key draws only the figure, so border-connected black areas written _"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r1c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c2",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c3",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c7",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c8",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c9",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c13",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c14",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r1c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r2c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r2c2",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r2c8",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r2c14",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r2c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r3c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r3c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r7c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r7c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r8c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r8c2",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r8c3",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r8c13",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r8c14",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r8c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r9c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r9c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r13c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r13c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r14c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r14c2",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r14c8",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r14c14",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r14c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c1",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c2",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c3",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c7",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c8",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c9",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c13",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c14",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r15c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "clue:A17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A57",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "why": "reading 1 proposes '56-62' be corrected to '50-62' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c4": 1,
+   "r1c5": 2,
+   "r1c6": 3,
+   "r1c10": 4,
+   "r1c11": 5,
+   "r1c12": 6,
+   "r2c3": 7,
+   "r2c9": 8,
+   "r2c13": 9,
+   "r3c2": 10,
+   "r3c8": 11,
+   "r3c10": 12,
+   "r3c14": 13,
+   "r4c1": 14,
+   "r4c7": 15,
+   "r4c9": 16,
+   "r4c11": 17,
+   "r4c15": 18,
+   "r5c1": 19,
+   "r5c6": 20,
+   "r5c13": 21,
+   "r6c1": 22,
+   "r6c4": 23,
+   "r6c5": 24,
+   "r6c7": 25,
+   "r6c11": 26,
+   "r6c12": 27,
+   "r7c2": 28,
+   "r7c6": 29,
+   "r7c10": 30,
+   "r8c4": 31,
+   "r9c2": 32,
+   "r9c3": 33,
+   "r9c10": 34,
+   "r9c13": 35,
+   "r9c14": 36,
+   "r10c1": 37,
+   "r10c7": 38,
+   "r10c9": 39,
+   "r10c11": 40,
+   "r10c15": 41,
+   "r11c1": 42,
+   "r11c6": 43,
+   "r11c13": 44,
+   "r12c1": 45,
+   "r12c4": 46,
+   "r12c5": 47,
+   "r12c7": 48,
+   "r12c11": 49,
+   "r12c12": 50,
+   "r13c2": 51,
+   "r13c6": 52,
+   "r13c10": 53,
+   "r14c3": 54,
+   "r14c9": 55,
+   "r15c4": 56,
+   "r15c10": 57
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:1afa6ea74f97ae97e672a14f5ef31bf26b78802d773ef76c7226e329dbcd1446",
+  "inputs": {
+   "readings/1.xd": "sha256:de07657601990233e36e7713555f053dd0c72e0f83b65e1f87ea6f322c178fff",
+   "readings/1.doubts.tsv": "sha256:a125ec745669ba3eb4e00063b03e5c7f0fbb4180950fd92e123a6a9f17d60ea4",
+   "readings/2.xd": "sha256:ac70eb536c3014c4a6696c4c805549520362a266f4fa157c32a15da96e472996",
+   "readings/2.doubts.tsv": "sha256:342dc8cc1e2679ad04fc5363aeb4ebf8778e7a785de26706eb8c1d9d56eca200",
+   "compare.json": "sha256:7a653ee55c992c9e0fd132b6c19d8dbd42c5e1d14a0907d37341c964f87138d5",
+   "trace.json": "sha256:8c2c840356520c1be3397ebb3b1a341b8fc6d9154321279ff3c874929e81e9cb",
+   "checks.json": "sha256:22ac9a8206341bb37cb77dd8ba85c5a55c623cbfcb13d8b66d6bfb5554b585cf",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

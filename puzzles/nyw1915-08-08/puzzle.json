@@ -1,0 +1,341 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-08-08",
+ "publication": "nyw",
+ "issue": "1915-08-08",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-08",
+   "scan": "milwaukee-sentinel-1915-08-08",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_08_59.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-08",
+   "page": "59",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCBABC783179CD%402420718-16CCB481485F930D%4058-16CCB481485F930D%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_08_08_59.png is World No. 86 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-15",
+   "scan": "milwaukee-sentinel-1915-08-15",
+   "leaf": 1,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_15_67.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-15",
+   "page": "67",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCBABE295E5BC8%402420725-16CCB5DF6E2A5F91%4066-16CCB5DF6E2A5F91%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_08_15_67.png answers Milwaukee_Sentinel_1915_08_08_59.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 86,
+  "date_inferred": "1915-08-08",
+  "number_printed": "",
+  "heading": "FUN'S Cross-Word Puzzle",
+  "credit": "Joseph T. Pomayzl of No. 333 East Seventieth Street has supplied a novel cross-word puzzle for this week",
+  "copyright_line": "",
+  "shape": "cross/diamond with nested-ring interior, ~15 wide, open center",
+  "copies": [
+   "Milwaukee_Sentinel_1915_08_08_59.png"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_08_15_67.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_08_15_67.png answers Milwaukee_Sentinel_1915_08_08_59.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 86: grid Milwaukee_Sentinel_1915_08_08_59.png, key Milwaukee_Sentinel_1915_08_15_67.png"
+  },
+  {
+   "at": "2026-12-12T04:39:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:39:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "288 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 17, loose 10, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T04:40:12Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:57:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r6c2: the readings differ (the solution square's box is page)",
+   "cell:r6c2: reading 1 guessed “I” (ink blot covers the key letter; FIORD/FJORD both fit; no crossing word)",
+   "no box on the page for 6 clue(s): A1, A1^Printed, D7, D7^Printed, D11, D11^Printed",
+   "clue:A25^Printed: reading 1 proposes '89-40' be corrected to '39-40' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r6c2",
+   "clue:D11"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A25^Printed",
+    "printed": "89-40",
+    "meant": "39-40",
+    "by": "reading 1",
+    "why": "first digit reads as 8; word runs between squares 39 and 40 (misprint or worn 3)",
+    "class": "other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r6c2"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r6c2",
+    "reading": 1,
+    "where": "cell r6c2",
+    "wrote": "I",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "J",
+    "why": "ink blot covers the key letter; FIORD/FJORD both fit; no crossing word"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 1,
+    "where": "A25^Printed",
+    "wrote": "89-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "39-40",
+    "why": "first digit reads as 8; word runs between squares 39 and 40 (misprint or worn 3)"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "reading": 1,
+    "where": "A1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "A passage across a river.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "last word smeared (r-i-v... visible); end punctuation unclear"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "7-15",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "7-16",
+    "why": "second number worn, 5 resembles 6"
+   },
+   {
+    "value": "cell:r6c2",
+    "reading": 2,
+    "where": "cell r6c2",
+    "wrote": "J",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square blotted by ink smudge; FJORD from clue 14-15 and remaining traces"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 2,
+    "where": "A25^Printed",
+    "wrote": "89-40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "39-40",
+    "why": "misprint? word runs between squares 39 and 40"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "reading": 2,
+    "where": "A1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "A passage across a river.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "last word smeared at column edge, reads like \"rivan\""
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "JOSEPH T. POMAYZL",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "POMAYZI",
+    "why": "unusual surname, M and Z partly speckled"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r6c2",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "cell:r6c2",
+    "why": "reading 1 guessed “I” (ink blot covers the key letter; FIORD/FJORD both fit; no crossing word)"
+   },
+   {
+    "value": "clue:A1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "reading 1 proposes '89-40' be corrected to '39-40' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c6": 1,
+   "r1c10": 2,
+   "r2c4": 3,
+   "r2c12": 4,
+   "r3c8": 5,
+   "r4c2": 6,
+   "r4c5": 7,
+   "r4c11": 8,
+   "r5c4": 9,
+   "r5c10": 10,
+   "r6c1": 11,
+   "r6c11": 12,
+   "r6c15": 13,
+   "r7c7": 14,
+   "r7c9": 15,
+   "r8c3": 16,
+   "r9c7": 17,
+   "r10c1": 18,
+   "r10c5": 19,
+   "r10c11": 20,
+   "r11c4": 21,
+   "r11c6": 22,
+   "r11c10": 23,
+   "r12c2": 24,
+   "r15c6": 25
+  },
+  "transcription": "sha256:9555ad12dbaf4399fd76eb458ab6f5e91aa3b5cfabea36472897ec86c4b79fc0",
+  "inputs": {
+   "readings/1.xd": "sha256:9ebcd67b5b2d87b76a657a63eab72a68e09b976cd5986da1df38d2eb53a4f010",
+   "readings/1.doubts.tsv": "sha256:08e478f1fa9bf0171e427a478d864cb75a5f49d64a70619a0cc9e806c3e08d1d",
+   "readings/2.xd": "sha256:6628b27d18ca476513c1a0e9c1eb46236a43bc9e5598887335c1c8775a449963",
+   "readings/2.doubts.tsv": "sha256:703f18c880b9db0e4da644b8168bbfd7f28e53211dfc75464c07f4deccb66199",
+   "compare.json": "sha256:4bde75f7a6b788e8ff9dfcbffdc619b0cc5e14840a27de78e49471c1df9189ac",
+   "trace.json": "sha256:90099bc91b9b8aac0e19861b8e23824c7db7553730c52526ccb5cc37aafd4d01",
+   "checks.json": "sha256:97d641ca146fafc8b718725ce618f2d6c0bdc49899fa89ad89046d4dbdc87a33",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

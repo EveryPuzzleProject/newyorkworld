@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:36ed21fdb58c41dc18a3f21329068ea7d87ef24f833c23f634e608b8138144e5",
+  "s2-leaf0000": "sha256:bd4b37569e20f326ee34871d0151ed3b847755c55769da95ac18bc92b1d3f164"
+ },
+ "tokens": 3428173,
+ "seconds": 225.9,
+ "made": "2026-12-12T08:42:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:73edc5feb385a04642af0716508c17811e08b409fc885b5cc19c194b07bce2d2",
+ "doubts": "sha256:ca5a5c3ba19a6ed87335b5283db2ce456768b514696ae1c85750e2a459c7f85e",
+ "notes": "# Notes\n\n- GRID: 19x19 (across by down), counted from the puzzle grid on leaf0000 (Boston Sunday Globe, July 8, 1917, p. 38). Five bands of 3x3 blocks (each block a ring of 8 letter squares around a black centre), joined by single connecting squares in the gap rows/columns; the rest of each gap row/column is black, and its outermost positions (row 1 / row 19 in gap columns, col 1 / col 19 in gap rows) are outside the figure (`_`). 180 printed numbers in the grid.\n- NUMBER: none\n- Title: \"CROSS-WORD PUZZLE\" printed over the grid. No byline or constructor printed.\n- Key used: s2-leaf0000.jpg: \"ANSWER TO LAST CROSS-WORD PUZZLE\" (Boston Sunday Globe, July 15, 1917). Its outline matches this puzzle's (19x19, same block/gap pattern) and its words fit the clues. The other grid on that page (\"CROSS-WORD PUZZLE\", numbered squares, empty) is that week's new puzzle and was not used. The \"SOLUTIONS OF PREVIOUS PUZZLES\" figures on leaf0000 belong to other puzzles.\n- Key misprint?: row 7 cols 17-19 print VET, where clue 69-71 \"In addition\" wants YET and down 46-69 (Turkish governor) wants BEY; written V as printed, doubt listed.\n- Clue label misprint?: the vertical clue for INN is printed \"144-149\"; the word runs between printed squares 134 and 149.\n- Key cell r4c18 (NEO) is faint (E or F); cell r7c19 (T of VET) is smudged.\n- No circled or shaded letter squares; no starter letters; every slot has a printed clue.\n- Clue lists: HORIZONTAL in two columns, VERTICAL continues into the next column of the page (from 144-149 on, under \"SOLUTIONS OF PREVIOUS PUZZLES\").\n- Modern numbering checked with a script over out.xd.\n\nSELF-CHECK: grid 19x19, rows equal length; 70 across slots / 70 across clues, 70 down slots / 70 down clues; all clue numbers match the modern numbering and every answer equals its slot's letters (lengths match); 140 ^Printed lines.\n",
+ "usage": {
+  "input": 64,
+  "output": 23265,
+  "cache_read": 3304577,
+  "cache_write": 100267
+ },
+ "dollars": 1.6278,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0053148d59cb44a4.jsonl): every model call's usage, at list prices"
+}

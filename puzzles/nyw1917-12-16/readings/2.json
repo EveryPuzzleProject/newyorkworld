@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9d368a66825fc198eba1cb03c417ed0e8d1dd89607f5ca782583913694edb1e8",
+  "s2-leaf0000": "sha256:72424239bd7dd9f1f76b76594f29ebce743705d54fe16ae6251c22471c510c04"
+ },
+ "tokens": 4888034,
+ "seconds": 234.3,
+ "made": "2026-12-12T08:43:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:97920dd27dbfcbaea30f420781b2fcb63a123b009f9d55e04d4a78aeb20b01ae",
+ "doubts": "sha256:eac881108ab51c0d8cfa123107f6f14259f07b4856a117c7fc7355e82c07c93b",
+ "notes": "# Notes\n\nGRID: 14x14 (counted on the puzzle grid on leaf0000: 14 squares across, 14 down; rotationally symmetric).\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE (the only filled figure on that page; its 14x14 outline and black squares match this puzzle's grid square for square).\n\n- Title \"CROSS-WORD PUZZLE\" printed over the grid; no byline or contributor credit printed.\n- No circled or shaded letter squares; no letters printed in the blank grid. A speck in the black square r5c9 is not a number.\n- Printed square number 65 (r9c11) looks like \"68\" in the grid; the clue lists say 65-66 and 47-65.\n- The across list prints \"79-80 To strike quickly.\" and then \"79-80 Boy's name.\"; the first is a stray repeat of 77-78, left out (key has SAM at 79-80).\n- Down \"50-53 Abbreviation for horsepower.\" is printed with the wrong pair; the word (HP) runs 53-59. Written as printed.\n- 13-16 \"The odic force of electricity\" has ELOD in the key, as printed.\n- 91-92 clue reads \"A coon.\" (key PEN); written as printed, listed as misprint?.\n- Every grid word has a printed clue.\n- Modern A/D numbers were computed with a small script (work/build.py) from the grid.\n\nSELF-CHECK: script over out.xd/grid: 42 across slots, 42 across clues; 38 down slots, 38 down clues; every printed pair's start and end squares match the slot (except D38's misprinted 50-53, checked as 53-59); every answer length matches its slot; modern numbering verified by script. OK.\n",
+ "usage": {
+  "input": 94,
+  "output": 25245,
+  "cache_read": 4768243,
+  "cache_write": 94452
+ },
+ "dollars": 1.9312,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5de402f11923a818.jsonl): every model call's usage, at list prices"
+}

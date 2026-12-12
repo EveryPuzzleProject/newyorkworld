@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0285b87544010f08ea2da017be2e9b732f82df991ef8b3e7ed7c19878bc215ef",
+  "s2-leaf0000": "sha256:226c045cb69532490e65afa86c815918f0bf9e3f9bbbd4c19baf1cd8c420c81c"
+ },
+ "tokens": 2754873,
+ "seconds": 174.6,
+ "made": "2026-12-12T08:42:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:21c7c7fb4341028f39ab746e68a1a9b2eb843fa592031446b85f9f31c94e9396",
+ "doubts": "sha256:49800f05cec8ff13e5f301305935c05dd139a38d9c7adacf7633a1dc5c2497f3",
+ "notes": "GRID: 17x17 (17 across by 17 down), counted from the ruled lines of the puzzle grid on leaf0000; outline symmetric, corner 2x2 blocks black.\nNUMBER: none\nTitle is the heading over the grid, \"CROSS-WORD PUZZLE\". No byline or credit line printed.\nKey used: s2-leaf0000: ANSWER TO LAST WEEK'S PUZZLE (its black-square pattern matches this grid square for square; DEMONSTRATION / FOOLHARDINESS down the side columns and INDETERMINATE / EFFLORESCENCE across top and bottom match the clues). The other filled figure, on leaf0000, is a different puzzle's key and was not used.\nClue lists: one HORIZONTAL and one VERTICAL list, labelled with printed square pairs; each mapped to its slot by checking where the printed numbers sit in the grid. All 88 pairs agree with the grid except 33-35 (Wanders in mind, DOTES), which runs 33 to 55 (doubt listed).\nSeveral vertical clues end in a comma where a period is expected (Above, / ...of life, / Haunts of wild beasts, / Encircles,): written as printed.\nStray marks: a \"/\" in the grid at r9c7 and a tick before 81 at r15c16 (and between A and S in the key at r15c16-17); treated as specks.\nNo circled or shaded squares; no starter letters in the blank grid. Every grid word has a printed clue.\nModern numbering computed with a script (work/slots.py) from the grid.\nSELF-CHECK: script work/check.py over out.xd: 17 rows of 17; 44 across + 44 down slots, 88 clue lines, every answer matches its slot's letters and length, clue numbers match the computed numbering, no extra or missing clues.\n",
+ "usage": {
+  "input": 56,
+  "output": 18811,
+  "cache_read": 2645120,
+  "cache_write": 90886
+ },
+ "dollars": 1.3599,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af25163654ed0ea8a.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,269 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:40:00Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:eb44ad97bda51ff077f0a67562a50901b161f8d84a9983d3d75da5d44fd377b3",
+  "readings/2.xd": "sha256:f37a11e34ae3271396bd54239cd88a20cb6c9dc0b26fed1b14400287502e472e"
+ },
+ "counts": {
+  "values": 843,
+  "agreed": 829,
+  "differ": 14,
+  "agreement": 0.9834,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 529,
+    "agreed": 529
+   },
+   "clue": {
+    "values": 312,
+    "agreed": 298
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A29",
+   "kind": "clue",
+   "values": {
+    "1": "On a man's shirt",
+    "2": "On a man's shirt."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "On a man's shirt.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:9d76d9348a1b7118445fee12b5de9e622b3b9bfbb67ba21e217bce03b61656e7"
+   }
+  },
+  {
+   "id": "clue:A47",
+   "kind": "clue",
+   "values": {
+    "1": "You and me",
+    "2": "You and me."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:A53",
+   "kind": "clue",
+   "values": {
+    "1": "Give leave to",
+    "2": "Give leave to."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:A64",
+   "kind": "clue",
+   "values": {
+    "1": "Not short",
+    "2": "Not short."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:A75",
+   "kind": "clue",
+   "values": {
+    "1": "Household necessity",
+    "2": "Household necessity."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:A79",
+   "kind": "clue",
+   "values": {
+    "1": "Elected.",
+    "2": "Ejected."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Elected.",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v006",
+    "crop": "sha256:e96e325c4b6232d2562edc6a9557e6a78762cb1418c2b2b67e8b5c76213ede6c"
+   }
+  },
+  {
+   "id": "clue:A98",
+   "kind": "clue",
+   "values": {
+    "1": "Also",
+    "2": "Also."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Also",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v007",
+    "crop": "sha256:c7077c1c10e3e2aa3ae5a99b1d8ef9810a10ec0b5e278723277de7b8e1183453"
+   }
+  },
+  {
+   "id": "clue:A118",
+   "kind": "clue",
+   "values": {
+    "1": "A heavy wooden hammer",
+    "2": "A heavy wooden hammer."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D9",
+   "kind": "clue",
+   "values": {
+    "1": "An insect",
+    "2": "An insect."
+   },
+   "settled": {
+    "waits": "the adjudicator could not tell"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v009",
+    "crop": "sha256:86d1bac5e03402135def836df6388a0d1180b78602e515e9f4b0f765f1553050"
+   }
+  },
+  {
+   "id": "clue:D22",
+   "kind": "clue",
+   "values": {
+    "1": "Slain.",
+    "2": "Stain."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Slain.",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v010",
+    "crop": "sha256:ec25581b8cfecb211fdc45b522772088c896171ce5a1256ea4ee699e9f64bf9e"
+   }
+  },
+  {
+   "id": "clue:D60",
+   "kind": "clue",
+   "values": {
+    "1": "Running off to be married",
+    "2": "Running off to be married."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D65",
+   "kind": "clue",
+   "values": {
+    "1": "Not tight",
+    "2": "Not tight."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D115",
+   "kind": "clue",
+   "values": {
+    "1": "Advance",
+    "2": "Advance."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D130",
+   "kind": "clue",
+   "values": {
+    "1": "Myself",
+    "2": "Myself."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 611327,
+  "seconds": 40.1,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 4,
+  "waits": 1,
+  "unanswered": 0,
+  "usage": {
+   "input": 16,
+   "output": 3809,
+   "cache_read": 560689,
+   "cache_write": 46813
+  },
+  "dollars": 0.4224,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a8c52f7b9357c5d0d.jsonl): every model call's usage, at list prices"
+ }
+}

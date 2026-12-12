@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:f55d13fa381911e6c5fba5f9fc2fdf4ebc71524633058b642a44136b0de5bb53",
+  "s2-leaf0000": "sha256:9a685edb1b30091f45460dc81ad712abdda0ae7ec388b16b3c863a977220f8fb"
+ },
+ "tokens": 1787447,
+ "seconds": 154.9,
+ "made": "2026-12-12T08:42:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:dcca6ca04661ce38e3cd3c64cee57f58d414a7dcf95c888eba3ad1b0051c7107",
+ "doubts": "sha256:41530e04a446674239dcde706069dbce45b40b67aa950785682ed77d445cb0d1",
+ "notes": "GRID: 15x15 (diamond; 92 letter squares counted in the puzzle figure)\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (diamond figure, same outline and black squares as this puzzle's grid; the other figure on that page is the new square puzzle)\n\n- Title is the box heading \"CROSSWORD PUZZLE\" over the grid; no byline printed.\n- Clues are printed as one list of number pairs; the left column holds the horizontal words, the right column the vertical ones.\n- Words with no printed clue: none (the single letters in row 6, 8 and 10 that belong to only one word are not words of their own).\n- Several printed pairs looked off but were blurred: \"3-53\" (could read 9-53), \"54-37\" (could read 54-27), \"56-38\" (could read 58-38); written as the word's real end squares, with doubts.\n- Clue type is very faded, especially the first lines of the across list and the labels; end punctuation of several clues not visible.\n- Modern numbering computed with a small script (work/build.py) over the grid.\n\nSELF-CHECK: every answer length matches its slot; all A/D labels match the script's numbering; 20 across clues for 20 across slots, 20 down clues for 20 down slots: OK.\n",
+ "usage": {
+  "input": 38,
+  "output": 16814,
+  "cache_read": 1692580,
+  "cache_write": 78015
+ },
+ "dollars": 1.065,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa44b7262b3057102.jsonl): every model call's usage, at list prices"
+}

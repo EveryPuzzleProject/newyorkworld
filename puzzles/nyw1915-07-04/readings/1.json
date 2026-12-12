@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:bb60e487a22fc1ed1366b8722ab157c575f7e411331cdd72caf94fbe45658679",
+  "s2-leaf0000": "sha256:96db8e27a677da6071169c12f749b48a9d149fe7444672a542c2f668af37238e"
+ },
+ "tokens": 1649616,
+ "seconds": 201.4,
+ "made": "2026-12-12T04:38:56Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bb6f49933abf44f259c45c72f9008bf485d460992baedba287c55eb19fefc816",
+ "doubts": "sha256:b472ad9b6b7062c685c49f4753ca6ac06374c9fcef82a6004d4ef001a281b6d9",
+ "notes": "GRID: 35x6 (across by down) as written; 108 letter squares counted in the printed figure (6 points x 18 squares).\nNUMBER: none\nKey used: none: s2-leaf0000 prints a diamond-shaped \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (rows M / SOS / MONEY / TURKISH ...) and a new Maltese-cross puzzle; neither is this star's outline, so every letter square is '.' and no answers are given.\n\nLayout: the puzzle is a six-pointed star. Each point has the same lattice: a tip triangle, then rows of 3, 5, 5 and 3 cells (the end cells of each row are triangles cut by the star's edges), then one triangle of the centre hexagon. Per point, with printed numbers b+1..b+10 (b = 0, 10, ... 50): across b+1-b+2 (3), b+3-b+4 (5), b+5-b+6 (5), b+7-b+8 (3); down b+9-b+10 (6, tip to centre), b+1-b+7 (4), b+2-b+8 (4), b+3-b+5 (2), b+4-b+6 (2). Points by tip number: top 9, upper right 19, upper left 29, bottom 39, lower right 49, lower left 59. In out.xd each point is a 5x6 block in the top point's orientation, blocks left to right in the order of their printed numbers, separated by a '_' column; \"A\" and \"D\" follow the block orientation, since the tilted points have no page-horizontal direction. See the shape doubt.\nThe centre hexagon's six triangles carry 10, 20, 30, 40, 50, 60; they are drawn as the last square of each block's long down word.\nClue list is printed in two columns: left the \"row\" words and the six long words, right the short cross words. Printed pair \"23-24\" for \"Short for mother\" is a misprint for 23-25 (doubt).\nSeveral clues show n and u indistinguishable in worn type (month, reduce, Balkans); written as the words, listed as doubts with the as-seen spelling.\nEvery word in the grid has a printed clue.\nModern numbers checked with a script (work/build.py, work/check.py).\n\nSELF-CHECK: grid rows all 35 wide; 24 across slots / 24 across clues, 30 down slots / 30 down clues; clue numbers match the grid's numbering; answer lengths not applicable (no key, grid is '.').\n",
+ "usage": {
+  "input": 34,
+  "output": 20878,
+  "cache_read": 1546065,
+  "cache_write": 82639
+ },
+ "dollars": 1.1401,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa41d770ba759c6da.jsonl): every model call's usage, at list prices"
+}

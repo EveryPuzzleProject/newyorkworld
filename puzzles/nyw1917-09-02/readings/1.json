@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:fbc6ec915bc624961b513cf21a9309a11bc0178de09cde4051e9ae552b0abe97",
+  "s2-leaf0000": "sha256:6e5f120826f28d6b2cfca6a4650fc57145e5d58ed600a0fabf8cc945815104d9"
+ },
+ "tokens": 2615503,
+ "seconds": 203.2,
+ "made": "2026-12-12T08:43:01Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:734062d3ec6293a046270f9654402550eb41414bbcda3009cde610094c576416",
+ "doubts": "sha256:d3c1eada34cef75349bcd9ba2af401f51fb9c0626f9e7e34ab913afde9ea1781",
+ "notes": "# Notes\n\nGRID: 15x14 (15 across by 14 down), 162 letter squares. Plain rectangle with black squares; no centre panel.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"ANSWER TO LAST CROSS-WORD PUZZLE\" (Boston Sunday Globe, Sept. 9, 1917, p. 50). Its 15x14 outline and black squares match this puzzle's grid square for square, including the two extra squares in row 10. The other filled figure on leaf0000 (\"SOLUTION TO LAST CROSS-WORD PUZZLE\") is the previous puzzle's key and was not used.\n\nPage: Boston Sunday Globe, Sept. 2, 1917, p. 47 (a Globe reprint). Title printed over the grid: \"CROSS-WORD PUZZLE\". No byline.\n\nSpecial squares: none (no circles or shading).\n\nOdd numbering: the printed numbers run 1-160 in reading order, then two squares in row 10 carry 161 (r10c6) and 162 (r10c10), apparently added late. These two squares join the down words ABLE (61-97) and ORATE (161-152) in column 6, and OSSA (64-100) and FANNY (162-156) in column 10, with no black square between them. The printed clues treat them as separate words, so I numbered r10c6 and r10c10 as starts of down words (D53 ORATE, D54 FANNY); r10c10 also starts A54 FO (162-107). Strict modern numbering would merge each pair into one 9-letter down slot (ABLEORATE, OSSAFANNY). See the shape doubt.\n\nSome printed grid numbers look misprinted or worn (r3c6 reads like \"37\" for 31, r4c15 like \"57\" for 51, r6c6 like \"67\" for 61). They fit the sequence, and the clue labels use 31, 51, 61. Every printed pair names the end squares of its word.\n\nWords with no printed clue: none.\n\nHard to read: the last two Vertical clues in the left column (61-97 Talented, 62-98 Seized) sit at a worn page bottom; their end marks are blurred. \"Domineer over,\" looks as if it ends in a comma.\n\nNumbering was checked with a script (work/check.py).\n\nSELF-CHECK: grid has 14 rows of 15; 42 across and 43 down clues for 85 slots; every answer matches its slot's letters and length; no slot without a clue and no clue without a slot (with r10c6 and r10c10 counted as down starts, as explained above).\n",
+ "usage": {
+  "input": 52,
+  "output": 21802,
+  "cache_read": 2506972,
+  "cache_write": 86677
+ },
+ "dollars": 1.371,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a896b273c38464a67.jsonl): every model call's usage, at list prices"
+}

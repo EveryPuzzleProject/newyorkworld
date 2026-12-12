@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9d2365ef5add2095f2f5cd620416fd6ee6edc9b6960a844fcce354acd8cb311c",
+  "s2-leaf0000": "sha256:a8d17ca87526d7f10bdc6434984cb9c12fdedf356225644c009f2d34bc5ab203"
+ },
+ "tokens": 6265196,
+ "seconds": 615.6,
+ "made": "2026-12-12T06:56:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:cb726ec32f180643704d0818de4e7510350d407ed922adae2fbf1cbffcf403c4",
+ "doubts": "sha256:4f0ca839dbd876d3da46138a45e70f0cc7ab421ca8e3c8b971fe78639b765993",
+ "notes": "GRID: 34x23 (across by down), counted from the answer key laid over the puzzle grid on one lattice; 306 letter squares.\nNUMBER: none\nTitle as printed over the grid: FUN'S EASTER CROSS-WORD PUZZLE. No byline.\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (the filled EASTER/SUNDAY figure; outline matches this grid square for square).\n\nLayout: white squares on a solid black plate forming the words EASTER and SUNDAY with a centre cross and four diamond ornaments between. The squares are hand-drawn and drift off a regular lattice (e.g. MODE/NOMAD), so positions were fixed from the word crossings and the printed square numbers. Non-letter positions are written `_`.\n\nClue lists are printed in sections (EASTER, SUNDAY, CENTER ORNAMENT, RIGHT ORNAMENT, LEFT ORNAMENT), each numbered from 1, so printed numbers repeat across sections. The centre-ornament list includes the two inner diamonds; \"15-16 Part of a window\" (PANE) is printed in the centre list but its squares 15/16 are in the left (outer) ornament.\n\nClues with no A/D slot (not in out.xd):\n- EASTER \"16 Indefinite article.\" ~ A (single square at the apex of the A, r2c10)\n- SUNDAY \"40 A personal pronoun.\" ~ I (single square at the apex of the A, r18c25)\n- SUNDAY \"48-52 Misuse.\" ~ ABUSE, diagonal down-right r17c28 to r21c32\n- SUNDAY \"53-54 Confidence.\" ~ TRUST, diagonal down-left r17c34 to r21c30\n\nWords in the grid with no printed clue: D5 YE (r1c22-r2c22), D90 OR (r17c33-r18c33), D106 TOM (r20c23-r22c23).\n\nKey reads ABAS for 15-16 \"A river in Iberia\" (right ornament); written as printed.\nModern numbering checked with a script (work/gen.py, work/check.py).\n\nSELF-CHECK: grid 34x23, all rows equal length; 64 across + 69 down slots; 64 A + 66 D clue lines, every answer matches its slot letters and length, numbers match modern numbering; 3 slots unclued (D5, D90, D106); 130 ^Printed lines.\n",
+ "usage": {
+  "input": 96,
+  "output": 66522,
+  "cache_read": 6028130,
+  "cache_write": 170448
+ },
+ "dollars": 3.3887,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab52525ccd01d5f82.jsonl): every model call's usage, at list prices"
+}

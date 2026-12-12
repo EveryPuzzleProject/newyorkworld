@@ -1,0 +1,343 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-06-10",
+ "publication": "nyw",
+ "issue": "1917-06-10",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-06-10",
+   "scan": "boston-globe-1917-06-10",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_06_10_54.jpg",
+   "paper": "boston-globe",
+   "date": "1917-06-10",
+   "page": "54",
+   "url": "https://www.newspapers.com/image/430633317/",
+   "how": "printings.tsv: The_Boston_Globe_1917_06_10_54.jpg is World No. 182 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same first clue as New Orleans 1917-06-24 (1-2 To fetch)); also printed in new-orleans-states 1917-06-24, tacoma-daily-ledger 1917-06-24"
+  },
+  {
+   "source": "folder:tacoma-daily-ledger-1917-07-22",
+   "scan": "tacoma-daily-ledger-1917-07-22",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Tacoma_Daily_Ledger_1917_07_22_37.jpg",
+   "paper": "tacoma-daily-ledger",
+   "date": "1917-07-22",
+   "page": "37",
+   "url": "https://www.newspapers.com/image/725179234/",
+   "how": "links.tsv: The_Tacoma_Daily_Ledger_1917_07_22_37.jpg answers The_Tacoma_Daily_Ledger_1917_06_24_25.jpg (dated, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 182,
+  "date_inferred": "1917-06-10",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square about 17 wide, numbers to 144",
+  "copies": [
+   "The_Boston_Globe_1917_06_10_54.jpg",
+   "New_Orleans_States_1917_06_24_36.jpg",
+   "The_Tacoma_Daily_Ledger_1917_06_24_25.jpg"
+  ],
+  "solution": "The_Tacoma_Daily_Ledger_1917_07_22_37.jpg",
+  "solution_how": "links.tsv: The_Tacoma_Daily_Ledger_1917_07_22_37.jpg answers The_Tacoma_Daily_Ledger_1917_06_24_25.jpg (dated, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:25Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 182: grid The_Boston_Globe_1917_06_10_54.jpg, key The_Tacoma_Daily_Ledger_1917_07_22_37.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:48Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:49Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "491 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:41Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 77, loose 21, page only 2; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 4 clue(s): D33, D33^Printed, D46, D46^Printed",
+   "clue:A34^Printed: reading 1 proposes '27-38' be corrected to '37-38' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A34^Printed",
+    "printed": "27-38",
+    "meant": "37-38",
+    "by": "reading 1",
+    "why": "misprint? the word OH runs between squares 37 and 38",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r4c17",
+    "reading": 1,
+    "where": "cell r4c17",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "misprint? key prints MAD (A24 \"A chart.\") and so D19 reads SDEED (\"Rapidity.\"); sense wants MAP / SPEED"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "reading": 1,
+    "where": "A34^Printed",
+    "wrote": "27-38",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "37-38",
+    "why": "misprint? the word OH runs between squares 37 and 38"
+   },
+   {
+    "value": "clue:A63^Printed",
+    "reading": 1,
+    "where": "A63^Printed",
+    "wrote": "67-68",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "67-63",
+    "why": "last digit blurred, reads like 63 or 68; the word runs 67-68"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 1,
+    "where": "A6",
+    "wrote": "A number of connected apartments.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "ink blot over the e of \"connected\""
+   },
+   {
+    "value": "clue:A34^Printed",
+    "reading": 2,
+    "where": "A34^Printed",
+    "wrote": "27-38",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "37-38",
+    "why": "misprint? word OH runs between squares 37 and 38; 27 is elsewhere"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 2,
+    "where": "A6",
+    "wrote": "A number of connected apartments.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "conn.cted",
+    "why": "ink blot over the e of \"connected\""
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "reading 1 proposes '27-38' be corrected to '37-38' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c4": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c11": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r2c3": 11,
+   "r2c8": 12,
+   "r2c10": 13,
+   "r3c1": 14,
+   "r3c2": 15,
+   "r3c6": 16,
+   "r3c14": 17,
+   "r3c16": 18,
+   "r3c17": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c10": 22,
+   "r4c13": 23,
+   "r4c15": 24,
+   "r5c1": 25,
+   "r5c4": 26,
+   "r5c8": 27,
+   "r5c12": 28,
+   "r5c14": 29,
+   "r5c16": 30,
+   "r6c1": 31,
+   "r6c3": 32,
+   "r6c7": 33,
+   "r6c10": 34,
+   "r6c11": 35,
+   "r6c13": 36,
+   "r6c15": 37,
+   "r7c1": 38,
+   "r7c6": 39,
+   "r7c12": 40,
+   "r7c14": 41,
+   "r8c2": 42,
+   "r8c5": 43,
+   "r8c11": 44,
+   "r8c13": 45,
+   "r10c2": 46,
+   "r10c4": 47,
+   "r10c6": 48,
+   "r10c11": 49,
+   "r10c12": 50,
+   "r10c14": 51,
+   "r10c16": 52,
+   "r11c1": 53,
+   "r11c6": 54,
+   "r11c8": 55,
+   "r11c10": 56,
+   "r11c14": 57,
+   "r11c17": 58,
+   "r12c1": 59,
+   "r12c5": 60,
+   "r12c7": 61,
+   "r12c10": 62,
+   "r12c13": 63,
+   "r13c1": 64,
+   "r13c4": 65,
+   "r13c6": 66,
+   "r13c8": 67,
+   "r13c12": 68,
+   "r13c16": 69,
+   "r14c1": 70,
+   "r14c3": 71,
+   "r14c5": 72,
+   "r14c7": 73,
+   "r14c10": 74,
+   "r14c11": 75,
+   "r14c15": 76,
+   "r15c1": 77,
+   "r15c4": 78,
+   "r15c6": 79,
+   "r15c14": 80,
+   "r16c3": 81,
+   "r16c5": 82,
+   "r16c10": 83,
+   "r16c13": 84,
+   "r17c3": 85,
+   "r17c11": 86
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:d139336623dcdd9ba593bc0f8f55bad86dd564da54c1e0505fbedf030c685fbf",
+  "inputs": {
+   "readings/1.xd": "sha256:b451ef37fb03023725dabe30b2f820dcd12e0234e67a9b76ecd1c018074d2591",
+   "readings/1.doubts.tsv": "sha256:b15917f20e301f02cebc64bf407c706df1ac8b75880efbdd424183b448a30b1c",
+   "readings/2.xd": "sha256:b451ef37fb03023725dabe30b2f820dcd12e0234e67a9b76ecd1c018074d2591",
+   "readings/2.doubts.tsv": "sha256:d8c6480aca4f02a1543c32183f8b60f0d1f802ca638642ce768d75f83a57c2e4",
+   "compare.json": "sha256:6aeac87c75012ac1f85fe27e9dc2755912c77884b906c83d14f0f10c8aefac9e",
+   "trace.json": "sha256:949c85a83243b1f08c40905da50a581c39770a9a6f9fbe4dc373d0bf5dfb4a9a",
+   "checks.json": "sha256:8c7d5e73ca7885fb47016682028a278d444e07d9801be4269f90353505d6df5b",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

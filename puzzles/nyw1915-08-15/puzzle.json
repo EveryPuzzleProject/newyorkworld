@@ -1,0 +1,559 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-08-15",
+ "publication": "nyw",
+ "issue": "1915-08-15",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-15",
+   "scan": "milwaukee-sentinel-1915-08-15",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_15_66.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-15",
+   "page": "66",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCBABE295E5BC8%402420725-16CC41A9EFDA8E6A%4065-16CC41A9EFDA8E6A%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_08_15_66.png is World No. 87 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-22",
+   "scan": "milwaukee-sentinel-1915-08-22",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_22_64.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-22",
+   "page": "64",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCBABFDEE6390F%402420732-16CC41B15857DB1D%4063-16CC41B15857DB1D%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_08_22_64.png answers Milwaukee_Sentinel_1915_08_15_66.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 87,
+  "date_inferred": "1915-08-15",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE.",
+  "credit": "William N. Williams and Edward Salmonsen of No. 104 Harrison Avenue, Schenectady",
+  "copyright_line": "",
+  "shape": "large plus/cross ~12 wide, four shaded squares at center, separate lobes at the four corners",
+  "copies": [
+   "Milwaukee_Sentinel_1915_08_15_66.png"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_08_22_64.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_08_22_64.png answers Milwaukee_Sentinel_1915_08_15_66.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 87: grid Milwaukee_Sentinel_1915_08_15_66.png, key Milwaukee_Sentinel_1915_08_22_64.png"
+  },
+  {
+   "at": "2026-12-12T04:39:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:39:03Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "256 values agreed, 4 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 35, loose 12, page only 9; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: rows 6-7 and columns 6-7 are unbroken 12-letter runs that the puzzle splits into separate clued words (AUTO/STOP/AREA, WREN/IONA/KIND, OMEN/ATOM/ASIA, PINE/TONY/CLAP); numbered by printed word starts, not standard numbering; reading 2: rows 6-7 run unbroken across 12 squares and columns 6-7 run unbroken down 12 squares, but the printed clues split them into 4-letter words with no bar or black square; I numbered as if bars stood between cols 4/5 and 8/9 (rows 6-7) and rows 4/5 and 8/9 (cols 6-7)",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: rows 6-7 and columns 6-7 are unbroken 12-letter runs that the puzzle splits into separate clued words (AUTO/STOP/AREA, WREN/IONA/KIND, OMEN/ATOM/ASIA, PINE/TONY/CLAP); numbered by printed word starts, not standard numbering; reading 2: rows 6-7 run unbroken across 12 squares and columns 6-7 run unbroken down 12 squares, but the printed clues split them into 4-letter words with no bar or black square; I numbered as if bars stood between cols 4/5 and 8/9 (rows 6-7) and rows 4/5 and 8/9 (cols 6-7)"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Byline: the readings differ (not adjudicated)",
+   "clue:D7^Printed: the readings differ (not adjudicated)",
+   "clue:D43^Printed: the readings differ (not adjudicated)",
+   "clue:D7^Printed: reading 1 guessed “74-76” (misprint? word runs between squares 74 and 72; second digit blurred, 6 or 5)",
+   "clue:D7^Printed: reading 2 guessed “74-75” (second number blurred (looks 75 or 76); word runs between squares 74 and 72)",
+   "check labels-match: 56 clues for 48 slots; no clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19",
+   "check labels-match^Printed: ^Printed 56 clues for 48 slots; no ^Printed clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19",
+   "check no-text-twice: text twice: “A preposition of place.”",
+   "check answers-fit: reading 1: answer not the slot's: A28, A29, A30, A31, A33, A39, A42, D3, D4, D20, D21, D22; reading 2: answer not the slot's: A28, A29, A30, A31, A33, A39, A42, D3, D4, D20, D21, D22",
+   "no box on the page for 18 clue(s): A11, A11^Printed, A25, A25^Printed, A31, A31^Printed, D6, D6^Printed, D19, D19^Printed, D24, D24^Printed",
+   "clue:A11: reading 1 proposes 'liar.' be corrected to 'lair.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D1^Printed: reading 1 proposes '67-71' be corrected to '69-71' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D43^Printed: reading 1 proposes '63-63' be corrected to '63-68' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D7^Printed: reading 1 proposes '74-76' be corrected to '74-75' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D38",
+    "printed": "Enlongated",
+    "meant": "Elongated",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A11",
+    "printed": "liar.",
+    "meant": "lair.",
+    "by": "reading 1",
+    "why": "misprint? answer DEN; letters look like l-i-a-r, tiny type",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D1^Printed",
+    "printed": "67-71",
+    "meant": "69-71",
+    "by": "reading 1",
+    "why": "misprint? word runs between squares 69 and 71; first number reads 67",
+    "class": "other: '7', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D43^Printed",
+    "printed": "63-63",
+    "meant": "63-68",
+    "by": "reading 1",
+    "why": "misprint? word runs between squares 63 and 68; second number reads 63",
+    "class": "other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D7^Printed",
+    "printed": "74-76",
+    "meant": "74-75",
+    "by": "reading 1",
+    "why": "misprint? word runs between squares 74 and 72; second digit blurred, 6 or 5",
+    "class": "other: '5', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Byline",
+   "clue:D7^Printed",
+   "clue:D43^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "printed words as slots",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "rows 6-7 and columns 6-7 are unbroken 12-letter runs that the puzzle splits into separate clued words (AUTO/STOP/AREA, WREN/IONA/KIND, OMEN/ATOM/ASIA, PINE/TONY/CLAP); numbered by printed word starts, not standard numbering"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "A liar.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A lair.",
+    "why": "misprint? answer DEN; letters look like l-i-a-r, tiny type"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "reading": 1,
+    "where": "A35^Printed",
+    "wrote": "45-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "45-49",
+    "why": "last digit smudged"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "reading": 1,
+    "where": "D43^Printed",
+    "wrote": "63-63",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "63-68",
+    "why": "misprint? word runs between squares 63 and 68; second number reads 63"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 1,
+    "where": "D1^Printed",
+    "wrote": "67-71",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "69-71",
+    "why": "misprint? word runs between squares 69 and 71; first number reads 67"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "74-76",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "74-75",
+    "why": "misprint? word runs between squares 74 and 72; second digit blurred, 6 or 5"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 1,
+    "where": "D38",
+    "wrote": "Enlongated fish.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Elongated fish.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D44",
+    "reading": 1,
+    "where": "D44",
+    "wrote": "An adverb or conjunction",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An adverb or conjunction.",
+    "why": "no period visible at line end"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "implied word breaks",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "one 12-letter across run per row",
+    "why": "rows 6-7 run unbroken across 12 squares and columns 6-7 run unbroken down 12 squares, but the printed clues split them into 4-letter words with no bar or black square; I numbered as if bars stood between cols 4/5 and 8/9 (rows 6-7) and rows 4/5 and 8/9 (cols 6-7)"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "A liar.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A lair.",
+    "why": "misprint? answer is DEN (a lair); print reads liar"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 2,
+    "where": "D38",
+    "wrote": "Enlongated fish.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Elongated fish.",
+    "why": "misprint? extra n as printed"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "67-71",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "69-71",
+    "why": "worn digit; word runs between squares 69 and 71"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 2,
+    "where": "D7^Printed",
+    "wrote": "74-75",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "74-72",
+    "why": "second number blurred (looks 75 or 76); word runs between squares 74 and 72"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "reading": 2,
+    "where": "A45^Printed",
+    "wrote": "78-79",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "73-79",
+    "why": "second digit of first number blurred; word runs 78-79"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "reading": 2,
+    "where": "A46^Printed",
+    "wrote": "51-52",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "51-53",
+    "why": "small worn digits (6/8 and 2/3 look alike)"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 2,
+    "where": "A48^Printed",
+    "wrote": "53-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "53-58",
+    "why": "small worn digits"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "reading": 2,
+    "where": "A35^Printed",
+    "wrote": "45-48",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "45-49",
+    "why": "small worn digits"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "reading": 2,
+    "where": "D43^Printed",
+    "wrote": "63-68",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "63-63",
+    "why": "small worn digits"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "Take it from ... Avenue. Schenectady, ...",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Avenue, Schenectady",
+    "why": "the mark after Avenue looks like a period; could be a comma"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Byline",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "reading 1 guessed “74-76” (misprint? word runs between squares 74 and 72; second digit blurred, 6 or 5)"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "reading 2 guessed “74-75” (second number blurred (looks 75 or 76); word runs between squares 74 and 72)"
+   },
+   {
+    "value": "clue:A11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D44",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D44^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A11",
+    "why": "reading 1 proposes 'liar.' be corrected to 'lair.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "reading 1 proposes '67-71' be corrected to '69-71' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "why": "reading 1 proposes '63-63' be corrected to '63-68' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "reading 1 proposes '74-76' be corrected to '74-75' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c5": 2,
+   "r1c6": 3,
+   "r1c7": 4,
+   "r1c8": 5,
+   "r1c10": 6,
+   "r2c2": 7,
+   "r2c5": 8,
+   "r2c10": 9,
+   "r2c11": 10,
+   "r3c1": 11,
+   "r3c5": 12,
+   "r3c10": 13,
+   "r4c5": 14,
+   "r5c1": 15,
+   "r5c2": 16,
+   "r5c3": 17,
+   "r5c4": 18,
+   "r5c6": 19,
+   "r5c9": 20,
+   "r5c10": 21,
+   "r5c11": 22,
+   "r5c12": 23,
+   "r6c1": 24,
+   "r6c5": 25,
+   "r6c8": 26,
+   "r7c1": 27,
+   "r8c1": 28,
+   "r8c6": 29,
+   "r8c9": 30,
+   "r9c5": 31,
+   "r9c8": 32,
+   "r10c1": 33,
+   "r10c2": 34,
+   "r10c3": 35,
+   "r10c5": 36,
+   "r10c10": 37,
+   "r10c11": 38,
+   "r11c2": 39,
+   "r11c5": 40,
+   "r11c10": 41,
+   "r12c5": 42
+  },
+  "transcription": "sha256:63d542eb4049dad41262ca1fecba191775023c198aa4fd032267088c654c29ed",
+  "inputs": {
+   "readings/1.xd": "sha256:c05efc4844d1a96074693f3af989af802f714ff9d57e4a428e84753905f77908",
+   "readings/1.doubts.tsv": "sha256:41cd5e43d9fb76dd998e5c2c9c3947064ccc8a273dd1a6f0608fd797107d0db6",
+   "readings/2.xd": "sha256:834d90c080ec725e68c7e508954d2e027a2731797459cb49fd3f0f8b0cd70068",
+   "readings/2.doubts.tsv": "sha256:afdc682c38fa13c51ef3a39207de8a231b780c3bc6c65acd8f337965742cda3e",
+   "compare.json": "sha256:29e6cfb8c2fe1e58c21deef162e82b7609db7df2d856abc5a0dd11b91e6d64ae",
+   "trace.json": "sha256:fafc8c06eff34e3668831b657409724bf697454b56ca6c4a35d1ae17269f02a1",
+   "checks.json": "sha256:7dfbf21133e5c876a986e8d11eb491c14914fe2260c4c16908e0a8f3ecd25455",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

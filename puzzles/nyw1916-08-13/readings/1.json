@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:61799c67546f41972c36d4806a7e9f6bcf37f3e2dca1a65a2a02236adf9fbff1",
+  "s2-leaf0000": "sha256:91667c09190c91c8ba99ba8751292d5423500bc65b4e59e5cebcfe7c0180a440"
+ },
+ "tokens": 2698090,
+ "seconds": 239.4,
+ "made": "2026-12-12T06:56:28Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b8bbf58afe830f86b8414ed13493bcd5976e22a9966b9569bf7e446342481028",
+ "doubts": "sha256:89d28066b59afcda64fd971d8d0c91fb9d61ad5ba8fd58b2caf6a0c89a9cc52e",
+ "notes": "GRID: 15x15 (across by down), irregular outline; 62 words (31 across, 31 down).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (lower right). Its outline and black squares match this grid square for square.\n- Title \"Cross-Word Puzzle\" printed over the grid; no byline or credit line found.\n- Grid letters from the key. Key letters at r8c8 and r9c8 look D-like; written P (PREPARE / SHIPPER) with doubts. Key row 8 reads like \"PREDARE\" as printed.\n- Row 15 has gaps at c4 and c12 (no squares), likewise row 1 c4 and c12; confirmed by the missing borders.\n- Clue list is one combined list with square-pair labels; labels printed in heavy bold type where 2/3/5/6/8 are hard to tell apart. 13-14 (AGE, really 12-14) and 22-25 (WAS, really 23-25) may be misprints or misreads.\n- Right edge of the second clue column is heavily inked; a few final words (relation, should, person, mother, sea) are partly blotted.\n- Every grid word has a printed clue.\n- Modern numbering checked with a small script (work/build.py).\nSELF-CHECK: script over out.xd: 62 slots, 62 clues (31 A, 31 D); all answer lengths match their slots; clue numbers match grid numbering; every printed pair maps to a slot between those printed squares except A9 (13-14) and A14 (22-25).\n",
+ "usage": {
+  "input": 52,
+  "output": 25212,
+  "cache_read": 2576816,
+  "cache_write": 96010
+ },
+ "dollars": 1.4999,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4eb2fde7d36f1728.jsonl): every model call's usage, at list prices"
+}

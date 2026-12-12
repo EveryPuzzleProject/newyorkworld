@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:90ad6ca9faa1488e9b145509c49c0e772fc78685f9f17d052fe6dc4572f6e1bc",
+  "s2-leaf0000": "sha256:f5460428f61d77eb8125c6d4755b4626bcf1140af14d40d399efd3c3180a5311"
+ },
+ "tokens": 3285099,
+ "seconds": 237.6,
+ "made": "2026-12-12T06:56:27Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:eb6da4c6d562903f65a4bf47dee52bf20a11da2bfcd9647178f4bef8156ace61",
+ "doubts": "sha256:c188a0c919a774aad303e265796a4b354e9715dbdb7fd596c19fa60ba2739133",
+ "notes": "# Notes\n\nGRID: 16x16 (16 across by 16 down), full square, symmetric black-square pattern, no outside positions.\nNUMBER: none (no puzzle number printed in or over the grid).\nTitle: \"Fun's Cross-Word Puzzle\" printed over the grid; no credit line printed, so no Author/Byline.\n\nKey used: none: the solution page (s2-leaf0000, Minneapolis Journal 1916-08-20) prints only one filled figure, headed \"Solution of Last Week's Puzzle\", and its outline is an irregular ~13-wide figure, not this 16x16 square; the other figure on that page is the new (unfilled) puzzle. All letter squares are written `.` and clue lines carry no answers.\n\nClues: printed as one list of square pairs, in three runs: two columns under the grid (1-6 ... 42-35; 41-36 ... 67-70) and one column to the right of the grid (72-71 ... 47-60). Every one of the 96 slots has exactly one printed clue; all 96 printed pairs match a word's end squares in the grid (checked by script against the printed numbers I recorded for every numbered square). Many pair labels in the lower-left column are very faint; they were read with help from the grid numbers and listed as doubts.\nModern numbering computed with a script (slots.py / check.py in work/).\n\nHard to read: the first word of 20-27 (\"... use of language\") is worn away: [unreadable]. Several clue texts are faint or blotted (listed in doubts.tsv). Possible misprints kept as printed: \"Fermened\" (101-132), \"Au antiseptic\" (130-128), \"Female of the heart\" (131-132).\nNo words without clues; no circled/shaded squares; no letters printed in the blank grid.\n\nSELF-CHECK: grid 16x16, all rows equal length; 48 across + 48 down clue lines = 48 + 48 slots, clue numbers match the grid's modern numbering; every clue has a ^Printed line; answer lengths not applicable (no key, no answers written).\n",
+ "usage": {
+  "input": 64,
+  "output": 25342,
+  "cache_read": 3165216,
+  "cache_write": 94477
+ },
+ "dollars": 1.6125,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2597449ad83ee142.jsonl): every model call's usage, at list prices"
+}

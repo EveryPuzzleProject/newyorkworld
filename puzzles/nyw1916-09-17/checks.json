@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:58:10Z",
+ "inputs": {
+  "readings/1.xd": "sha256:43e2c0e1c8e102a0ab20cd61a9921d834c2f45ff3e48df0398aaabdd9ae7dfd9",
+  "readings/2.xd": "sha256:ac73f2cf1a6001f275500d66446e7ac4b80f64c37636120bc10c2a175ca60dea",
+  "compare.json": "sha256:f88632bc73a844e0822aa5b65715b164d16292d29b21e63f90cf8f562eecfda9",
+  "calls.jsonl": "sha256:d63c802f53a08e5e383b1a5495748bac7debc9382a3cb405512385ba545ddf6a",
+  "puzzle.json#pages": "sha256:74f9fcb123ac6835fe16914694edc691fb2c2ae9be7936dd051afcd0c6776d90"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "17x17"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "114 clues for 114 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 114 clues for 114 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “Abbreviation of a man's name.” at A20, A67, A83; “An exclamation.” at A41, D42, D94; “A male human being.” at D36, D68"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Abbreviation of a man's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Abbreviation of a man's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}
