@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:1ca1c27c7864c0f960a767a0f6e72e8ec783c06b417d7db4b17af2b558075c68",
+  "s2-leaf0000": "sha256:207c6f6862bcfdbc0b86d13227bdbf17a1bbe61ac845317490a47beaa27d03d4"
+ },
+ "tokens": 2288895,
+ "seconds": 211.3,
+ "made": "2026-12-11T22:26:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7acaa25f73c705e864fff7b0de71188373db30db8a90911bc67cf5e4f42ee146",
+ "doubts": "sha256:95c1e53bd318d5a8cdfe6a811adc6af73b855aefdbf914c95a4bc0ce3f5d73bd",
+ "notes": "GRID: 19x11 (across by down), counted on the puzzle grid on leaf0000 and matching the key's outline. Figure: two 7-square bars at top and bottom, two vertical 9-square side columns, a centre column, and diamond/cross clusters between.\nNUMBER: 39 (from the heading \"CROSS-WORD PUZZLES--NO. 39\" printed over the grid; no number inside the figure).\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle. (caption printed under the filled figure; outline matches No. 39 square for square; the other figure on that page is the new \"FUN PUZZLE No 40\").\nByline: none printed.\nNo circled or shaded squares; no letters printed in the blank puzzle.\nNumbering: modern numbers computed with a small script over my grid (work/build.py, work/check.py); clue labels use those, printed pairs kept as ^Printed.\nClue list: one list of 64 lines. Two lines are both labelled 33-34 (\"A small piece.\", \"A small place.\") and none 29-30; the first stands where 29-30 should be, so I assigned it to SEVER (A30) by position, the second to SCRAP (A37). See doubts.\nHard to read: the first line of the second column (43-44, JUROR) is cut/smeared: [unreadable]. The first line of the third column (52-86, TOO) is heavily smeared: \"An adverb of degree.\" read partly by context.\nWords with no printed clue: none.\nSELF-CHECK: script over out.xd: 64 slots (31 across, 33 down), 64 clues (31 A, 33 D); every clue number matches a slot start; every answer equals its slot's letters (lengths match); 0 '?' in grid; 1 [unreadable].\n",
+ "usage": {
+  "input": 48,
+  "output": 21186,
+  "cache_write": 81651,
+  "cache_read": 2186010
+ },
+ "dollars": 1.2694,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

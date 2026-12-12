@@ -1,0 +1,418 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1914-10-18",
+ "publication": "nyw",
+ "issue": "1914-10-18",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1914-10-18",
+   "scan": "minneapolis-journal-1914-10-18",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_10_18_41.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-10-18",
+   "page": "41",
+   "url": "https://www.newspapers.com/image/810522512/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1914_10_18_41.jpg is World No. 42 (printed number)"
+  },
+  {
+   "source": "folder:minneapolis-journal-1914-10-25",
+   "scan": "minneapolis-journal-1914-10-25",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_10_25_31.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-10-25",
+   "page": "31",
+   "url": "https://www.newspapers.com/image/810523226/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1914_10_25_31.jpg, minneapolis-journal 1914-10-25, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE diamond ~11 wide (AIR, AUDIT, STICK PU”), the next Sunday after The_Minneapolis_Journal_1914_10_18_41.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 42,
+  "date_inferred": "1914-10-18",
+  "number_printed": "42",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "diamond with shaded cross, about 15 wide (wide middle row), numbered to ~44",
+  "copies": [
+   "The_Minneapolis_Journal_1914_10_18_41.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1914_10_25_31.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1914_10_25_31.jpg, minneapolis-journal 1914-10-25, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE diamond ~11 wide (AIR, AUDIT, STICK PU”), the next Sunday after The_Minneapolis_Journal_1914_10_18_41.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1914-s2"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-11T21:44:27Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 42: grid The_Minneapolis_Journal_1914_10_18_41.jpg, key The_Minneapolis_Journal_1914_10_25_31.jpg"
+  },
+  {
+   "at": "2026-12-11T22:31:07Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:32:33Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:42Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "208 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:43Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 4, loose 13, page only 15; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "208 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:04Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:10:04Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "208 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:05Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 15, loose 12, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:05Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:11:16Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:11:17Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:11:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 10 clue(s): A21, A21^Printed, A24, A24^Printed, A27, A27^Printed, D11, D11^Printed, D14, D14^Printed",
+   "clue:A22: reading 2 proposes 'fancy,' be corrected to 'fancy.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A25: reading 2 proposes 'is' be corrected to 'is.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r11c7"
+  ],
+  "settled_by_model": [
+   "clue:A22"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A22",
+    "printed": "fancy,",
+    "meant": "fancy.",
+    "by": "reading 2",
+    "why": "clue ends in what looks like a comma, not a period; possible misprint?",
+    "class": "a comma, a period",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A25",
+    "printed": "is",
+    "meant": "is.",
+    "by": "reading 2",
+    "why": "no period visible after \"is\"; heavy ink; misprint?",
+    "class": "a period",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLE No. 42",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS-WORD PUZZLE",
+    "why": "\"No 42\" (N with underlined superscript o) is printed apart from the heading, left of the grid; joined here"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "What the ocean is",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "What the ocean is.",
+    "why": "last word heavily inked; no period visible"
+   },
+   {
+    "value": "cell:r8c12",
+    "reading": 1,
+    "where": "cell r8c12",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "B",
+    "why": "key letter overprinted/blotted, reads like B or R"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "Assistance.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Assistanca.",
+    "why": "last letter blotted in the clue"
+   },
+   {
+    "value": "cell:r11c7",
+    "reading": 2,
+    "where": "cell r11c7",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "N",
+    "why": "bottom square of the key is cut off at the lower edge; only the top of the letter shows; LID (A sauce-pan cover) fits"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 2,
+    "where": "A22",
+    "wrote": "An idle fancy,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An idle fancy.",
+    "why": "clue ends in what looks like a comma, not a period; possible misprint?"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 2,
+    "where": "A25",
+    "wrote": "What the ocean is",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "What the ocean is.",
+    "why": "no period visible after \"is\"; heavy ink; misprint?"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLE No. 42",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS-WORD PUZZLE",
+    "why": "heading printed as \"CROSS- / WORD / PUZZLE\" beside the grid with \"No 42\" (superscript o) at the left; combined and No. written as No."
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 2,
+    "where": "D8^Printed",
+    "wrote": "4-12",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "4-13",
+    "why": "second digit of the printed label is blotted; the word does run 4 to 12 in the figure"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22",
+    "why": "reading 2 proposes 'fancy,' be corrected to 'fancy.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A25",
+    "why": "reading 2 proposes 'is' be corrected to 'is.' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c2": 6,
+   "r4c3": 7,
+   "r4c4": 8,
+   "r4c8": 9,
+   "r4c10": 10,
+   "r4c11": 11,
+   "r4c12": 12,
+   "r5c2": 13,
+   "r5c7": 14,
+   "r5c9": 15,
+   "r6c1": 16,
+   "r6c6": 17,
+   "r6c10": 18,
+   "r7c2": 19,
+   "r7c5": 20,
+   "r7c9": 21,
+   "r8c2": 22,
+   "r8c6": 23,
+   "r8c8": 24,
+   "r9c5": 25,
+   "r9c7": 26,
+   "r10c6": 27
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:d945226bc2d0ca11c55f8dfdee417c0a08094d17cef94bc0c0a1def7bd2a246b",
+  "inputs": {
+   "readings/1.xd": "sha256:ef5bb75017ed12b68a58c723d5aec85a827a600eec8b8407360a28451f5383a7",
+   "readings/1.doubts.tsv": "sha256:a95ad99ee3a238b17c5284afa10f67c31bd3a431e4df64e897d3db36f00c84a5",
+   "readings/2.xd": "sha256:5588e7a36636a08093e963837fb937d2f205e3588709aacf15f18c98c0e8eea3",
+   "readings/2.doubts.tsv": "sha256:4f86fc96c938b0f8e4b43f1f0a7e2c8dc1602f4272b1279351efa024454ed126",
+   "compare.json": "sha256:ff93cf3183203ea941a597e9b16fdd29e96d6813ce8c4b6ca8004dd29de1b604",
+   "trace.json": "sha256:d58cf0b7056afc518eb491a82c08a7de0e0635942848e9445bd0d412817158d6",
+   "checks.json": "sha256:f41b1fc9809b0e2a2febcaba0377b573f854bb37a3e05412acbf7308c4e538a8",
+   "calls.jsonl": "sha256:b62070494f0d900c89fe9ed6310cee53f8cd54576fcd5e957b7f7e7f8281bd16",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

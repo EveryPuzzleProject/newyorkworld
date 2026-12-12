@@ -1,0 +1,105 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-11T23:10:51Z",
+ "inputs": {
+  "readings/1.xd": "sha256:1f5ca93b1ee4b6e7c3fe3e86dff6b16d18c39dbb0a475d6aab0091c97bc9c1ec",
+  "readings/2.xd": "sha256:7abe65b442252209cc6a32b95f6285b1be9e64a9d1e62200e6b2a7a420d04e0a",
+  "compare.json": "sha256:ea2e0e8cd0fcb6466e12800a20364f6c4aee1103eb5fd94cf9ca6406b0ffda55",
+  "calls.jsonl": "sha256:7b05b183b89a24c2174dfa8e5d97d4829f353d80a79442925ba78d7660004389",
+  "puzzle.json#pages": "sha256:745e6df18738ec94d70b2b2f5e8058e7c6247b1bc588408b26be9b3ee52ab8ea"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 6,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "31 clues for 32 slots; no clue for A2"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 31 clues for 32 slots; no ^Printed clue for A2"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "31 clues for 32 slots; no clue for A2"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 31 clues for 32 slots; no ^Printed clue for A2"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "31 clues for 32 slots; no clue for A2"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 31 clues for 32 slots; no ^Printed clue for A2"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-11T23:10:11Z",
+ "inputs": {
+  "readings/1.xd": "sha256:2480146cb84b97391b8dc37d05dad741215c1e996e8698874fc31518fdad7c3e",
+  "readings/2.xd": "sha256:01292389c29d88c02e649b04a47b1c5ad3cee2c9c2ef43585c2d88b50d6c7bf5",
+  "compare.json": "sha256:911f96defbcafd433b7a65810331fee98745ff02b270932e1cd9a941d00162c4",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:d68aea417a7f1a3f7e95d98768edf0b3ecd1b947c728b03bf3c8e8c2c878bad5"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "17x17"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "68 clues for 36 slots; no clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 68 clues for 36 slots; no ^Printed clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A8, A10, A12, A15, A17, A18, A22, A24, A26, A28, D1, D2; reading 2: answer not the slot's: A8, A10, A12, A15, A17, A18, A22, A24, A26, A28, D1, D2"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "68 clues for 36 slots; no clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 68 clues for 36 slots; no ^Printed clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A8, A10, A12, A15, A17, A18, A22, A24, A26, A28, D1, D2"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "68 clues for 36 slots; no clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 68 clues for 36 slots; no ^Printed clue for A14, A19, A21, A25, A27, D10, D20; no slot for A13, A20, A23, A29, A30, A31, A32, A34, A36, A37, A38, A40"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A8, A10, A12, A15, A17, A18, A22, A24, A26, A28, D1, D2"
+   }
+  ]
+ }
+}

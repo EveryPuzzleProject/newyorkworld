@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:52bbf6a761adef4f518299a56bab5e59624db4ad0efa21aa35db8737959a035a",
+  "s2-leaf0000": "sha256:b0672be13dc10b7d0213197bbf8861625e262fb180cb31c6ff9bf1e83e55e23a"
+ },
+ "tokens": 1966311,
+ "seconds": 131.2,
+ "made": "2026-12-11T22:22:52Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9a54f6d93bf6a8ab67666a7069829edfb1a008958fcf97e39d405d1f18356c11",
+ "doubts": "sha256:f52966f0e639e7589684d9532e2ee93ab1995177b6efbe17a06540196381205a",
+ "notes": "# Notes\n\nGRID: 13x13 (across by down), a diamond outline (1,3,5,7,9,11,13,11,9,7,5,3,1 squares per row) with a hollow cross-shaped centre (not squares, written `_`). 72 letter squares counted.\nNUMBER: 37 (\"No 37\" printed at lower left of the grid).\nKey used: s2-leaf0000: \"SOLUTION TO CROSS-WORD PUZZLE No 37\" (outline matches the diamond with the cross-shaped hollow).\nTitle: decorative \"CROSS WORD PUZZLE\" lettering beside the grid; \"Can You Solve It?\" also printed beside it. No byline.\nNo circled/shaded squares; no letters printed in the blank grid. Every word in the grid has a printed clue.\nClue labels: many first numbers are blotted black at the left edge of the clue column; printed pairs were settled against the numbers printed in the grid squares (listed as doubts).\nD18 \"Sorrowfully wasting away.\" keyed PINE (4 squares) in the printed solution.\nModern numbering was computed with a small script (work/build.py) over the grid.\nSELF-CHECK: script check passed: 16 across + 16 down clues = 16 + 16 slots; every answer equals its slot's letters and length; clue numbers match the modern grid numbering.\n",
+ "usage": {
+  "input": 42,
+  "output": 13148,
+  "cache_write": 73720,
+  "cache_read": 1879401
+ },
+ "dollars": 1.0076,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

@@ -1,0 +1,30 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "nyw",
+ "note": "The New York World's FUN puzzles. Not harvested: puzzle folders are made from printings.tsv and links.tsv by `blitz world locate` (blitz src/blitz/world.py), and the page OCR is `blitz world pages` (the pinned `xword-ocr pages --folder`, with ocr.tiles below). This file is here because blitz drive reads a publication's rules; its harvest stages are not run for the World.",
+ "scans": {
+  "from": "folder",
+  "key": "{issue}",
+  "folder": "~/Projects/newyorkworld-scans"
+ },
+ "pid": "{pub}{issue}",
+ "keys": [
+  {
+   "where": [
+    "next issue"
+   ],
+   "window": 1,
+   "note": "the solution ran the next Sunday ('Solution to last week's cross-word puzzle')"
+  }
+ ],
+ "scope": {
+  "crossword": {
+   "in": true,
+   "why": "FUN's weekly cross-word puzzle"
+  }
+ },
+ "ocr": {
+  "tiles": 2,
+  "why": "the clue lists are small newspaper type the OCR's detector misses when it reads a whole page; read in 2x2 tiles as well (nyw-1914-s2, 2026-12-11: the 1914-09-20 Journal page's clue block went from 24 lines to 143)"
+ }
+}

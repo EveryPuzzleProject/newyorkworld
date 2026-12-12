@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:5092ab80066bc5090fa8cac4fd42f00d9c8cf77625be0a66dc241306a5596b91",
+  "s2-leaf0000": "sha256:214b77aac1be860b46c5c73f35b9a2faf5870125d60e4ea1cbcf21885b53c9ae"
+ },
+ "tokens": 1161324,
+ "seconds": 109.4,
+ "made": "2026-12-11T22:58:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:240af65a2d5f91ac63bce76ed966cd4ca21fb95ac25ba3347defb6817c8e833a",
+ "doubts": "sha256:914674aeafe46a6311e9f179489be1739b7060221bbfd65e4f6104338959bc76",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond with a cross-shaped panel in the centre (rows 5-9) written as `_`; 105 letter squares.\nNUMBER: none (no number printed in the centre panel).\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross Word Puzzle.\" (the small filled diamond under the \"Poor Pa\" cartoon; its outline, 13 rows with the same hollow cross centre, matches this grid). The large FUN'S CHRISTMAS CROSS-WORD PUZZLE on that page is the new week's puzzle, not used.\nTitle is the heading \"CROSS WORD PUZZLE\" over the grid (Minneapolis Journal, Dec. 13, 1914). No byline printed.\nNo special squares; no unclued words; no letters printed in the blank grid.\nPrinted labels for the last two clues (33-34, 35-36) are in blurred bold type; grid labels confirm them.\nModern numbering computed with a script (work/check.py) and labels assigned from it.\nSELF-CHECK: script over out.xd: 32 slots, 32 clues (16 across, 16 down); every clue number matches the grid numbering and every answer matches its slot's letters and length. OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 11401,
+  "cache_write": 66919,
+  "cache_read": 1082978
+ },
+ "dollars": 0.7793,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

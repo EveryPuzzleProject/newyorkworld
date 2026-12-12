@@ -1,0 +1,346 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1914-09-06",
+ "publication": "nyw",
+ "issue": "1914-09-06",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1914-09-06",
+   "scan": "minneapolis-journal-1914-09-06",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_09_06_61.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-09-06",
+   "page": "61",
+   "url": "https://www.newspapers.com/image/810625701/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1914_09_06_61.jpg is World No. 36 (printed number)"
+  },
+  {
+   "source": "folder:minneapolis-journal-1914-09-13",
+   "scan": "minneapolis-journal-1914-09-13",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_09_13_50.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-09-13",
+   "page": "50",
+   "url": "https://www.newspapers.com/image/810627144/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1914_09_13_50.jpg, minneapolis-journal 1914-09-13, carries a solution box (printings.tsv solution_label “Solution of Last Week's Cross-Word Puzzle diamond ~11 wide (HIP VISOR RESCUED LE”), the next Sunday after The_Minneapolis_Journal_1914_09_06_61.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 36,
+  "date_inferred": "1914-09-06",
+  "number_printed": "36",
+  "heading": "CROSS WORD PUZZLE  Can You Solve It?",
+  "credit": "",
+  "copyright_line": "(Copyright, 1914. -- no publisher named)",
+  "shape": "diamond ~13 wide with cross-shaped open centre",
+  "copies": [
+   "The_Minneapolis_Journal_1914_09_06_61.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1914_09_13_50.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1914_09_13_50.jpg, minneapolis-journal 1914-09-13, carries a solution box (printings.tsv solution_label “Solution of Last Week's Cross-Word Puzzle diamond ~11 wide (HIP VISOR RESCUED LE”), the next Sunday after The_Minneapolis_Journal_1914_09_06_61.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1914-s2"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-11T21:44:27Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 36: grid The_Minneapolis_Journal_1914_09_06_61.jpg, key The_Minneapolis_Journal_1914_09_13_50.jpg"
+  },
+  {
+   "at": "2026-12-11T22:20:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:21:32Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:34Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:35Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 21, loose 8, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:35Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:35Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:56Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:09:56Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:57Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 21, loose 8, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:09:57Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 6 clue(s): A22, A22^Printed, A24, A24^Printed, D23, D23^Printed",
+   "clue:D13: reading 1 proposes '' be corrected to 'of' (a word added): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D13",
+    "printed": "",
+    "meant": "of",
+    "by": "reading 1",
+    "why": "misprint? \"of\" missing at line break",
+    "class": "a word added",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cross Word Puzzle",
+    "why": "decorative lettering beside the grid; case and whether it is the heading"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "Two thousand pounds",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Two thousand pounds.",
+    "why": "stray speck between words; no final period visible"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 1,
+    "where": "D13",
+    "wrote": "A small, torn piece cloth.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small, torn piece of cloth.",
+    "why": "misprint? \"of\" missing at line break"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 1,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 2,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "label digits blotted/heavy ink; read from shape, matches squares numbered 2 and 3 in the blank grid"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "Two thousand pounds",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Two thousand pounds.",
+    "why": "no final period visible; a stray dot between \"Two\" and \"thousand\" taken as a speck"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "A small, torn piece cloth.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A small, torn piece of cloth.",
+    "why": "misprint? (\"of\" missing as printed); \"cloth\" smeared, could look like \"doth\""
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS WORD PUZZLE No 36",
+    "why": "decorative lettered heading over grid; \"No 36\" printed separately beside the grid"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "reading 1 proposes '' be corrected to 'of' (a word added): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:f85b4a51376047b9898b417a53c2df637c003491836c3c28fae6d6251ce02fe2",
+  "inputs": {
+   "readings/1.xd": "sha256:68abd08c386b18af922d6284dba5994418c6f8330c7b5ea34537f6c0c867e621",
+   "readings/1.doubts.tsv": "sha256:a401ef4d26900b2100d4db7d44f56cef0f8aa245ef935f25cb353b9bae309571",
+   "readings/2.xd": "sha256:68abd08c386b18af922d6284dba5994418c6f8330c7b5ea34537f6c0c867e621",
+   "readings/2.doubts.tsv": "sha256:28888261921eb829ab39a590e1de45177aca29e0872c93e9cafa5c873639e773",
+   "compare.json": "sha256:4302e9cd720bc63395642940faccbfe03c640496b32a79fb7c692ae2941b5db2",
+   "trace.json": "sha256:e1096e27a0750f36057d0ecc34a6a4be2e1f73ed669ef959e4643b64530f6e43",
+   "checks.json": "sha256:f982e2d7d4f01f12d6d78377852474d8c5ee18e6325fd9517d376212ad9fc210",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

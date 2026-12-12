@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:ce8a8676782e357f5e017da7d96982b66a4a7a848be23b3becb252523695085e",
+  "s2-leaf0000": "sha256:fb38b5f2feffd3ce28f4ff6eabbb08f5420942e53ff6b35ade9501e40f5bc7d6"
+ },
+ "tokens": 4841104,
+ "seconds": 443.2,
+ "made": "2026-12-11T22:58:48Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:467d1e4bd5d188f56627cb265bf8c1515acad2af61ade262c4ea911ccfe45140",
+ "doubts": "sha256:f838823d7b90befe4dd75698feefcaa2bed2b3f58d5d00f2302e59c1803ac5f4",
+ "notes": "# Notes\n\n- GRID: 21x21 (across by down). Two concentric diamond bands: the outer band is 3 squares wide (|r-11|+|c-11| from 8 to 10, 1-based centre r11c11), the inner diamond fills |r-11|+|c-11| from 2 to 5. The gap between them and a small plus-shaped hole at the centre (5 positions) are not squares (`_`). Counted 164 letter squares in all.\n- NUMBER: 48 (printed beside the grid as \"No 48\", with a small raised o; no panel in the figure).\n- Key used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (Minneapolis Journal, Dec 6 1914, top right). The outline matches this puzzle's two concentric diamonds. The key is printed turned 45 degrees (as a square). Turned back, its rows give FAT / FIGHT / HOT EAT ... and the letters stand upright. Letters were taken from the key, not from solving. The cross-word puzzle in the middle of that page is a different, new puzzle and was not used.\n- The page prints two clue lists, \"THE OUTER DIAMOND.\" and \"THE INNER DIAMOND.\". Each uses its own square numbers (1-72 outer, 1-28 inner), so a printed label such as 2-3 or 18-25 occurs once in each list. Every clue is labelled with its modern number, and the printed pair is given on its ^Printed line.\n- Key letters that are blotted or faint (top square, r13c3, r15c5 and others) are listed in doubts.tsv.\n- Possible misprint in the constructor's grid: the inner down \"3-10 A predatory incursion\" reads RIAD in the key (its crossings PARIS and GERMANY force I and A), where RAID is meant. It is transcribed as printed.\n- Many of the printed number pairs are blurred, and 3 and 8 are hard to tell apart in this type. Labels were read and checked against the numbers in the diagram. Those that differ from the squares the word runs between, or that could not be read for sure, are in doubts.tsv (6-8 for THE, which runs 3-8; 3-17 for TIN, which runs 9-17).\n- Words with no printed clue: none. The single squares r11c1, r11c21 (outer) and r11c6, r11c16 (inner) start no down word.\n- Byline taken from the introduction: \"This puzzle was sent in by B. A. Havens of Prospect street, Flushing, L. I., and, as you will notice, combines two puzzles in one.\" It was cut at the address.\n- Modern numbering was checked with a small script (work/check.py).\n- SELF-CHECK: grid 21x21, rows all the same length; 92 slots, 46 across + 46 down clues, all 92 matched; every answer equals its slot's letters, so all lengths match; clue numbers match the grid numbering; 92 ^Printed lines; no slot without a clue.\n",
+ "usage": {
+  "input": 74,
+  "output": 44587,
+  "cache_write": 140283,
+  "cache_read": 4656160
+ },
+ "dollars": 2.5247,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

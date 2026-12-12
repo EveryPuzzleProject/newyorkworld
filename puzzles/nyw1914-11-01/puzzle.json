@@ -1,0 +1,2100 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1914-11-01",
+ "publication": "nyw",
+ "issue": "1914-11-01",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1914-11-01",
+   "scan": "minneapolis-journal-1914-11-01",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_11_01_33.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-11-01",
+   "page": "33",
+   "url": "https://www.newspapers.com/image/810523894/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1914_11_01_33.jpg is World No. 44 (inferred by sequence: No. 43 on 10-25 and No. 45 on 11-08 (arrow-shaped grid, no number printed))"
+  },
+  {
+   "source": "folder:minneapolis-journal-1914-11-08",
+   "scan": "minneapolis-journal-1914-11-08",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_11_08_33.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-11-08",
+   "page": "33",
+   "url": "https://www.newspapers.com/image/810608745/",
+   "how": "links.tsv: The_Minneapolis_Journal_1914_11_08_33.jpg answers The_Minneapolis_Journal_1914_11_01_33.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 44,
+  "date_inferred": "1914-11-01",
+  "number_printed": "",
+  "heading": "CAN YOU SOLVE IT?",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "arrow/house shape (pointed top, tall stem), ~19 wide, shaded blocks",
+  "copies": [
+   "The_Minneapolis_Journal_1914_11_01_33.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1914_11_08_33.jpg",
+  "solution_how": "links.tsv: The_Minneapolis_Journal_1914_11_08_33.jpg answers The_Minneapolis_Journal_1914_11_01_33.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1914-s2"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-11T21:44:27Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 44: grid The_Minneapolis_Journal_1914_11_01_33.jpg, key The_Minneapolis_Journal_1914_11_08_33.jpg"
+  },
+  {
+   "at": "2026-12-11T22:41:44Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:46:47Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:44Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "466 values agreed, 43 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:45Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 0, loose 1, page only 53; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:45Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:45Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: The base prints TENT, PRATE and STATION as across words that skip over black squares (letters separated by black squares); the xd slots cannot hold them. A44 is numbered only for TENT's first square; A45 PR, A48 ST are the slots of PRATE/STATION's first letters; TE, ATI, ON are pieces with no clue; reading 2: rows 19-21: printed words TENT, PRATE, STATION run across shaded squares (key shows letters skipping black squares); the form cannot hold a word broken by # squares; A44 numbered as an extra start; runs TE, ATI, ON have no clue",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "466 values agreed, 43 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: The base prints TENT, PRATE and STATION as across words that skip over black squares (letters separated by black squares); the xd slots cannot hold them. A44 is numbered only for TENT's first square; A45 PR, A48 ST are the slots of PRATE/STATION's first letters; TE, ATI, ON are pieces with no clue; reading 2: rows 19-21: printed words TENT, PRATE, STATION run across shaded squares (key shows letters skipping black squares); the form cannot hold a word broken by # squares; A44 numbered as an extra start; runs TE, ATI, ON have no clue",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-11T23:10:07Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:10:07Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "466 values agreed, 43 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 0, loose 5, page only 49; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:08Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:08Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: The base prints TENT, PRATE and STATION as across words that skip over black squares (letters separated by black squares); the xd slots cannot hold them. A44 is numbered only for TENT's first square; A45 PR, A48 ST are the slots of PRATE/STATION's first letters; TE, ATI, ON are pieces with no clue; reading 2: rows 19-21: printed words TENT, PRATE, STATION run across shaded squares (key shows letters skipping black squares); the form cannot hold a word broken by # squares; A44 numbered as an extra start; runs TE, ATI, ON have no clue",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: The base prints TENT, PRATE and STATION as across words that skip over black squares (letters separated by black squares); the xd slots cannot hold them. A44 is numbered only for TENT's first square; A45 PR, A48 ST are the slots of PRATE/STATION's first letters; TE, ATI, ON are pieces with no clue; reading 2: rows 19-21: printed words TENT, PRATE, STATION run across shaded squares (key shows letters skipping black squares); the form cannot hold a word broken by # squares; A44 numbered as an extra start; runs TE, ATI, ON have no clue"
+  ],
+  "waits": [
+   "cell:r8c6: the readings differ (not adjudicated)",
+   "cell:r8c7: the readings differ (not adjudicated)",
+   "cell:r8c8: the readings differ (not adjudicated)",
+   "cell:r8c12: the readings differ (not adjudicated)",
+   "cell:r8c13: the readings differ (not adjudicated)",
+   "cell:r8c14: the readings differ (not adjudicated)",
+   "cell:r9c6: the readings differ (not adjudicated)",
+   "cell:r9c7: the readings differ (not adjudicated)",
+   "cell:r9c8: the readings differ (not adjudicated)",
+   "cell:r9c12: the readings differ (not adjudicated)",
+   "cell:r9c13: the readings differ (not adjudicated)",
+   "cell:r9c14: the readings differ (not adjudicated)",
+   "cell:r10c7: the readings differ (not adjudicated)",
+   "cell:r10c8: the readings differ (not adjudicated)",
+   "cell:r10c12: the readings differ (not adjudicated)",
+   "cell:r10c13: the readings differ (not adjudicated)",
+   "cell:r14c8: the readings differ (not adjudicated)",
+   "cell:r14c12: the readings differ (not adjudicated)",
+   "cell:r15c8: the readings differ (not adjudicated)",
+   "cell:r15c12: the readings differ (not adjudicated)",
+   "cell:r21c3: the readings differ (not adjudicated)",
+   "cell:r21c4: the readings differ (not adjudicated)",
+   "cell:r21c16: the readings differ (not adjudicated)",
+   "cell:r21c17: the readings differ (not adjudicated)",
+   "clue:A33^Printed: the readings differ (not adjudicated)",
+   "clue:A34^Printed: the readings differ (not adjudicated)",
+   "clue:A36^Printed: the readings differ (not adjudicated)",
+   "clue:A40^Printed: the readings differ (not adjudicated)",
+   "clue:A42^Printed: the readings differ (not adjudicated)",
+   "clue:A43^Printed: the readings differ (not adjudicated)",
+   "clue:A44^Printed: the readings differ (not adjudicated)",
+   "clue:A45^Printed: the readings differ (not adjudicated)",
+   "clue:A48^Printed: the readings differ (not adjudicated)",
+   "clue:D3^Printed: the readings differ (not adjudicated)",
+   "clue:D7^Printed: the readings differ (not adjudicated)",
+   "clue:D10^Printed: the readings differ (not adjudicated)",
+   "clue:D16^Printed: the readings differ (not adjudicated)",
+   "clue:D17^Printed: the readings differ (not adjudicated)",
+   "clue:D25: the readings differ (not adjudicated)",
+   "clue:D36^Printed: the readings differ (not adjudicated)",
+   "clue:D39^Printed: the readings differ (not adjudicated)",
+   "clue:D40^Printed: the readings differ (not adjudicated)",
+   "clue:D41^Printed: the readings differ (not adjudicated)",
+   "clue:D16^Printed: reading 1 guessed “19-35” (label blurred; reads like 10-33; EPIC runs from UNITE's end to CID's start (35))",
+   "clue:D38^Printed: reading 1 guessed “68-69” (first number blurred; misprint? 68 is ANDY's start)",
+   "clue:D39^Printed: reading 1 guessed “65-73” (first number blurred)",
+   "clue:A45^Printed: reading 1 guessed “?-60” (both numbers blotted; second barely visible)",
+   "clue:A48^Printed: reading 1 guessed “?-65” (both numbers blotted)",
+   "clue:A6: reading 2 guessed “Name of a Southern State.” (last word blotted; looks short (Sta' ...))",
+   "clue:A2^Printed: reading 2 guessed “2-3” (blotted label)",
+   "clue:A9^Printed: reading 2 guessed “11-12” (blurred label)",
+   "clue:A33^Printed: reading 2 guessed “80-81” (blurred label)",
+   "clue:A34^Printed: reading 2 guessed “82-83” (blurred label)",
+   "clue:A43^Printed: reading 2 guessed “45-59” (label heavily blotted)",
+   "clue:A44^Printed: reading 2 guessed “60-61” (label heavily blotted)",
+   "clue:A45^Printed: reading 2 guessed “62-63” (label heavily blotted)",
+   "clue:A48^Printed: reading 2 guessed “64-65” (label heavily blotted)",
+   "clue:D3^Printed: reading 2 guessed “6-11” (first digit blurred; if 6 it is a misprint: word runs between 3 (r2c11) and 11 (r5c11))",
+   "clue:D10^Printed: reading 2 guessed “10-20” (first number blurred; 10 is also CRUX's end; word runs r5c13 to r7c13)",
+   "check labels-match: 54 clues for 56 slots; no clue for A46, A47, A49, D45; no slot for A45, D46",
+   "check labels-match^Printed: ^Printed 54 clues for 56 slots; no ^Printed clue for A46, A47, A49, D45; no slot for A45, D46",
+   "check answers-fit: reading 1: answer not the slot's: A44, A48; reading 2: answer not the slot's: A44, A48",
+   "no box on the page for 98 clue(s): A2, A2^Printed, A4, A4^Printed, A6, A6^Printed, A9, A9^Printed, A12, A12^Printed, A14, A14^Printed",
+   "clue:A28^Printed: reading 1 proposes '34-41' be corrected to '34-35' (other: '1', other: '3', other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A33^Printed: reading 1 proposes '50-60' be corrected to '58-60' (other: '0', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D38^Printed: reading 1 proposes '68-69' be corrected to '65-69' (other: '5', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r21c5",
+   "cell:r5c14",
+   "cell:r8c18",
+   "cell:r9c18",
+   "clue:A17^Printed",
+   "clue:A22",
+   "clue:A24^Printed",
+   "clue:A40^Printed",
+   "clue:A6",
+   "clue:A7^Printed",
+   "clue:D1",
+   "clue:D12^Printed",
+   "clue:D17^Printed",
+   "clue:D1^Printed",
+   "clue:D36^Printed",
+   "clue:D39^Printed",
+   "clue:D40^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A28^Printed",
+    "printed": "34-41",
+    "meant": "34-35",
+    "by": "reading 1",
+    "why": "misprint? IT ends at EXIT's end (34); the pair does not fit",
+    "class": "other: '1', other: '3', other: '4', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A33^Printed",
+    "printed": "50-60",
+    "meant": "58-60",
+    "by": "reading 1",
+    "why": "misprint? same pair printed for D40 PAT (Aptly)",
+    "class": "other: '0', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D38^Printed",
+    "printed": "68-69",
+    "meant": "65-69",
+    "by": "reading 1",
+    "why": "first number blurred; misprint? 68 is ANDY's start",
+    "class": "other: '5', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r8c6",
+   "cell:r8c7",
+   "cell:r8c8",
+   "cell:r8c12",
+   "cell:r8c13",
+   "cell:r8c14",
+   "cell:r9c6",
+   "cell:r9c7",
+   "cell:r9c8",
+   "cell:r9c12",
+   "cell:r9c13",
+   "cell:r9c14",
+   "cell:r10c7",
+   "cell:r10c8",
+   "cell:r10c12",
+   "cell:r10c13",
+   "cell:r14c8",
+   "cell:r14c12",
+   "cell:r15c8",
+   "cell:r15c12",
+   "cell:r21c3",
+   "cell:r21c4",
+   "cell:r21c16",
+   "cell:r21c17",
+   "clue:A33^Printed",
+   "clue:A34^Printed",
+   "clue:A36^Printed",
+   "clue:A40^Printed",
+   "clue:A42^Printed",
+   "clue:A43^Printed",
+   "clue:A44^Printed",
+   "clue:A45^Printed",
+   "clue:A48^Printed",
+   "clue:D3^Printed",
+   "clue:D7^Printed",
+   "clue:D10^Printed",
+   "clue:D16^Printed",
+   "clue:D17^Printed",
+   "clue:D25",
+   "clue:D36^Printed",
+   "clue:D39^Printed",
+   "clue:D40^Printed",
+   "clue:D41^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "The base prints TENT, PRATE and STATION as across words that skip over black squares (letters separated by black squares); the xd slots cannot hold them. A44 is numbered only for TENT's first square; A45 PR, A48 ST are the slots of PRATE/STATION's first letters; TE, ATI, ON are pieces with no clue"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "# for the shaded flanks",
+    "why": "Shaded decoration (big triangle, blocks beside the stem at rows 8-10 and 14-15, plinth ends of the bottom row) written _ as not squares; key shows them as outside. Central white cross written _ (key prints it black)"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CAN YOU SOLVE IT?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "no Title",
+    "why": "hand-lettered beside the apex of the grid, not a heading set over it"
+   },
+   {
+    "value": "cell:r10c2",
+    "reading": 1,
+    "where": "cell r10c2",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "T",
+    "why": "key letter blurred; looks like two strokes"
+   },
+   {
+    "value": "cell:r21c5",
+    "reading": 1,
+    "where": "cell r21c5",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "6/G",
+    "why": "key letter blotted at the corner of the plinth; STATION"
+   },
+   {
+    "value": "cell:r8c18",
+    "reading": 1,
+    "where": "cell r8c18",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D",
+    "why": "key square blotted; AIMED/REDON"
+   },
+   {
+    "value": "cell:r9c18",
+    "reading": 1,
+    "where": "cell r9c18",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "key letter blurred; CID/REDON"
+   },
+   {
+    "value": "cell:r11c18",
+    "reading": 1,
+    "where": "cell r11c18",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blotted dark square in key"
+   },
+   {
+    "value": "cell:r19c14",
+    "reading": 1,
+    "where": "cell r19c14",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Y",
+    "why": "key letter faint"
+   },
+   {
+    "value": "cell:r21c11",
+    "reading": 1,
+    "where": "cell r21c11",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter faint"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "reading": 1,
+    "where": "A17^Printed",
+    "wrote": "18-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "16-22",
+    "why": "label blotted; 16 is INK's start, 18 is the W square shared with HOW"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "reading": 1,
+    "where": "A14^Printed",
+    "wrote": "15-16",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "15-19",
+    "why": "last digit blurred; 16 is INK's start square, UNITE ends at the square EPIC starts from (19?)"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "reading": 1,
+    "where": "D16^Printed",
+    "wrote": "19-35",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "10-33",
+    "why": "label blurred; reads like 10-33; EPIC runs from UNITE's end to CID's start (35)"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 1,
+    "where": "D17^Printed",
+    "wrote": "?-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-23",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "reading": 1,
+    "where": "D12^Printed",
+    "wrote": "13-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "13-30",
+    "why": "second number blurred; AVER ends at SIR's end (32)"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 1,
+    "where": "D13^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-25",
+    "why": "first digits blurred"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "8-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-78",
+    "why": "second number blurred"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 1,
+    "where": "D3^Printed",
+    "wrote": "3-11",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "6-11/8-11",
+    "why": "first digit blurred"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 1,
+    "where": "D5^Printed",
+    "wrote": "5-15",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5-18",
+    "why": "second number blurred"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 1,
+    "where": "D11^Printed",
+    "wrote": "12-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? 28 is also ALE's end (D7 8-28); DIE ends at row7 col14 of the grid"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "reading": 1,
+    "where": "A28^Printed",
+    "wrote": "34-41",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "34-35",
+    "why": "misprint? IT ends at EXIT's end (34); the pair does not fit"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "reading": 1,
+    "where": "A33^Printed",
+    "wrote": "50-60",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "58-60",
+    "why": "misprint? same pair printed for D40 PAT (Aptly)"
+   },
+   {
+    "value": "clue:D40^Printed",
+    "reading": 1,
+    "where": "D40^Printed",
+    "wrote": "50-60",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? same pair printed for A33 APT (Able)"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 1,
+    "where": "D36^Printed",
+    "wrote": "64-70",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "54-70",
+    "why": "first digit blurred; FAN starts at FOOTAGE's start (64)"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "reading": 1,
+    "where": "D37^Printed",
+    "wrote": "66-67",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? same pair as A40 PARLEYING; ORDER runs from FOOTAGE's O (row16) to PRATE's R"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "reading": 1,
+    "where": "D38^Printed",
+    "wrote": "68-69",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "65-69",
+    "why": "first number blurred; misprint? 68 is ANDY's start"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 1,
+    "where": "D39^Printed",
+    "wrote": "65-73",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "55-73",
+    "why": "first number blurred"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "reading": 1,
+    "where": "A43^Printed",
+    "wrote": "?-69",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "45-69",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "reading": 1,
+    "where": "A44^Printed",
+    "wrote": "?-61",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "60-61",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "reading": 1,
+    "where": "A45^Printed",
+    "wrote": "?-60",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "?-80/?-63",
+    "why": "both numbers blotted; second barely visible"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 1,
+    "where": "A48^Printed",
+    "wrote": "?-65",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "?-66",
+    "why": "both numbers blotted"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 1,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "2-8",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 1,
+    "where": "D1^Printed",
+    "wrote": "1-10",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A7^Printed",
+    "reading": 1,
+    "where": "A7^Printed",
+    "wrote": "8-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "9-9",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 1,
+    "where": "D2^Printed",
+    "wrote": "2-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 1,
+    "where": "D4^Printed",
+    "wrote": "4-14",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 1,
+    "where": "A6",
+    "wrote": "Name of a Southern State.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Star",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "A puzzle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "word heavily inked"
+   },
+   {
+    "value": "clue:A2",
+    "reading": 1,
+    "where": "A2",
+    "wrote": "A boy's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 1,
+    "where": "A17",
+    "wrote": "Look back upon.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 1,
+    "where": "A22",
+    "wrote": "Assessed upon.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 1,
+    "where": "A24",
+    "wrote": "A term of address.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last words heavily inked"
+   },
+   {
+    "value": "clue:A9",
+    "reading": 1,
+    "where": "A9",
+    "wrote": "To invade suddenly.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "To bring together.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 1,
+    "where": "A27",
+    "wrote": "A Spanish epic.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A29",
+    "reading": 1,
+    "where": "A29",
+    "wrote": "What we see through.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A36",
+    "reading": 1,
+    "where": "A36",
+    "wrote": "The sum given.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The sun gives.",
+    "why": "heavily inked; sum/sun unclear"
+   },
+   {
+    "value": "clue:A40",
+    "reading": 1,
+    "where": "A40",
+    "wrote": "A discussion of terms.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:A43",
+    "reading": 1,
+    "where": "A43",
+    "wrote": "A Japanese island.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 1,
+    "where": "D17",
+    "wrote": "An Arabian physician.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "heavily inked; period not visible"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "A newspaper paragraph.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "Jacob's brother.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word inked"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 1,
+    "where": "D10",
+    "wrote": "Writing fluid.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word inked"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 1,
+    "where": "D20",
+    "wrote": "To send out.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word inked"
+   },
+   {
+    "value": "clue:D21",
+    "reading": 1,
+    "where": "D21",
+    "wrote": "A town in France.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word heavily inked"
+   },
+   {
+    "value": "clue:D36",
+    "reading": 1,
+    "where": "D36",
+    "wrote": "To blow upon.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word inked"
+   },
+   {
+    "value": "clue:D37",
+    "reading": 1,
+    "where": "D37",
+    "wrote": "To give a command.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "words inked over"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 1,
+    "where": "D30",
+    "wrote": "To bark.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "inked"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 1,
+    "where": "D35",
+    "wrote": "Past tense of eat.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word inked"
+   },
+   {
+    "value": "clue:D41",
+    "reading": 1,
+    "where": "D41",
+    "wrote": "Past tense of get.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last word inked"
+   },
+   {
+    "value": "clue:D25",
+    "reading": 1,
+    "where": "D25",
+    "wrote": "Sad",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sad.",
+    "why": "no period visible"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "TENT/PRATE/STATION across shaded squares",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "rows 19-21: printed words TENT, PRATE, STATION run across shaded squares (key shows letters skipping black squares); the form cannot hold a word broken by # squares; A44 numbered as an extra start; runs TE, ATI, ON have no clue"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "r21 c3-4 and c16-17 #",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "_ (not squares)",
+    "why": "arrow-base bars drawn as solid shaded blocks without inner lines; counted as 2 shaded squares each"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "r8-10 shaded blocks beside shaft as #",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "_",
+    "why": "shaded panels beside the shaft (not in the key); taken as shaded squares of the lattice"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "r5c10 _",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "a square",
+    "why": "puzzle prints a 10 in an open cell at the top of the centre panel; the key shows it black; CRUX ends one square above"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CAN YOU SOLVE IT?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "no title",
+    "why": "hand-lettered beside the grid, not a formal heading"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 2,
+    "where": "A6",
+    "wrote": "Name of a Southern State.",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "Name of a Southern Star.",
+    "why": "last word blotted; looks short (Sta' ...)"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "Cover",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cover.",
+    "why": "period not visible"
+   },
+   {
+    "value": "clue:D25",
+    "reading": 2,
+    "where": "D25",
+    "wrote": "Sad",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Sad.",
+    "why": "period not visible"
+   },
+   {
+    "value": "clue:A33",
+    "reading": 2,
+    "where": "A33",
+    "wrote": "Able.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Able",
+    "why": "faint period"
+   },
+   {
+    "value": "clue:A7",
+    "reading": 2,
+    "where": "A7",
+    "wrote": "An exclamation.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blotted"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 2,
+    "where": "A22",
+    "wrote": "Assessed upon.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "heavily blotted"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "A puzzle.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "word puzzle blotted"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 2,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "2-8",
+    "why": "blotted label"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-10",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted; the printed 10 sits one square below CRUX's last square, r5c10"
+   },
+   {
+    "value": "clue:A7^Printed",
+    "reading": 2,
+    "where": "A7^Printed",
+    "wrote": "8-9",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "reading": 2,
+    "where": "A9^Printed",
+    "wrote": "11-12",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "28-12",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "reading": 2,
+    "where": "A17^Printed",
+    "wrote": "18-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred; word runs 22 (r7c2) to 18 (r7c7), printed end first"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "reading": 2,
+    "where": "A24^Printed",
+    "wrote": "31-32",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "reading": 2,
+    "where": "A28^Printed",
+    "wrote": "34-41",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred; printed end first (41 r10c2, 34 r10c3)"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "reading": 2,
+    "where": "A14^Printed",
+    "wrote": "15-16",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "16-16",
+    "why": "blurred"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 2,
+    "where": "A31^Printed",
+    "wrote": "38-39",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-39",
+    "why": "blurred"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "reading": 2,
+    "where": "A33^Printed",
+    "wrote": "80-81",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "60-61",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "reading": 2,
+    "where": "A34^Printed",
+    "wrote": "82-83",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "62-63",
+    "why": "blurred label"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "reading": 2,
+    "where": "A36^Printed",
+    "wrote": "54-55",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred"
+   },
+   {
+    "value": "clue:A40^Printed",
+    "reading": 2,
+    "where": "A40^Printed",
+    "wrote": "56-57",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted first number"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "reading": 2,
+    "where": "A42^Printed",
+    "wrote": "58-43",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blotted"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "reading": 2,
+    "where": "A43^Printed",
+    "wrote": "45-59",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label heavily blotted"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "reading": 2,
+    "where": "A44^Printed",
+    "wrote": "60-61",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label heavily blotted"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "reading": 2,
+    "where": "A45^Printed",
+    "wrote": "62-63",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label heavily blotted"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 2,
+    "where": "A48^Printed",
+    "wrote": "64-65",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label heavily blotted"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "6-11",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "3-11",
+    "why": "first digit blurred; if 6 it is a misprint: word runs between 3 (r2c11) and 11 (r5c11)"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 2,
+    "where": "D7^Printed",
+    "wrote": "8-78",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-18",
+    "why": "78 also printed in the grid at r7c6; out of sequence but as printed"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "reading": 2,
+    "where": "D10^Printed",
+    "wrote": "10-20",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "19-20",
+    "why": "first number blurred; 10 is also CRUX's end; word runs r5c13 to r7c13"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 2,
+    "where": "D17^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 2,
+    "where": "D18^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 2,
+    "where": "D39^Printed",
+    "wrote": "55-71",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "53-73",
+    "why": "blurred label; 71 visible in grid at r18c13"
+   },
+   {
+    "value": "clue:D40^Printed",
+    "reading": 2,
+    "where": "D40^Printed",
+    "wrote": "56-60",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "50-60",
+    "why": "blurred"
+   },
+   {
+    "value": "cell:r5c14",
+    "reading": 2,
+    "where": "cell r5c14",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key letter looks like O; RAID"
+   },
+   {
+    "value": "cell:r9c18",
+    "reading": 2,
+    "where": "cell r9c18",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key letter small/blurred; REDON"
+   },
+   {
+    "value": "cell:r21c5",
+    "reading": 2,
+    "where": "cell r21c5",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter partly blotted"
+   },
+   {
+    "value": "cell:r19c6",
+    "reading": 2,
+    "where": "cell r19c6",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key square smudged"
+   },
+   {
+    "value": "cell:r20c7",
+    "reading": 2,
+    "where": "cell r20c7",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key small"
+   },
+   {
+    "value": "cell:r19c8",
+    "reading": 2,
+    "where": "cell r19c8",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key smudged"
+   },
+   {
+    "value": "cell:r1c10",
+    "reading": 2,
+    "where": "cell r1c10",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key top square inked heavily"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r8c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r10c7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r10c8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r10c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r10c13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r14c8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r14c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r15c8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r15c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r21c3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r21c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r21c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r21c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A40^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D25",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D40^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D41^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "reading 1 guessed “19-35” (label blurred; reads like 10-33; EPIC runs from UNITE's end to CID's start (35))"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "why": "reading 1 guessed “68-69” (first number blurred; misprint? 68 is ANDY's start)"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "reading 1 guessed “65-73” (first number blurred)"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "reading 1 guessed “?-60” (both numbers blotted; second barely visible)"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "reading 1 guessed “?-65” (both numbers blotted)"
+   },
+   {
+    "value": "clue:A6",
+    "why": "reading 2 guessed “Name of a Southern State.” (last word blotted; looks short (Sta' ...))"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "reading 2 guessed “2-3” (blotted label)"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "reading 2 guessed “11-12” (blurred label)"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "reading 2 guessed “80-81” (blurred label)"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "reading 2 guessed “82-83” (blurred label)"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "reading 2 guessed “45-59” (label heavily blotted)"
+   },
+   {
+    "value": "clue:A44^Printed",
+    "why": "reading 2 guessed “60-61” (label heavily blotted)"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "reading 2 guessed “62-63” (label heavily blotted)"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "reading 2 guessed “64-65” (label heavily blotted)"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "reading 2 guessed “6-11” (first digit blurred; if 6 it is a misprint: word runs between 3 (r2c11) and 11 (r5c11))"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "reading 2 guessed “10-20” (first number blurred; 10 is also CRUX's end; word runs r5c13 to r7c13)"
+   },
+   {
+    "value": "clue:A2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A19",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A19^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A28",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A29",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A29^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A40",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A40^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A42",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A42^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D16",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D25",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D30",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D30^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D35",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D35^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D38",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D40",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D40^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D41^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "why": "reading 1 proposes '34-41' be corrected to '34-35' (other: '1', other: '3', other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "reading 1 proposes '50-60' be corrected to '58-60' (other: '0', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "why": "reading 1 proposes '68-69' be corrected to '65-69' (other: '5', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c10": 1,
+   "r2c9": 2,
+   "r2c11": 3,
+   "r3c8": 4,
+   "r3c12": 5,
+   "r4c8": 6,
+   "r5c6": 7,
+   "r5c7": 8,
+   "r5c11": 9,
+   "r5c13": 10,
+   "r5c14": 11,
+   "r6c4": 12,
+   "r6c5": 13,
+   "r6c12": 14,
+   "r6c15": 15,
+   "r6c16": 16,
+   "r7c2": 17,
+   "r7c3": 18,
+   "r7c13": 19,
+   "r7c17": 20,
+   "r7c18": 21,
+   "r8c1": 22,
+   "r8c15": 23,
+   "r9c2": 24,
+   "r9c9": 25,
+   "r9c11": 26,
+   "r9c16": 27,
+   "r10c2": 28,
+   "r10c9": 29,
+   "r10c10": 30,
+   "r10c17": 31,
+   "r11c8": 32,
+   "r12c9": 33,
+   "r15c9": 34,
+   "r15c10": 35,
+   "r16c7": 36,
+   "r16c8": 37,
+   "r16c12": 38,
+   "r16c13": 39,
+   "r17c6": 40,
+   "r17c14": 41,
+   "r18c6": 42,
+   "r18c11": 43,
+   "r20c7": 44,
+   "r20c10": 45,
+   "r20c12": 46,
+   "r21c5": 47,
+   "r21c9": 48,
+   "r21c14": 49
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:ad3416b492431a9686db20ef46f5ea9fda7a7c7e2f6871bce285b8b538d5da17",
+  "inputs": {
+   "readings/1.xd": "sha256:f880907e355ab61dc936f59b7c4a1b7092bdab3c87485e05b1c4ee7ef29638dc",
+   "readings/1.doubts.tsv": "sha256:0ba086bfafd8ccf762a5a1448d49b27e0c0344369ede2ecc1b10401abb3281ac",
+   "readings/2.xd": "sha256:2177a5b58b1b37a390e4f4c708c01ac3da4694df9310cb9d6dc1e25aa32a1eda",
+   "readings/2.doubts.tsv": "sha256:767fd86375ed50f75450af979afee327382f22b66171e195544a8c0d67c800c0",
+   "compare.json": "sha256:cd6c1f793846394d35b8b7b54493b432490b3c5607d16080bd523375638a0894",
+   "trace.json": "sha256:f7a50eb31137aec248feda97c38d6194788a42a8c7cd211dc67e5076e68f1908",
+   "checks.json": "sha256:2dce0bd4cd2c1162a9a97f905a7fd1873116343626a398ebb65dc59de10dae9f",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

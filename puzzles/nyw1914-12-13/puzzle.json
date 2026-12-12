@@ -1,0 +1,458 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1914-12-13",
+ "publication": "nyw",
+ "issue": "1914-12-13",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1914-12-13",
+   "scan": "minneapolis-journal-1914-12-13",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_12_13_42.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-12-13",
+   "page": "42",
+   "url": "https://www.newspapers.com/image/810621785/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1914_12_13_42.jpg is World No. 50 (renumbered 2026-11-16 by the Milwaukee Sentinel's printed numbers: its same-day copies are No. 47 (1914-11-22, Thanksgiving) and No. 48 (1914-11-29), so the Journal skipped No. 46 (its 11-15 page has only No. 45's solution), not a later week; every week from 11-22 to 1915-01-17 (printed No. 54) answers the week before, so one puzzle a week runs 47 on 11-22 to 53 on 1915-01-03, and 1915-01-10 is the Journal's gap)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1914-12-20",
+   "scan": "milwaukee-sentinel-1914-12-20",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1914_12_20_66.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1914-12-20",
+   "page": "66",
+   "url": "",
+   "how": "printings.tsv records Milwaukee_Sentinel_1914_12_20_66.png as the solution to No. 50 (solution_of)"
+  }
+ ],
+ "world": {
+  "number": 50,
+  "date_inferred": "1914-12-13",
+  "number_printed": "",
+  "heading": "CROSS WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "diamond with open cross, about 13 wide",
+  "copies": [
+   "The_Minneapolis_Journal_1914_12_13_42.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1914_12_20_66.png",
+  "solution_how": "printings.tsv records Milwaukee_Sentinel_1914_12_20_66.png as the solution to No. 50 (solution_of)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1914-s2"
+ ],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-11T21:44:27Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 50: grid The_Minneapolis_Journal_1914_12_13_42.jpg, key Milwaukee_Sentinel_1914_12_20_66.png"
+  },
+  {
+   "at": "2026-12-11T22:58:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T23:00:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:51Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:52Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 25, loose 6, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:52Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:14Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:10:14Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 25, loose 7, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-11T23:11:44Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1914-12-13 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1914-s2; edition made, manifest held (not-published: the edition of the batch nyw-1914-s2 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-11T23:19:18Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "ship undone before review: the field form gained the Description's panel sentence (blitz#169 review), and ship runs only on a new transcription; its edition was never published. Shipped again below with the same xdid.",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-11T23:19:36Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1914-12-13 (pinned for its place: minneapolis-journal-1914-12-13 leaf 0, NonexNone), batch nyw-1914-s2; edition made, manifest held (not-published: the edition of the batch nyw-1914-s2 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "clue:A12",
+   "clue:A25^Printed",
+   "clue:D23^Printed",
+   "clue:D7^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A12",
+    "reading": 1,
+    "where": "A12",
+    "wrote": "Had knowledge of.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Mad knowledge of.",
+    "why": "first word blotted; first letter looks like M, read as Had from the answer KNEW"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "A yellowish-gray color.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A yellowish gray color.",
+    "why": "mark between yellowish and gray unclear (hyphen or smudge)"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "Weed used by wool-dyers.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Weed- used by wool-dyers. / wooldyers",
+    "why": "hyphen after wool at line end kept as part of compound; stray mark after Weed taken as smudge"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "Assistance.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Assistance",
+    "why": "final period faint"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 1,
+    "where": "A25^Printed",
+    "wrote": "33-34",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "38-84",
+    "why": "bold blurred figures; word runs between squares 33 and 34"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "35-36",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "85-86",
+    "why": "bold blurred figures; grid label at top of the word reads 35 or 33"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "7-30",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "7 blotted"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 2,
+    "where": "A12",
+    "wrote": "Had knowledge of.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Mad knowledge of.",
+    "why": "first word smudged; looks like \"Ma?\"; answer KNEW suggests Had"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "A yellowish-gray color.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A yellowish gray color.",
+    "why": "mark between yellowish and gray is blurred; hyphen likely"
+   },
+   {
+    "value": "clue:A15",
+    "reading": 2,
+    "where": "A15",
+    "wrote": "Spun wool.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Spun wool:",
+    "why": "end punctuation smudged"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "Assistance.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Assistance",
+    "why": "final period very faint"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "Weed used by wool-dyers.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Weed- used by wooldyers.",
+    "why": "stray mark after Weed; hyphen at line break wool-/dyers kept as part of the word"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 2,
+    "where": "D7^Printed",
+    "wrote": "7-30",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first number blotted (looks like a 9 or ?); word runs between 7 and 30"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "reading": 2,
+    "where": "A6^Printed",
+    "wrote": "6-7",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second number smudged"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:96b3021fdfb7b41da54cbc05dd3f755fd5ee319e62393da091d3b37e962a44c1",
+  "inputs": {
+   "readings/1.xd": "sha256:240af65a2d5f91ac63bce76ed966cd4ca21fb95ac25ba3347defb6817c8e833a",
+   "readings/1.doubts.tsv": "sha256:914674aeafe46a6311e9f179489be1739b7060221bbfd65e4f6104338959bc76",
+   "readings/2.xd": "sha256:bd280c080f9d174b847125f2021df1809b9db6ce059453dea0f2f378a20a6712",
+   "readings/2.doubts.tsv": "sha256:316e1a42c25f38995f2f675cb11c2ba8d9e4b1623c3431341aa01c762add2984",
+   "compare.json": "sha256:e38d7c58a22e6c8663b8d579900390b8874d7ccf1388b0ad92468af81645a59c",
+   "trace.json": "sha256:d3238b2f8d38ffeee2a88b037c4598de1856906bba7d72bf82beb738adbc935b",
+   "checks.json": "sha256:6720c152f74bef4f31ba4dca2aba0b7cb7cb54f200ea3f8d7f709e9d5bd90fd9",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-11T23:19:36Z",
+  "xdid": "nyw1914-12-13",
+  "xdid_from": "pinned for its place: minneapolis-journal-1914-12-13 leaf 0, NonexNone",
+  "batch": "nyw-1914-s2",
+  "xd": "xd/nyw1914-12-13.xd",
+  "xd_sha256": "sha256:6df31bdfa1bca2e9d31e3fd713991e8c5ac9d58fa025eb4e4d3b2d04fb90c5e0",
+  "xd_fp": "c2ae41c5d688",
+  "transcription": "sha256:96b3021fdfb7b41da54cbc05dd3f755fd5ee319e62393da091d3b37e962a44c1",
+  "headers": [
+   {
+    "header": "Title",
+    "value": "FUN's Cross-Word Puzzle",
+    "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+   },
+   {
+    "header": "Copyright",
+    "value": "New York World",
+    "from": "the series (FUN, the New York World's Sunday supplement)"
+   },
+   {
+    "header": "Date",
+    "value": "1914-12-13",
+    "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+   },
+   {
+    "header": "Number",
+    "value": "50",
+    "from": "printings.tsv world_no (the World's series number)"
+   },
+   {
+    "header": "Description",
+    "value": "Diamond with open cross, about 13 wide; the squares shown as _ are not part of the puzzle (the outside of the figure, and the open panel in it).",
+    "from": "printings.tsv shape (hand-indexed from the page), and the grid's _ squares"
+   },
+   {
+    "header": "Source",
+    "value": "Minneapolis Journal, 1914-12-13, p. 42",
+    "from": "puzzle.json pages: the grid page (pages/The_Minneapolis_Journal_1914_12_13_42.jpg)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "Milwaukee Sentinel, 1914-12-20, p. 66",
+    "from": "puzzle.json pages: the solution page (pages/Milwaukee_Sentinel_1914_12_20_66.png)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/nyw1914-12-13.xd",
+   "sha256": "6df31bdfa1bca2e9d31e3fd713991e8c5ac9d58fa025eb4e4d3b2d04fb90c5e0",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch nyw-1914-s2 has not been published",
+   "updated_at": "2026-12-11"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g6a198bf",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
+}

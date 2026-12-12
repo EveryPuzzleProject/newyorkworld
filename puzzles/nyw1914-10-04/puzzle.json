@@ -1,0 +1,426 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1914-10-04",
+ "publication": "nyw",
+ "issue": "1914-10-04",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1914-10-04",
+   "scan": "minneapolis-journal-1914-10-04",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_10_04_45.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-10-04",
+   "page": "45",
+   "url": "https://www.newspapers.com/image/810520902/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1914_10_04_45.jpg is World No. 40 (printed number)"
+  },
+  {
+   "source": "folder:minneapolis-journal-1914-10-11",
+   "scan": "minneapolis-journal-1914-10-11",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_10_11_45.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-10-11",
+   "page": "45",
+   "url": "https://www.newspapers.com/image/810521714/",
+   "how": "printings.tsv records The_Minneapolis_Journal_1914_10_11_45.jpg as the solution to No. 40 (solution_of)"
+  }
+ ],
+ "world": {
+  "number": 40,
+  "date_inferred": "1914-10-04",
+  "number_printed": "40",
+  "heading": "CROSS WORD FUN PUZZLE No 40",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "diamond ~15 wide with open centre",
+  "copies": [
+   "The_Minneapolis_Journal_1914_10_04_45.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1914_10_11_45.jpg",
+  "solution_how": "printings.tsv records The_Minneapolis_Journal_1914_10_11_45.jpg as the solution to No. 40 (solution_of)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1914-s2"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-11T21:44:27Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 40: grid The_Minneapolis_Journal_1914_10_04_45.jpg, key The_Minneapolis_Journal_1914_10_11_45.jpg"
+  },
+  {
+   "at": "2026-12-11T22:29:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T22:30:30Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:40Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "232 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:41Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 5, loose 5, page only 21; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:41Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "232 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:02Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:10:02Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "232 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:03Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 23, loose 7, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:03Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:03Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:10:50Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:10:51Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:51Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A19: reading 1 guessed “To surround and cover by folding and winding.” (first word of second line faded, traces only)",
+   "clue:A16: reading 2 guessed “A native of ancient Gaul.” (last word blotted; only a G and a smear visible; filled from the answer GAUL)",
+   "clue:D3: reading 2 guessed “[unreadable] of ancient Rome.” (line torn/smeared; only traces of A/T and ...peror visible)",
+   "clue:D5: reading 2 guessed “The sem[unreadable] of hogs fat.” (middle of line smeared out)",
+   "check labels-match: 31 clues for 32 slots; no clue for A2",
+   "check labels-match^Printed: ^Printed 31 clues for 32 slots; no ^Printed clue for A2",
+   "no box on the page for 2 clue(s): D1, D1^Printed"
+  ],
+  "solved_not_read": [
+   "clue:A16",
+   "clue:A19"
+  ],
+  "settled_by_model": [
+   "header:Title"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE Nº 40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN CROSS WORD PUZZLE Nº 40",
+    "why": "heading split: CROSS WORD at left, PUZZLE Nº 40 at right, FUN printed in the grid squares"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "A native of ancient Gaul.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Gaul faint",
+    "why": "last word blotted, only faint traces; matches answer GAUL"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "To surround and cover by folding and winding.",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "rolling and winding",
+    "why": "first word of second line faded, traces only"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 1,
+    "where": "D3",
+    "wrote": "[unreadable] of ancient Rome.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An Emperor of ancient Rome.",
+    "why": "start of clue rubbed out, faint traces only"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "The sem[unreadable] of hogs fat.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The semi-solid part of hog's fat.",
+    "why": "middle of clue rubbed out; 'hogs' possibly hog's"
+   },
+   {
+    "value": "clue:A21^Printed",
+    "reading": 1,
+    "where": "A21^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-24",
+    "why": "bold type, 3 looks like 8; word runs 23-24"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 1,
+    "where": "D5^Printed",
+    "wrote": "2-11",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "9-11",
+    "why": "bold type, first digit blotted; word runs 2-11"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS WORD PUZZLE No 40",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "PUZZLE № 40; FUN CROSS WORD PUZZLE No 40",
+    "why": "decorative heading split around the grid (CROSS WORD at left, PUZZLE No 40 at right, FUN is in the grid squares); No printed as № symbol"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "A native of ancient Gaul.",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "A native of ancient Gallia.",
+    "why": "last word blotted; only a G and a smear visible; filled from the answer GAUL"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "To surround and cover by folding and winding.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "To surround and cover by rolling and winding.",
+    "why": "word before 'and winding' smeared; faint f...ding trace"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 2,
+    "where": "D3",
+    "wrote": "[unreadable] of ancient Rome.",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "An Emperor of ancient Rome.",
+    "why": "line torn/smeared; only traces of A/T and ...peror visible"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "The sem[unreadable] of hogs fat.",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "The semi-solid oil of hogs fat.",
+    "why": "middle of line smeared out"
+   },
+   {
+    "value": "clue:A21^Printed",
+    "reading": 2,
+    "where": "A21^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-24",
+    "why": "bold blotted digits, 3 looks like 8; word runs 23-24 in the grid"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "The third power of a quantity.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "'quan-' heavily blotted at line end"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A19",
+    "why": "reading 1 guessed “To surround and cover by folding and winding.” (first word of second line faded, traces only)"
+   },
+   {
+    "value": "clue:A16",
+    "why": "reading 2 guessed “A native of ancient Gaul.” (last word blotted; only a G and a smear visible; filled from the answer GAUL)"
+   },
+   {
+    "value": "clue:D3",
+    "why": "reading 2 guessed “[unreadable] of ancient Rome.” (line torn/smeared; only traces of A/T and ...peror visible)"
+   },
+   {
+    "value": "clue:D5",
+    "why": "reading 2 guessed “The sem[unreadable] of hogs fat.” (middle of line smeared out)"
+   },
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:c6f3cdad12ad18e89691f56e2bffc87eac204f38b1756ac95faba7845994972d",
+  "inputs": {
+   "readings/1.xd": "sha256:1f5ca93b1ee4b6e7c3fe3e86dff6b16d18c39dbb0a475d6aab0091c97bc9c1ec",
+   "readings/1.doubts.tsv": "sha256:167f1fdf169cc48ab640152f7893c9543acdc289a64f6cdc7f00945f2970496c",
+   "readings/2.xd": "sha256:7abe65b442252209cc6a32b95f6285b1be9e64a9d1e62200e6b2a7a420d04e0a",
+   "readings/2.doubts.tsv": "sha256:7c7efa14b01375d220cd6ed5029f655b14a4744d294775caa82dcb0f9680549e",
+   "compare.json": "sha256:ea2e0e8cd0fcb6466e12800a20364f6c4aee1103eb5fd94cf9ca6406b0ffda55",
+   "trace.json": "sha256:1ef589af9938a50f2842ad33e02386c674b24d9c8990547aba60549621b40fad",
+   "checks.json": "sha256:7be9dcca5caacce063fe55eeec1d8c2f990bf381b337b2238cd97f4d4cdedce1",
+   "calls.jsonl": "sha256:7b05b183b89a24c2174dfa8e5d97d4829f353d80a79442925ba78d7660004389",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:7146c3af6525fbcff7701faff9e53e922544c0b8c6dfb3f62bf24830f6b1d9dd",
+  "s2-leaf0000": "sha256:52bbf6a761adef4f518299a56bab5e59624db4ad0efa21aa35db8737959a035a"
+ },
+ "tokens": 2527123,
+ "seconds": 160.9,
+ "made": "2026-12-11T22:20:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:68abd08c386b18af922d6284dba5994418c6f8330c7b5ea34537f6c0c867e621",
+ "doubts": "sha256:a401ef4d26900b2100d4db7d44f56cef0f8aa245ef935f25cb353b9bae309571",
+ "notes": "GRID: 13x13 (diamond; 72 letter squares; corners and the plus-shaped centre are `_`)\nNUMBER: 36 (printed \"No 36\" beside the figure, lower left; the centre here is a blank plus shape with no number in it)\n\n- Key used: s2-leaf0000.jpg: \"Solution of Last Week's Cross-Word Puzzle.\" (left of the No 37 clue list). Its outline (diamond 13x13, plus-shaped hole, single squares at top/bottom/left/right tips) matches this grid square for square, and every printed pair runs between squares that agree with the key's words.\n- Title: the figure is headed by decorative lettering \"CROSS WORD PUZZLE\" with \"Can You Solve It?\" printed beside it; only the former written as Title. No byline printed.\n- The centre is a blank plus (col 7 rows 5-9, rows 6-8 widening to cols 6-8, row 7 cols 5-9); no ornament, no squares.\n- Single-square runs (row 1, row 13, row 7 col 1 and col 13) belong to only one word each; no unclued words.\n- Clue list is one list of square pairs; A/D assigned from the grid. Modern numbers checked with a script (work/build.py).\n- D13 \"A small, torn piece cloth.\" printed without \"of\" (listed as misprint?). D11 printed with a speck between \"Two\" and \"thousand\" and no final period.\n- No letters printed in the blank grid.\n\nSELF-CHECK: work/check.py: grid 13x13, 16 across and 16 down slots, 16 A and 16 D clues, every answer matches its slot length and letters, numbering matches; no mismatches.\n",
+ "usage": {
+  "input": 52,
+  "output": 15517,
+  "cache_write": 116758,
+  "cache_read": 2394796
+ },
+ "dollars": 1.3733,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

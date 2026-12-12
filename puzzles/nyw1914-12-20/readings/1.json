@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:214b77aac1be860b46c5c73f35b9a2faf5870125d60e4ea1cbcf21885b53c9ae",
+  "s2-leaf0000": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc"
+ },
+ "tokens": 956656,
+ "seconds": 95.4,
+ "made": "2026-12-11T23:00:27Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:97017232807a9a0e28523a90d6752c6933bab677609b332b7dd81a543b6b106e",
+ "doubts": "sha256:af41d01e1e9851d46298c2232566f11bf31a0686440801495447680944afcf92",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond: rows of 1,3,5,7,9,11,13,11,9,7,5,3,1 positions, with a diamond-shaped centre panel (r5c7; r6c6-c8; r7c5-c9; r8c6-c8; r9c7) holding a picture of a Christmas pudding, written as `_`. 136 letter squares.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross Word Puzzle.\" (bottom left of page 6). Its outline (stepped 13x13 diamond with the same diamond-shaped hole) and its letters agree with every letter printed in the puzzle (XMAS, CLAUS, PRESENT, PUDDING, TURKEYS, GOODIES, DIET). The other grid on that page (FUN'S NEW YEAR CROSS-WORD PUZZLE) is the new puzzle, not this key.\nPuzzle form: a \"half-completed\" fill-in puzzle with no clues and no square numbers. Letters printed in the blank puzzle: X, M (c7), CLAUS (r3), PRESENT (r4), PUDDING (c4), TURKEY + S (c10, S shared with GOODIES), GOODIES (r10), D-I-E-T (c7, rows 10-13). The rest of the grid comes from the key.\nWords with no printed clue (all of them; modern numbering):\n  Across: 2 EMS, 4 CLAUS, 6 PRESENT, 8 DUET, 9 TOUR, 11 MADE, 12 WREN, 14 MEND, 15 KIEF, 16 TEIC, 18 CENT, 19 SNOB, 21 TOYS, 22 GOODIES, 24 LAIRD, 25 TEE\n  Down: 1 XMAS, 2 ELET, 3 SUET, 4 CREE, 5 SNOW, 6 PUDDING, 7 TURKEYS, 8 DANES, 10 REINS, 11 MET, 13 NET, 17 COOL, 18 COED, 20 BOAT, 21 TIRE, 23 DIET\nOdd fills as printed in the key (clearly legible, not corrected): TEIC (r8 across) and ELET (c6 down, rows 2-5) are not ordinary words; the key is a sample answer to an open fill-in puzzle. The single squares r7c1 (M) and r7c13 (F) are in no down word.\nTitle: \"FUN'S\" in decorative lettering at left, \"CHRISTMAS CROSS-WORD PUZZLE\" at right of the grid's top; joined as one title. No byline.\nKey letters are all clearly legible; the C of CENT carries a speck under it; the M of MEND sits in a darkened square but is readable.\nSELF-CHECK: script (work/check.py) over out.xd: all rows 13 wide; modern numbering computed (16 across, 16 down slots, numbering checked with the script); 0 clue lines against 0 printed clues, so no answer-length or clue-number mismatches are possible.\n",
+ "usage": {
+  "input": 22,
+  "output": 9719,
+  "cache_write": 65784,
+  "cache_read": 881131
+ },
+ "dollars": 0.6996,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

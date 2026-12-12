@@ -1,0 +1,1968 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-11T23:10:14Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:f3dfcbd359f75846739fa66e2232db56746af39be7df6d42b074e188c5dbcc28",
+  "readings/2.xd": "sha256:afeb0fd693f6d68398d79b6e16fffad33fd9f6505dcb887579b243855fa29b01",
+  "puzzle.json#pages": "sha256:e1fbbd4cedfa18c404c851e6b5c52f3eb41863f61778802d7416d4ab532816a7"
+ },
+ "pages": {
+  "minneapolis-journal-1914-12-06/0": "ocr record ocr/4 10a1030ee292"
+ },
+ "counts": {
+  "clues": {
+   "tight": 17,
+   "loose": 12,
+   "page": 20
+  },
+  "headers": {
+   "tight": 0,
+   "loose": 1,
+   "page": 0
+  },
+  "squares": {
+   "grid": "page",
+   "solution": "page"
+  }
+ },
+ "seconds": 0.83,
+ "values": {
+  "clue:A3": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1107,
+      2748,
+      1206,
+      2772
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-12 A bird.",
+   "aligned_text": "8-12 A bird.",
+   "tightness": "tight"
+  },
+  "clue:A5": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A7": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A9": {
+   "status": "none",
+   "score": 0.429,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "28-32",
+   "aligned_text": "24-32 A prank.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A11": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1108,
+      2690,
+      1215,
+      2711
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "440 To bind.",
+   "aligned_text": "4-40 To bind.",
+   "tightness": "tight"
+  },
+  "clue:A12": {
+   "status": "high",
+   "score": 0.927,
+   "margin": 0.116,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1460,
+      2790,
+      1502,
+      2805
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1514,
+      2788,
+      1670,
+      2809
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "44-16 | segment of à cirele.",
+   "aligned_text": "44-16 A segment of a circle.",
+   "tightness": "tight"
+  },
+  "clue:A14": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2809,
+      1670,
+      2830
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A15": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2809,
+      1670,
+      2830
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A17": {
+   "status": "none",
+   "score": 0.452,
+   "margin": 0.261,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2809,
+      1670,
+      2830
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "82-38 | thin cake.",
+   "aligned_text": "2-38 Both long and short.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A18": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.685,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2813,
+      1615,
+      2834
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A constellation.",
+   "aligned_text": "46-18 A constellation.",
+   "tightness": "tight"
+  },
+  "clue:A20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1104,
+      2861,
+      1224,
+      2879
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-48 An Insect.",
+   "aligned_text": "20-48 An insect.",
+   "tightness": "tight"
+  },
+  "clue:A21": {
+   "status": "high",
+   "score": 0.857,
+   "margin": 0.69,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1459,
+      2897,
+      1578,
+      2916
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "56-36 | rcdent.",
+   "aligned_text": "56-36 A rodent.",
+   "tightness": "tight"
+  },
+  "clue:A23": {
+   "status": "none",
+   "score": 0.4,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "15-18",
+   "aligned_text": "1-58 Best ever.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A24": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A25": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A26": {
+   "status": "high",
+   "score": 0.917,
+   "margin": 0.631,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1103,
+      2871,
+      1227,
+      2892
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21-49 A letreat.",
+   "aligned_text": "21-49 A retreat.",
+   "tightness": "tight"
+  },
+  "clue:A27": {
+   "status": "none",
+   "score": 0.2,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1101,
+      2892,
+      1227,
+      2913
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5",
+   "aligned_text": "57-37 A cave.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A28": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1101,
+      2892,
+      1227,
+      2913
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A30": {
+   "status": "doubtful",
+   "score": 0.636,
+   "margin": 0.192,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1512,
+      2851,
+      1624,
+      2869
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "large vessel.",
+   "aligned_text": "45-17 A vessel.",
+   "tightness": "loose"
+  },
+  "clue:A31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1101,
+      2905,
+      1206,
+      2929
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23 | 51 A color.",
+   "aligned_text": "23-51 A color.",
+   "tightness": "tight"
+  },
+  "clue:A33": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A34": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A36": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A38": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1107,
+      2775,
+      1203,
+      2797
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9-18 Sorrow.",
+   "aligned_text": "9-13 Sorrow.",
+   "tightness": "tight"
+  },
+  "clue:A39": {
+   "status": "none",
+   "score": 0.333,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "27",
+   "aligned_text": "27-31 A joker.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1104,
+      2788,
+      1199,
+      2806
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-42 Terror.",
+   "aligned_text": "10-42 Terror.",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D3": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D4": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D5": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D6": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D7": {
+   "status": "high",
+   "score": 0.96,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1108,
+      2713,
+      1362,
+      2734
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6.7 A famous Diekens character.",
+   "aligned_text": "6-7 A famous Dickens character.",
+   "tightness": "tight"
+  },
+  "clue:D8": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1103,
+      2813,
+      1147,
+      2831
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1138,
+      2808,
+      1268,
+      2834
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-15 | Parts of a desk.",
+   "aligned_text": "14-15 Parts of a desk.",
+   "tightness": "tight"
+  },
+  "clue:D9": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2834,
+      1295,
+      2860
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D10": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2834,
+      1295,
+      2860
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D11": {
+   "status": "none",
+   "score": 0.235,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2834,
+      1295,
+      2860
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "45",
+   "aligned_text": "4-5 Lofty building.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D13": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2824,
+      1295,
+      2842
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-17 Symbol of authority.",
+   "aligned_text": "16-17 Symbol of authority.",
+   "tightness": "tight"
+  },
+  "clue:D14": {
+   "status": "high",
+   "score": 0.9,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1104,
+      2885,
+      1214,
+      2903
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22.25 A goose.",
+   "aligned_text": "22-23 A goose.",
+   "tightness": "tight"
+  },
+  "clue:D16": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D17": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D19": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1103,
+      2834,
+      1214,
+      2857
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-19 Existing.",
+   "aligned_text": "18-19 Existing.",
+   "tightness": "tight"
+  },
+  "clue:D20": {
+   "status": "none",
+   "score": 0.211,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "20",
+   "aligned_text": "20-21 To put together.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D22": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D29": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1464,
+      2753,
+      1551,
+      2771
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "41-9 | Even.",
+   "aligned_text": "41-9 Even.",
+   "tightness": "tight"
+  },
+  "clue:D30": {
+   "status": "doubtful",
+   "score": 0.846,
+   "margin": 0.611,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1497,
+      2802,
+      1592,
+      2820
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Indian tribe.",
+   "aligned_text": "45-13 Indian tribe.",
+   "tightness": "loose"
+  },
+  "clue:D32": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1464,
+      2771,
+      1650,
+      2872
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:D33": {
+   "status": "high",
+   "score": 0.895,
+   "margin": 0.804,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1496,
+      2872,
+      1650,
+      2895
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Suspended moisture,",
+   "aligned_text": "55-31 Suspended moisture.",
+   "tightness": "tight"
+  },
+  "clue:D35": {
+   "status": "doubtful",
+   "score": 0.842,
+   "margin": 0.534,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1458,
+      2764,
+      1563,
+      2783
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "48-11 | drink,",
+   "aligned_text": "43-11 A drink.",
+   "tightness": "loose"
+  },
+  "clue:D37": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ]
+  },
+  "header:Title": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      2274,
+      1307,
+      2505,
+      1331
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "CROSS-WORD PUZZLE.",
+   "aligned_text": "Cross-Word Puzzle",
+   "tightness": "loose"
+  },
+  "clue:A3^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1107,
+      2748,
+      1206,
+      2772
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-12 A bird.",
+   "aligned_text": "8-12 A bird.",
+   "tightness": "tight",
+   "within": "clue:A3",
+   "from": "the line of A3: the printed label is at its start"
+  },
+  "clue:A5^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A5",
+   "from": "the line of A5: the printed label is at its start"
+  },
+  "clue:A7^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A7",
+   "from": "the line of A7: the printed label is at its start"
+  },
+  "clue:A9^Printed": {
+   "status": "none",
+   "score": 0.429,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "28-32",
+   "aligned_text": "24-32 A prank.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A9",
+   "from": "the line of A9: the printed label is at its start"
+  },
+  "clue:A11^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1108,
+      2690,
+      1215,
+      2711
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "440 To bind.",
+   "aligned_text": "4-40 To bind.",
+   "tightness": "tight",
+   "within": "clue:A11",
+   "from": "the line of A11: the printed label is at its start"
+  },
+  "clue:A12^Printed": {
+   "status": "high",
+   "score": 0.927,
+   "margin": 0.116,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1460,
+      2790,
+      1502,
+      2805
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1514,
+      2788,
+      1670,
+      2809
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "44-16 | segment of à cirele.",
+   "aligned_text": "44-16 A segment of a circle.",
+   "tightness": "tight",
+   "within": "clue:A12",
+   "from": "the line of A12: the printed label is at its start"
+  },
+  "clue:A14^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2809,
+      1670,
+      2830
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A14",
+   "from": "the line of A14: the printed label is at its start"
+  },
+  "clue:A15^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2809,
+      1670,
+      2830
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A15",
+   "from": "the line of A15: the printed label is at its start"
+  },
+  "clue:A17^Printed": {
+   "status": "none",
+   "score": 0.452,
+   "margin": 0.261,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2809,
+      1670,
+      2830
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "82-38 | thin cake.",
+   "aligned_text": "2-38 Both long and short.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A17",
+   "from": "the line of A17: the printed label is at its start"
+  },
+  "clue:A18^Printed": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.685,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1495,
+      2813,
+      1615,
+      2834
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A constellation.",
+   "aligned_text": "46-18 A constellation.",
+   "tightness": "tight",
+   "within": "clue:A18",
+   "from": "the line of A18: the printed label is at its start"
+  },
+  "clue:A20^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.714,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1104,
+      2861,
+      1224,
+      2879
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-48 An Insect.",
+   "aligned_text": "20-48 An insect.",
+   "tightness": "tight",
+   "within": "clue:A20",
+   "from": "the line of A20: the printed label is at its start"
+  },
+  "clue:A21^Printed": {
+   "status": "high",
+   "score": 0.857,
+   "margin": 0.69,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1459,
+      2897,
+      1578,
+      2916
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "56-36 | rcdent.",
+   "aligned_text": "56-36 A rodent.",
+   "tightness": "tight",
+   "within": "clue:A21",
+   "from": "the line of A21: the printed label is at its start"
+  },
+  "clue:A23^Printed": {
+   "status": "none",
+   "score": 0.4,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "15-18",
+   "aligned_text": "1-58 Best ever.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A23",
+   "from": "the line of A23: the printed label is at its start"
+  },
+  "clue:A24^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A24",
+   "from": "the line of A24: the printed label is at its start"
+  },
+  "clue:A25^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A25",
+   "from": "the line of A25: the printed label is at its start"
+  },
+  "clue:A26^Printed": {
+   "status": "high",
+   "score": 0.917,
+   "margin": 0.631,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1103,
+      2871,
+      1227,
+      2892
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21-49 A letreat.",
+   "aligned_text": "21-49 A retreat.",
+   "tightness": "tight",
+   "within": "clue:A26",
+   "from": "the line of A26: the printed label is at its start"
+  },
+  "clue:A27^Printed": {
+   "status": "none",
+   "score": 0.2,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1101,
+      2892,
+      1227,
+      2913
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5",
+   "aligned_text": "57-37 A cave.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A27",
+   "from": "the line of A27: the printed label is at its start"
+  },
+  "clue:A28^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1101,
+      2892,
+      1227,
+      2913
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A28",
+   "from": "the line of A28: the printed label is at its start"
+  },
+  "clue:A30^Printed": {
+   "status": "doubtful",
+   "score": 0.636,
+   "margin": 0.192,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1512,
+      2851,
+      1624,
+      2869
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "large vessel.",
+   "aligned_text": "45-17 A vessel.",
+   "tightness": "loose",
+   "within": "clue:A30",
+   "from": "the line of A30: the printed label is at its start"
+  },
+  "clue:A31^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1101,
+      2905,
+      1206,
+      2929
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23 | 51 A color.",
+   "aligned_text": "23-51 A color.",
+   "tightness": "tight",
+   "within": "clue:A31",
+   "from": "the line of A31: the printed label is at its start"
+  },
+  "clue:A33^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A33",
+   "from": "the line of A33: the printed label is at its start"
+  },
+  "clue:A34^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A34",
+   "from": "the line of A34: the printed label is at its start"
+  },
+  "clue:A36^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A36",
+   "from": "the line of A36: the printed label is at its start"
+  },
+  "clue:A38^Printed": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1107,
+      2775,
+      1203,
+      2797
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9-18 Sorrow.",
+   "aligned_text": "9-13 Sorrow.",
+   "tightness": "tight",
+   "within": "clue:A38",
+   "from": "the line of A38: the printed label is at its start"
+  },
+  "clue:A39^Printed": {
+   "status": "none",
+   "score": 0.333,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "27",
+   "aligned_text": "27-31 A joker.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A39",
+   "from": "the line of A39: the printed label is at its start"
+  },
+  "clue:D1^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1104,
+      2788,
+      1199,
+      2806
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-42 Terror.",
+   "aligned_text": "10-42 Terror.",
+   "tightness": "tight",
+   "within": "clue:D1",
+   "from": "the line of D1: the printed label is at its start"
+  },
+  "clue:D2^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D2",
+   "from": "the line of D2: the printed label is at its start"
+  },
+  "clue:D3^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D3",
+   "from": "the line of D3: the printed label is at its start"
+  },
+  "clue:D4^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D4",
+   "from": "the line of D4: the printed label is at its start"
+  },
+  "clue:D5^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D5",
+   "from": "the line of D5: the printed label is at its start"
+  },
+  "clue:D6^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D6",
+   "from": "the line of D6: the printed label is at its start"
+  },
+  "clue:D7^Printed": {
+   "status": "high",
+   "score": 0.96,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1108,
+      2713,
+      1362,
+      2734
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6.7 A famous Diekens character.",
+   "aligned_text": "6-7 A famous Dickens character.",
+   "tightness": "tight",
+   "within": "clue:D7",
+   "from": "the line of D7: the printed label is at its start"
+  },
+  "clue:D8^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1103,
+      2813,
+      1147,
+      2831
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1138,
+      2808,
+      1268,
+      2834
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-15 | Parts of a desk.",
+   "aligned_text": "14-15 Parts of a desk.",
+   "tightness": "tight",
+   "within": "clue:D8",
+   "from": "the line of D8: the printed label is at its start"
+  },
+  "clue:D9^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2834,
+      1295,
+      2860
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D9",
+   "from": "the line of D9: the printed label is at its start"
+  },
+  "clue:D10^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2834,
+      1295,
+      2860
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D10",
+   "from": "the line of D10: the printed label is at its start"
+  },
+  "clue:D11^Printed": {
+   "status": "none",
+   "score": 0.235,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2834,
+      1295,
+      2860
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "45",
+   "aligned_text": "4-5 Lofty building.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D11",
+   "from": "the line of D11: the printed label is at its start"
+  },
+  "clue:D13^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1105,
+      2824,
+      1295,
+      2842
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-17 Symbol of authority.",
+   "aligned_text": "16-17 Symbol of authority.",
+   "tightness": "tight",
+   "within": "clue:D13",
+   "from": "the line of D13: the printed label is at its start"
+  },
+  "clue:D14^Printed": {
+   "status": "high",
+   "score": 0.9,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1104,
+      2885,
+      1214,
+      2903
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22.25 A goose.",
+   "aligned_text": "22-23 A goose.",
+   "tightness": "tight",
+   "within": "clue:D14",
+   "from": "the line of D14: the printed label is at its start"
+  },
+  "clue:D16^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D16",
+   "from": "the line of D16: the printed label is at its start"
+  },
+  "clue:D17^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D17",
+   "from": "the line of D17: the printed label is at its start"
+  },
+  "clue:D19^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1103,
+      2834,
+      1214,
+      2857
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-19 Existing.",
+   "aligned_text": "18-19 Existing.",
+   "tightness": "tight",
+   "within": "clue:D19",
+   "from": "the line of D19: the printed label is at its start"
+  },
+  "clue:D20^Printed": {
+   "status": "none",
+   "score": 0.211,
+   "margin": 1.0,
+   "boxes": [],
+   "ocr": "20",
+   "aligned_text": "20-21 To put together.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D20",
+   "from": "the line of D20: the printed label is at its start"
+  },
+  "clue:D22^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D22",
+   "from": "the line of D22: the printed label is at its start"
+  },
+  "clue:D29^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 1.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1464,
+      2753,
+      1551,
+      2771
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "41-9 | Even.",
+   "aligned_text": "41-9 Even.",
+   "tightness": "tight",
+   "within": "clue:D29",
+   "from": "the line of D29: the printed label is at its start"
+  },
+  "clue:D30^Printed": {
+   "status": "doubtful",
+   "score": 0.846,
+   "margin": 0.611,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1497,
+      2802,
+      1592,
+      2820
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Indian tribe.",
+   "aligned_text": "45-13 Indian tribe.",
+   "tightness": "loose",
+   "within": "clue:D30",
+   "from": "the line of D30: the printed label is at its start"
+  },
+  "clue:D32^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1464,
+      2771,
+      1650,
+      2872
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:D32",
+   "from": "the line of D32: the printed label is at its start"
+  },
+  "clue:D33^Printed": {
+   "status": "high",
+   "score": 0.895,
+   "margin": 0.804,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1496,
+      2872,
+      1650,
+      2895
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Suspended moisture,",
+   "aligned_text": "55-31 Suspended moisture.",
+   "tightness": "tight",
+   "within": "clue:D33",
+   "from": "the line of D33: the printed label is at its start"
+  },
+  "clue:D35^Printed": {
+   "status": "doubtful",
+   "score": 0.842,
+   "margin": 0.534,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1914-12-06/0",
+     "box": [
+      1458,
+      2764,
+      1563,
+      2783
+     ],
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "ocr": "48-11 | drink,",
+   "aligned_text": "43-11 A drink.",
+   "tightness": "loose",
+   "within": "clue:D35",
+   "from": "the line of D35: the printed label is at its start"
+  },
+  "clue:D37^Printed": {
+   "status": "none",
+   "score": 0.0,
+   "boxes": [],
+   "ocr": "",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1914-12-06",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D37",
+   "from": "the line of D37: the printed label is at its start"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "page",
+   "page": {
+    "scan": "minneapolis-journal-1914-12-06",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (layout stage layout/10 90296e932558)"
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "minneapolis-journal-1914-12-13",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (answer-layout stage layout/10 68772ec562a0)"
+  }
+ }
+}

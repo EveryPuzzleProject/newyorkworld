@@ -1,0 +1,403 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1914-10-11",
+ "publication": "nyw",
+ "issue": "1914-10-11",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1914-10-11",
+   "scan": "minneapolis-journal-1914-10-11",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_10_11_45.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-10-11",
+   "page": "45",
+   "url": "https://www.newspapers.com/image/810521714/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1914_10_11_45.jpg is World No. 41 (printed number)"
+  },
+  {
+   "source": "folder:minneapolis-journal-1914-10-18",
+   "scan": "minneapolis-journal-1914-10-18",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1914_10_18_41.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1914-10-18",
+   "page": "41",
+   "url": "https://www.newspapers.com/image/810522512/",
+   "how": "printings.tsv records The_Minneapolis_Journal_1914_10_18_41.jpg as the solution to No. 41 (solution_of)"
+  }
+ ],
+ "world": {
+  "number": 41,
+  "date_inferred": "1914-10-11",
+  "number_printed": "41",
+  "heading": "CROSS-WORD PUZZLE No 41 (banner FUN and PUZZLES)",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "diamond ~15 wide",
+  "copies": [
+   "The_Minneapolis_Journal_1914_10_11_45.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1914_10_18_41.jpg",
+  "solution_how": "printings.tsv records The_Minneapolis_Journal_1914_10_18_41.jpg as the solution to No. 41 (solution_of)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1914-s2"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-11T21:44:27Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 41: grid The_Minneapolis_Journal_1914_10_11_45.jpg, key The_Minneapolis_Journal_1914_10_18_41.jpg"
+  },
+  {
+   "at": "2026-12-11T21:56:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-11T22:31:15Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:41Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:42Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 27, loose 8, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:03Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:10:03Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "306 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:04Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 32, loose 7, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:04Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:04Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:25Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:11:03Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-11T23:11:04Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:11:04Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 2 clue(s): A2, A2^Printed"
+  ],
+  "solved_not_read": [
+   "clue:A11^Printed",
+   "clue:A17^Printed",
+   "clue:A31^Printed",
+   "clue:D1^Printed",
+   "clue:D4^Printed"
+  ],
+  "settled_by_model": [
+   "header:Title"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLE No 41",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS-WORD PUZZLE No. 41",
+    "why": "title split around grid (\"CROSS-WORD\" left, \"PUZZLE No 41\" right); \"No\" printed with raised underlined o, no period"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 1,
+    "where": "D1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-3",
+    "why": "second digit blurred; word runs 1 to 2"
+   },
+   {
+    "value": "clue:A11^Printed",
+    "reading": 1,
+    "where": "A11^Printed",
+    "wrote": "13-14",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "12-14",
+    "why": "first number blotted, looks like 12; word runs 13 to 14"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "reading": 1,
+    "where": "A17^Printed",
+    "wrote": "21-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "21-23",
+    "why": "blurred digit, 2 and 3 look alike in this type"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "23-24",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-24",
+    "why": "blurred first number"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 1,
+    "where": "D4^Printed",
+    "wrote": "5-14",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "5-d4",
+    "why": "odd glyph in second number, smudge"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 1,
+    "where": "A12",
+    "wrote": "A kingdom in S. E. Asia.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "S. B. Asia",
+    "why": "heavy ink on \"E.\" and \"Asia\""
+   },
+   {
+    "value": "clue:D3",
+    "reading": 1,
+    "where": "D3",
+    "wrote": "Black and white, mixed.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last letter and period blotted"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLE Nº 41",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS-WORD PUZZLE No. 41",
+    "why": "printed in two pieces around the grid (\"CROSS-WORD\" left, \"PUZZLE Nº 41\" right); order and the Nº sign are my rendering"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "5-14",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "5-44",
+    "why": "blotted second number, looks like \"c4\"; word runs 5 to 14"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "reading": 2,
+    "where": "A17^Printed",
+    "wrote": "21-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "21-23",
+    "why": "bold blotted digits, 2 and 3 look alike in this type"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 2,
+    "where": "A31^Printed",
+    "wrote": "41-42",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "41-43",
+    "why": "line partly cut at top of column, last digit blurred"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-2",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "digits blotted"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c8": 1,
+   "r2c7": 2,
+   "r2c9": 3,
+   "r3c6": 4,
+   "r3c10": 5,
+   "r4c5": 6,
+   "r4c11": 7,
+   "r5c4": 8,
+   "r5c9": 9,
+   "r5c12": 10,
+   "r6c3": 11,
+   "r6c10": 12,
+   "r6c13": 13,
+   "r7c2": 14,
+   "r7c11": 15,
+   "r7c14": 16,
+   "r8c1": 17,
+   "r8c12": 18,
+   "r9c2": 19,
+   "r9c5": 20,
+   "r9c11": 21,
+   "r10c3": 22,
+   "r10c6": 23,
+   "r10c10": 24,
+   "r11c4": 25,
+   "r11c7": 26,
+   "r11c9": 27,
+   "r12c5": 28,
+   "r12c8": 29,
+   "r13c6": 30,
+   "r14c7": 31
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:c23b81cc7d3073fc1ca48867a6c8da965b567fd9ae90b30a14af88596f847848",
+  "inputs": {
+   "readings/1.xd": "sha256:948293dba735a18829abc3a5aff10306255fbaf257ae4830cdbacca8ab877794",
+   "readings/1.doubts.tsv": "sha256:613895785d7a784a18822c964c546841a9433ac22bf9933d22614c9921914518",
+   "readings/2.xd": "sha256:1908eb021df9892dacb52d32a4d245864a5e227ccb6e191250032868911817a9",
+   "readings/2.doubts.tsv": "sha256:5d06a00c45a28efd7dcccd75c54a5b80c850c391c7924b2626ff30484eba6ceb",
+   "compare.json": "sha256:874e955c493471b4f53276319842ff6d6990fb4c73285e852a694745bdad74df",
+   "trace.json": "sha256:0080f1aa5d2fa325236687f4fc637fb4bd2943b874815cf15da7a2e359c269f2",
+   "checks.json": "sha256:83d52fcfd0b9bf997b3d467cb51cce0bfa88b01c2ead065133a013a080ff7326",
+   "calls.jsonl": "sha256:587fbe44ed7b5ad30b55b1912cfee4ae38570c8ebef07bc6cc95e789cb33e2af",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

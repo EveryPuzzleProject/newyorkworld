@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:1fed45ceb477170b4fbad345c0a3c7e749a81401c6f1f2ef8facf6fe01eb7372",
+  "s2-leaf0000": "sha256:39bd5890efb44ac4f1fdb262f32377878889d9dff26d7f7162e376d894b67153"
+ },
+ "tokens": 2729150,
+ "seconds": 260.5,
+ "made": "2026-12-11T22:50:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2480146cb84b97391b8dc37d05dad741215c1e996e8698874fc31518fdad7c3e",
+ "doubts": "sha256:33296374855f921b5aaaffbeecba9f1212dba6b1751bc20e8f328dc52fc0b1f1",
+ "notes": "# Notes\n\nGRID: 17x17 (diamond: rows of 1,3,5,...,17,...,3,1 squares), counted on leaf0000 and matched by the key.\nNUMBER: 46 (printed \"Nº46\" beside the grid, not inside it; the centre is a five-square black cross, written `#`).\n\nKey used: s2-leaf0000.jpg: \"Solution of Last Week's Cross-Word Puzzle.\" (bottom right). Its outline (17x17 diamond with a five-square black cross in the centre) matches this puzzle; the other figure on that page is No. 47 (Thanksgiving), unsolved.\n\nForm: a \"two-in-one\" puzzle. A heavy-ruled inner diamond (squares with |r-9|+|c-9| <= 4, rows 5-13) is set inside an outer diamond. Words end at the heavy rules, not at black squares, and the two halves have separate clue lists (\"THE OUTER DIAMOND\", numbers 1-52; \"THE INNER DIAMOND\", numbers 1-24), so printed numbers repeat (e.g. two 2-3 clues). Modern numbering here was computed by a script that treats the heavy rules as word ends (checked with work/check.py). Under plain xd numbering the rows would run together; see the `shape` doubt.\n\nSingle letters belonging to no word on one axis: r1c9 V, r17c9 T, r9c1 L, r9c17 T (outer), r5c9 F, r13c9 T (inner). Every word of two or more letters has a printed clue.\n\nKey misprint suspected: r8c3 prints O (WORM) though \"Not cold.\" / \"To torment.\" want A (WARM / TAUNT); written as printed, doubted.\n\nHard to read: the clue lists are badly worn; most label numbers are blotted, so ^Printed pairs were taken from the diagram's end-square numbers and doubted. Clue words \"Loam\", \"Suds\", \"Noisy\" are uncertain. Byline is the sentence in the paragraph below the puzzle; Author is Edward Thimme.\n\nNo letters are printed in the blank grid.\n\nSELF-CHECK: 68 slots (34 across, 34 down), 68 clues (34 A, 34 D); every answer matches its slot length and letters; clue numbers match the bar-aware numbering; 0 mismatches.\n",
+ "usage": {
+  "input": 52,
+  "output": 26779,
+  "cache_write": 98824,
+  "cache_read": 2603495
+ },
+ "dollars": 1.5506,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

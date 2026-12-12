@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:fb38b5f2feffd3ce28f4ff6eabbb08f5420942e53ff6b35ade9501e40f5bc7d6",
+  "s2-leaf0000": "sha256:5092ab80066bc5090fa8cac4fd42f00d9c8cf77625be0a66dc241306a5596b91"
+ },
+ "tokens": 2114741,
+ "seconds": 219.7,
+ "made": "2026-12-11T22:55:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f3dfcbd359f75846739fa66e2232db56746af39be7df6d42b074e188c5dbcc28",
+ "doubts": "sha256:cab637cf3b97ae0f3a0fd0e765477eb422a012c1dfc8de52b5f1f9fa2fd3f8ba",
+ "notes": "# Notes\n\nGRID: 21x11 (across by down). Two diamonds (each 9 wide, 11 tall) joined by the middle row, which runs the full 21 squares (one square left of the left diamond, one between the diamonds, one right of the right diamond). 105 letter squares.\n\nNUMBER: none (the centre panels are two shaded crosses in each diamond with nothing printed in them; written as `_`).\n\nKey used: s2-leaf0000.jpg: \"Solution to last week's cross-word puzzle.\" (Minneapolis Journal, Dec 13, 1914; same two-diamond outline with crosses as this puzzle on Dec 6, 1914).\n\n- Title is the heading \"Cross-Word Puzzle\"; no credit line printed, so no Byline/Author.\n- No special squares, no letters printed in the blank grid.\n- Every word in the grid has a clue (49 slots, 49 clues). Single squares in columns 1, 6, 11, 16, 21 of the middle row are crossed by no down word.\n- Printed labels: in this typeface 3 and 8 look nearly alike; labels with a 3 that prints like 8 are written as the grid's numbers and listed in doubts. Several first numbers in the second clue column are faint at the column edge.\n- 26-56 \"A number\" (ONE) looks misprinted: ONE ends in the square labelled 50 (shared with 22-50 ATE, as 40 is shared by 4-40 and 8-40).\n- The key's A in WAG has a blot over it.\n- Modern numbering computed with a small script (work/build.py) over the grid.\n\nSELF-CHECK: script over out.xd: grid 11 rows x 21, all rows equal length; 25 across + 24 down = 49 slots, 49 clues; every clue number matches a computed start square in its direction; every answer's length matches its slot (answers taken from the grid).\n",
+ "usage": {
+  "input": 42,
+  "output": 22482,
+  "cache_write": 94696,
+  "cache_read": 1997521
+ },
+ "dollars": 1.3228,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

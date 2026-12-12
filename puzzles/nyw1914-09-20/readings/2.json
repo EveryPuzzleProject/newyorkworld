@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:b0672be13dc10b7d0213197bbf8861625e262fb180cb31c6ff9bf1e83e55e23a",
+  "s2-leaf0000": "sha256:1ca1c27c7864c0f960a767a0f6e72e8ec783c06b417d7db4b17af2b558075c68"
+ },
+ "tokens": 3880425,
+ "seconds": 285.1,
+ "made": "2026-12-11T22:27:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:dab0a1e815c5178f8a8320da280d8ee26beed08836ca5ab877101720e92e7305",
+ "doubts": "sha256:c47cad1a0250ea1b0cc84db69a7b3c6e3a17dc79a36c988c61d9641fa1ad1fd5",
+ "notes": "GRID: 21x21 (across by down), counted from the blank figure on leaf0000: five diamonds (each 9 rows of 1,3,5,7,9,7,5,3,1 squares) at top, left, right and bottom, joined by the centre row (row 11, all 21 columns) and the centre column (col 11). Everything else in the rectangle is `_`.\n\nNUMBER: 38 (printed \"No 38\" in large type below left of the figure, not inside it). The middle of the figure is a circle ornament drawn over the crossing of the centre row and column; the squares show through it and are letter squares. Each diamond's centre is a shaded plus of 5 positions with no number; written `_`.\n\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEKS CROSS-WORD PUZZLE No 38\" (bottom middle of the page); its outline matches this figure square for square. The other figure on that page (CROSS-WORD PUZZLES--NO. 39) is the new puzzle, not used.\n\nTitle: the heading \"CROSS-WORD PUZZLES\" printed beside the top diamond (\"CAN YOU SOLVE IT?\" also printed beside the figure). No byline.\n\nClues: one printed list of 78 square-pair labels; split into A/D by direction, modern numbers computed by script (checked). Printed label \"5-3\" for the 5-6 across word (SCENE) looks like a misprint/broken 6. Key prints CONVOCATE for \"One who convokes\" and MATER for \"Greek word meaning mother\"; written as printed. No unclued words. No circled or shaded letter squares; no letters printed in the blank figure.\n\nSELF-CHECK: script over out.xd: grid 21x21, rows equal length; 78 slots, 78 clues (39 A, 39 D); every clue number matches a slot start in modern numbering; every answer equals its slot's letters (length match); no missing or extra slots.\n",
+ "usage": {
+  "input": 76,
+  "output": 29374,
+  "cache_write": 93304,
+  "cache_read": 3757671
+ },
+ "dollars": 1.8058,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

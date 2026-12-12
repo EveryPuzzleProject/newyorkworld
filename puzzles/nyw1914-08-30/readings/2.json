@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0001": "sha256:f76c025e89658823996051ac7bb6cc670aa6e942579baaf9dc1e87914343058b",
+  "s2-leaf0000": "sha256:7146c3af6525fbcff7701faff9e53e922544c0b8c6dfb3f62bf24830f6b1d9dd"
+ },
+ "tokens": 2032639,
+ "seconds": 162.4,
+ "made": "2026-12-11T22:20:29Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:78cb0e0466d963fd7bbad2dea7d7c9478e93c03ae5aa62e722f9e1936c268763",
+ "doubts": "sha256:578fc95c5dfed652bf4cb749d4bdbdb53fcf819f7d5e77757e6d20930267458a",
+ "notes": "GRID: 19x11 (across by down), counted on the puzzle grid on leaf0001: an X-shaped figure; rows step in by one square each side toward the middle (row 6 has 9 squares). Black squares are printed as hatched/checkered blocks; positions outside the stepped outline are `_`.\nNUMBER: 35 (from the heading \"FUN'S CROSS-WORD PUZZLES, NO. 35\"; nothing printed inside the grid).\nKey used: s2-leaf0000_full.jpg: \"Solution to Last Week's Cross-word Puzzle\" (Minneapolis Journal, Sept 6 1914). Its outline (19 wide, 11 rows, same black blocks) matches this puzzle; the other figure there (\"No 36\") is the new blank puzzle.\nNo circled or shaded letter squares; no letters printed in the blank grid. Every grid word has a printed clue (27 across, 31 down).\nPrinted labels: several pairs are misprinted (10-64, 15-68, 11-3, 12-5, 8-36, 9134, 12-47; a leading 5 or 6, or the 4 of 42, is replaced or dropped); written as printed, with doubts. \"9134\" written 9-34.\nHeader: Byline taken from the intro paragraph (\"It was sent in by S. Worcester of ...\"); Author S. Worcester.\nClue D11 (\"A low, strong cart.\") has an ink blot over the r.\nModern numbering checked with a script over the grid.\nSELF-CHECK: script over out.xd: all 58 answers match their slot lengths; clue numbers match grid numbering; 27 across clues = 27 across slots, 31 down clues = 31 down slots. OK.\n",
+ "usage": {
+  "input": 42,
+  "output": 17064,
+  "cache_write": 117432,
+  "cache_read": 1898101
+ },
+ "dollars": 1.3082,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

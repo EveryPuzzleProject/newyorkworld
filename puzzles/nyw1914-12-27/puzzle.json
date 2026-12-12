@@ -1,0 +1,398 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1914-12-27",
+ "publication": "nyw",
+ "issue": "1914-12-27",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1914-12-27",
+   "scan": "milwaukee-sentinel-1914-12-27",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1914_12_27_59.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1914-12-27",
+   "page": "59",
+   "url": "",
+   "how": "printings.tsv: Milwaukee_Sentinel_1914_12_27_59.png is World No. 52 (same first clue and grid as The_Minneapolis_Journal_1914_12_27_35.jpg (same day), No. 52 by the Sentinel's printed No. 48 on 11-29 and one puzzle a week); also printed in minneapolis-journal 1914-12-27"
+  },
+  {
+   "source": "folder:minneapolis-journal-1915-01-03",
+   "scan": "minneapolis-journal-1915-01-03",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_01_03_44.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-01-03",
+   "page": "44",
+   "url": "https://www.newspapers.com/image/810991487/",
+   "how": "links.tsv: The_Minneapolis_Journal_1915_01_03_44.jpg answers The_Minneapolis_Journal_1914_12_27_35.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 52,
+  "date_inferred": "1914-12-27",
+  "number_printed": "",
+  "heading": "FUN'S NEW YEAR CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "diamond with open cross in the middle, about 13 wide, 36 numbered words",
+  "copies": [
+   "Milwaukee_Sentinel_1914_12_27_59.png",
+   "The_Minneapolis_Journal_1914_12_27_35.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1915_01_03_44.jpg",
+  "solution_how": "links.tsv: The_Minneapolis_Journal_1915_01_03_44.jpg answers The_Minneapolis_Journal_1914_12_27_35.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1914-s2"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-11T21:44:27Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 52: grid Milwaukee_Sentinel_1914_12_27_59.png, key The_Minneapolis_Journal_1915_01_03_44.jpg"
+  },
+  {
+   "at": "2026-12-11T23:02:07Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (Agent subagent) (reader)"
+  },
+  {
+   "at": "2026-12-11T23:02:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (Agent subagent) (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-11T23:02:53Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:02:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 28, loose 2, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:02:54Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:02:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:09:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-11T23:10:16Z",
+   "step": "manual",
+   "tool": "by hand (session nyw-rethink-pilot, Claude for the PM)",
+   "says": "trace.json removed so trace runs again. The trace at about 23:02 was blitz drive's settle on the page OCR read whole; the page OCR was then read again in 2x2 tiles (rules/harvest.json ocr.tiles, `blitz world pages`), and the compare/checks/decide at about 23:09:3x re-settled with trace reusing its record, since trace's run-once check does not cover the page OCR record (blitz design/world-run.md). The trace that follows is the first on the tiled OCR. The old trace is kept in blitz-work/runs/read/nyw-1914-s2-attempts/",
+   "recorded": "2026-12-11T23:19:18Z"
+  },
+  {
+   "at": "2026-12-11T23:10:16Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-11T23:10:16Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 20, loose 7, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-11T23:10:16Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-11T23:10:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 10 clue(s): A22, A22^Printed, A24, A24^Printed, D10, D10^Printed, D11, D11^Printed, D23, D23^Printed",
+   "clue:D21^Printed: reading 1 proposes '26-23' be corrected to '26-33' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D7^Printed: reading 1 proposes '7-28' be corrected to '7-29' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D21^Printed",
+    "printed": "26-23",
+    "meant": "26-33",
+    "by": "reading 1",
+    "why": "misprint? the word runs from square 26 down to square 33 (MICE); 23 is at the end of CROP/TAP",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D7^Printed",
+    "printed": "7-28",
+    "meant": "7-29",
+    "by": "reading 1",
+    "why": "misprint? the word runs from square 7 down to square 29 (REMORSE), not 28",
+    "class": "other: '8', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "7-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "7-29",
+    "why": "misprint? the word runs from square 7 down to square 29 (REMORSE), not 28"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "reading": 1,
+    "where": "D21^Printed",
+    "wrote": "26-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-33",
+    "why": "misprint? the word runs from square 26 down to square 33 (MICE); 23 is at the end of CROP/TAP"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 1,
+    "where": "D7",
+    "wrote": "What we should feel when our good resolutions are broken.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "resolution: are broken",
+    "why": "the s of \"resolutions\" is broken, prints like a colon"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 1,
+    "where": "D17",
+    "wrote": "Dreadful.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Dreadful",
+    "why": "final period merges with speckle after the l"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FUN'S NEW YEAR CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD PUZZLE",
+    "why": "heading is in three pieces around the grid (FUN'S / NEW YEAR / CROSS-WORD PUZZLE); order of the pieces chosen left to right"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S NEW YEAR CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD PUZZLE",
+    "why": "heading split around the grid: FUN'S, NEW YEAR below it, CROSS-WORD PUZZLE on the right; reading order uncertain"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "TAP",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "TAG",
+    "why": "misprint? clue says tag but key prints P (crossing CROP); written as the key prints"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 2,
+    "where": "D7",
+    "wrote": "What we should feel when our good resolutions are broken.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "resolution:",
+    "why": "damaged s at line break looks like a colon (tion: )"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 2,
+    "where": "D7^Printed",
+    "wrote": "7-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "7-29",
+    "why": "misprint? word runs between squares 7 and 29"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "reading": 2,
+    "where": "D21^Printed",
+    "wrote": "26-23",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-33",
+    "why": "misprint? word runs between squares 26 and 33"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A22",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "why": "reading 1 proposes '26-23' be corrected to '26-33' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "reading 1 proposes '7-28' be corrected to '7-29' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:74b8b6fae3a3e387dfddf0fead3e305306ed759240b0b48836f8c3ad20f7fe1c",
+  "inputs": {
+   "readings/1.xd": "sha256:95c496897a766823523d483f0f57702ce984849824e7fd1017ecb7f43e49fdac",
+   "readings/1.doubts.tsv": "sha256:264d9ef37b1a3dc7ca4d74580a9f78e128bd8fab42bda87327959494658d4c68",
+   "readings/2.xd": "sha256:95c496897a766823523d483f0f57702ce984849824e7fd1017ecb7f43e49fdac",
+   "readings/2.doubts.tsv": "sha256:f9c55efcff589871ecd1e5f7cdb957b6479612666c4a3656e8ad1b0006e07513",
+   "compare.json": "sha256:31fc729c5095909165fb1af1799b7d6747aa8732c17624dc19b8a45f3e81f3fd",
+   "trace.json": "sha256:58d9507086e45c792ca21476b1545c6294a7de716c53020e1d8733f1aae2e952",
+   "checks.json": "sha256:c549dd3b267780b7edd9723fb93861bb3ee0222705a5769388cdc3c7ce3ab278",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

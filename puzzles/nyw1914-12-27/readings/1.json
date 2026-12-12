@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:827830da745bf4c3df39daca271a419f7170de1f9d7d74606c1626a5c85cd7dc",
+  "s2-leaf0000": "sha256:2e7b59db93aeefd9d5aea62b760e4fd4ad1b85ea4c58c2c23f0035eac0f913ed"
+ },
+ "tokens": 1404400,
+ "seconds": 127.6,
+ "made": "2026-12-11T23:02:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:95c496897a766823523d483f0f57702ce984849824e7fd1017ecb7f43e49fdac",
+ "doubts": "sha256:264d9ef37b1a3dc7ca4d74580a9f78e128bd8fab42bda87327959494658d4c68",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond with a cross-shaped blank centre (rows 5-9); 72 letter squares.\nNUMBER: none (no puzzle number printed in or over the grid; the centre is blank).\nKey used: s2-leaf0000.jpg: \"Solution to last week's cross-wo[rd] puzzle.\" (Minneapolis Journal, Sunday, January 3, 1915; the small filled diamond at the right, beside Paul West's new puzzle). Its outline (13x13 diamond, same cross-shaped centre, same word lengths) matches this puzzle; letters read clearly, no blotted squares.\nThe \"Solution to Last Week's Cross Word Puzzle\" on leaf0000 (X/EMS/CLAUS...) is another puzzle's key and was not used.\nTitle: the heading is printed in pieces around the top of the grid: \"FUN'S\" (left), \"NEW YEAR\" (below it), \"CROSS-WORD PUZZLE\" (right). No byline or credit line printed.\nClue labels: printed as square pairs in one list; converted to A/D with modern numbering, checked by script. Printed pairs kept as ^Printed lines. Two printed pairs look misprinted: 7-28 (word REMORSE runs 7 to 29) and 26-23 (word MICE runs 26 to 33).\nGrid numbers in the blank puzzle: the square at row 10 col 7 carries 35 (prints like 33/35); the clue list says 35-36 for that word (GEEZ).\nD13 (15-23, \"A label, or tag.\") is TAP in the key, read clearly; written as printed.\nNo circled or shaded squares; no starter letters printed in the blank grid. Every grid word has a printed clue.\nSELF-CHECK: script over out.xd: 16 across + 16 down clues = 32 slots (16 A, 16 D); every answer matches its slot length and letters; clue numbers match the grid's modern numbering: all OK.\n",
+ "usage": {
+  "input": 30,
+  "output": 12809,
+  "cache_write": 71861,
+  "cache_read": 1319700
+ },
+ "dollars": 0.8795,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

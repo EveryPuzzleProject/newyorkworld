@@ -1,0 +1,25 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:351f08cc6a99ce9daa3adb45e2f7e67e79f10afeba8b7fc6881bafdba16c7b2c",
+  "s2-leaf0000": "sha256:598442d40709092550e81bee50078c5a73612c41fa33dfe37066588ed7e44b39"
+ },
+ "tokens": 6461306,
+ "seconds": 574.5,
+ "made": "2026-12-11T22:40:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b7e8bb266d52d02e853447c58cddfe88061e263799170e194c23d51f83d7cdc9",
+ "doubts": "sha256:687730314bbd2564b0162980ad315f7d4d55849492bf06b27dd487195d761ca1",
+ "notes": "# Notes: CROSS-WORD PUZZLES--NO. 43. (Minneapolis Journal, 1914-10-25)\n\nGRID: 21x21 (across by down), counted from the grid lines of the orthogonal figure (a stepped diamond, row 1 one square, row 11 21 squares). Only the orthogonal part is in out.xd.\n\nNUMBER: 43 (printed in the title \"CROSS-WORD PUZZLES--NO. 43.\", not in the grid). No byline.\n\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (outline matches: diamond with four diagonal arms and four X-shaped corner pieces; numbers/words match every clue).\n\n## Layout\n- Four shaded crosses (5 squares each) inside the figure: written `#`.\n- Four diagonal arms of squares rotated 45 degrees run from the centre to four X-shaped corner pieces of rotated squares. The arm squares are centred on grid-line crossings, so they do not fit the cells: cells fully under an arm are `_`; the cells on each side of an arm (half arm, half shaded triangle) are `#`.\n- Centre square 93 (r11c11, letter C of DECOCTION / TIERCELET) starts the four diagonal words.\n\n## Diagonal words (not representable in out.xd; shape doubt)\nPrinted label, clue, key letters (read from the key; letters printed rotated):\n- 93-121 A reference volume containing information alphabetically arranged. ~ CYCLOPEDIA (the Y next to the centre is unclear, could be read as T; rest clear)\n- 93-94 The act of comparing. ~ COMPARISON\n- 93-120 One who corrects. ~ CASTIGATOR (the G is smeared)\n- 93-119 Trust. ~ CONFIDENCE\n- TL piece: 101-102 To hold a session. ~ SIT; 103-104 A beverage. ~ CIDER; 101-105 A title. ~ SIR; 105-106 A color. ~ RED; 102-106 An abbreviation for Theodore. ~ TED\n- TR piece: 97-98 Hurry. ~ HASTE; 95-99 Used in baseball. ~ BAT; 95-96 A neck-piece. ~ BOA; 96-100 The goddess of malicious mischief ~ ATE; 99-100 To fasten. ~ TIE\n- BR piece: 107-108 A performance. ~ ACT; 109-110 Esteem. ~ HONOR (H unclear); 111-112 Short for Benjamin. ~ BEN; 111-107 A neck-piece worn by women. ~ BOA; 112-108 Expresses negation. ~ NOT\n- BL piece: 113-114 To put on. ~ DON; 117-113 A boy. ~ LAD; 118-114 A fasten[er?] (printed \"A fasten,\") ~ PIN; 115-116 A silk fabric. ~ SATIN; 117-118 To wrap around. ~ LAP\nLabels in the 93+ list are small and partly smeared; read loosely.\n\n## Other\n- No words without a printed clue in the orthogonal grid; all 78 slots clued; every printed pair names the word's end squares.\n- Unreadable: key square r16c14 (ink blot, `?`; crossing words WE? and ?EA).\n- Clue-label type: 3 and 8 look alike; read by position.\n- Numbering checked with a script (modern numbers computed from the grid).\n\nSELF-CHECK: script over out.xd: 78 slots (39 across, 39 down), 78 clues, every answer length matches its slot, every clue number matches the computed numbering, every printed pair's start square matches the slot's first square; one `?` square.\n",
+ "usage": {
+  "input": 102,
+  "output": 56189,
+  "cache_write": 153432,
+  "cache_read": 6251583
+ },
+ "dollars": 3.1417,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}

@@ -1,0 +1,25 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5 (Agent subagent)",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/1 sha256:77af371a15d5",
+ "pages": {
+  "leaf0000": "sha256:207c6f6862bcfdbc0b86d13227bdbf17a1bbe61ac845317490a47beaa27d03d4",
+  "s2-leaf0000": "sha256:2023cf37bed5cfc8c848854488f044474673828f06656dca1ca917d2486fd500"
+ },
+ "tokens": 1286613,
+ "seconds": 131.9,
+ "made": "2026-12-11T22:29:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1f5ca93b1ee4b6e7c3fe3e86dff6b16d18c39dbb0a475d6aab0091c97bc9c1ec",
+ "doubts": "sha256:167f1fdf169cc48ab640152f7893c9543acdc289a64f6cdc7f00945f2970496c",
+ "notes": "GRID: 13x13 (counted on leaf0000: diamond figure, one square at top (31) and bottom (34), 3-square rows 2 and 12)\nNUMBER: 40 (\"PUZZLE Nº 40\" printed at right of the grid)\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle: (bottom right of the page; outline matches, FUN row and C/M tips)\n- Centre is a cross-shaped double-ruled panel (no number in it), written as `_`: row5 c7, row6 c6-8, row7 c5-9, row8 c6-8, row9 c7.\n- Letters F, U, N are printed in the blank puzzle (row 2, cols 6-8), as a starter word; the downs F-6 and N-7 are labelled by those letters.\n- Word with no printed clue: A2 FUN (row 2 across).\n- Clue labels printed with letters: D2 \"F-6\", D3 \"N-7\" (written as printed).\n- Clue list was partly rubbed/faded: A16 last word, A19 second line, D3 start, D5 middle.\n- Bold label type makes 3 and 8, 2 and 9 hard to tell apart; labels written by the square pairs the words run between where the print allows.\n- Modern numbering checked with a small script (work/num.py).\nSELF-CHECK: script over out.xd: 15 across + 16 down clues = 31; slots 16 across + 16 down = 32 (A2 FUN unclued); every answer length matches its slot; clue numbers match grid numbering. OK.\n",
+ "usage": {
+  "input": 28,
+  "output": 13988,
+  "cache_write": 74677,
+  "cache_read": 1197920
+ },
+ "dollars": 0.8928,
+ "dollars_from": "an Agent subagent in the PM-approved session run (not claude -p): usage summed from its transcript, each assistant message once, priced at Opus 5.5 list ($4 in, $20 out, $5 cache write, $0.20 cache read per M)"
+}
