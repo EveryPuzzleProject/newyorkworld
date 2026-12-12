@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:30Z",
@@ -63,6 +63,378 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 199: grid The_Boston_Globe_1917_10_07_44.jpg, key The_Boston_Globe_1917_10_14_44.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:07Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:08Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:35Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "511 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:40Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 64, loose 37, page only 9; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:40Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:40Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:36Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:36Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 18 clue(s): A31, A31^Printed, A37, A37^Printed, A43, A43^Printed, A47, A47^Printed, A51, A51^Printed, A88, A88^Printed",
+   "clue:D45^Printed: reading 1 proposes '66-22' be corrected to '66-98' (other: '2', other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D84^Printed: reading 1 proposes '132-140' be corrected to '132-149' (other: '0', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D45^Printed",
+    "printed": "66-22",
+    "meant": "66-98",
+    "by": "reading 1",
+    "why": "misprint? word runs between squares 66 and 98",
+    "class": "other: '2', other: '8', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D84^Printed",
+    "printed": "132-140",
+    "meant": "132-149",
+    "by": "reading 1",
+    "why": "misprint? word runs between squares 132 and 149",
+    "class": "other: '0', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D45^Printed",
+    "reading": 1,
+    "where": "D45^Printed",
+    "wrote": "66-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "66-98",
+    "why": "misprint? word runs between squares 66 and 98"
+   },
+   {
+    "value": "clue:D84^Printed",
+    "reading": 1,
+    "where": "D84^Printed",
+    "wrote": "132-140",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "132-149",
+    "why": "misprint? word runs between squares 132 and 149"
+   },
+   {
+    "value": "cell:r11c5",
+    "reading": 1,
+    "where": "cell r11c5",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blot over N and E of NEWTS in the key; partial strokes of E visible"
+   },
+   {
+    "value": "clue:D24",
+    "reading": 1,
+    "where": "D24",
+    "wrote": "To treat with slighting contempt",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To treat with slighting contempt.",
+    "why": "no period visible at end of line; long line, may be lost at column edge"
+   },
+   {
+    "value": "clue:D45^Printed",
+    "reading": 2,
+    "where": "D45^Printed",
+    "wrote": "66-22",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "66-98",
+    "why": "misprint? word SWEAT runs from 66 to 98"
+   },
+   {
+    "value": "clue:D84^Printed",
+    "reading": 2,
+    "where": "D84^Printed",
+    "wrote": "132-140",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "132-149",
+    "why": "misprint? word MAP runs from 132 to 149"
+   },
+   {
+    "value": "clue:D24",
+    "reading": 2,
+    "where": "D24",
+    "wrote": "To treat with slighting contempt",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To treat with slighting contempt.",
+    "why": "no period visible at line end; words nearly run together"
+   },
+   {
+    "value": "cell:r11c5",
+    "reading": 2,
+    "where": "cell r11c5",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "letter in key partly blotted (NEWTS)"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A51",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A51^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A88",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A88^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A94",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A94^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D45^Printed",
+    "why": "reading 1 proposes '66-22' be corrected to '66-98' (other: '2', other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D84^Printed",
+    "why": "reading 1 proposes '132-140' be corrected to '132-149' (other: '0', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r1c15": 12,
+   "r1c16": 13,
+   "r2c2": 14,
+   "r2c6": 15,
+   "r2c8": 16,
+   "r2c12": 17,
+   "r3c1": 18,
+   "r3c3": 19,
+   "r3c7": 20,
+   "r3c11": 21,
+   "r3c17": 22,
+   "r4c1": 23,
+   "r4c2": 24,
+   "r4c4": 25,
+   "r4c8": 26,
+   "r4c10": 27,
+   "r4c16": 28,
+   "r5c1": 29,
+   "r5c3": 30,
+   "r5c6": 31,
+   "r5c9": 32,
+   "r5c14": 33,
+   "r5c15": 34,
+   "r6c1": 35,
+   "r6c5": 36,
+   "r6c7": 37,
+   "r6c13": 38,
+   "r6c15": 39,
+   "r7c1": 40,
+   "r7c4": 41,
+   "r7c6": 42,
+   "r7c10": 43,
+   "r7c12": 44,
+   "r7c14": 45,
+   "r7c16": 46,
+   "r8c3": 47,
+   "r8c8": 48,
+   "r8c12": 49,
+   "r8c15": 50,
+   "r9c2": 51,
+   "r9c13": 52,
+   "r10c1": 53,
+   "r10c3": 54,
+   "r10c6": 55,
+   "r10c8": 56,
+   "r10c10": 57,
+   "r10c12": 58,
+   "r10c17": 59,
+   "r11c1": 60,
+   "r11c2": 61,
+   "r11c4": 62,
+   "r11c7": 63,
+   "r11c10": 64,
+   "r11c11": 65,
+   "r11c16": 66,
+   "r12c1": 67,
+   "r12c3": 68,
+   "r12c7": 69,
+   "r12c9": 70,
+   "r12c15": 71,
+   "r13c1": 72,
+   "r13c4": 73,
+   "r13c6": 74,
+   "r13c12": 75,
+   "r13c14": 76,
+   "r14c1": 77,
+   "r14c4": 78,
+   "r14c5": 79,
+   "r14c10": 80,
+   "r14c13": 81,
+   "r14c16": 82,
+   "r15c3": 83,
+   "r15c9": 84,
+   "r15c11": 85,
+   "r15c15": 86,
+   "r16c2": 87,
+   "r16c8": 88,
+   "r16c10": 89,
+   "r16c12": 90,
+   "r16c16": 91,
+   "r17c1": 92,
+   "r17c7": 93,
+   "r17c13": 94
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:b409bbca6fc24d022c24a5ce3a62cf513fe0a8246d9be8811ac290b61ad7e4e5",
+  "inputs": {
+   "readings/1.xd": "sha256:a084212414cb646c65a2991807214ca130523227b520884506d40afc9f63704a",
+   "readings/1.doubts.tsv": "sha256:513afa0b3156770e4d0ff0d1e5e86725828907378973c657c907b85476455e50",
+   "readings/2.xd": "sha256:a084212414cb646c65a2991807214ca130523227b520884506d40afc9f63704a",
+   "readings/2.doubts.tsv": "sha256:b493bba9c0613c5200ad7da6288dabaa24b8251da95d24e50f35d2db55e92986",
+   "compare.json": "sha256:26821dc05c0b3b56de4af07e9c63efe50c765b4eb84adf2b64254d293f291246",
+   "trace.json": "sha256:69a9c7de07f0c93cc3241a169adb49a6eef47b029dc557d5905b99d71d186c64",
+   "checks.json": "sha256:d55dd19c38c631e8b70604a8ce5f64a7f7a5ef960bdad989923d869f87afd651",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

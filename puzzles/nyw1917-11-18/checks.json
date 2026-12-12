@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:59:43Z",
+ "inputs": {
+  "readings/1.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
+  "readings/2.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
+  "compare.json": "sha256:e4374b726bda15e37f6ae35667cbec6b0c0a3e330aa3de907cd4a8856e29c12d",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:7566b1c7df94b3717a54de242bcc60c6e01af90f8a8386c6581c4a01d96f898b"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "86 clues for 86 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 86 clues for 86 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A personal pronoun.” at A34, D12; “Abbreviation for the name of a State.” at A52, D25; “A man's name.” at D19, D34"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A personal pronoun.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A personal pronoun.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

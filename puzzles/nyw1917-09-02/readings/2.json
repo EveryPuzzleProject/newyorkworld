@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:fbc6ec915bc624961b513cf21a9309a11bc0178de09cde4051e9ae552b0abe97",
+  "s2-leaf0000": "sha256:6e5f120826f28d6b2cfca6a4650fc57145e5d58ed600a0fabf8cc945815104d9"
+ },
+ "tokens": 1982132,
+ "seconds": 158.0,
+ "made": "2026-12-12T08:43:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b6fa17a8d2ba22b7b8bc31631bea107d016f7a5629926edc4a26dd7ae20bbf5f",
+ "doubts": "sha256:8d372736d5b7ab4bdd594d2a0f920ae54ebc3b84a8e46bd9c08dee383856f6e5",
+ "notes": "GRID: 15x14 (15 across by 14 down), 168 letter squares counted from the puzzle grid on leaf0000; every letter square carries a printed number (1-162).\nNUMBER: none\nKey used: s2-leaf0000: ANSWER TO LAST CROSS-WORD PUZZLE (its outline matches this grid square for square; the page's other filled figure, \"SOLUTION TO LAST CROSS-WORD PUZZLE\" on leaf0000, is the previous week's and a different outline).\nSource: Boston Sunday Globe, 1917-09-02 p. 47 (puzzle), 1917-09-09 p. 50 (key). Heading \"CROSS-WORD PUZZLE\"; no byline.\nLayout: grid is not symmetric. In columns 6 and 10 the down runs R6-R14 have no black square between two words; the printed numbers 161 (r10c6) and 162 (r10c10) mark the second word's start (clues 61-97 Talented / 161-152 To make oration; 64-100 Mountain in Thessaly / 162-156 A girl's name). I treated those two squares as down-word starts for numbering (shape doubt).\nPrinted square numbers in the grid with odd glyphs: r3c6 prints \"37\" (31 by position, clue 31-35), r6c6 \"67\" (61), r4c15 \"57\" (51), r11c15 \"127\" (121); r3c4 and r3c13 look like \"80\" and \"88\" (30, 38). Clue labels are as printed in the lists.\nNo clue-less words. No circled or shaded squares. No letters printed in the blank grid.\nModern numbering checked with a script (work/build.py).\nSELF-CHECK: script over out.xd grid: 42 across + 43 down clues = 42 across + 43 down slots (with the two 161/162 breaks); every answer matches its slot length and letters; every clue's printed pair matches the slot's end squares; clue numbers match the grid numbering.\n",
+ "usage": {
+  "input": 40,
+  "output": 16522,
+  "cache_read": 1875820,
+  "cache_write": 89750
+ },
+ "dollars": 1.1545,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a333893837e7d53fe.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:377ccad13e7b034e750a76d61bcb07de5d94caed682c6e558868ddcf5823e311",
+  "s2-leaf0000": "sha256:980d592f191c4fc64ee2690ee86c43b99cf10869e6cea47e525dd888794fb09d"
+ },
+ "tokens": 3893287,
+ "seconds": 264.6,
+ "made": "2026-12-12T08:43:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2253d07c928d20625ac911e21a32ef4c5a7ca70a71fd766645e39a487ea486ce",
+ "doubts": "sha256:7d84a37134a8a45b5473e85105b1e81108ecca9fb86da73fe3fd401b8494e065",
+ "notes": "# Notes\n\nGRID: 19x19 (across by down), counted on the puzzle grid on leaf0000; a symmetric lattice of black squares, no `_` positions.\nNUMBER: none (heading \"CROSS-WORD PUZZLE\", no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" (Boston Globe page of Nov 4, 1917). Its 19x19 outline and black squares match this puzzle's grid square for square (checked by script against black/white cells measured on leaf0000), and its words fit the clues (OPHELIA, ALABAMA, ...). The other grid on that page (\"CROSS-WORD PUZZLE\") is that week's new puzzle; not used. The small filled figure on leaf0000 (\"ANSWER TO LAST WEEK'S CROSS-WORD PUZZLE\") is a different puzzle's key; not used.\n\n- No byline or credit printed. Clues printed as HORIZONTAL then VERTICAL, labeled by printed square pairs.\n- Single isolated letters in the grid (e.g. H at r1c10, L at r4c5) are not words; every word slot (66 across, 66 down) has a printed clue; no unclued words.\n- Key printed at small size (~18 px per square at full resolution); letters read from 5x enlargements. A few key letters faint (see doubts).\n- Some clue labels are blotted (190-191, 89-121, 19-49, 165-166 struck through); all read and matched to the slot whose end squares and answer fit.\n- \"189-10\" is printed with a dot as separator (\"189·10\"); written as 189-10.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- Modern numbering checked with a script.\n\nSELF-CHECK: script over out.xd: grid 19x19 rows equal length; 132 slots (66 A, 66 D), 132 clues, every clue label matches a numbered slot, every answer equals its slot's letters (lengths match); no missing or extra clues.\n",
+ "usage": {
+  "input": 72,
+  "output": 26766,
+  "cache_read": 3765332,
+  "cache_write": 101117
+ },
+ "dollars": 1.7943,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a00fcb4003e81433c.jsonl): every model call's usage, at list prices"
+}

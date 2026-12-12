@@ -2,17 +2,17 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T06:58:36Z",
+ "made": "2026-12-12T08:58:24Z",
  "inputs": {
   "readings/1.xd": "sha256:d1b3abd05cc63c1c28e3a818010218d36d850bdc55b2013163c181668cb152ef",
   "readings/2.xd": "sha256:727909fbde6f22a09c150ddee9166bfb13a5df622e1a9acfe4f28b012214dcbd",
-  "compare.json": "sha256:789147c785df4297a4977cf252e04c9ed028766e03ec9754b1ff752b12eff507",
+  "compare.json": "sha256:b0b8edd4e66b301e8f9d40485d5e5ed02d50d74062d51ee4b9239912f3d65e34",
   "calls.jsonl": null,
   "puzzle.json#pages": "sha256:40d39f56f8d4f2e39ed6b4d254a4a55e67a560bf52ef9b438b6c626826d455e8"
  },
  "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A possessive pronoun.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A possessive pronoun.” at A17, D61"
   },
   {
    "code": "no-clue-inside-clue",

@@ -111,6 +111,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 4 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:58:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 15 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -119,10 +132,10 @@
   "grade": null,
   "held": [],
   "waits": [
-   "clue:D15^Printed: the readings differ (not adjudicated)",
-   "clue:D72^Printed: the readings differ (not adjudicated)",
-   "clue:D90^Printed: the readings differ (not adjudicated)",
-   "clue:D99^Printed: the readings differ (not adjudicated)",
+   "clue:D15^Printed: the readings differ (the text's box is page)",
+   "clue:D72^Printed: the readings differ (the text's box is loose)",
+   "clue:D90^Printed: the readings differ (the text's box is page)",
+   "clue:D99^Printed: the readings differ (the text's box is loose)",
    "clue:D15: reading 1 guessed “[unreadable] be it.” (first word under an ink blot; only \"be it.\" visible)",
    "clue:D15^Printed: reading 1 guessed “7-27” (label entirely under ink blot; word runs between printed squares 7 and 27)",
    "clue:D90^Printed: reading 1 guessed “107-140” (first number under ink blot; word runs between squares 107 and 140)",
@@ -132,7 +145,6 @@
    "clue:D90^Printed: reading 2 guessed “?-140” (first number blotted; word runs 107-140)",
    "clue:D99^Printed: reading 2 guessed “?-138” (numbers blotted; word runs 118-138)",
    "clue:A103: reading 2 guessed “A formed declaration of dissent.” (tiny worn type; word may be formest; sense wants formal)",
-   "check no-text-twice: text twice: “A girl's name.”",
    "no box on the page for 24 clue(s): A22, A22^Printed, A72, A72^Printed, A83, A83^Printed, D6, D6^Printed, D15, D15^Printed, D20, D20^Printed",
    "clue:A103: reading 1 proposes 'formed' be corrected to 'formal' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
@@ -633,19 +645,19 @@
   "waits_on": [
    {
     "value": "clue:D15^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D72^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    },
    {
     "value": "clue:D90^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D99^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    },
    {
     "value": "clue:D15",
@@ -903,9 +915,9 @@
    "readings/1.doubts.tsv": "sha256:217a8954f923d2f7f6d9cd0cfe7fadc4a9f6e8f15f9bfd7c046dce36ef778488",
    "readings/2.xd": "sha256:eda1f77181123b027bfe1516dc9ceb2360ddca4ab6b3c0d3918e3df738b591e7",
    "readings/2.doubts.tsv": "sha256:d1827e1ad854177a83eff44507f5feb40bbba5a458cc9b43366a4d7d7058e76f",
-   "compare.json": "sha256:2d2f164821506b9a5018cc578f27b67c3f80734882debf1a451d86fd6122318c",
+   "compare.json": "sha256:0ad449305c8e7e6b5a02442f658039111eba107eb95cddb7393cc94f4fe7ca8e",
    "trace.json": "sha256:71d61783d233a010514625fb46488eb93d84a5a5b94a2834ae8f4ce81b0d520b",
-   "checks.json": "sha256:2c6337fa329d22f1450ac7367a8c9b4889a5d44283cff4a66d764d84820c111a",
+   "checks.json": "sha256:c3236dfd43155bbf713f7430bd9196255dbf1af45bb0b984de9463c1cfdbaee6",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }

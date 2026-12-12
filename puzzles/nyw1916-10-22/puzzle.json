@@ -111,6 +111,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 7 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:58:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 36 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -119,13 +132,13 @@
   "grade": null,
   "held": [],
   "waits": [
-   "cell:r7c10: the readings differ (not adjudicated)",
-   "clue:D6^Printed: the readings differ (not adjudicated)",
-   "clue:D12: the readings differ (not adjudicated)",
-   "clue:D18^Printed: the readings differ (not adjudicated)",
-   "clue:D43^Printed: the readings differ (not adjudicated)",
-   "clue:D44^Printed: the readings differ (not adjudicated)",
-   "clue:D74^Printed: the readings differ (not adjudicated)",
+   "cell:r7c10: the readings differ (the solution square's box is page)",
+   "clue:D6^Printed: the readings differ (the text's box is page)",
+   "clue:D12: the readings differ (the text's box is page)",
+   "clue:D18^Printed: the readings differ (the text's box is loose)",
+   "clue:D43^Printed: the readings differ (the text's box is page)",
+   "clue:D44^Printed: the readings differ (the text's box is page)",
+   "clue:D74^Printed: the readings differ (the text's box is page)",
    "clue:A67: reading 1 guessed “What the cow chews.” (blurred word looks like 'shows'; answer CUD)",
    "clue:D3: reading 1 guessed “[unreadable]” (line almost blank; only '2' visible)",
    "clue:D3^Printed: reading 1 guessed “2-130” (only '2' visible; TAT runs between squares 2 and 130)",
@@ -151,7 +164,6 @@
    "clue:D74^Printed: reading 2 guessed “113-115” (first number blotted)",
    "check labels-match: 99 clues for 100 slots; no clue for A59",
    "check labels-match^Printed: ^Printed 99 clues for 100 slots; no ^Printed clue for A59",
-   "check no-text-twice: text twice: “A preposition.”",
    "no box on the page for 68 clue(s): A8, A8^Printed, A11, A11^Printed, A13, A13^Printed, A80, A80^Printed, A81, A81^Printed, A82, A82^Printed",
    "clue:A49: reading 1 proposes 'surprise.' be corrected to 'surpass.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:A63^Printed: reading 1 proposes '85-86' be corrected to '87-88' (other: '5', other: '6', other: '7', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
@@ -1334,31 +1346,31 @@
   "waits_on": [
    {
     "value": "cell:r7c10",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the solution square's box is page)"
    },
    {
     "value": "clue:D6^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D12",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D18^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    },
    {
     "value": "clue:D43^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D44^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D74^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:A67",
@@ -1837,9 +1849,9 @@
    "readings/1.doubts.tsv": "sha256:4ea21aae1cc2010da0ce1c1b02b3b7016d956d90dde67f3ad47a5f67d592d964",
    "readings/2.xd": "sha256:9621bd3dedb235d3ed74377a6b61b22a656efc1bb14971003b977a4185b192cf",
    "readings/2.doubts.tsv": "sha256:dd2f998201449e4204436b99199026c27c4ba1056921846f711390de93cc40c8",
-   "compare.json": "sha256:f88a3a1899e6ae30f3b9798c12487f3b410b1dc5c52bd7e55e9eb9a973c501e9",
+   "compare.json": "sha256:37fe4a553a16588c36b54751ae2c1c49ff776aaed4297d08eaa7fb67b0e4fa64",
    "trace.json": "sha256:d74990226bc486186f7edb88ef4308c9a3b69e8e0df6c0851a4e00dc8525b9e1",
-   "checks.json": "sha256:20e82b643fcca62b9d7c7fde51794c61a3e44b194b3c2a2cf7df6e6cdd999c22",
+   "checks.json": "sha256:5537124355f6f71961901f3595de5619769ccb2f7d51d6e10b5e58c6d178a3c8",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }

@@ -60,7 +60,7 @@
  "batches": [
   "nyw-1916"
  ],
- "state": "waiting",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-12T02:57:17Z",
@@ -131,16 +131,34 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:23Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as unsolved",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-12T09:00:09Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1916-11-19 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1916; edition made, manifest held (not-published: the edition of the batch nyw-1916 has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
   "version": "decide/6",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "unsolved",
   "held": [],
-  "waits": [
-   "check no-text-twice: text twice: “Used in baseball.”"
-  ],
+  "waits": [],
   "solved_not_read": [
    "clue:D26^Printed",
    "clue:D30^Printed",
@@ -351,9 +369,78 @@
    "readings/2.doubts.tsv": "sha256:a9936780bef5657b387002ef7e63c306cd62c2250fdd7f381e2e7bcb7a07f21e",
    "compare.json": "sha256:c08442f520089cae3b44d9f9f9ef00a0cb40cb399661ae6bf22d8bb463dc206f",
    "trace.json": "sha256:e92e198543a8b242b62ef677c5c403353bc83aee36e511bd4efa1cc1c26d584c",
-   "checks.json": "sha256:f20774e826e35fc88210701f7eb514f033ab016d0d77daff673ffe1c2bf92879",
+   "checks.json": "sha256:756edc9c0b84414f8a9e2cb87417bcd6f758e9b4b2458e44db6e54782af7489b",
    "calls.jsonl": "sha256:c6e7eedf4de983320cd9053268a388b4199be6c9f3e88e5b277de0a18b623831",
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-12T09:00:09Z",
+  "xdid": "nyw1916-11-19",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "nyw-1916",
+  "xd": "xd/nyw1916-11-19.xd",
+  "xd_sha256": "sha256:e6bcebd484fc8dde594b1700e384d2d6ec6fad6d5d6d3b764b20c13dafd99e69",
+  "xd_fp": "5f8b9d000783",
+  "transcription": "sha256:65ff5c51491507a020130b15f4dfeb509119c967bfb1a20596fe8e2497b618bf",
+  "headers": [
+   {
+    "header": "Title",
+    "value": "FUN's Cross-Word Puzzle",
+    "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+   },
+   {
+    "header": "Copyright",
+    "value": "New York World",
+    "from": "the series (FUN, the New York World's Sunday supplement)"
+   },
+   {
+    "header": "Date",
+    "value": "1916-11-19",
+    "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+   },
+   {
+    "header": "Number",
+    "value": "153",
+    "from": "printings.tsv world_no (the World's series number)"
+   },
+   {
+    "header": "Description",
+    "value": "Rectangle 12 wide x ~13 tall, numbered 1-108.",
+    "from": "printings.tsv shape (hand-indexed from the page)"
+   },
+   {
+    "header": "Source",
+    "value": "Minneapolis Journal, 1916-11-26, p. 35",
+    "from": "puzzle.json pages: the grid page (pages/The_Minneapolis_Journal_1916_11_26_35.jpg)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "Minneapolis Journal, 1916-12-10, p. 13",
+    "from": "puzzle.json pages: the solution page (pages/The_Minneapolis_Journal_1916_12_10_13.jpg)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/nyw1916-11-19.xd",
+   "sha256": "e6bcebd484fc8dde594b1700e384d2d6ec6fad6d5d6d3b764b20c13dafd99e69",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch nyw-1916 has not been published",
+   "updated_at": "2026-12-12"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g062d10b",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "unsolved"
  }
 }

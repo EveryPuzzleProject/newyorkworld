@@ -56,7 +56,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:25Z",
@@ -64,6 +64,421 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 183: grid New_Orleans_States_1917_07_01_40.jpg, key The_Tacoma_Daily_Ledger_1917_07_22_37.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:50Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:50Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:42Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "300 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:44Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 46, loose 14, page only 4; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:44Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:59:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A49: the readings differ (the text's box is loose)",
+   "no box on the page for 8 clue(s): A1, A1^Printed, D11, D11^Printed, D13, D13^Printed, D27, D27^Printed",
+   "clue:D11^Printed: reading 1 proposes '12-14' be corrected to '12-44' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D9^Printed: reading 1 proposes '0-28' be corrected to '10-28' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D25^Printed",
+   "clue:D27",
+   "clue:D52",
+   "clue:D53",
+   "header:Byline",
+   "header:Title"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D11^Printed",
+    "printed": "12-14",
+    "meant": "12-44",
+    "by": "reading 1",
+    "why": "misprint? the word runs between squares 12 and 44",
+    "class": "other: '1', other: '4'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D9^Printed",
+    "printed": "0-28",
+    "meant": "10-28",
+    "by": "reading 1",
+    "why": "misprint? leading 1 not printed; the word runs between squares 10 and 28",
+    "class": "other: '1'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A49"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D9^Printed",
+    "reading": 1,
+    "where": "D9^Printed",
+    "wrote": "0-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "10-28",
+    "why": "misprint? leading 1 not printed; the word runs between squares 10 and 28"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 1,
+    "where": "D11^Printed",
+    "wrote": "12-14",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "12-44",
+    "why": "misprint? the word runs between squares 12 and 44"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 1,
+    "where": "D25^Printed",
+    "wrote": "35-61",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "38-61",
+    "why": "second digit of first number blotted; only 3 legible; the word runs between 35 and 61"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE--CAN YOU SOLVE IT?",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "FUN'S CROSS-WORD PUZZLE--CAN YOU SOLVE IT",
+    "why": "question mark cut off at the page edge, only a trace"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "H. F. CLAPP, No. 760 Glenwood Avenue, Williamsport, Pa., is the author of this week's Cross-Word Puzzle.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"author\" cut at page edge; only \"auth\" visible"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 1,
+    "where": "D52",
+    "wrote": "Abbreviation for a point of the compass.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"the\" cut at page edge; only \"t\" visible"
+   },
+   {
+    "value": "clue:D53",
+    "reading": 1,
+    "where": "D53",
+    "wrote": "Abbreviation for Protestant Episcopal.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"Protestant\" cut at page edge; \"Protesta\" visible"
+   },
+   {
+    "value": "clue:D27",
+    "reading": 1,
+    "where": "D27",
+    "wrote": "A large body of water.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A large body of wate",
+    "why": "faint print; final r and period barely visible"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 1,
+    "where": "A49",
+    "wrote": "A wooden pin,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A wooden pin.",
+    "why": "smudged end mark looks like a comma"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE--CAN YOU SOLVE IT?",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "FUN'S CROSS-WORD PUZZLE--CAN YOU SOLVE IT",
+    "why": "last character after IT cut off at the scan's right edge; only a sliver shows"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "H. F. CLAPP, No. 760 Glenwood Avenue, Williamsport, Pa., is the author of this week's Cross-Word Puzzle.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'author' cut at the scan's right edge after 'auth'"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "reading": 2,
+    "where": "D9^Printed",
+    "wrote": "0-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "10-28",
+    "why": "leading digit missing/faded; word runs between squares 10 and 28"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 2,
+    "where": "D11^Printed",
+    "wrote": "12-14",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "12-44",
+    "why": "misprint?: word runs between squares 12 and 44"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 2,
+    "where": "D25^Printed",
+    "wrote": "35-61",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second digit of first number blotted; only '3' visible; word runs 35-61"
+   },
+   {
+    "value": "clue:D27",
+    "reading": 2,
+    "where": "D27",
+    "wrote": "A large body of water.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'r.' cut at the scan's right edge after 'wate'"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 2,
+    "where": "D52",
+    "wrote": "Abbreviation for a point of the compass.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'he' of 'the' cut at the scan's right edge; only 't' shows"
+   },
+   {
+    "value": "clue:D53",
+    "reading": 2,
+    "where": "D53",
+    "wrote": "Abbreviation for Protestant Episcopal.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'nt' of 'Protestant' cut at the scan's right edge; 'Protesta' shows"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "A preposition",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A preposition.",
+    "why": "no period visible after 'preposition'"
+   },
+   {
+    "value": "clue:A46",
+    "reading": 2,
+    "where": "A46",
+    "wrote": "A meadow.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A' meadow.",
+    "why": "a speck after 'A' looks like an apostrophe; taken as a blot"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A49",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:A1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "reading 1 proposes '12-14' be corrected to '12-44' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "reading 1 proposes '0-28' be corrected to '10-28' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r2c1": 12,
+   "r2c7": 13,
+   "r2c9": 14,
+   "r3c1": 15,
+   "r3c6": 16,
+   "r3c8": 17,
+   "r3c10": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c11": 21,
+   "r5c1": 22,
+   "r5c4": 23,
+   "r5c6": 24,
+   "r5c10": 25,
+   "r5c12": 26,
+   "r6c3": 27,
+   "r6c5": 28,
+   "r6c9": 29,
+   "r6c11": 30,
+   "r7c2": 31,
+   "r7c8": 32,
+   "r8c1": 33,
+   "r8c3": 34,
+   "r8c7": 35,
+   "r8c9": 36,
+   "r8c13": 37,
+   "r9c1": 38,
+   "r9c2": 39,
+   "r9c6": 40,
+   "r9c8": 41,
+   "r9c12": 42,
+   "r10c1": 43,
+   "r10c3": 44,
+   "r10c5": 45,
+   "r10c11": 46,
+   "r11c1": 47,
+   "r11c4": 48,
+   "r11c6": 49,
+   "r11c10": 50,
+   "r12c1": 51,
+   "r12c5": 52,
+   "r12c9": 53,
+   "r13c1": 54,
+   "r13c8": 55
+  },
+  "transcription": "sha256:6b82811a1c4affe4ddcb722cc9e3338dc1603a22b29bfb03f1088e53fe169abf",
+  "inputs": {
+   "readings/1.xd": "sha256:16cac2e98539b349d5061d8aae2d40e04973ac16abb5e7e42c84fd14bfa78af1",
+   "readings/1.doubts.tsv": "sha256:32f6471f66fa7186dede5abbdf60ffa13e77b00eda9ecb4acd9a5c9e4c55556c",
+   "readings/2.xd": "sha256:b7efb415a9d18f6674d02c2ff95d314eeec99e0596fe49211afe65a7e21ee642",
+   "readings/2.doubts.tsv": "sha256:5776b407d20769f26ab8b03a14d9af7450c26c2879ff337e98bd83a5067076e5",
+   "compare.json": "sha256:eca559b8a2bebcf33c4b8e1906fe502b81180dd904030762523aa45f3995357a",
+   "trace.json": "sha256:f2c90ed870c1ac87ca83f451e486b23e454369cd2ef29a69db96829c8d7b869d",
+   "checks.json": "sha256:3aa561a551b8a6bc1c87c7c1cb564306d42bb8a1fabf2c0b0436b39ca5d4b38c",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

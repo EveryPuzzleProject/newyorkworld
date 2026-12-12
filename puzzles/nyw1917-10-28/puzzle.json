@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:30Z",
@@ -63,6 +63,412 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 202: grid The_Boston_Globe_1917_10_28_59.jpg, key The_Boston_Globe_1917_11_04_50.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:50Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "626 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 103, loose 27, page only 2; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:55Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:59:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D78: the readings differ (the text's box is loose)",
+   "no box on the page for 4 clue(s): D62, D62^Printed, D84, D84^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r2c19",
+   "cell:r8c7",
+   "clue:D46^Printed",
+   "clue:D53^Printed",
+   "clue:D85^Printed",
+   "clue:D99^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D78"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r8c7",
+    "reading": 1,
+    "where": "cell r8c7",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D",
+    "why": "key letter blurred, bowl reads like D; P from crossing ESPY and clue SAP"
+   },
+   {
+    "value": "clue:D70",
+    "reading": 1,
+    "where": "D70",
+    "wrote": "The top of the head.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The top of the head",
+    "why": "final period very faint"
+   },
+   {
+    "value": "clue:A111",
+    "reading": 1,
+    "where": "A111",
+    "wrote": "Abbreviation for Flora or Florence",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation for Flora or Florence.",
+    "why": "no period visible after 'ence'"
+   },
+   {
+    "value": "clue:D53^Printed",
+    "reading": 1,
+    "where": "D53^Printed",
+    "wrote": "190-191",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1?0-191",
+    "why": "middle digit of first number blotted; square 190 is where BEAST starts"
+   },
+   {
+    "value": "clue:D85^Printed",
+    "reading": 1,
+    "where": "D85^Printed",
+    "wrote": "89-121",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:D99^Printed",
+    "reading": 1,
+    "where": "D99^Printed",
+    "wrote": "165-166",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "6s smudged"
+   },
+   {
+    "value": "clue:D46^Printed",
+    "reading": 1,
+    "where": "D46^Printed",
+    "wrote": "46-60",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "second number partly blotted"
+   },
+   {
+    "value": "cell:r2c19",
+    "reading": 2,
+    "where": "cell r2c19",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "B",
+    "why": "key letter faint, only left stroke and curve visible; DRUMMER fits"
+   },
+   {
+    "value": "cell:r3c19",
+    "reading": 2,
+    "where": "cell r3c19",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter partly broken"
+   },
+   {
+    "value": "cell:r2c17",
+    "reading": 2,
+    "where": "cell r2c17",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter smudged"
+   },
+   {
+    "value": "clue:D53^Printed",
+    "reading": 2,
+    "where": "D53^Printed",
+    "wrote": "190-191",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "180-191",
+    "why": "second digit of first number blotted"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 2,
+    "where": "D25^Printed",
+    "wrote": "19-49",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "13-49",
+    "why": "first number faint"
+   },
+   {
+    "value": "clue:D85^Printed",
+    "reading": 2,
+    "where": "D85^Printed",
+    "wrote": "89-121",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "83-121",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D99^Printed",
+    "reading": 2,
+    "where": "D99^Printed",
+    "wrote": "165-166",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "163-166",
+    "why": "label printed with a stroke through it, digits damaged"
+   },
+   {
+    "value": "clue:D54",
+    "reading": 2,
+    "where": "D54",
+    "wrote": "To fasten with thread and needle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To fasten with thread andneedle.",
+    "why": "space between and/needle very tight"
+   },
+   {
+    "value": "clue:D49",
+    "reading": 2,
+    "where": "D49",
+    "wrote": "A fertile spot in a desert.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "a stroke printed across spot"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D78",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:D62",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D84",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D84^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c10": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r1c14": 10,
+   "r1c15": 11,
+   "r1c16": 12,
+   "r1c17": 13,
+   "r2c1": 14,
+   "r2c3": 15,
+   "r2c9": 16,
+   "r2c11": 17,
+   "r2c13": 18,
+   "r2c19": 19,
+   "r3c1": 20,
+   "r3c2": 21,
+   "r3c4": 22,
+   "r3c8": 23,
+   "r3c14": 24,
+   "r3c18": 25,
+   "r4c1": 26,
+   "r4c3": 27,
+   "r4c9": 28,
+   "r4c17": 29,
+   "r5c1": 30,
+   "r5c6": 31,
+   "r5c8": 32,
+   "r5c11": 33,
+   "r5c12": 34,
+   "r5c14": 35,
+   "r5c16": 36,
+   "r6c1": 37,
+   "r6c5": 38,
+   "r6c7": 39,
+   "r6c12": 40,
+   "r6c13": 41,
+   "r6c15": 42,
+   "r6c17": 43,
+   "r7c1": 44,
+   "r7c4": 45,
+   "r7c9": 46,
+   "r7c11": 47,
+   "r7c18": 48,
+   "r8c3": 49,
+   "r8c5": 50,
+   "r8c9": 51,
+   "r8c13": 52,
+   "r8c17": 53,
+   "r9c2": 54,
+   "r9c4": 55,
+   "r9c7": 56,
+   "r9c8": 57,
+   "r9c11": 58,
+   "r9c12": 59,
+   "r9c15": 60,
+   "r9c16": 61,
+   "r9c18": 62,
+   "r10c1": 63,
+   "r10c16": 64,
+   "r11c2": 65,
+   "r11c5": 66,
+   "r11c7": 67,
+   "r11c9": 68,
+   "r11c11": 69,
+   "r11c13": 70,
+   "r11c15": 71,
+   "r12c1": 72,
+   "r12c5": 73,
+   "r12c6": 74,
+   "r12c9": 75,
+   "r12c13": 76,
+   "r12c14": 77,
+   "r12c19": 78,
+   "r13c1": 79,
+   "r13c2": 80,
+   "r13c4": 81,
+   "r13c8": 82,
+   "r13c11": 83,
+   "r13c12": 84,
+   "r13c18": 85,
+   "r14c1": 86,
+   "r14c3": 87,
+   "r14c5": 88,
+   "r14c12": 89,
+   "r14c17": 90,
+   "r15c1": 91,
+   "r15c8": 92,
+   "r15c9": 93,
+   "r15c11": 94,
+   "r15c16": 95,
+   "r16c1": 96,
+   "r16c5": 97,
+   "r16c9": 98,
+   "r16c10": 99,
+   "r16c15": 100,
+   "r16c17": 101,
+   "r17c1": 102,
+   "r17c4": 103,
+   "r17c6": 104,
+   "r17c8": 105,
+   "r17c14": 106,
+   "r17c16": 107,
+   "r17c18": 108,
+   "r18c3": 109,
+   "r18c7": 110,
+   "r18c9": 111,
+   "r18c13": 112,
+   "r18c17": 113,
+   "r19c2": 114,
+   "r19c12": 115
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:c9500839e67e7959c013e2caf27979a8489c16f499a7b55af68294fe96ba4f20",
+  "inputs": {
+   "readings/1.xd": "sha256:106a15066f6f58ff668dbec7cbe47ac5452a33b9ef72f19eb10eac8303f1c45c",
+   "readings/1.doubts.tsv": "sha256:43229f1346772c19d67a93fbf04e75335e96d9484c18127835e9fe0a2ae32875",
+   "readings/2.xd": "sha256:2253d07c928d20625ac911e21a32ef4c5a7ca70a71fd766645e39a487ea486ce",
+   "readings/2.doubts.tsv": "sha256:7d84a37134a8a45b5473e85105b1e81108ecca9fb86da73fe3fd401b8494e065",
+   "compare.json": "sha256:2d791c0f179c78faef9799b2a2e673dfc78f70dcf01dc9759ccd26d2e673cb82",
+   "trace.json": "sha256:8ad9a746b7225837e55e354ee67cbb2d433086b3f855596dc9ba2e5f615602c2",
+   "checks.json": "sha256:401c6ef1529f59f834eb10589810aa597637357075eef747a98f2b6514f7b019",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

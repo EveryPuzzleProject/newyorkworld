@@ -57,7 +57,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:19Z",
@@ -65,6 +65,422 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 164: grid The_Pittsburgh_Press_1917_02_11_Page_66.jpg, key The_Pittsburgh_Press_1917_02_18_Page_70.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:28Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:29Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:43:36Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "369 values agreed, 24 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:43:38Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 66, loose 16, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:43:38Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:43:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 30 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:29Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "21 values to the adjudicator, 3 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:34Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "21 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:34Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:48:34Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:40Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:41Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r14c15: the readings differ (the solution square's box is page)",
+   "clue:D66: the readings differ (the text's box is loose)",
+   "clue:D66^Printed: the readings differ (the text's box is loose)",
+   "cell:r14c15: reading 1 guessed “?” (key letter mostly faded; only right-hand arcs visible; down word has no printed clue, no across)",
+   "check squares-known: 1 square(s) not read ('?')",
+   "check labels-match: 81 clues for 82 slots; no clue for D66",
+   "check labels-match^Printed: ^Printed 81 clues for 82 slots; no ^Printed clue for D66",
+   "clue:D16^Printed: reading 1 proposes '25-45' be corrected to '35-45' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D32^Printed: reading 1 proposes '47-30' be corrected to '47-80' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r14c15",
+   "cell:r3c15",
+   "clue:A1^Printed"
+  ],
+  "settled_by_model": [
+   "clue:D32^Printed",
+   "clue:D49",
+   "clue:D49^Printed",
+   "clue:D51",
+   "clue:D51^Printed",
+   "clue:D53",
+   "clue:D53^Printed",
+   "clue:D55",
+   "clue:D55^Printed",
+   "clue:D56",
+   "clue:D56^Printed",
+   "clue:D57",
+   "clue:D57^Printed",
+   "clue:D60",
+   "clue:D60^Printed",
+   "clue:D61",
+   "clue:D61^Printed",
+   "clue:D63",
+   "clue:D63^Printed",
+   "clue:D65",
+   "clue:D65^Printed"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D16^Printed",
+    "printed": "25-45",
+    "meant": "35-45",
+    "by": "reading 1",
+    "why": "misprint? word OGRE runs 20-45; first digit worn, 2 or 3",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D32^Printed",
+    "printed": "47-30",
+    "meant": "47-80",
+    "by": "reading 1",
+    "why": "misprint? or 8 read as 3 in worn type; word IMPLY runs 47-80",
+    "class": "other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r14c15",
+   "clue:D66",
+   "clue:D66^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r14c15",
+    "reading": 1,
+    "where": "cell r14c15",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "S or C",
+    "why": "key letter mostly faded; only right-hand arcs visible; down word has no printed clue, no across"
+   },
+   {
+    "value": "cell:r3c15",
+    "reading": 1,
+    "where": "cell r3c15",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter almost invisible (faint stroke); BEAT (To strike with blows) and TOTE (To carry)"
+   },
+   {
+    "value": "cell:r2c15",
+    "reading": 1,
+    "where": "cell r2c15",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key square partly blotted by black ink of neighbouring square"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "reading": 1,
+    "where": "D16^Printed",
+    "wrote": "25-45",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-45",
+    "why": "misprint? word OGRE runs 20-45; first digit worn, 2 or 3"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "reading": 1,
+    "where": "D32^Printed",
+    "wrote": "47-30",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "47-80",
+    "why": "misprint? or 8 read as 3 in worn type; word IMPLY runs 47-80"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "reading": 1,
+    "where": "A1^Printed",
+    "wrote": "1-3",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1-8",
+    "why": "bold worn type, 3 and 8 alike; KOTO runs 1-3"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "H. H. Johnson, No. 203 Bowers st., Jersey City, N. J., is the author of this week's Cross-Word Puzzle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "No. 263",
+    "why": "house number worn"
+   },
+   {
+    "value": "cell:r2c15",
+    "reading": 2,
+    "where": "cell r2c15",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "blot over the square in the key; O mostly visible"
+   },
+   {
+    "value": "cell:r3c15",
+    "reading": 2,
+    "where": "cell r3c15",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "K",
+    "why": "square blotted in the key, only a faint stroke; TOTE (9-32) and BEAT (22-24)"
+   },
+   {
+    "value": "cell:r14c15",
+    "reading": 2,
+    "where": "cell r14c15",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key square partly blotted, only a curved right part visible; TECH (96-120)"
+   },
+   {
+    "value": "clue:A1^Printed",
+    "reading": 2,
+    "where": "A1^Printed",
+    "wrote": "1-3",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-8",
+    "why": "worn type on the second number"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "reading": 2,
+    "where": "D16^Printed",
+    "wrote": "25-45",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-45",
+    "why": "misprint? the word OGRE runs between squares 20 and 45; worn type"
+   },
+   {
+    "value": "clue:D66",
+    "reading": 2,
+    "where": "D66",
+    "wrote": "A tree from which a stain is obobtained.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A tree from which a stain is obtained.",
+    "why": "misprint? printed \"ob-\" at line end then \"obtained.\""
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "H. H. Johnson, No. 203 Bowers st., Jersey City, N. J., is the author of this week's Cross-Word Puzzle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "No. 263",
+    "why": "worn digit in the house number"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Fun's Cross-Word Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross=Word Puzzle",
+    "why": "hyphen printed as a double stroke in the heading"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r14c15",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "clue:D66",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:D66^Printed",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "cell:r14c15",
+    "why": "reading 1 guessed “?” (key letter mostly faded; only right-hand arcs visible; down word has no printed clue, no across)"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "reading 1 proposes '25-45' be corrected to '35-45' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "why": "reading 1 proposes '47-30' be corrected to '47-80' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c6": 4,
+   "r1c8": 5,
+   "r1c10": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c15": 9,
+   "r2c3": 10,
+   "r2c10": 11,
+   "r3c1": 12,
+   "r3c2": 13,
+   "r3c6": 14,
+   "r3c7": 15,
+   "r3c9": 16,
+   "r3c12": 17,
+   "r3c14": 18,
+   "r4c1": 19,
+   "r4c5": 20,
+   "r4c9": 21,
+   "r4c11": 22,
+   "r4c13": 23,
+   "r5c4": 24,
+   "r5c9": 25,
+   "r5c12": 26,
+   "r6c1": 27,
+   "r6c3": 28,
+   "r6c7": 29,
+   "r6c8": 30,
+   "r6c11": 31,
+   "r6c13": 32,
+   "r6c15": 33,
+   "r7c3": 34,
+   "r7c6": 35,
+   "r7c10": 36,
+   "r8c1": 37,
+   "r8c6": 38,
+   "r8c13": 39,
+   "r9c3": 40,
+   "r9c4": 41,
+   "r9c5": 42,
+   "r9c10": 43,
+   "r9c11": 44,
+   "r9c12": 45,
+   "r10c1": 46,
+   "r10c2": 47,
+   "r10c7": 48,
+   "r10c9": 49,
+   "r10c11": 50,
+   "r10c14": 51,
+   "r11c4": 52,
+   "r11c6": 53,
+   "r11c9": 54,
+   "r11c10": 55,
+   "r12c1": 56,
+   "r12c3": 57,
+   "r12c5": 58,
+   "r12c9": 59,
+   "r12c13": 60,
+   "r12c15": 61,
+   "r13c1": 62,
+   "r13c4": 63,
+   "r13c6": 64,
+   "r13c8": 65,
+   "r13c12": 66,
+   "r14c3": 67,
+   "r14c10": 68,
+   "r15c1": 69,
+   "r15c6": 70,
+   "r15c12": 71
+  },
+  "transcription": "sha256:c803e0c5de38b84d39b17e15f5dc76b35d4395e713d93388e86d52946286ea7d",
+  "inputs": {
+   "readings/1.xd": "sha256:7d2989c72cf06d788a308c827102a5f0036bb42b469aeff8c38eb3866219b0ac",
+   "readings/1.doubts.tsv": "sha256:7bb73e0f8d438064f80ff8b6ba9ad45c2131714f6f2006099823164deb379045",
+   "readings/2.xd": "sha256:59556d07fd4f00a01be7577dc0555da80a4479c5b79eacd8d5c7c0c5ad1c7809",
+   "readings/2.doubts.tsv": "sha256:418f9de1def8153f16d77b9141cc1ba58b7b0295ec2ed0155d5ac1693eabe19e",
+   "compare.json": "sha256:3e963107d76c1605ff9c55c391b3ce220c59752e2b79f0f6fcde0e307ba28e40",
+   "trace.json": "sha256:b95dd9f6811322d332644baaec0bae4609cfbc44b1f56bf283747839aad672c8",
+   "checks.json": "sha256:3d1d67363619d8fa955e5a4587f66e0fef176f9d8c98ca6af07dfc2b51d66839",
+   "calls.jsonl": "sha256:5093bb036d32e740173b1a4fca9a3eb84d70c64a5ff31f71329797a572cadb22",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

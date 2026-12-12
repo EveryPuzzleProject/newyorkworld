@@ -57,7 +57,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:24Z",
@@ -65,6 +65,353 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 178: grid The_Boston_Globe_1917_05_13_36.jpg, key The_Boston_Globe_1917_05_27_51.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:45Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:46Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:24Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "503 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 66, loose 39, page only 2; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:29Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:37Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:48:37Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:06Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 4 clue(s): A23, A23^Printed, D91, D91^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r12c1",
+   "cell:r13c17",
+   "cell:r1c6"
+  ],
+  "settled_by_model": [
+   "cell:r12c1",
+   "cell:r14c17"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D91",
+    "printed": "Abbrevation",
+    "meant": "Abbreviation",
+    "by": "reading 1",
+    "why": "misprint? spelling as printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r12c1",
+    "reading": 1,
+    "where": "cell r12c1",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "key letter reads as D (DORK / DARADE); clue says meat, procession: misprint? or heavy-inked P"
+   },
+   {
+    "value": "cell:r14c17",
+    "reading": 1,
+    "where": "cell r14c17",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "key letter looks like D (PD / OPDOSE); clue says pages, resist: misprint? or heavy-inked P"
+   },
+   {
+    "value": "cell:r13c17",
+    "reading": 1,
+    "where": "cell r13c17",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "smudge over the key at this square"
+   },
+   {
+    "value": "clue:D91",
+    "reading": 1,
+    "where": "D91",
+    "wrote": "Abbrevation of a Southwestern State.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation of a Southwestern State.",
+    "why": "misprint? spelling as printed"
+   },
+   {
+    "value": "cell:r12c1",
+    "reading": 2,
+    "where": "cell r12c1",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D",
+    "why": "worn letter in key, bowl reads like D; PORK / PARADE"
+   },
+   {
+    "value": "cell:r14c17",
+    "reading": 2,
+    "where": "cell r14c17",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "blurred letter in key; PP / OPPOSE"
+   },
+   {
+    "value": "cell:r13c17",
+    "reading": 2,
+    "where": "cell r13c17",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faded, smudge beside it in key; OPPOSE"
+   },
+   {
+    "value": "cell:r8c17",
+    "reading": 2,
+    "where": "cell r8c17",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Q",
+    "why": "smudge gives a tail; OLD"
+   },
+   {
+    "value": "cell:r1c6",
+    "reading": 2,
+    "where": "cell r1c6",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blotted in key, partial strokes; HEARTH / HURT"
+   },
+   {
+    "value": "clue:D91",
+    "reading": 2,
+    "where": "D91",
+    "wrote": "Abbrevation of a Southwestern State.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation of a Southwestern State.",
+    "why": "misprint?"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c9": 6,
+   "r1c12": 7,
+   "r1c14": 8,
+   "r1c15": 9,
+   "r1c16": 10,
+   "r1c17": 11,
+   "r2c1": 12,
+   "r2c6": 13,
+   "r2c7": 14,
+   "r2c11": 15,
+   "r2c14": 16,
+   "r3c1": 17,
+   "r3c5": 18,
+   "r3c11": 19,
+   "r3c13": 20,
+   "r3c15": 21,
+   "r4c1": 22,
+   "r4c4": 23,
+   "r4c8": 24,
+   "r4c10": 25,
+   "r4c14": 26,
+   "r4c16": 27,
+   "r5c3": 28,
+   "r5c13": 29,
+   "r5c15": 30,
+   "r6c1": 31,
+   "r6c2": 32,
+   "r6c6": 33,
+   "r6c7": 34,
+   "r6c9": 35,
+   "r6c11": 36,
+   "r6c12": 37,
+   "r6c14": 38,
+   "r6c16": 39,
+   "r7c2": 40,
+   "r7c11": 41,
+   "r8c1": 42,
+   "r8c3": 43,
+   "r8c6": 44,
+   "r8c8": 45,
+   "r8c10": 46,
+   "r8c14": 47,
+   "r8c17": 48,
+   "r9c1": 49,
+   "r9c5": 50,
+   "r9c8": 51,
+   "r9c12": 52,
+   "r9c15": 53,
+   "r10c3": 54,
+   "r10c4": 55,
+   "r10c6": 56,
+   "r10c7": 57,
+   "r10c10": 58,
+   "r10c11": 59,
+   "r10c14": 60,
+   "r11c2": 61,
+   "r11c9": 62,
+   "r11c11": 63,
+   "r11c16": 64,
+   "r12c1": 65,
+   "r12c6": 66,
+   "r12c8": 67,
+   "r12c10": 68,
+   "r12c14": 69,
+   "r12c17": 70,
+   "r13c3": 71,
+   "r13c5": 72,
+   "r13c13": 73,
+   "r14c1": 74,
+   "r14c2": 75,
+   "r14c4": 76,
+   "r14c6": 77,
+   "r14c7": 78,
+   "r14c9": 79,
+   "r14c11": 80,
+   "r14c12": 81,
+   "r14c16": 82,
+   "r15c1": 83,
+   "r15c3": 84,
+   "r15c5": 85,
+   "r15c11": 86,
+   "r15c15": 87,
+   "r16c1": 88,
+   "r16c4": 89,
+   "r16c6": 90,
+   "r16c14": 91,
+   "r17c1": 92,
+   "r17c12": 93
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:e31168e7ff85af36d390d12b99645f1d65e2eb8660c94a64280070ed69e687ee",
+  "inputs": {
+   "readings/1.xd": "sha256:ea7446a756bb8f948c8e46454cdd7d0838c0308cde779a58dc5c0c161ce3b006",
+   "readings/1.doubts.tsv": "sha256:b7d88e5025c8f5d84ca5c52be8847ddee36709fcc0e826955303195c24ea0452",
+   "readings/2.xd": "sha256:20beec7ba7c08e219276e1de2e4c35149e11e90349398dbafccee77e4f7e1a97",
+   "readings/2.doubts.tsv": "sha256:9d7f8ef517e05eed48a9f5c7048d96e667821c255d772e7241183f1f50bbb90f",
+   "compare.json": "sha256:6a2cffd68d449f898d1526acc9d73e93a6e001fe329d4a83ef0a7137fc019a40",
+   "trace.json": "sha256:42e2b0f2a93586c3f4d48e84ecb317a2f3aa0e1c0c4774f2ccc988bfc1b6adb4",
+   "checks.json": "sha256:fd483429bc6ea5bbbe3bde3b0d27184024a808ff9f9c22979f9550d8a59abcef",
+   "calls.jsonl": "sha256:3d28ee188421c2a8145dd3db1f5674f9c4dad491b333f006bfa565c847080918",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

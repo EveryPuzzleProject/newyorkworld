@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T04:43:26Z",
+ "made": "2026-12-12T08:57:22Z",
  "inputs": {
   "readings/1.xd": "sha256:e35b2f0c32912b5e689473acbef0d63edca83b67bbd4a13b096b0fcf39778578",
   "readings/2.xd": "sha256:8f06d3cd6fe23bddd361ad87292ee4e0661a2f83ba28822bcec7daad1baf3667",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:d8644eacb1baf40a654ae20cbafc15bfcd90db8a337a945623ddcbfe70563694"
  },
  "of": "the merge of readings 1 and 2 with the calls (4 differences unsettled: reading 1's value stands in)",
- "passed": 8,
- "failed": 1,
+ "passed": 9,
+ "failed": 0,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A boy's name.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A boy's name.” at A17, D25; “A girl's name.” at A22, D5"
   },
   {
    "code": "no-clue-inside-clue",

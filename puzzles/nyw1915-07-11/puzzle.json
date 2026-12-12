@@ -107,6 +107,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:57:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -115,7 +128,7 @@
   "grade": null,
   "held": [],
   "waits": [
-   "clue:D38: the readings differ (not adjudicated)",
+   "clue:D38: the readings differ (the text's box is loose)",
    "no box on the page for 14 clue(s): A70, A70^Printed, D19, D19^Printed, D28, D28^Printed, D43, D43^Printed, D45, D45^Printed, D62, D62^Printed",
    "clue:A9^Printed: reading 1 proposes '10-12' be corrected to '11-12' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:D19^Printed: reading 1 proposes '20-30' be corrected to '20-31' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
@@ -337,7 +350,7 @@
   "waits_on": [
    {
     "value": "clue:D38",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    },
    {
     "value": "clue:A70",
@@ -508,9 +521,9 @@
    "readings/1.doubts.tsv": "sha256:e84ceaf5c8fa255b5e9f6a1c9b92dd67c849f47f4c14232ea023c782cbc3c3b4",
    "readings/2.xd": "sha256:272d65ee2662fd2ed2502551e9a9d63825e654eb6587021d3114ff57583070b7",
    "readings/2.doubts.tsv": "sha256:604e885648e9d02a104bb24529dfd7ac0487df6186dfc32101756165182028cf",
-   "compare.json": "sha256:408b85946f0761f51e8cb2be51e012d1b467a64e0c4085a3175aa037eada5320",
+   "compare.json": "sha256:227d0e48dd2c380917fea199ee3a689696998ce9a2a3fab5abad0590bb7a81f7",
    "trace.json": "sha256:2d397ac5c2a8984ac5ff14b306b219d61d1210a1a273e86c61f561b8d61ce68d",
-   "checks.json": "sha256:598eb4a65310d6d579be0bdda34b7057b9048eb75aad7a6ec63b4ecf9a2853e6",
+   "checks.json": "sha256:2da7662041a1fee6c3f00aac5919d8a0f86ebdf3d7955ff4fa7e0540bd6801a9",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }

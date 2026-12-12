@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:33Z",
@@ -63,6 +63,367 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 209: grid The_Boston_Globe_1917_12_16_51.jpg, key The_Boston_Globe_1917_12_23_30.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:20Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:46:15Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "357 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:46:18Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 46, loose 33, page only 1; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:46:18Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:46:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:31Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:39Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:39Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:48:39Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:51Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 2 clue(s): A26, A26^Printed",
+   "clue:A61: reading 1 proposes 'coon.' be corrected to 'coop.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D38^Printed: reading 2 proposes '50-53' be corrected to '53-59' (other: '0', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r3c14",
+   "clue:A11"
+  ],
+  "settled_by_model": [
+   "clue:A30"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A61",
+    "printed": "coon.",
+    "meant": "coop.",
+    "by": "reading 1",
+    "why": "misprint? answer PEN; clearly printed coon",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D38^Printed",
+    "printed": "50-53",
+    "meant": "53-59",
+    "by": "reading 2",
+    "why": "misprint? word really runs between squares 53 and 59",
+    "class": "other: '0', other: '3', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r3c14",
+    "reading": 1,
+    "where": "cell r3c14",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key letter blotted, open side unclear; CONE (D20) decides C"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "The odic force of electricity.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "electrici'y",
+    "why": "t of electricity broken in print, only a trace visible"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 1,
+    "where": "A30",
+    "wrote": "20, cwt.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "20 cwt.",
+    "why": "mark after 20 may be a comma or a blot"
+   },
+   {
+    "value": "clue:A53",
+    "reading": 1,
+    "where": "A53",
+    "wrote": "Boy's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To strike quickly.",
+    "why": "two lines labeled 79-80 printed; the first repeats 77-78's clue 'To strike quickly.'; kept Boy's name, which fits SAM"
+   },
+   {
+    "value": "clue:A61",
+    "reading": 1,
+    "where": "A61",
+    "wrote": "A coon.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A coop.",
+    "why": "misprint? answer PEN; clearly printed coon"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "reading": 1,
+    "where": "D38^Printed",
+    "wrote": "50-53",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint: word HP runs between squares 53 and 59, not 50-53"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "The odic force of electricity.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "the t of electricity is broken in the print, only a trace (looks like electrici'y)"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 2,
+    "where": "A30",
+    "wrote": "20 cwt.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "20, cwt.",
+    "why": "a small mark after 20 may be a comma or period, or a smudge"
+   },
+   {
+    "value": "clue:A61",
+    "reading": 2,
+    "where": "A61",
+    "wrote": "A coon.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A coop.",
+    "why": "misprint? answer PEN suggests coop; print clearly reads coon"
+   },
+   {
+    "value": "clue:A53",
+    "reading": 2,
+    "where": "A53",
+    "wrote": "Boy's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "an extra line \"79-80 To strike quickly.\" is printed just before this clue (repeat of 77-78); left out"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "reading": 2,
+    "where": "D38^Printed",
+    "wrote": "50-53",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "53-59",
+    "why": "misprint? word really runs between squares 53 and 59"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "3-20",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-20",
+    "why": "small type; first digit could be read 8"
+   },
+   {
+    "value": "cell:r3c14",
+    "reading": 2,
+    "where": "cell r3c14",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "small key letter, C vs O"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A61",
+    "why": "reading 1 proposes 'coon.' be corrected to 'coop.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "why": "reading 2 proposes '50-53' be corrected to '53-59' (other: '0', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c9": 6,
+   "r1c11": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r2c2": 10,
+   "r2c6": 11,
+   "r2c7": 12,
+   "r2c8": 13,
+   "r2c11": 14,
+   "r3c1": 15,
+   "r3c3": 16,
+   "r3c5": 17,
+   "r3c7": 18,
+   "r3c10": 19,
+   "r3c14": 20,
+   "r4c1": 21,
+   "r4c2": 22,
+   "r4c4": 23,
+   "r4c9": 24,
+   "r4c13": 25,
+   "r5c1": 26,
+   "r5c3": 27,
+   "r5c7": 28,
+   "r5c8": 29,
+   "r5c12": 30,
+   "r6c1": 31,
+   "r6c4": 32,
+   "r6c6": 33,
+   "r6c11": 34,
+   "r7c2": 35,
+   "r7c5": 36,
+   "r7c7": 37,
+   "r7c10": 38,
+   "r8c2": 39,
+   "r8c7": 40,
+   "r8c10": 41,
+   "r9c1": 42,
+   "r9c6": 43,
+   "r9c11": 44,
+   "r9c14": 45,
+   "r10c1": 46,
+   "r10c5": 47,
+   "r10c7": 48,
+   "r10c10": 49,
+   "r10c12": 50,
+   "r11c1": 51,
+   "r11c4": 52,
+   "r11c9": 53,
+   "r11c11": 54,
+   "r11c13": 55,
+   "r12c3": 56,
+   "r12c7": 57,
+   "r12c8": 58,
+   "r12c10": 59,
+   "r12c12": 60,
+   "r13c2": 61,
+   "r13c6": 62,
+   "r13c9": 63,
+   "r13c11": 64,
+   "r13c13": 65,
+   "r14c1": 66,
+   "r14c9": 67
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:7504d18419bec5dc4ab283653bb6eb960130f9c10436182be479c33b476f2bab",
+  "inputs": {
+   "readings/1.xd": "sha256:505ee3ca0d1499e7459782e38f8242057c9e7584a5bdd47c2a8cdc252fcd6dff",
+   "readings/1.doubts.tsv": "sha256:33b0e51505c565182b90687a7358a467da1fc45c7659a7cb01c654dc95ba3ec7",
+   "readings/2.xd": "sha256:97920dd27dbfcbaea30f420781b2fcb63a123b009f9d55e04d4a78aeb20b01ae",
+   "readings/2.doubts.tsv": "sha256:eac881108ab51c0d8cfa123107f6f14259f07b4856a117c7fc7355e82c07c93b",
+   "compare.json": "sha256:7346aede9665459b120c947cbe2ea878457d0d61bae521f300ec584816e25eda",
+   "trace.json": "sha256:72701d92009c3d2ab69c79a15bc813e9b9c92240f18c5ac667fd28b39838bd90",
+   "checks.json": "sha256:2141a239cb92f69a93363d594a0be3de947e85da66e6ecc19db0a50d04bc906f",
+   "calls.jsonl": "sha256:144f53522a64055c69622f22e168b312fb7162831753c74cca832c60c1946459",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

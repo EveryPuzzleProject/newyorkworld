@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-12T02:57:30Z",
@@ -63,6 +63,378 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 200: grid The_Boston_Globe_1917_10_14_44.jpg, key The_Boston_Globe_1917_10_28_59.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:08Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:40Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "566 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:47Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 71, loose 45, page only 4; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: a separate small square (Nos. 149-160) set inside the grid with its own INNER SQUARE clue list; disconnected from the outer figure; reading 2: a separate 4x4 INNER SQUARE puzzle sits inside the central panel of the main figure; written in the same grid with the panel and white frame as _",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: a separate small square (Nos. 149-160) set inside the grid with its own INNER SQUARE clue list; disconnected from the outer figure; reading 2: a separate 4x4 INNER SQUARE puzzle sits inside the central panel of the main figure; written in the same grid with the panel and white frame as _"
+  ],
+  "waits": [
+   "check no-text-twice: text twice: “Abbreviation of a State.”",
+   "no box on the page for 8 clue(s): D20, D20^Printed, D63, D63^Printed, D68, D68^Printed, D91, D91^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r14c7",
+   "cell:r2c12",
+   "cell:r3c10",
+   "cell:r3c11"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r3c10",
+    "reading": 1,
+    "where": "cell r3c10",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter worn, shows only a vertical stroke (I-like); T from STIR / WATT"
+   },
+   {
+    "value": "cell:r3c11",
+    "reading": 1,
+    "where": "cell r3c11",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square smudged, partial vertical stroke; T from TAN / WATT"
+   },
+   {
+    "value": "cell:r2c12",
+    "reading": 1,
+    "where": "cell r2c12",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square smudged by dark blot; partial E visible; ERIN / YE"
+   },
+   {
+    "value": "cell:r14c7",
+    "reading": 1,
+    "where": "cell r14c7",
+    "wrote": "U",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square smudged; U from FUGITIVE / UP"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "central black band and white ring written as _",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "band as #",
+    "why": "central figure is a solid black frame band (not divided into squares) around a white ring and an inner 4x4 square; treated as a panel"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "inner 4x4 square inside the central panel",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "a separate small square (Nos. 149-160) set inside the grid with its own INNER SQUARE clue list; disconnected from the outer figure"
+   },
+   {
+    "value": "clue:A88",
+    "reading": 1,
+    "where": "A88",
+    "wrote": "A tailless amphibian.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "amphibion",
+    "why": "last letters of 'amphibian' faint/blotted in print"
+   },
+   {
+    "value": "cell:r2c12",
+    "reading": 2,
+    "where": "cell r2c12",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "?",
+    "why": "key square blotted; E from ERIN (Ireland) and YE (Plural of thou), faint trace only"
+   },
+   {
+    "value": "cell:r3c10",
+    "reading": 2,
+    "where": "cell r3c10",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "key letter thin, crossbar faint; STIR/WATT fit T"
+   },
+   {
+    "value": "cell:r3c11",
+    "reading": 2,
+    "where": "cell r3c11",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "?",
+    "why": "key square blotted; T from WATT (Electrical unit of power) and TAN"
+   },
+   {
+    "value": "cell:r8c1",
+    "reading": 2,
+    "where": "cell r8c1",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "key letter worn, top bar faint; PART (To separate)"
+   },
+   {
+    "value": "cell:r14c7",
+    "reading": 2,
+    "where": "cell r14c7",
+    "wrote": "U",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "?",
+    "why": "key square partly blotted; FUGITIVE and UP (Aloft)"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "reading": 2,
+    "where": "D3^Printed",
+    "wrote": "4-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "4-31",
+    "why": "last digit broken in print; word runs 4 to 34"
+   },
+   {
+    "value": "clue:A88",
+    "reading": 2,
+    "where": "A88",
+    "wrote": "A tailless amphibian.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "amphibisn",
+    "why": "worn letter a in amphibian"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "inner square",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "a separate 4x4 INNER SQUARE puzzle sits inside the central panel of the main figure; written in the same grid with the panel and white frame as _"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D68",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D68^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D91^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c11": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c16": 10,
+   "r1c17": 11,
+   "r1c18": 12,
+   "r2c1": 13,
+   "r2c4": 14,
+   "r2c9": 15,
+   "r2c10": 16,
+   "r2c12": 17,
+   "r2c15": 18,
+   "r2c17": 19,
+   "r3c3": 20,
+   "r3c8": 21,
+   "r3c11": 22,
+   "r3c13": 23,
+   "r3c16": 24,
+   "r4c2": 25,
+   "r4c7": 26,
+   "r4c12": 27,
+   "r4c14": 28,
+   "r4c17": 29,
+   "r5c1": 30,
+   "r5c6": 31,
+   "r5c15": 32,
+   "r5c18": 33,
+   "r6c1": 34,
+   "r6c5": 35,
+   "r6c14": 36,
+   "r6c16": 37,
+   "r7c1": 38,
+   "r7c4": 39,
+   "r7c14": 40,
+   "r7c15": 41,
+   "r7c17": 42,
+   "r8c3": 43,
+   "r8c8": 44,
+   "r8c9": 45,
+   "r8c10": 46,
+   "r8c11": 47,
+   "r8c14": 48,
+   "r8c16": 49,
+   "r9c2": 50,
+   "r9c8": 51,
+   "r9c14": 52,
+   "r9c17": 53,
+   "r10c2": 54,
+   "r10c8": 55,
+   "r10c14": 56,
+   "r11c1": 57,
+   "r11c3": 58,
+   "r11c8": 59,
+   "r11c14": 60,
+   "r11c18": 61,
+   "r12c1": 62,
+   "r12c2": 63,
+   "r12c4": 64,
+   "r12c14": 65,
+   "r12c17": 66,
+   "r13c1": 67,
+   "r13c3": 68,
+   "r13c16": 69,
+   "r14c1": 70,
+   "r14c4": 71,
+   "r14c6": 72,
+   "r14c7": 73,
+   "r14c8": 74,
+   "r14c9": 75,
+   "r14c10": 76,
+   "r14c11": 77,
+   "r14c12": 78,
+   "r14c15": 79,
+   "r15c2": 80,
+   "r15c5": 81,
+   "r15c7": 82,
+   "r15c14": 83,
+   "r16c1": 84,
+   "r16c3": 85,
+   "r16c6": 86,
+   "r16c8": 87,
+   "r16c13": 88,
+   "r16c18": 89,
+   "r17c1": 90,
+   "r17c2": 91,
+   "r17c4": 92,
+   "r17c7": 93,
+   "r17c9": 94,
+   "r17c12": 95,
+   "r17c17": 96,
+   "r18c1": 97,
+   "r18c5": 98,
+   "r18c11": 99,
+   "r18c16": 100
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:fc252f9b2dd281c5fba5d6c46727502d2eeb48644736074ce7420dafe9348005",
+  "inputs": {
+   "readings/1.xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
+   "readings/1.doubts.tsv": "sha256:d8f91066df4962d719027344c0e53292aadff4bab2f66c84ab95093393d7e2f6",
+   "readings/2.xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
+   "readings/2.doubts.tsv": "sha256:9900093da11fc6deaa50057c90e4e3635cc025974d07d028029c062e55a2a843",
+   "compare.json": "sha256:b9c657ed8912d0712e51ca7e6ae620c60445ad4edb964ae7c71db196154cb464",
+   "trace.json": "sha256:f7aa476b4399fbc99f59e010a7891f44734009e8535108709b0a166489807a9c",
+   "checks.json": "sha256:2ba286b11d5bce6f94e28625c0f4fd5eb72a64a9843c45f70f56b2be1760f63b",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

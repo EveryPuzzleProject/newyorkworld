@@ -1,0 +1,76 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:44:09Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:c0d89615218b6fe1dcbd44e3fe0fa243532f8d75627e7549bd3803bdbf098625",
+  "readings/2.xd": "sha256:d5801c8ec0fc8a87eff1896fa78a80ab04d046792bdbb1728d9c748573c749ff"
+ },
+ "counts": {
+  "values": 463,
+  "agreed": 462,
+  "differ": 1,
+  "agreement": 0.9978,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 289
+   },
+   "clue": {
+    "values": 172,
+    "agreed": 171
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A20",
+   "kind": "clue",
+   "values": {
+    "1": "A prison,",
+    "2": "A prison."
+   },
+   "settled": {
+    "waits": "the adjudicator could not tell"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:927c4279ab6d3225e38e0d471be6dfdf8a48ba7ff36181a82b60480072651219"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 282520,
+  "seconds": 8.2,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 0,
+  "waits": 1,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 644,
+   "cache_read": 244287,
+   "cache_write": 37581
+  },
+  "dollars": 0.2497,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a83226318b7650eec.jsonl): every model call's usage, at list prices"
+ }
+}

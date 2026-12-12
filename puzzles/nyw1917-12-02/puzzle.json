@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-12T02:57:32Z",
@@ -63,6 +63,320 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 207: grid The_Boston_Globe_1917_12_02_45.jpg, key The_Boston_Globe_1917_12_09_47.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:46:07Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "375 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:46:09Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 49, loose 25, page only 0; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:46:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:46:09Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-12T09:00:15Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1917-12-02 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1917; edition made, manifest held (not-published: the edition of the batch nyw-1917 has not been published)",
+   "state": "shipped"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "cell:r6c1",
+   "clue:D9^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A18",
+    "printed": "hight.",
+    "meant": "height.",
+    "by": "reading 2",
+    "why": "misprint? printed \"hight\" (old spelling)",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D9^Printed",
+    "reading": 1,
+    "where": "D9^Printed",
+    "wrote": "10-40",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "10-10",
+    "why": "second number faint; the 4 reads almost like a 1; word runs 10 to 40"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "Abbreviation for Nova Scotia.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation fcr Nova Scotia.",
+    "why": "worn type: o of \"for\" looks like c"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 1,
+    "where": "D57",
+    "wrote": "Abbreviation for arrive.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation fcr arrive.",
+    "why": "worn type: o of \"for\" looks like c"
+   },
+   {
+    "value": "cell:r6c1",
+    "reading": 1,
+    "where": "cell r6c1",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter smudged"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 2,
+    "where": "A25",
+    "wrote": "Abbreviation for Nova Scotia.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation fcr Nova Scotia.",
+    "why": "\"for\" printed with a broken o, looks like \"fcr\""
+   },
+   {
+    "value": "cell:r6c1",
+    "reading": 2,
+    "where": "cell r6c1",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square smudged/scrawled; N fits PEASANT"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 2,
+    "where": "A18",
+    "wrote": "The utmost hight.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The utmost height.",
+    "why": "misprint? printed \"hight\" (old spelling)"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r2c1": 11,
+   "r2c4": 12,
+   "r2c7": 13,
+   "r2c12": 14,
+   "r3c1": 15,
+   "r3c11": 16,
+   "r4c1": 17,
+   "r4c7": 18,
+   "r4c9": 19,
+   "r4c12": 20,
+   "r5c1": 21,
+   "r5c6": 22,
+   "r5c10": 23,
+   "r5c13": 24,
+   "r6c1": 25,
+   "r6c5": 26,
+   "r6c11": 27,
+   "r6c14": 28,
+   "r7c4": 29,
+   "r7c10": 30,
+   "r7c12": 31,
+   "r8c2": 32,
+   "r8c7": 33,
+   "r8c11": 34,
+   "r9c1": 35,
+   "r9c4": 36,
+   "r9c6": 37,
+   "r9c10": 38,
+   "r9c15": 39,
+   "r10c1": 40,
+   "r10c2": 41,
+   "r10c5": 42,
+   "r10c7": 43,
+   "r10c9": 44,
+   "r10c14": 45,
+   "r11c1": 46,
+   "r11c3": 47,
+   "r11c6": 48,
+   "r11c13": 49,
+   "r12c1": 50,
+   "r12c4": 51,
+   "r12c7": 52,
+   "r12c12": 53,
+   "r13c1": 54,
+   "r13c11": 55,
+   "r14c1": 56,
+   "r14c7": 57,
+   "r14c9": 58,
+   "r14c12": 59,
+   "r15c1": 60,
+   "r15c6": 61,
+   "r15c13": 62
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:bfe598461f11c2fa62d1e40e044081c31eefe708288bbc3b12cf5a7bab961592",
+  "inputs": {
+   "readings/1.xd": "sha256:eeef12fe5eb2341af1ca0de3df35fdde66c755313e7b146c22abd59e95753ded",
+   "readings/1.doubts.tsv": "sha256:95c57a3d0c942182b993874b2cceb23e0d3de1cca7b633578636e125bee1695e",
+   "readings/2.xd": "sha256:eeef12fe5eb2341af1ca0de3df35fdde66c755313e7b146c22abd59e95753ded",
+   "readings/2.doubts.tsv": "sha256:619fdf544db3ea0ba0a707f4667d554fae8a6dce9b426c8016078210405a11ad",
+   "compare.json": "sha256:56c0cfeb58683506660c114ffef0cc38f88039f8c752e72d0d01b576c5c7f1b0",
+   "trace.json": "sha256:16c98f0768c25bce0883cc6d2c9badac91fdca9e7077cf281e9b35e5cf37369f",
+   "checks.json": "sha256:ecb4b7b60f04cdb447c30abb2486352e653b1cfa670c0c0137fe715dc597db9c",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-12T09:00:15Z",
+  "xdid": "nyw1917-12-02",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "nyw-1917",
+  "xd": "xd/nyw1917-12-02.xd",
+  "xd_sha256": "sha256:b4a88cc33e5bb9e71854947428b80ec9e731caae8453c507a199c681c9979fa8",
+  "xd_fp": "b460b93bef07",
+  "transcription": "sha256:bfe598461f11c2fa62d1e40e044081c31eefe708288bbc3b12cf5a7bab961592",
+  "headers": [
+   {
+    "header": "Title",
+    "value": "FUN's Cross-Word Puzzle",
+    "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+   },
+   {
+    "header": "Copyright",
+    "value": "New York World",
+    "from": "the series (FUN, the New York World's Sunday supplement)"
+   },
+   {
+    "header": "Date",
+    "value": "1917-12-02",
+    "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+   },
+   {
+    "header": "Number",
+    "value": "207",
+    "from": "printings.tsv world_no (the World's series number)"
+   },
+   {
+    "header": "Description",
+    "value": "Rectangle 13 wide x 15 tall, hand-lettered numbers to 100.",
+    "from": "printings.tsv shape (hand-indexed from the page)"
+   },
+   {
+    "header": "Source",
+    "value": "Boston Globe, 1917-12-02, p. 45",
+    "from": "puzzle.json pages: the grid page (pages/The_Boston_Globe_1917_12_02_45.jpg)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "Boston Globe, 1917-12-09, p. 47",
+    "from": "puzzle.json pages: the solution page (pages/The_Boston_Globe_1917_12_09_47.jpg)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/nyw1917-12-02.xd",
+   "sha256": "b4a88cc33e5bb9e71854947428b80ec9e731caae8453c507a199c681c9979fa8",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch nyw-1917 has not been published",
+   "updated_at": "2026-12-12"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g062d10b",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

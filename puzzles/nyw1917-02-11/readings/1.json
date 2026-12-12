@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:4d1e2bf31536ca9e9908bce4f827454213a0903d743c2b9cf243a06b2428f7db",
+  "s2-leaf0000": "sha256:7168ea0044ae189532d6e493938bb158dd8617591db387f19dc5f398430852e0"
+ },
+ "tokens": 5135632,
+ "seconds": 318.1,
+ "made": "2026-12-12T08:42:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6de666daa9a8d3c8936a0c92421df817c787c32caeb0c85e408a95f0b35f4c0a",
+ "doubts": "sha256:1a14140f772eae0c461601c41e84e0b18914b946c825a8f7d427cd6b743b4d03",
+ "notes": "GRID: 19x19 (across by down), counted on the puzzle grid on leaf0000: 19 columns (1-4, 18-21, 39-42, 56-59 in row 1 with black separators) and 19 rows (1 ... 146).\nNUMBER: none\nKey used: s2-leaf0000: \"Solution to Last Week's Cross-Word Puzzle.\" (outline and black squares match this puzzle's grid square for square; the \"Solution of Last Week's Cross-Word Puzzle\" on leaf0000 is another puzzle's key and was not used.)\n\n- Grid: no circled or shaded letter squares; no ornaments or centre panel. Row 10 col 5 of the blank puzzle carries a small dot; it is an ordinary letter square (A of ALABAMA).\n- Left-column numbers of rows 7-9 are clipped at the page edge in the puzzle grid (read as 85, 86, 88 from the clue list).\n- Key quality: several E's in the key print with a faint bottom bar and look like F (r6c8, r11c18, r15c17), written E from the crossing words and listed as doubts. r3c11 (CAP) is a blot in the key; P is a guess from the clue. r13c11 is printed V where the clues want Y (DEY / ICY); written as printed.\n- Printed pair misprints (word's true end/start in doubts): 135-186 (ACE, 135-136), 18-23 (LEOPARD, 18-33), 42-45 (TANNERS, 42-55), 66-62 (FOX, 66-72), 128-129 for EH (126-129), 180-193 (LIE, 189-193). 74-75 has a smudged hyphen.\n- Clue 76-77 prints \"All orchestra leader's wand.\" (misprint? for \"An\").\n- Byline also says \"The soluttion will be printed next Sunday.\" (not part of the credit line, left out). \"Chistopher\" is as printed.\n- Every grid word has a printed clue.\n- Modern numbering computed with a small script over the grid.\nSELF-CHECK: script over out.xd: 134 slots (70 across, 64 down), 134 clues (70 A, 64 D); every clue number is a slot start in the modern numbering, every answer equals its slot's letters with matching length; no unclued slots. All printed pairs checked against the printed-number positions: 6 mismatches, all listed as doubts.\n",
+ "usage": {
+  "input": 96,
+  "output": 34566,
+  "cache_read": 4994909,
+  "cache_write": 106061
+ },
+ "dollars": 2.221,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a465bbc6ebcecac43.jsonl): every model call's usage, at list prices"
+}

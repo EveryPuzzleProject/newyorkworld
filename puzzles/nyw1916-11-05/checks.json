@@ -2,17 +2,17 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T06:58:27Z",
+ "made": "2026-12-12T08:58:19Z",
  "inputs": {
   "readings/1.xd": "sha256:061c49729f66ee569688ed5a5c556bf97ef88182ed647912f3bc4be2f5423df6",
   "readings/2.xd": "sha256:a9ab49f61b4cd69aff8536e2ea2af227796ab6272aff4475ff61ea96aa916f4c",
-  "compare.json": "sha256:2cc4f24a1bb3cad7c48e8c326733164b7d2c3c2fb987a0891dab85ed5ee6195d",
+  "compare.json": "sha256:bdb09e2dbe5b4bbb258fa293c944b9f30c058b1413dffd7cb145f4c2915c56d3",
   "calls.jsonl": null,
   "puzzle.json#pages": "sha256:85ccf57f79e4a9a8bd22de1d8c8aadadf9f308c80360aa2ed9c396e19f912e4b"
  },
  "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A girl's name.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A girl's name.” at A22, D39, D73; “A negative word.” at A23, A47; “A preposition.” at A56, D64"
   },
   {
    "code": "no-clue-inside-clue",

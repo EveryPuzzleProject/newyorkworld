@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:226c045cb69532490e65afa86c815918f0bf9e3f9bbbd4c19baf1cd8c420c81c",
+  "s2-leaf0000": "sha256:005f0f63b789ddfcdbf830152a45268e9eb89d32e934207ccb5ea84693ca75fc"
+ },
+ "tokens": 2823816,
+ "seconds": 227.3,
+ "made": "2026-12-12T08:42:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6c055a903c504957d164e9ebc6452b39d02d698fb1b44d1dd7e7cb91c40fd698",
+ "doubts": "sha256:3a873e77197050829b246cd91d9818a527d4e8e59d692e36c19a0266fe2ad475",
+ "notes": "# Notes\n\n- Source page: THE BOSTON SUNDAY GLOBE, March 11, 1917, p. 49 (\"CROSS-WORD PUZZLE\"), a reprint of the World's FUN puzzle.\n- GRID: 17x17 (across by down), counted from the grid lines (18 vertical and 18 horizontal rules); symmetric black pattern.\n- NUMBER: none (no puzzle number printed in or over the grid; no centre panel).\n- Key used: s2-leaf0000.jpg: no heading printed over it (filled 17x17 figure set beside the clue list of the new \"CROSS-WORD PUZZLE\" on the Boston Sunday Globe of March 18, 1917, p. 16). Its outline and black squares match this puzzle's grid exactly, and every printed answer fits this puzzle's clues.\n- Byline: none printed. No circled/shaded squares; no letters printed in the blank grid.\n- Clue lists headed HORIZONTAL and VERTICAL, labelled with square pairs; printed numbers are on the squares that start or end a word (112 of them), which a script reproduced.\n- Printed pairs that do not match the squares: 33-41 (REALIST, 39-41), 69-80 (EVER, 59-80), 63-65 (ERIN, 63-85); 101-109 has a blotted digit.\n- Key letters that were hard: r1c2 (COULOMB's O looks like a C), r13c16 (BRUNT's N almost blank in the key).\n- All grid words have printed clues.\n- Modern numbering was checked with a small script.\n\nSELF-CHECK: 17x17 grid, rows equal length; 78 slots, 78 clues (39 across, 39 down); clue labels match the grid's numbering; every answer matches its slot's letters and length.\n",
+ "usage": {
+  "input": 56,
+  "output": 23725,
+  "cache_read": 2712533,
+  "cache_write": 87502
+ },
+ "dollars": 1.4547,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa4fffeeaffd0aac6.jsonl): every model call's usage, at list prices"
+}

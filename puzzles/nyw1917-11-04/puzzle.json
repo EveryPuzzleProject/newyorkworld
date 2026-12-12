@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-12T02:57:31Z",
@@ -63,6 +63,289 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 203: grid The_Boston_Globe_1917_11_04_50.jpg, key The_Boston_Globe_1917_11_11_45.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:13Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:55Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "224 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:57Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 31, loose 9, page only 0; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:57Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:31Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:39Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:39Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:48:39Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:39Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:40Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-12T09:00:15Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: nyw1917-11-04 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1917; edition made, manifest held (not-published: the edition of the batch nyw-1917 has not been published)",
+   "state": "shipped"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "clue:D30^Printed"
+  ],
+  "settled_by_model": [
+   "clue:A24"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A24",
+    "printed": "thap",
+    "meant": "than",
+    "by": "reading 2",
+    "why": "misprint? last letter of \"thap\" is n-shaped with a descender (broken type or p)",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A24",
+    "reading": 1,
+    "where": "A24",
+    "wrote": "One who holds more than one office.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "thap",
+    "why": "broken type: the n of \"than\" prints like a p"
+   },
+   {
+    "value": "clue:D30^Printed",
+    "reading": 1,
+    "where": "D30^Printed",
+    "wrote": "48-62",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "18-62",
+    "why": "first digit of 48 partly blotted; the word runs from square 48"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 1,
+    "where": "D33^Printed",
+    "wrote": "54-60",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "64-60",
+    "why": "worn digits"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 2,
+    "where": "A24",
+    "wrote": "One who holds more thap one office.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One who holds more than one office.",
+    "why": "misprint? last letter of \"thap\" is n-shaped with a descender (broken type or p)"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c3": 1,
+   "r1c5": 2,
+   "r1c6": 3,
+   "r1c8": 4,
+   "r1c11": 5,
+   "r2c3": 6,
+   "r2c4": 7,
+   "r2c10": 8,
+   "r2c12": 9,
+   "r3c1": 10,
+   "r3c2": 11,
+   "r3c5": 12,
+   "r3c7": 13,
+   "r3c9": 14,
+   "r4c1": 15,
+   "r4c4": 16,
+   "r5c1": 17,
+   "r5c13": 18,
+   "r6c1": 19,
+   "r6c4": 20,
+   "r6c12": 21,
+   "r7c3": 22,
+   "r7c11": 23,
+   "r8c2": 24,
+   "r8c4": 25,
+   "r8c10": 26,
+   "r8c12": 27,
+   "r9c1": 28,
+   "r9c9": 29,
+   "r9c11": 30,
+   "r10c2": 31,
+   "r10c6": 32,
+   "r10c8": 33,
+   "r10c10": 34,
+   "r11c5": 35
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:858901a78f70b2e1436b787de60282a8ee70e8343a1c99931861e417446e0c4e",
+  "inputs": {
+   "readings/1.xd": "sha256:8c905d8dd58c0103f7950c0849f43bf9fba877578a21e745d2b3fea80eb0b2de",
+   "readings/1.doubts.tsv": "sha256:fa8a1babba625bb736cb1debac75b467d9e91bdeb3fff5bb3b4e37eaf6a52990",
+   "readings/2.xd": "sha256:f9364a986b3fb11e1aa2fca03878e50f1778f27ffab3b232f3b59b9c507927f7",
+   "readings/2.doubts.tsv": "sha256:445e297acf1c8436ab1010dd9b9389df083576bac6d1049d79541901b1f7b822",
+   "compare.json": "sha256:4825d4365c786fb9867cfc00bcaf55b87463de792f7c3105c9e2796ec0669cd7",
+   "trace.json": "sha256:f4864d4e9308617202862f971ea3db145a94e552cf4e246601c623fe033643af",
+   "checks.json": "sha256:a7d086da2222ffb3e0b7dbc6015b917a4e5cd3877a4b65f0e27cb26a5b4cc9e7",
+   "calls.jsonl": "sha256:e1ac0cd16f77ba7a2e30124116191479ab51b677cfcbfd3ced6f07ff7df421c4",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-12T09:00:14Z",
+  "xdid": "nyw1917-11-04",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "nyw-1917",
+  "xd": "xd/nyw1917-11-04.xd",
+  "xd_sha256": "sha256:356f54b1eb9a84734581782ef2d83b552a1712dff765c1eb513a51afa956ea2d",
+  "xd_fp": "8d148d71b64c",
+  "transcription": "sha256:858901a78f70b2e1436b787de60282a8ee70e8343a1c99931861e417446e0c4e",
+  "headers": [
+   {
+    "header": "Title",
+    "value": "FUN's Cross-Word Puzzle",
+    "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+   },
+   {
+    "header": "Copyright",
+    "value": "New York World",
+    "from": "the series (FUN, the New York World's Sunday supplement)"
+   },
+   {
+    "header": "Date",
+    "value": "1917-11-04",
+    "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+   },
+   {
+    "header": "Number",
+    "value": "203",
+    "from": "printings.tsv world_no (the World's series number)"
+   },
+   {
+    "header": "Description",
+    "value": "Square 15x15.",
+    "from": "printings.tsv shape (hand-indexed from the page)"
+   },
+   {
+    "header": "Source",
+    "value": "Boston Globe, 1917-11-04, p. 50",
+    "from": "puzzle.json pages: the grid page (pages/The_Boston_Globe_1917_11_04_50.jpg)"
+   },
+   {
+    "header": "Solution-Source",
+    "value": "Boston Globe, 1917-11-11, p. 45",
+    "from": "puzzle.json pages: the solution page (pages/The_Boston_Globe_1917_11_11_45.jpg)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/nyw1917-11-04.xd",
+   "sha256": "356f54b1eb9a84734581782ef2d83b552a1712dff765c1eb513a51afa956ea2d",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch nyw-1917 has not been published",
+   "updated_at": "2026-12-12"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g062d10b",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "8d820ad0b83aec4b"
+  },
+  "grade": "clean"
+ }
 }

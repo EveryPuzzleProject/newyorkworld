@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:29adf2e94d2e0562fa72794a8cdc9bbb9b58e3a989f85d11a0c914a881604800",
+  "s2-leaf0000": "sha256:377ccad13e7b034e750a76d61bcb07de5d94caed682c6e558868ddcf5823e311"
+ },
+ "tokens": 3479950,
+ "seconds": 238.5,
+ "made": "2026-12-12T08:43:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9fb17590117d10144453eb91ab3b730cf1d8b687007c002ae6820f9c9b5092c7",
+ "doubts": "sha256:84a5785925c2e4792d205f05d32d31ea8f1a5a89ffa68913de16d758b9ca6c2e",
+ "notes": "# NYW FUN reprint (Boston Sunday Globe, 1917-10-21, p. 58): CROSS-WORD PUZZLE\n\nGRID: 22x17 (across by down), counted from the blank figure: three bands of four crosses/blocks. Upper section rows 1-7, middle section rows 6-12, lower section rows 11-17; the long rows 4, 9 and 14 run the full width with black squares between the pieces (written `#`). Every other position of the rectangle is `_`.\nNUMBER: none (no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: ANSWER TO LAST WEEK'S CROSS-WORD PUZZLE (Boston Sunday Globe 1917-10-28). Its outline matches this figure exactly (three sections, same crosses and black squares). Not used: the large square \"SOLUTION TO CROSS-WORD PUZZLE OF OCT 14\" and the new puzzle on that page.\n\n- Title: \"CROSS-WORD PUZZLE\". No byline or credit printed.\n- The printed numbering restarts in each section (UPPER SECTION, MIDDLE SECTION, LOWER SECTION headings in the clue list), and the lists have no Across/Down headings; directions taken from the grid. Labels were mapped to slots section by section. See the `shape` doubt.\n- Modern numbering computed by a script over the whole grid (checked).\n- Words with no printed clue: none. Single squares at r6c9, r8c9, r10c9, r12c9 and the mirrored c14 squares are only across, no down word.\n- A stray \"1\" printed outside the top-left of the figure (left of the first cross) is not a square.\n- Key prints BAR for 9-19 \"Bleat.\" (written as printed, doubt). Clue 23-24 prints \"To devoir.\" (doubt).\n- No circled or shaded letter squares; no letters printed in the blank grid.\n\nSELF-CHECK: script over out.xd: 62 slots, 62 clues (42 across, 20 down), every answer matches its slot length and letters, clue numbers match the grid numbering, no unclued slots.\n",
+ "usage": {
+  "input": 68,
+  "output": 24849,
+  "cache_read": 3364149,
+  "cache_write": 90884
+ },
+ "dollars": 1.6245,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a55403f6697ca5164.jsonl): every model call's usage, at list prices"
+}

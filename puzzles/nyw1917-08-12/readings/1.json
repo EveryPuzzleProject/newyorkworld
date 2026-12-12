@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:34d97d3b759320eda10bbbc9c4e9b00f1600a7533b7709875b3102366befd2d5",
+  "s2-leaf0000": "sha256:4205f3a80ef8c033eaaf3afc74d74967144fa17f6d1c6ef1681f4f1071dbb09a"
+ },
+ "tokens": 1337233,
+ "seconds": 93.2,
+ "made": "2026-12-12T08:42:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e7a7659d414230f449f8959919e861eea40596be2a839a5f62e9c9eb356ae0a3",
+ "doubts": "sha256:6f9929ae14d4e891ca2aae971a8f404b6d2d4ac0f4225fb71227dbd8adde0b55",
+ "notes": "GRID: 12x12 (12 across by 12 down), square outline with symmetric black squares; no `_` positions.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST CROSS-WORD PUZZLE\" (Boston Sunday Globe, Aug 19 1917, under that week's new puzzle); its outline and black squares match this puzzle's grid exactly.\nTitle is the heading over the grid on leaf0000 (\"CROSS-WORD PUZZLE\"); no credit line printed, so no Author/Byline.\nNo circled or shaded letter squares; no letters printed in the blank grid.\nAll words in the grid have a printed clue (26 horizontal, 28 vertical).\nPrinted label 17-18 (RITES) names square 18, which is the word's third square; the word ends at 19. Written as printed, listed in doubts.\nClue numbers on the left edge of the column are slightly clipped by the column rule but all were legible at full resolution.\nModern numbering computed with a small script (work/build.py) over the grid.\nSELF-CHECK: script check passed: every answer matches its slot's letters and length; modern clue numbers match the grid numbering; 26 across clues = 26 across slots, 28 down clues = 28 down slots.\n",
+ "usage": {
+  "input": 30,
+  "output": 9916,
+  "cache_read": 1261057,
+  "cache_write": 66230
+ },
+ "dollars": 0.7818,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4f583edd84df5018.jsonl): every model call's usage, at list prices"
+}

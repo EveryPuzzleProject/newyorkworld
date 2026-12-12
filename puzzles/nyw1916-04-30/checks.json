@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T06:57:24Z",
+ "made": "2026-12-12T08:57:43Z",
  "inputs": {
   "readings/1.xd": "sha256:4b7a4880fdf6bdb24f9d94340d9e39cbf89fd26c78b3c06da463cfdef9aac9ed",
   "readings/2.xd": "sha256:4b7a4880fdf6bdb24f9d94340d9e39cbf89fd26c78b3c06da463cfdef9aac9ed",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:2a9738ab56db749f289212bc09281685795aea7a49c889a416bcd6233283a98f"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A preposition.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A preposition.” at A27, A31, A42, A55, D11, D44, D94; “Third personal pronoun.” at A29, A56; “Denoting surprise.” at A34, D10, D86; “A conjunction.” at A37, A67, D63, D87"
   },
   {
    "code": "no-clue-inside-clue",

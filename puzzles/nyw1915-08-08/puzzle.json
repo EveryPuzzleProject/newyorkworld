@@ -107,6 +107,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:57:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -115,7 +128,7 @@
   "grade": null,
   "held": [],
   "waits": [
-   "cell:r6c2: the readings differ (not adjudicated)",
+   "cell:r6c2: the readings differ (the solution square's box is page)",
    "cell:r6c2: reading 1 guessed “I” (ink blot covers the key letter; FIORD/FJORD both fit; no crossing word)",
    "no box on the page for 6 clue(s): A1, A1^Printed, D7, D7^Printed, D11, D11^Printed",
    "clue:A25^Printed: reading 1 proposes '89-40' be corrected to '39-40' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
@@ -250,7 +263,7 @@
   "waits_on": [
    {
     "value": "cell:r6c2",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the solution square's box is page)"
    },
    {
     "value": "cell:r6c2",
@@ -318,9 +331,9 @@
    "readings/1.doubts.tsv": "sha256:08e478f1fa9bf0171e427a478d864cb75a5f49d64a70619a0cc9e806c3e08d1d",
    "readings/2.xd": "sha256:6628b27d18ca476513c1a0e9c1eb46236a43bc9e5598887335c1c8775a449963",
    "readings/2.doubts.tsv": "sha256:703f18c880b9db0e4da644b8168bbfd7f28e53211dfc75464c07f4deccb66199",
-   "compare.json": "sha256:52dfe345059c7a5ab928d083b6a6686c7f08a38a731a98dce4310de89283a103",
+   "compare.json": "sha256:4bde75f7a6b788e8ff9dfcbffdc619b0cc5e14840a27de78e49471c1df9189ac",
    "trace.json": "sha256:90099bc91b9b8aac0e19861b8e23824c7db7553730c52526ccb5cc37aafd4d01",
-   "checks.json": "sha256:eff11f7ca286293f6838588741924b9982d4377e72defa3088442c521aa2ad9b",
+   "checks.json": "sha256:97d641ca146fafc8b718725ce618f2d6c0bdc49899fa89ad89046d4dbdc87a33",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }

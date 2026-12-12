@@ -59,7 +59,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:24Z",
@@ -67,6 +67,394 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 177: grid The_Boston_Globe_1917_05_06_68.jpg, key The_Boston_Globe_1917_05_13_36.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:44Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:44Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:21Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "384 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 38, loose 36, page only 5; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:59:02Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:04Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r12c2: the readings differ (the solution square's box is page)",
+   "check labels-match: 79 clues for 80 slots; no clue for D59",
+   "check labels-match^Printed: ^Printed 79 clues for 80 slots; no ^Printed clue for D59",
+   "no box on the page for 10 clue(s): A14, A14^Printed, A16, A16^Printed, D2, D2^Printed, D13, D13^Printed, D65, D65^Printed",
+   "clue:A48^Printed: reading 1 proposes '72-78' be corrected to '72-73' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A60: reading 1 proposes 'grass.' be corrected to 'glass.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D15^Printed: reading 1 proposes '19-18' be corrected to '19-89' (other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r12c2",
+   "clue:D2^Printed",
+   "clue:D7"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A48^Printed",
+    "printed": "72-78",
+    "meant": "72-73",
+    "by": "reading 1",
+    "why": "misprint? PIE runs between squares 72 and 73",
+    "class": "other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A60",
+    "printed": "grass.",
+    "meant": "glass.",
+    "by": "reading 1",
+    "why": "misprint? smalt is a deep blue glass; print clearly shows grass",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D15^Printed",
+    "printed": "19-18",
+    "meant": "19-89",
+    "by": "reading 1",
+    "why": "misprint? HAGIOGRAPHY runs between squares 19 and 89",
+    "class": "other: '1', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r12c2"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r12c2",
+    "reading": 1,
+    "where": "cell r12c2",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "E",
+    "why": "misprint? key prints L; HL is no pronoun (A53) and LIL does not mean recline (D43); HE/LIE expected"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 1,
+    "where": "A48^Printed",
+    "wrote": "72-78",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "72-73",
+    "why": "misprint? PIE runs between squares 72 and 73"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "reading": 1,
+    "where": "D15^Printed",
+    "wrote": "19-18",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "19-89",
+    "why": "misprint? HAGIOGRAPHY runs between squares 19 and 89"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 1,
+    "where": "D2^Printed",
+    "wrote": "2-14",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "2-11",
+    "why": "second number blotted (only 1 and a trace visible); ED runs 2-14"
+   },
+   {
+    "value": "clue:A60",
+    "reading": 1,
+    "where": "A60",
+    "wrote": "A deep blue grass.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A deep blue glass.",
+    "why": "misprint? smalt is a deep blue glass; print clearly shows grass"
+   },
+   {
+    "value": "cell:r12c2",
+    "reading": 2,
+    "where": "cell r12c2",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "L",
+    "why": "key letter badly printed: looks like L with faint traces at top; A53 'A pronoun' (HE) and D43 'To recline' (LIE) need E"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "reading": 2,
+    "where": "A48^Printed",
+    "wrote": "72-78",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "72-73",
+    "why": "misprint?: word PIE runs between squares 72 and 73; last digit looks like 8"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "reading": 2,
+    "where": "D15^Printed",
+    "wrote": "19-18",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "19-89",
+    "why": "misprint?: word HAGIOGRAPHY runs between squares 19 and 89"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "reading": 2,
+    "where": "D2^Printed",
+    "wrote": "2-14",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "2-1?",
+    "why": "second number smudged; ED runs from square 2 to 14"
+   },
+   {
+    "value": "clue:A60",
+    "reading": 2,
+    "where": "A60",
+    "wrote": "A deep blue grass.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A deep blue glass.",
+    "why": "misprint?: answer SMALT is a blue glass; print clearly reads grass"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 2,
+    "where": "D7",
+    "wrote": "Similar.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Simil ar.",
+    "why": "broken type: the l/a is partly missing"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "Abbreviation of gross.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "heavy, blotted type"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r12c2",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "clue:A14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A16",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D65",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D65^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "reading 1 proposes '72-78' be corrected to '72-73' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A60",
+    "why": "reading 1 proposes 'grass.' be corrected to 'glass.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "reading 1 proposes '19-18' be corrected to '19-89' (other: '1', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r2c2": 12,
+   "r2c6": 13,
+   "r2c10": 14,
+   "r3c1": 15,
+   "r3c3": 16,
+   "r3c9": 17,
+   "r3c15": 18,
+   "r4c1": 19,
+   "r4c2": 20,
+   "r4c4": 21,
+   "r4c8": 22,
+   "r4c10": 23,
+   "r4c14": 24,
+   "r5c1": 25,
+   "r5c3": 26,
+   "r5c7": 27,
+   "r5c9": 28,
+   "r5c13": 29,
+   "r6c1": 30,
+   "r6c7": 31,
+   "r6c12": 32,
+   "r7c5": 33,
+   "r7c6": 34,
+   "r7c10": 35,
+   "r7c11": 36,
+   "r8c1": 37,
+   "r8c9": 38,
+   "r9c5": 39,
+   "r9c8": 40,
+   "r9c10": 41,
+   "r10c1": 42,
+   "r10c2": 43,
+   "r10c7": 44,
+   "r10c9": 45,
+   "r10c12": 46,
+   "r10c14": 47,
+   "r11c1": 48,
+   "r11c5": 49,
+   "r11c7": 50,
+   "r11c11": 51,
+   "r11c13": 52,
+   "r12c1": 53,
+   "r12c4": 54,
+   "r12c6": 55,
+   "r12c10": 56,
+   "r12c12": 57,
+   "r12c14": 58,
+   "r13c3": 59,
+   "r13c9": 60,
+   "r13c13": 61,
+   "r14c2": 62,
+   "r14c8": 63,
+   "r14c10": 64,
+   "r14c14": 65,
+   "r15c1": 66,
+   "r15c7": 67,
+   "r15c11": 68
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:d7a64e2ebbad98d18b3dce7c48f72080b0444312ca2e2510ecc02706da30eaee",
+  "inputs": {
+   "readings/1.xd": "sha256:c55d3eb7564806f9e0d93a5d90fd408831d50a06ce7a04b380d76dda7981775e",
+   "readings/1.doubts.tsv": "sha256:cae07c798c7dff97416bf369f44df047f519e9c8a8eb0756cd749f4e50f59483",
+   "readings/2.xd": "sha256:00c740288e27cb878fd7af1d464c2021320923cc9c0a862504443a5d59cd3bae",
+   "readings/2.doubts.tsv": "sha256:260905295fb982a63dd5c05bbfd4ed5348f3e6a28268559546489e09162c19e8",
+   "compare.json": "sha256:3a4903830310ce11c3d62260b0dfa44741eae055ecfbe225c45e7f7ec32536a6",
+   "trace.json": "sha256:1709c1080eb8893e037ac068d0d1c93df8c5f8294ee92066d933a851607393d1",
+   "checks.json": "sha256:4bf8a4d484612b6b5458280bb1984265b15aeaaebf88c0359ce48680a46bce2f",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

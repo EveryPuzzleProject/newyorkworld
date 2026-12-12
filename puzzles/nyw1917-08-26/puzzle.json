@@ -57,7 +57,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:28Z",
@@ -65,6 +65,372 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 193: grid The_Boston_Globe_1917_08_26_43.jpg, key The_Boston_Globe_1917_09_02_47.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:10Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "579 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 86, loose 22, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:27Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A62: reading 1 proposes 'sea.' be corrected to 'see.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A70: reading 2 proposes 'wood.' be corrected to 'wool.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r11c18",
+   "cell:r12c16",
+   "cell:r17c19",
+   "cell:r18c4",
+   "cell:r1c18",
+   "cell:r6c12"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A62",
+    "printed": "sea.",
+    "meant": "see.",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A70",
+    "printed": "wood.",
+    "meant": "wool.",
+    "by": "reading 2",
+    "why": "misprint? (tod is a weight for wool)",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r1c18",
+    "reading": 1,
+    "where": "cell r1c18",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key letter smudged; SSW (7-9 compass point) and SIRE (8-38)"
+   },
+   {
+    "value": "cell:r6c12",
+    "reading": 1,
+    "where": "cell r6c12",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "B",
+    "why": "key letter blurred, looks like B or R; REMAINDER (52-110 Residue)"
+   },
+   {
+    "value": "cell:r10c19",
+    "reading": 1,
+    "where": "cell r10c19",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter faint, first look read F; OH (83-84)"
+   },
+   {
+    "value": "cell:r11c18",
+    "reading": 1,
+    "where": "cell r11c18",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square blotted by ink; TANG (90-93) and NOG (76-93)"
+   },
+   {
+    "value": "cell:r12c16",
+    "reading": 1,
+    "where": "cell r12c16",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "E",
+    "why": "key square partly blotted; LO (98-99) and ALUM (91-112)"
+   },
+   {
+    "value": "cell:r17c19",
+    "reading": 1,
+    "where": "cell r17c19",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "E",
+    "why": "key letter blurred between E and B; SUB (139-140) and BED (140-160)"
+   },
+   {
+    "value": "clue:A62",
+    "reading": 1,
+    "where": "A62",
+    "wrote": "Look, sea.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Look, see.",
+    "why": "misprint?"
+   },
+   {
+    "value": "cell:r6c12",
+    "reading": 2,
+    "where": "cell r6c12",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "B",
+    "why": "key letter smeared, shape between B and R; R fits 52-110 Residue (REMAINDER)"
+   },
+   {
+    "value": "cell:r11c18",
+    "reading": 2,
+    "where": "cell r11c18",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "key square blotted; G fits 90-93 TANG and 76-93 NOG"
+   },
+   {
+    "value": "cell:r12c16",
+    "reading": 2,
+    "where": "cell r12c16",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "E",
+    "why": "key square blotted; L fits 98-99 LO and 91-112 ALUM"
+   },
+   {
+    "value": "cell:r17c19",
+    "reading": 2,
+    "where": "cell r17c19",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "E",
+    "why": "key glyph small, E/B ambiguous; B fits 139-140 SUB and 140-160 BED"
+   },
+   {
+    "value": "cell:r18c4",
+    "reading": 2,
+    "where": "cell r18c4",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square very faint; L fits 141-142 WOOL"
+   },
+   {
+    "value": "clue:A62",
+    "reading": 2,
+    "where": "A62",
+    "wrote": "Look, sea.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Look, see.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A70",
+    "reading": 2,
+    "where": "A70",
+    "wrote": "An old weight for wood.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An old weight for wool.",
+    "why": "misprint? (tod is a weight for wool)"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A62",
+    "why": "reading 1 proposes 'sea.' be corrected to 'see.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A70",
+    "why": "reading 2 proposes 'wood.' be corrected to 'wool.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c6": 4,
+   "r1c10": 5,
+   "r1c14": 6,
+   "r1c17": 7,
+   "r1c18": 8,
+   "r1c19": 9,
+   "r2c1": 10,
+   "r2c6": 11,
+   "r2c7": 12,
+   "r2c9": 13,
+   "r2c11": 14,
+   "r2c13": 15,
+   "r2c16": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c8": 19,
+   "r3c11": 20,
+   "r3c12": 21,
+   "r3c17": 22,
+   "r4c6": 23,
+   "r4c11": 24,
+   "r5c5": 25,
+   "r5c9": 26,
+   "r5c10": 27,
+   "r5c13": 28,
+   "r5c15": 29,
+   "r6c1": 30,
+   "r6c2": 31,
+   "r6c3": 32,
+   "r6c4": 33,
+   "r6c8": 34,
+   "r6c12": 35,
+   "r6c14": 36,
+   "r6c16": 37,
+   "r6c17": 38,
+   "r6c18": 39,
+   "r7c2": 40,
+   "r7c15": 41,
+   "r8c3": 42,
+   "r8c6": 43,
+   "r8c16": 44,
+   "r9c2": 45,
+   "r9c5": 46,
+   "r9c15": 47,
+   "r9c18": 48,
+   "r10c1": 49,
+   "r10c5": 50,
+   "r10c11": 51,
+   "r10c18": 52,
+   "r11c2": 53,
+   "r11c3": 54,
+   "r11c4": 55,
+   "r11c10": 56,
+   "r11c15": 57,
+   "r11c16": 58,
+   "r11c17": 59,
+   "r12c3": 60,
+   "r12c6": 61,
+   "r12c16": 62,
+   "r13c2": 63,
+   "r13c5": 64,
+   "r13c15": 65,
+   "r13c18": 66,
+   "r14c1": 67,
+   "r14c6": 68,
+   "r14c14": 69,
+   "r15c5": 70,
+   "r15c7": 71,
+   "r15c9": 72,
+   "r15c11": 73,
+   "r15c13": 74,
+   "r16c2": 75,
+   "r16c6": 76,
+   "r16c8": 77,
+   "r16c11": 78,
+   "r16c12": 79,
+   "r16c18": 80,
+   "r17c1": 81,
+   "r17c3": 82,
+   "r17c6": 83,
+   "r17c11": 84,
+   "r17c17": 85,
+   "r17c19": 86,
+   "r18c1": 87,
+   "r18c6": 88,
+   "r18c9": 89,
+   "r18c10": 90,
+   "r18c13": 91,
+   "r18c16": 92,
+   "r19c1": 93,
+   "r19c17": 94
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:7ddd3f95f1860e88403e3a6656ffa8b614890e7189ed9c05a11f29fd3916c4ef",
+  "inputs": {
+   "readings/1.xd": "sha256:091cc6e5a05c0c5233028d9f853b0dcb2db3f4b226eefdcf04018cd594fde917",
+   "readings/1.doubts.tsv": "sha256:d9319866ed1f05bde9b50c21ba63a16913ca942ef71947c3a107e743392b5da6",
+   "readings/2.xd": "sha256:091cc6e5a05c0c5233028d9f853b0dcb2db3f4b226eefdcf04018cd594fde917",
+   "readings/2.doubts.tsv": "sha256:8a8643c76cc4d23056a285f24156bbec75a61347cdd6a6f34d1b77657780dd91",
+   "compare.json": "sha256:c344fb70c77a74b074128e7c199469d1e94f61df58325101cdb4f7087fdd198e",
+   "trace.json": "sha256:22357701e27aa837cafc58fbd4d88af9c0df2f90ff12f153f2d0c73d0fa2de8e",
+   "checks.json": "sha256:052445d94466c8cc68c0ed0bd965c43736d58a90f58932433f14f25669c94ab3",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

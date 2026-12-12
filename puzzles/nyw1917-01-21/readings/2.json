@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:f55d13fa381911e6c5fba5f9fc2fdf4ebc71524633058b642a44136b0de5bb53",
+  "s2-leaf0000": "sha256:9a685edb1b30091f45460dc81ad712abdda0ae7ec388b16b3c863a977220f8fb"
+ },
+ "tokens": 1792926,
+ "seconds": 166.6,
+ "made": "2026-12-12T08:42:26Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2853c45981edcea539296bdeaf226e43cdb064eee114da0900475f46e2e8029e",
+ "doubts": "sha256:c34f4143086d8b9dcf93092a8ac3aaf99f93dd62479995626afc5b4777d1ddf8",
+ "notes": "# Notes\n\nGRID: 15x15 (diamond; counted on leaf0000: rows of 1,3,5,7,9,11,13,15,13,11,9,7,5,3,1 positions; 40 words, 20 across, 20 down).\nNUMBER: none (the centre of the figure is a black cross, no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (Minneapolis Journal, Jan. 28, 1917; same diamond outline and black squares as this puzzle's grid; the other figure on that page, \"The Cross Word Puzzle\", is the new puzzle).\n\n- Puzzle page: Minneapolis Journal, Sunday Jan. 21, 1917, \"CROSSWORD PUZZLE\"; no credit line printed, so no Byline/Author.\n- Clue list is printed as one list of square pairs; the clue type is badly worn (faded and streaked). Many final periods cannot be seen; where none was visible none was written, and each such clue is in doubts.tsv. Several printed number pairs are blotted; I wrote the pair that is consistent with the visible traces and the word's end squares, with doubts.\n- The labels of \"The organ of hearing\" (EAR, runs 56-38) and \"Employed\" (USED, runs 58-36) have a first number that could be 56 or 58 in the print; listed as guesses.\n- No special squares, no starter letters, no words without a clue.\n- Modern numbering computed with a small script (work/build.py, work/check.py).\n\nSELF-CHECK: script over out.xd: 40 slots, 40 clues (20 across, 20 down), every clue number matches the grid's modern numbering and every answer matches its slot's letters and length; no mismatches.\n",
+ "usage": {
+  "input": 38,
+  "output": 18447,
+  "cache_read": 1694286,
+  "cache_write": 80155
+ },
+ "dollars": 1.1087,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a1b8d77eb1d06d51f.jsonl): every model call's usage, at list prices"
+}

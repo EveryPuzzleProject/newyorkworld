@@ -58,7 +58,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:23Z",
@@ -66,6 +66,329 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 175: grid The_Boston_Globe_1917_04_22_43.jpg, key The_Boston_Globe_1917_04_29_53.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:41Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:42Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:17Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "487 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:19Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 64, loose 31, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:19Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:59Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 6 clue(s): A3, A3^Printed, D11, D11^Printed, D12, D12^Printed",
+   "clue:D51^Printed: reading 2 proposes '91-137' be corrected to '91-127' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D7^Printed: reading 2 proposes '8-41' be corrected to '8-42' (other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r17c8",
+   "cell:r9c1"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D51^Printed",
+    "printed": "91-137",
+    "meant": "91-127",
+    "by": "reading 2",
+    "why": "misprint? ECLAT runs from square 91 to square 127",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D7^Printed",
+    "printed": "8-41",
+    "meant": "8-42",
+    "by": "reading 2",
+    "why": "misprint? SILL runs from square 8 to square 42; 41 is the next square left",
+    "class": "other: '1', other: '2'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r9c1",
+    "reading": 1,
+    "where": "cell r9c1",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "key letter smeared, crossbar partly blotted"
+   },
+   {
+    "value": "cell:r13c6",
+    "reading": 1,
+    "where": "cell r13c6",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "white blot over the right half of the square in the key"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "reading": 1,
+    "where": "A27^Printed",
+    "wrote": "48-50",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit of 48 faint in print"
+   },
+   {
+    "value": "cell:r9c1",
+    "reading": 2,
+    "where": "cell r9c1",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter blotted, a stroke with part of a crossbar; T makes BOTTLED (D31)"
+   },
+   {
+    "value": "cell:r17c8",
+    "reading": 2,
+    "where": "cell r17c8",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter blotted, only a left vertical stroke visible; L makes PELISSE and SEVERAL"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 2,
+    "where": "D7^Printed",
+    "wrote": "8-41",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-42",
+    "why": "misprint? SILL runs from square 8 to square 42; 41 is the next square left"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "reading": 2,
+    "where": "D51^Printed",
+    "wrote": "91-137",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "91-127",
+    "why": "misprint? ECLAT runs from square 91 to square 127"
+   },
+   {
+    "value": "clue:A20",
+    "reading": 2,
+    "where": "A20",
+    "wrote": "An African beast of burden.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "ink blot over the n of An"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A3^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "why": "reading 2 proposes '91-137' be corrected to '91-127' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "reading 2 proposes '8-41' be corrected to '8-42' (other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c6": 3,
+   "r1c7": 4,
+   "r1c8": 5,
+   "r1c10": 6,
+   "r1c11": 7,
+   "r1c12": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r1c16": 11,
+   "r2c1": 12,
+   "r2c5": 13,
+   "r2c10": 14,
+   "r2c13": 15,
+   "r2c15": 16,
+   "r2c17": 17,
+   "r3c1": 18,
+   "r3c4": 19,
+   "r3c7": 20,
+   "r3c13": 21,
+   "r3c14": 22,
+   "r4c3": 23,
+   "r4c6": 24,
+   "r4c10": 25,
+   "r4c12": 26,
+   "r5c2": 27,
+   "r5c8": 28,
+   "r5c14": 29,
+   "r5c16": 30,
+   "r6c1": 31,
+   "r6c4": 32,
+   "r6c10": 33,
+   "r6c16": 34,
+   "r6c17": 35,
+   "r7c1": 36,
+   "r7c3": 37,
+   "r7c8": 38,
+   "r7c9": 39,
+   "r7c14": 40,
+   "r7c15": 41,
+   "r8c1": 42,
+   "r8c5": 43,
+   "r8c7": 44,
+   "r8c11": 45,
+   "r8c13": 46,
+   "r9c7": 47,
+   "r10c1": 48,
+   "r10c2": 49,
+   "r10c4": 50,
+   "r10c6": 51,
+   "r10c11": 52,
+   "r10c12": 53,
+   "r10c14": 54,
+   "r10c16": 55,
+   "r11c1": 56,
+   "r11c8": 57,
+   "r11c10": 58,
+   "r11c14": 59,
+   "r12c1": 60,
+   "r12c4": 61,
+   "r12c10": 62,
+   "r12c16": 63,
+   "r13c2": 64,
+   "r13c3": 65,
+   "r13c8": 66,
+   "r13c14": 67,
+   "r13c15": 68,
+   "r14c1": 69,
+   "r14c3": 70,
+   "r14c5": 71,
+   "r14c7": 72,
+   "r14c10": 73,
+   "r14c11": 74,
+   "r14c13": 75,
+   "r14c17": 76,
+   "r15c1": 77,
+   "r15c2": 78,
+   "r15c7": 79,
+   "r15c13": 80,
+   "r15c16": 81,
+   "r16c1": 82,
+   "r16c5": 83,
+   "r16c6": 84,
+   "r16c10": 85,
+   "r16c12": 86,
+   "r16c15": 87,
+   "r17c2": 88,
+   "r17c6": 89,
+   "r17c14": 90
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:14c2ecc4ee723012c65bc2aa523026fc4971f85739fcf639f737402435ddab2b",
+  "inputs": {
+   "readings/1.xd": "sha256:d512c97dbd00ed1e98a9068373243bef678b8717fb1b3b4fcc86fee613378994",
+   "readings/1.doubts.tsv": "sha256:ccc49e2be0373791524e61712ce9f34b682c8281f04a5a6eab68c8a41bc306bb",
+   "readings/2.xd": "sha256:d512c97dbd00ed1e98a9068373243bef678b8717fb1b3b4fcc86fee613378994",
+   "readings/2.doubts.tsv": "sha256:d39a4824006f4387330f36ae4b6cca5ec045e13d647511a5510905c5f9cf9e3e",
+   "compare.json": "sha256:d4ed70550bfe99fa1b3ca4ca442fa1bd8e9b309068cc85f2b83403729401a02e",
+   "trace.json": "sha256:187e41e7e0e49fb65c7746aff95516c3a6e03563628f6121ac86de2e32ee17a4",
+   "checks.json": "sha256:9d81f6442e9adc9bf2c6c46aad70cdfe10cf7803b4736116852ef250460df729",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

@@ -57,7 +57,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:25Z",
@@ -65,6 +65,481 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 185: grid New_Orleans_States_1917_07_15_36.jpg, key The_Tacoma_Daily_Ledger_1917_07_22_37.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:44Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "519 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:46Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 76, loose 32, page only 6; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:59:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:14Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D15: the readings differ (the text's box is loose)",
+   "clue:D66: the readings differ (the text's box is loose)",
+   "check no-text-twice: text twice: “A note of the musical scale.”",
+   "no box on the page for 12 clue(s): A29, A29^Printed, D20, D20^Printed, D26, D26^Printed, D70, D70^Printed, D85, D85^Printed, D90, D90^Printed",
+   "clue:D30^Printed: reading 1 proposes '31-29' be corrected to '31-39' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D30^Printed",
+    "printed": "31-29",
+    "meant": "31-39",
+    "by": "reading 1",
+    "why": "misprint? UP runs between squares 31 and 39 (39 printed in that square); second number reads 29 at the print",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D15",
+   "clue:D66"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D30^Printed",
+    "reading": 1,
+    "where": "D30^Printed",
+    "wrote": "31-29",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "31-39",
+    "why": "misprint? UP runs between squares 31 and 39 (39 printed in that square); second number reads 29 at the print"
+   },
+   {
+    "value": "clue:D14",
+    "reading": 1,
+    "where": "D14",
+    "wrote": "To adorn with precious stone",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To adorn with precious stones.",
+    "why": "cut off at page edge right after \"stone\""
+   },
+   {
+    "value": "clue:D66",
+    "reading": 1,
+    "where": "D66",
+    "wrote": "A note of the musical scale",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A note of the musical scale.",
+    "why": "last letter and any period cut off at page edge"
+   },
+   {
+    "value": "clue:D21",
+    "reading": 1,
+    "where": "D21",
+    "wrote": "A Dutch colonist in Dutch Af[unreadable]",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A Dutch colonist in Dutch Africa.",
+    "why": "cut off at page edge"
+   },
+   {
+    "value": "clue:D68",
+    "reading": 1,
+    "where": "D68",
+    "wrote": "Bed of a wild an[unreadable]",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Bed of a wild animal.",
+    "why": "rest of line faded/blank"
+   },
+   {
+    "value": "clue:D45",
+    "reading": 1,
+    "where": "D45",
+    "wrote": "A pointed instrument",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A pointed instrument.",
+    "why": "faint trace where a period would be"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 1,
+    "where": "D15",
+    "wrote": "A resinous substance",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A resinous substance.",
+    "why": "faint trace where a period would be"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Fun's Cross-Word Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross-Word Puzzle.",
+    "why": "heading at page edge; period may be cut off"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "HERBERT KUNZEMANN, No. 417 East One Hundred and Fifty-first Str[unreadable] New York City, is the author of this week's Cross-Word Puzzle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "...Fifty-first Street, New York City...",
+    "why": "line cut off at page edge"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 1,
+    "where": "D7^Printed",
+    "wrote": "137-13",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "137-18",
+    "why": "3 and 8 look alike in this type; IT runs 137 to 13"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Fun's Cross-Word Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross-Word Puzzle.",
+    "why": "heading runs to the cut right edge of the scan; a trailing period may be lost"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "HERBERT KUNZEMANN, No. 417 East One Hundred and Fifty-first Str[unreadable] New York City, is the author of this week's Cross-Word Puzzle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Street,",
+    "why": "first line cut off at the right edge of the scan after \"Str\""
+   },
+   {
+    "value": "clue:D30^Printed",
+    "reading": 2,
+    "where": "D30^Printed",
+    "wrote": "31-29",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "31-39",
+    "why": "misprint? the word UP runs between squares 31 and 39; second number reads 29"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 2,
+    "where": "A6",
+    "wrote": "Fluid which we breathe",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fluid which we breathe.",
+    "why": "no period visible; may be dropped in print"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 2,
+    "where": "A31",
+    "wrote": "The bleat of a sheep",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The bleat of a sheep.",
+    "why": "no period visible; faint"
+   },
+   {
+    "value": "clue:D45",
+    "reading": 2,
+    "where": "D45",
+    "wrote": "A pointed instrument",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A pointed instrument.",
+    "why": "no period visible; faint"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "A resinous substance.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A resinous substance",
+    "why": "period very faint"
+   },
+   {
+    "value": "clue:D14",
+    "reading": 2,
+    "where": "D14",
+    "wrote": "To adorn with precious stone",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To adorn with precious stones.",
+    "why": "text runs into the column rule at the cut right edge; ending may be lost"
+   },
+   {
+    "value": "clue:D21",
+    "reading": 2,
+    "where": "D21",
+    "wrote": "A Dutch colonist in Dutch Af[unreadable]",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A Dutch colonist in Dutch Africa.",
+    "why": "cut off at the right edge after \"Af\""
+   },
+   {
+    "value": "clue:D68",
+    "reading": 2,
+    "where": "D68",
+    "wrote": "Bed of a wild an[unreadable]",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Bed of a wild animal.",
+    "why": "ink faded after \"an\""
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 2,
+    "where": "D7^Printed",
+    "wrote": "137-13",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "137-18",
+    "why": "bold label type: 3 and 8 look alike; 13 is the square the word IT ends on"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D15",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:D66",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:A29",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A29^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D70",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D70^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D85",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D85^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D90",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D30^Printed",
+    "why": "reading 1 proposes '31-29' be corrected to '31-39' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c10": 6,
+   "r1c11": 7,
+   "r1c12": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r1c16": 11,
+   "r1c17": 12,
+   "r2c1": 13,
+   "r2c5": 14,
+   "r2c9": 15,
+   "r2c11": 16,
+   "r2c13": 17,
+   "r2c15": 18,
+   "r3c2": 19,
+   "r3c4": 20,
+   "r3c8": 21,
+   "r3c10": 22,
+   "r3c12": 23,
+   "r3c14": 24,
+   "r4c1": 25,
+   "r4c7": 26,
+   "r4c11": 27,
+   "r4c13": 28,
+   "r5c2": 29,
+   "r5c6": 30,
+   "r5c10": 31,
+   "r5c12": 32,
+   "r5c14": 33,
+   "r6c1": 34,
+   "r6c6": 35,
+   "r6c9": 36,
+   "r6c15": 37,
+   "r6c17": 38,
+   "r7c1": 39,
+   "r7c4": 40,
+   "r7c5": 41,
+   "r7c13": 42,
+   "r7c14": 43,
+   "r7c16": 44,
+   "r8c3": 45,
+   "r8c6": 46,
+   "r8c8": 47,
+   "r8c10": 48,
+   "r8c12": 49,
+   "r8c15": 50,
+   "r9c3": 51,
+   "r10c1": 52,
+   "r10c3": 53,
+   "r10c8": 54,
+   "r10c12": 55,
+   "r10c17": 56,
+   "r11c1": 57,
+   "r11c2": 58,
+   "r11c4": 59,
+   "r11c7": 60,
+   "r11c11": 61,
+   "r11c13": 62,
+   "r11c16": 63,
+   "r12c1": 64,
+   "r12c3": 65,
+   "r12c6": 66,
+   "r12c8": 67,
+   "r12c10": 68,
+   "r12c12": 69,
+   "r12c15": 70,
+   "r13c2": 71,
+   "r13c4": 72,
+   "r13c6": 73,
+   "r13c10": 74,
+   "r13c14": 75,
+   "r14c1": 76,
+   "r14c5": 77,
+   "r14c7": 78,
+   "r14c9": 79,
+   "r14c13": 80,
+   "r15c2": 81,
+   "r15c6": 82,
+   "r15c8": 83,
+   "r15c12": 84,
+   "r16c1": 85,
+   "r16c5": 86,
+   "r16c7": 87,
+   "r16c11": 88,
+   "r16c15": 89,
+   "r16c17": 90,
+   "r17c1": 91,
+   "r17c6": 92,
+   "r17c10": 93,
+   "r17c14": 94
+  },
+  "transcription": "sha256:88e4c98c198ef8d14e7ebccfb0fe96ef7cccb7eb88b2a827b9fdc9643ed00ce8",
+  "inputs": {
+   "readings/1.xd": "sha256:88e4c98c198ef8d14e7ebccfb0fe96ef7cccb7eb88b2a827b9fdc9643ed00ce8",
+   "readings/1.doubts.tsv": "sha256:7bba069e7008e28edf61a56ed4dd3b295750cba7abd8fc09119c5bb8d154a566",
+   "readings/2.xd": "sha256:f896fac52c8cd35d9f391e2612892b7c0781104624e5380a52b73fc13074f18f",
+   "readings/2.doubts.tsv": "sha256:08365ba3f07f9237ea35a93812a0f88a790e76310b04bb6164590174fe66cc75",
+   "compare.json": "sha256:2a2129e0839bcbcc034bcdff6747dbdcd138f13e15467eb5c556cb8063dad53c",
+   "trace.json": "sha256:7556467d4d771d71a78fac3c0f38a576d49502d929760715590cb68ac399aa21",
+   "checks.json": "sha256:6c6fca1ceff0483832bd76687d5c86ccff543b600c36194eb1f31bcfcebae40c",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:aae938fe33212b56e68414dba86b70dd4548fc74f0fc104605e690d3f1c5c97e",
+  "s2-leaf0000": "sha256:6deabc0a09c853639bb6a7ec453e2877823cf939e3147b5905a08d70a07f6d6b"
+ },
+ "tokens": 1477403,
+ "seconds": 111.3,
+ "made": "2026-12-12T08:43:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:cdcf8692442e90f713a53d74738acfbde2289b3e77ff82466e0800dd6601a3cf",
+ "doubts": "sha256:894ae2ce5ecd2ad0c4ec6efd9d36d159aa43ad80f43ca1f0ca8f071ee23e7265",
+ "notes": "GRID: 13x13 (counted on leaf0000; square 13x13 lattice, no shaded centre panel).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" (13x13; its black-square pattern matches this puzzle's grid square for square; the other grid on that page is the new unsolved puzzle).\nTitle: the heading over the grid on leaf0000, \"CROSS-WORD PUZZLE\". No byline or credit printed.\nPage is the Boston Globe, Nov 25 1917 (p. 40); clues under HORIZONTAL and VERTICAL, two last vertical clues (81-82, 60-64) printed at the top of the next column.\nNo special squares. No words without clues. Several single-letter runs (e.g. r2c7 B) are not words.\nModern numbering computed with a small script (work/build.py) from the grid.\nSELF-CHECK: script over out.xd: all 64 answers match their slot lengths (taken from grid); every clue's modern number is a slot start in the grid's numbering; 32 across clues = 32 across slots, 32 down clues = 32 down slots; no unclued slots.\n",
+ "usage": {
+  "input": 32,
+  "output": 12522,
+  "cache_read": 1390032,
+  "cache_write": 74817
+ },
+ "dollars": 0.9027,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aaee7a561032562e3.jsonl): every model call's usage, at list prices"
+}

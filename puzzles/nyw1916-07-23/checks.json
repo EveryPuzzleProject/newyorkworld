@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T06:57:53Z",
+ "made": "2026-12-12T08:57:57Z",
  "inputs": {
   "readings/1.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
   "readings/2.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:8cfac256dc28e83a14e9670f2a510c80baf11d4ae61165d7eaddc412b48b254a"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 5,
- "failed": 2,
+ "passed": 6,
+ "failed": 1,
  "skipped": 3,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A girl's name.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A girl's name.” at A12, A19, A30, D45"
   },
   {
    "code": "no-clue-inside-clue",

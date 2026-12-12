@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:29Z",
@@ -63,6 +63,159 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 196: grid The_Boston_Globe_1917_09_16_54.jpg, key The_Boston_Globe_1917_09_23_40.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:24Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "279 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:26Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 21, loose 3, page only 2; squares grid page, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:26Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:26Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:30Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 4 clue(s): D1, D1^Printed, D3, D3^Printed"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r5c10",
+    "reading": 1,
+    "where": "cell r5c10",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "L",
+    "why": "key letter has a smudge at its foot, looks like I with a mark"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-36",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-86",
+    "why": "the printed second number looks like 86 in this type face; the end square is numbered 36"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c8": 1,
+   "r2c7": 2,
+   "r2c9": 3,
+   "r3c6": 4,
+   "r4c7": 5,
+   "r5c6": 6,
+   "r5c10": 7,
+   "r6c3": 8,
+   "r6c5": 9,
+   "r6c13": 10,
+   "r7c2": 11,
+   "r7c4": 12,
+   "r7c12": 13,
+   "r7c14": 14,
+   "r8c1": 15,
+   "r9c2": 16,
+   "r9c12": 17,
+   "r10c5": 18,
+   "r12c7": 19,
+   "r12c9": 20,
+   "r13c6": 21,
+   "r14c7": 22
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:f631df7b98d38c385dc13a7c33c7330e92db6c9529e0d5e733580d39369f55ab",
+  "inputs": {
+   "readings/1.xd": "sha256:41795e7c3b65da4129ab330e8807ba5768b6a0cad300fd3c5e2692604c705084",
+   "readings/1.doubts.tsv": "sha256:52219f30b96e5b09cba213bf910a9ac857635bf41b8971ebc4b3e60e8ad69db8",
+   "readings/2.xd": "sha256:41795e7c3b65da4129ab330e8807ba5768b6a0cad300fd3c5e2692604c705084",
+   "readings/2.doubts.tsv": "sha256:f656f09edb3a14d1e3f9ad0c4f7d8ab0b92b0aaf7d7b27cddcef649cec6c5752",
+   "compare.json": "sha256:8ca0772b82186de5b53942c2da9ff7c03ea9278088f85bfd437967a4d24630aa",
+   "trace.json": "sha256:3e255104e8e80f33b51ea02b1b67ef50d23784a9319b77fdf71834b9e05d46d8",
+   "checks.json": "sha256:7092c4478467c9fceb0510435f9cd0ca06aa780b9e28ac6e1a558a1ed65a2965",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

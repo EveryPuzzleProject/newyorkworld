@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "held",
  "log": [
   {
    "at": "2026-12-12T02:57:29Z",
@@ -63,6 +63,260 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 194: grid The_Boston_Globe_1917_09_02_47.jpg, key The_Boston_Globe_1917_09_09_50.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:45:15Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "381 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:45:19Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 70, loose 14, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:45:19Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:45:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: printed squares 161 (r10c6) and 162 (r10c10) join down runs ABLE+ORATE (col 6) and OSSA+FANNY (col 10) with no black square between; printed clues split them, so r10c6 and r10c10 were numbered as down-word starts (D53, D54); usual numbering would make one 9-letter down slot each; reading 2: columns 6 and 10 run 9 letters with no black square; the printed numbers 161 and 162 start new down words (61-97 ABLE, 161-152 ORATE; 64-100 OSSA, 162-156 FANNY). I numbered those two squares as word starts, so labels from D53 on differ from strict numbering",
+   "state": "held"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: printed squares 161 (r10c6) and 162 (r10c10) join down runs ABLE+ORATE (col 6) and OSSA+FANNY (col 10) with no black square between; printed clues split them, so r10c6 and r10c10 were numbered as down-word starts (D53, D54); usual numbering would make one 9-letter down slot each; reading 2: columns 6 and 10 run 9 letters with no black square; the printed numbers 161 and 162 start new down words (61-97 ABLE, 161-152 ORATE; 64-100 OSSA, 162-156 FANNY). I numbered those two squares as word starts, so labels from D53 on differ from strict numbering"
+  ],
+  "waits": [
+   "clue:A35: the readings differ (not adjudicated)",
+   "check labels-match: 85 clues for 83 slots; no clue for A53, A56, A59, A62, A64, A66, D58, D61, D63, D65; no slot for A55, A58, A61, A63, A65, A73, D53, D57, D60, D62, D64, D67",
+   "check labels-match^Printed: ^Printed 85 clues for 83 slots; no ^Printed clue for A53, A56, A59, A62, A64, A66, D58, D61, D63, D65; no slot for A55, A58, A61, A63, A65, A73, D53, D57, D60, D62, D64, D67",
+   "check answers-fit: reading 1: answer not the slot's: A54, A57, A60, A67, A68, A69, A70, A71, A72, D29, D32, D54; reading 2: answer not the slot's: A54, A57, A60, A67, A68, A69, A70, A71, A72, D29, D32, D54",
+   "no box on the page for 2 clue(s): D31, D31^Printed"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A35"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "see notes",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed squares 161 (r10c6) and 162 (r10c10) join down runs ABLE+ORATE (col 6) and OSSA+FANNY (col 10) with no black square between; printed clues split them, so r10c6 and r10c10 were numbered as down-word starts (D53, D54); usual numbering would make one 9-letter down slot each"
+   },
+   {
+    "value": "clue:A35",
+    "reading": 1,
+    "where": "A35",
+    "wrote": "Domineer over,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Domineer over.",
+    "why": "end mark looks like a comma; may be a damaged period"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 1,
+    "where": "D29",
+    "wrote": "Talented.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Talented,",
+    "why": "end mark blurred at page bottom"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 1,
+    "where": "D30",
+    "wrote": "Seized.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Seised.",
+    "why": "blotted at page bottom; end mark blurred"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "ABLE / ORATE and OSSA / FANNY",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "columns 6 and 10 run 9 letters with no black square; the printed numbers 161 and 162 start new down words (61-97 ABLE, 161-152 ORATE; 64-100 OSSA, 162-156 FANNY). I numbered those two squares as word starts, so labels from D53 on differ from strict numbering"
+   },
+   {
+    "value": "clue:A52",
+    "reading": 2,
+    "where": "A52",
+    "wrote": "KO",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CO",
+    "why": "misprint?: clue \"post commander\" suggests CO; key prints K (crossing EKE)"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 2,
+    "where": "D39^Printed",
+    "wrote": "74-87",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second digit blotted"
+   },
+   {
+    "value": "clue:D34^Printed",
+    "reading": 2,
+    "where": "D34^Printed",
+    "wrote": "67-103",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit damaged"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A35",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c9": 22,
+   "r4c11": 23,
+   "r4c13": 24,
+   "r5c2": 25,
+   "r5c13": 26,
+   "r6c1": 27,
+   "r6c4": 28,
+   "r6c6": 29,
+   "r6c7": 30,
+   "r6c9": 31,
+   "r6c10": 32,
+   "r6c12": 33,
+   "r6c15": 34,
+   "r7c1": 35,
+   "r7c2": 36,
+   "r7c3": 37,
+   "r7c6": 38,
+   "r7c8": 39,
+   "r7c12": 40,
+   "r7c13": 41,
+   "r7c14": 42,
+   "r8c1": 43,
+   "r8c6": 44,
+   "r8c12": 45,
+   "r9c4": 46,
+   "r9c5": 47,
+   "r9c9": 48,
+   "r9c11": 49,
+   "r10c2": 50,
+   "r10c3": 51,
+   "r10c5": 52,
+   "r10c10": 53,
+   "r10c13": 54,
+   "r10c14": 55,
+   "r11c1": 56,
+   "r11c5": 57,
+   "r11c7": 58,
+   "r11c9": 59,
+   "r11c13": 60,
+   "r11c15": 61,
+   "r12c1": 62,
+   "r12c4": 63,
+   "r12c6": 64,
+   "r12c8": 65,
+   "r12c12": 66,
+   "r13c1": 67,
+   "r13c6": 68,
+   "r13c12": 69,
+   "r14c1": 70,
+   "r14c6": 71,
+   "r14c12": 72
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:1b320712033ea90f7d87eddcf9446a45ce71d436ab1bcb39c1d3f064f9cab9af",
+  "inputs": {
+   "readings/1.xd": "sha256:734062d3ec6293a046270f9654402550eb41414bbcda3009cde610094c576416",
+   "readings/1.doubts.tsv": "sha256:d3c1eada34cef75349bcd9ba2af401f51fb9c0626f9e7e34ab913afde9ea1781",
+   "readings/2.xd": "sha256:b6fa17a8d2ba22b7b8bc31631bea107d016f7a5629926edc4a26dd7ae20bbf5f",
+   "readings/2.doubts.tsv": "sha256:8d372736d5b7ab4bdd594d2a0f920ae54ebc3b84a8e46bd9c08dee383856f6e5",
+   "compare.json": "sha256:3ee414694e17546463ae583e7b81069a0c6603c51f9ce45376b192d23a9b5929",
+   "trace.json": "sha256:a735446a1f1ec2c828713b792eaaffdf5ff712629801784af9f13767007f6cd1",
+   "checks.json": "sha256:e24e7d3bb6b5a78645e5f067e066805e42acb5553cd234f13461c179759d5d8d",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

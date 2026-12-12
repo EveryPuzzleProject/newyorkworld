@@ -111,6 +111,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 3 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:58:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -119,10 +132,9 @@
   "grade": null,
   "held": [],
   "waits": [
-   "clue:A74^Printed: the readings differ (not adjudicated)",
-   "clue:D14: the readings differ (not adjudicated)",
-   "clue:D33: the readings differ (not adjudicated)",
-   "check no-text-twice: text twice: “A possessive pronoun.”",
+   "clue:A74^Printed: the readings differ (the text's box is page)",
+   "clue:D14: the readings differ (the text's box is loose)",
+   "clue:D33: the readings differ (the text's box is loose)",
    "no box on the page for 26 clue(s): A9, A9^Printed, A11, A11^Printed, A13, A13^Printed, A18, A18^Printed, A74, A74^Printed, A75, A75^Printed",
    "clue:A74^Printed: reading 1 proposes '61-125' be corrected to '61-135' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
@@ -656,15 +668,15 @@
   "waits_on": [
    {
     "value": "clue:A74^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D14",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    },
    {
     "value": "clue:D33",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    },
    {
     "value": "clue:A9",
@@ -867,9 +879,9 @@
    "readings/1.doubts.tsv": "sha256:ed82d97c355afa812f29569d43ec97830b56516ed3b67c5f9461f019b13bde08",
    "readings/2.xd": "sha256:727909fbde6f22a09c150ddee9166bfb13a5df622e1a9acfe4f28b012214dcbd",
    "readings/2.doubts.tsv": "sha256:b22ca465f0105c3d6818916b3ca072036a71137027bec2a04b54dcf6591b6514",
-   "compare.json": "sha256:789147c785df4297a4977cf252e04c9ed028766e03ec9754b1ff752b12eff507",
+   "compare.json": "sha256:b0b8edd4e66b301e8f9d40485d5e5ed02d50d74062d51ee4b9239912f3d65e34",
    "trace.json": "sha256:ad5c3a23fc796a5f62bf8e91b08b33444f290dc85c1a479d4dd06496488ca893",
-   "checks.json": "sha256:8e53ab0fa7b3a8340ca8afbaf9c853b2950d4e9b4105c0b1c34376522d226ce8",
+   "checks.json": "sha256:782a76aafcfdc6a35fea151ba79857a13ee442fffc379e6587d9e86f4453e598",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }

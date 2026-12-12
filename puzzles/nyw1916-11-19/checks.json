@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T07:01:41Z",
+ "made": "2026-12-12T08:58:23Z",
  "inputs": {
   "readings/1.xd": "sha256:bacd115ff7171daf9818998df8c10ca852486ac21811343a0d3adb7679f02956",
   "readings/2.xd": "sha256:15edc8cfdeae02e5f151d1b6b7376c32537c287f2d7dd7662dd602440f0c89be",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:d26bd485ae7c907281a836a0bb925c1a156c320667d6bfd02d44d5d518ffb373"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 5,
- "failed": 2,
+ "passed": 6,
+ "failed": 1,
  "skipped": 3,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “Used in baseball.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “Used in baseball.” at A32, D21; “A note of the musical scale.” at A40, D19; “Part of verb \"to be.\"” at A52, A58"
   },
   {
    "code": "no-clue-inside-clue",

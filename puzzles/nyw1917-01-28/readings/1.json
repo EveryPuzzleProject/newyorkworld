@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9a685edb1b30091f45460dc81ad712abdda0ae7ec388b16b3c863a977220f8fb",
+  "s2-leaf0000": "sha256:bb764f0ee95453de80fc4dff183e4777cd6c4d9bf66cbe59c6fae8e38ee0ae5c"
+ },
+ "tokens": 3113187,
+ "seconds": 273.3,
+ "made": "2026-12-12T08:42:27Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9bff791fdadfb743dd00f1f820cfdf79ea9e57be4e6d795b3acfc0aa3db3e10b",
+ "doubts": "sha256:2148cb04757e1fb483db48b308c878f15108b9e044ffc5d1cdc4145ea2c730f1",
+ "notes": "GRID: 17x17 (counted on the puzzle grid; the key on s2-leaf0000 has the same 17x17 pattern of black squares, rotationally symmetric).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (the square 17x17 key at the foot of the Hurter column; its black-square pattern matches this grid exactly; the diamond key on leaf0000 is the previous puzzle's).\n\n- Title is the heading over the grid, \"The Cross Word Puzzle\". No byline or credit line printed. Intro line \"CAN you solve this one? A complete list of clues and definitions is given below:\" not transcribed.\n- Clues printed in two lists, HORIZONTAL and VERTICAL, each labelled by the square pair; printed pairs kept as ^Printed lines.\n- Four letter squares in the grid have no printed number (r1c10, r1c15, r17c3, r17c8); each is a one-letter run in one direction, so no unclued words. Every slot has a clue (98 slots, 98 clues).\n- Key row 12 is worn: the E's in r12c5 and r12c13 print like F; written E by context (FURNACE, REFEREE). r12c3 is a clear F (ELF / FAT).\n- Clue/answer mismatches as printed in the puzzle: D25 (17-21) \"A note of the musical scale.\" vs key NIT; D8 (27-100) \"The indefinite article.\" vs key RE; D60 (52-56) \"Flashy.\" vs FAT (Fleshy?). Written as printed.\n- Several printed labels worn (23-38 for 26-38, 87-46 for 37-46, 10?-107, 1?7-1?1); see doubts.\n- The 88-89 clue line (\"Used to write with.\") has a scan line struck through it but is legible.\n- Numbering checked with a small script (work/build.py): modern numbers computed from the grid; each clue's printed start/end squares located on the grid and checked against the word's run.\n\nSELF-CHECK: script over out.xd/grid: all 98 answers match slot lengths (answers taken from the grid), every printed pair's end square equals the slot's last square, modern clue numbers match the grid numbering, 49 across clues = 49 across slots, 49 down clues = 49 down slots, no unclued slots.\n",
+ "usage": {
+  "input": 58,
+  "output": 29287,
+  "cache_read": 2973164,
+  "cache_write": 110678
+ },
+ "dollars": 1.734,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a57fb95bfa50b617a.jsonl): every model call's usage, at list prices"
+}

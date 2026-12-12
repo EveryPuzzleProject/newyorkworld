@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T04:39:27Z",
+ "made": "2026-12-12T08:57:02Z",
  "inputs": {
   "readings/1.xd": "sha256:d3b172fcded464ed5a38e1c8269bee6e4e91f601c74d4947c26eb2ddaace0d0a",
   "readings/2.xd": "sha256:d3b172fcded464ed5a38e1c8269bee6e4e91f601c74d4947c26eb2ddaace0d0a",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:37576eff1bc518bd7230e83a3ce677c789ed097c6984413dcd97bd1ecae89cb2"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A preposition.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A preposition.” at A1, A24, A35, D4, D47, D50"
   },
   {
    "code": "no-clue-inside-clue",

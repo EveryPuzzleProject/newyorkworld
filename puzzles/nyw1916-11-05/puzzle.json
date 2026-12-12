@@ -110,6 +110,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:58:19Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -118,9 +131,8 @@
   "grade": null,
   "held": [],
   "waits": [
-   "cell:r9c3: the readings differ (not adjudicated)",
-   "clue:D31: the readings differ (not adjudicated)",
-   "check no-text-twice: text twice: “A girl's name.”",
+   "cell:r9c3: the readings differ (the solution square's box is page)",
+   "clue:D31: the readings differ (the text's box is loose)",
    "no box on the page for 16 clue(s): A4, A4^Printed, A23, A23^Printed, A56, A56^Printed, A68, A68^Printed, A75, A75^Printed, A77, A77^Printed"
   ],
   "solved_not_read": [
@@ -275,11 +287,11 @@
   "waits_on": [
    {
     "value": "cell:r9c3",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the solution square's box is page)"
    },
    {
     "value": "clue:D31",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)"
    },
    {
     "value": "clue:A4",
@@ -442,9 +454,9 @@
    "readings/1.doubts.tsv": "sha256:0921e9a90992b3903dc5edf297ef46770c0c323a469887a9d26131a9d66f3112",
    "readings/2.xd": "sha256:a9ab49f61b4cd69aff8536e2ea2af227796ab6272aff4475ff61ea96aa916f4c",
    "readings/2.doubts.tsv": "sha256:feab4b3c36b2815af2c91ac7f0b2e7f486a9198f35f982808327a2facbb18a36",
-   "compare.json": "sha256:2cc4f24a1bb3cad7c48e8c326733164b7d2c3c2fb987a0891dab85ed5ee6195d",
+   "compare.json": "sha256:bdb09e2dbe5b4bbb258fa293c944b9f30c058b1413dffd7cb145f4c2915c56d3",
    "trace.json": "sha256:575f5abb88942f3fa5f33bef482d7310e1f8ed0a3d35b1f45caec285bd92832f",
-   "checks.json": "sha256:17424df978e72720b04465c85067f5ab23c37efa2a57b0b4025b05dd2002bfca",
+   "checks.json": "sha256:a38854b0b3de5a88b7c255077da376b732e83b7e83cd85bd4d89023ea22ec1d5",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }

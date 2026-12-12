@@ -56,7 +56,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:22Z",
@@ -64,6 +64,355 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 174: grid The_Boston_Globe_1917_04_15_56.jpg, key The_Boston_Globe_1917_04_22_43.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:40Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:41Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:15Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "381 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:16Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 58, loose 18, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:16Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D52^Printed: reading 2 guessed “82-97” (second number faint; first digit unreadable (9 or 8); word runs 82-97)",
+   "check labels-match: 77 clues for 84 slots; no clue for D35, D36, D37, D38, D41, D43, D45",
+   "check labels-match^Printed: ^Printed 77 clues for 84 slots; no ^Printed clue for D35, D36, D37, D38, D41, D43, D45",
+   "no box on the page for 2 clue(s): D71, D71^Printed"
+  ],
+  "solved_not_read": [
+   "clue:D52^Printed",
+   "clue:D59^Printed",
+   "clue:D71",
+   "clue:D71^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r9c8",
+    "reading": 1,
+    "where": "cell r9c8",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "smudge over the letter in the key"
+   },
+   {
+    "value": "clue:D71",
+    "reading": 1,
+    "where": "D71",
+    "wrote": "Abbreviation for debtor.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "[unreadable]",
+    "why": "line badly faded at column foot; only 'Ab... ...ion for d.bto.' traces visible; answer DR"
+   },
+   {
+    "value": "clue:D52^Printed",
+    "reading": 1,
+    "where": "D52^Printed",
+    "wrote": "82-97",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "82-57",
+    "why": "faint numbers; word runs between squares 82 and 97"
+   },
+   {
+    "value": "clue:D59^Printed",
+    "reading": 1,
+    "where": "D59^Printed",
+    "wrote": "100-118",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "103-118",
+    "why": "first number faint; word runs between squares 100 and 118"
+   },
+   {
+    "value": "clue:D66^Printed",
+    "reading": 1,
+    "where": "D66^Printed",
+    "wrote": "108-125",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "108-127",
+    "why": "faint type"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "reading": 1,
+    "where": "A46^Printed",
+    "wrote": "74-75",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "74-76",
+    "why": "ink blot over second number"
+   },
+   {
+    "value": "clue:A53",
+    "reading": 1,
+    "where": "A53",
+    "wrote": "Not cooked",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Not cooked.",
+    "why": "no period visible after clue"
+   },
+   {
+    "value": "clue:D67",
+    "reading": 1,
+    "where": "D67",
+    "wrote": "To prosecute.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint type"
+   },
+   {
+    "value": "clue:D71",
+    "reading": 2,
+    "where": "D71",
+    "wrote": "Abbreviation for debtor.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "[unreadable]",
+    "why": "last line of list nearly faded out and cut by the ad below; only A, -iation for d-bt- visible; answer DR"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "reading": 2,
+    "where": "D71^Printed",
+    "wrote": "115-127",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "115-117",
+    "why": "label faint; only 1?5-1?7 visible; word runs 115-127"
+   },
+   {
+    "value": "clue:D52^Printed",
+    "reading": 2,
+    "where": "D52^Printed",
+    "wrote": "82-97",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "82-87",
+    "why": "second number faint; first digit unreadable (9 or 8); word runs 82-97"
+   },
+   {
+    "value": "clue:D59^Printed",
+    "reading": 2,
+    "where": "D59^Printed",
+    "wrote": "100-118",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "103-118",
+    "why": "first number blotted; word runs 100-118"
+   },
+   {
+    "value": "cell:r9c8",
+    "reading": 2,
+    "where": "cell r9c8",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "key letter heavy/blotted; crossing TAXI"
+   },
+   {
+    "value": "clue:A53",
+    "reading": 2,
+    "where": "A53",
+    "wrote": "Not cooked",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Not cooked.",
+    "why": "no period visible at end"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "reading": 2,
+    "where": "A46^Printed",
+    "wrote": "74-75",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "second number smudged/overstruck"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "MAJOR#TUB#MINES",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "row 2/14 end squares and row 4/12 middle blocks are lightly shaded, read as black (symmetry and key agree)"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D52^Printed",
+    "why": "reading 2 guessed “82-97” (second number faint; first digit unreadable (9 or 8); word runs 82-97)"
+   },
+   {
+    "value": "clue:D71",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r1c14": 11,
+   "r2c2": 12,
+   "r2c6": 13,
+   "r2c10": 14,
+   "r3c1": 15,
+   "r3c3": 16,
+   "r3c7": 17,
+   "r3c9": 18,
+   "r3c15": 19,
+   "r4c1": 20,
+   "r4c2": 21,
+   "r4c7": 22,
+   "r4c8": 23,
+   "r4c14": 24,
+   "r5c1": 25,
+   "r5c5": 26,
+   "r5c6": 27,
+   "r5c10": 28,
+   "r5c13": 29,
+   "r6c1": 30,
+   "r6c4": 31,
+   "r6c6": 32,
+   "r6c12": 33,
+   "r6c14": 34,
+   "r7c3": 35,
+   "r7c5": 36,
+   "r7c11": 37,
+   "r7c13": 38,
+   "r8c2": 39,
+   "r8c10": 40,
+   "r9c1": 41,
+   "r9c3": 42,
+   "r9c8": 43,
+   "r9c11": 44,
+   "r9c15": 45,
+   "r10c1": 46,
+   "r10c2": 47,
+   "r10c6": 48,
+   "r10c7": 49,
+   "r10c9": 50,
+   "r10c10": 51,
+   "r10c14": 52,
+   "r11c1": 53,
+   "r11c5": 54,
+   "r11c13": 55,
+   "r12c1": 56,
+   "r12c7": 57,
+   "r12c14": 58,
+   "r13c3": 59,
+   "r13c4": 60,
+   "r13c5": 61,
+   "r13c6": 62,
+   "r13c9": 63,
+   "r13c10": 64,
+   "r13c11": 65,
+   "r13c12": 66,
+   "r13c13": 67,
+   "r14c2": 68,
+   "r14c8": 69,
+   "r14c10": 70,
+   "r14c14": 71,
+   "r15c1": 72,
+   "r15c7": 73,
+   "r15c11": 74
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:f0b448e04fef888327d694a07d153cc4570c812b36de089f4ba1f99f9e0cec5d",
+  "inputs": {
+   "readings/1.xd": "sha256:db4cc438107aaeeffea96ec673aaddda74ae416f5c54398cae554dc227b634fd",
+   "readings/1.doubts.tsv": "sha256:c8871aa5ebd1696ee49a23ee3aeec11fbdfdcdb680f9342484ce6e16b42d5ee3",
+   "readings/2.xd": "sha256:db4cc438107aaeeffea96ec673aaddda74ae416f5c54398cae554dc227b634fd",
+   "readings/2.doubts.tsv": "sha256:1b6474f8ddd012d9ca0c3469eed7ccd714071c8f5d9217bffa4ea0249898c9a3",
+   "compare.json": "sha256:f6a730fb0e131894a1efbc29cb92471aa77816589efe5cf5c5f0fd146e08b8f8",
+   "trace.json": "sha256:bb14544c4683a00fd931dc479530cc9702d388341dff5dbc538062d306271d09",
+   "checks.json": "sha256:16d285f1936cb0c76eeea6d3e027a61e8b0fb402145820196cd686fbd08dd4d0",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

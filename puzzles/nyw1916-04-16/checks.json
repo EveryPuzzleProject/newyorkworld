@@ -2,17 +2,17 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T06:57:18Z",
+ "made": "2026-12-12T08:57:42Z",
  "inputs": {
   "readings/1.xd": "sha256:5234e2d8eb96a94c975c1a6edac1c926200e106fb231922bd98eabdbeb04b36b",
   "readings/2.xd": "sha256:225cd915d58941ddad16078a1f454c8e1a50b2e6775e66ffb6e58c15e9d64560",
-  "compare.json": "sha256:4cfbdd5303a8243f7109f64db5dc4bdb006fae3150266737d1417fda19af2759",
+  "compare.json": "sha256:83942e67046e17811e8d9c3ab55a2d7b62e61b31d1e51a7280471f05db3c3912",
   "calls.jsonl": null,
   "puzzle.json#pages": "sha256:21d8a547180326a538a1dd31198ff2236db2ca08536838da9cba9bd55c5ccabe"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “One of the notes in scale of music.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “One of the notes in scale of music.” at A38, A82"
   },
   {
    "code": "no-clue-inside-clue",

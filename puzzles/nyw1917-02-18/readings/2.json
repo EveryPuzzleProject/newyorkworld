@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:ea8757eab17a6fdad45592bc698f3054d78cea51b32e205ffd58c78e5ee1fac6",
+  "s2-leaf0000": "sha256:64636478415229c47234432909257679ba15dc8902a17afc05f7724b22931d7a"
+ },
+ "tokens": 3183660,
+ "seconds": 231.5,
+ "made": "2026-12-12T08:42:31Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:688dc222ce247a0726edaf4ceb3ac3bda2897974164dc3d5fca3e77def581c90",
+ "doubts": "sha256:f524ef646abeb6008eefcd1686b3af74dea67344f966e6c1ff0d0ac2326012b7",
+ "notes": "GRID: 17x17 (counted on the puzzle grid on leaf0000; irregular outline, positions outside it written `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (its outline matches this puzzle's square for square; the large figure on that page headed \"Fun's Cross-Word Puzzle.\" is the new week's blank puzzle, not used).\n\n- Title printed in display type as \"Fun's Cross=Word Puzzle\" (decorative double hyphen); written with a plain hyphen. No byline printed.\n- Clues printed in one list under HORIZONTAL and VERTICAL headings, labelled by square pairs; written as A/D with modern numbers and `^Printed:` lines.\n- The puzzle grid prints \"56\" in the square at r11c17; the clue list labels the word 39-66. Probably a misprinted 66 in the grid; clue labels are as printed.\n- The across word SUMAC is printed 103-104 (numbers out of sequence in the grid at r7c7 and r7c11); written as printed.\n- Key letter at r7c17 (first letter of 39-66 \"Minute holes in the skin\") is worn; read as P (PORES), see doubts.\n- No circled or shaded squares; no letters printed in the blank puzzle; every word in the grid has a clue.\n- Modern numbering computed with a small script over out.xd (work/build.py).\n\nSELF-CHECK: script over out.xd: 82 slots (41 across, 41 down) = 41 across + 41 down clues; every answer equals its slot's letters and length; modern numbers match the grid's numbering; no unused slots.\n",
+ "usage": {
+  "input": 62,
+  "output": 23574,
+  "cache_read": 3064503,
+  "cache_write": 95521
+ },
+ "dollars": 1.5622,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a623670549fc87819.jsonl): every model call's usage, at list prices"
+}

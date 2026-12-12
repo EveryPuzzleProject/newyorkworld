@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:19Z",
@@ -63,6 +63,519 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 161: grid Morning_Tribune_1917_03_11_68.jpg, key The_Pittsburgh_Press_1917_01_28_Page_66.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:25Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:25Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:43:28Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "360 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:43:31Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 45, loose 27, page only 4; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:43:31Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:43:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:28Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:32Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:32Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:48:32Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:35Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:36Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r9c19: the readings differ (the solution square's box is page)",
+   "clue:A57^Printed: the readings differ (the text's box is loose)",
+   "clue:D24^Printed: reading 2 guessed “88-91” (misprint? second digit 3 or 8 unclear; word runs between squares 83 and 91)",
+   "no box on the page for 8 clue(s): A21, A21^Printed, D12, D12^Printed, D13, D13^Printed, D45, D45^Printed",
+   "clue:D24^Printed: reading 2 proposes '88-91' be corrected to '83-91' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A16^Printed",
+   "clue:A29^Printed",
+   "clue:A39^Printed",
+   "clue:A57^Printed",
+   "clue:A6^Printed",
+   "clue:D11",
+   "clue:D13^Printed",
+   "clue:D24^Printed",
+   "clue:D33^Printed",
+   "clue:D5"
+  ],
+  "settled_by_model": [
+   "clue:D24^Printed"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D24^Printed",
+    "printed": "88-91",
+    "meant": "83-91",
+    "by": "reading 2",
+    "why": "misprint? second digit 3 or 8 unclear; word runs between squares 83 and 91",
+    "class": "other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r9c19",
+   "clue:A57^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r9c19",
+    "reading": 1,
+    "where": "cell r9c19",
+    "wrote": "V",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Y",
+    "why": "misprint? key prints V (no stem visible); PATHWAY expected for 93-104 \"A road\""
+   },
+   {
+    "value": "clue:D22",
+    "reading": 1,
+    "where": "D22",
+    "wrote": "A road. ~ PATHWAV",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "PATHWAY",
+    "why": "misprint? answer as key prints it (last letter V)"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 1,
+    "where": "D26",
+    "wrote": "Syrup made by the Indians. ~ SUTOR",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? key letters clear (crossings TAREE, ORATE) but do not fit the clue"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "reading": 1,
+    "where": "A57^Printed",
+    "wrote": "22-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "22-28",
+    "why": "worn type: final digit looks like 8; word runs 22 to 23"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "reading": 1,
+    "where": "A6^Printed",
+    "wrote": "29-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "29-83",
+    "why": "worn type: 3 looks like 8"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "reading": 1,
+    "where": "A16^Printed",
+    "wrote": "34-35",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "34-85",
+    "why": "worn type: 3 looks like 8"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "83-91",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "88-91",
+    "why": "worn type: 3 looks like 8"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 1,
+    "where": "D33^Printed",
+    "wrote": "37-43",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "37-48",
+    "why": "worn type: 3 looks like 8"
+   },
+   {
+    "value": "clue:A29^Printed",
+    "reading": 1,
+    "where": "A29^Printed",
+    "wrote": "84-85",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "84-35",
+    "why": "blotted digits; word runs 84 to 85"
+   },
+   {
+    "value": "clue:A39^Printed",
+    "reading": 1,
+    "where": "A39^Printed",
+    "wrote": "98-99",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted; word runs 98 to 99"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 1,
+    "where": "D13^Printed",
+    "wrote": "56-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "56-69",
+    "why": "second number's 5 broken"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "To revolve. ~ TURN",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To rèvolve.",
+    "why": "ink spot over the first e"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 1,
+    "where": "D20",
+    "wrote": "Abbreviation for a Northwestern State. ~ ND",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last letter of Northwestern blotted"
+   },
+   {
+    "value": "cell:r10c6",
+    "reading": 2,
+    "where": "cell r10c6",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "key letter rounded, reads like O; EGAD/CASED"
+   },
+   {
+    "value": "cell:r5c17",
+    "reading": 2,
+    "where": "cell r5c17",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "key letter bowl smudged, looks like D"
+   },
+   {
+    "value": "cell:r7c19",
+    "reading": 2,
+    "where": "cell r7c19",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Y",
+    "why": "key letter blotted/overprinted"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "reading": 2,
+    "where": "A57^Printed",
+    "wrote": "22-28",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-23",
+    "why": "misprint? last digit reads 8 (3/8 alike in this type); word runs between squares 22 and 23"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 2,
+    "where": "D24^Printed",
+    "wrote": "88-91",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "83-91",
+    "why": "misprint? second digit 3 or 8 unclear; word runs between squares 83 and 91"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "reading": 2,
+    "where": "D33^Printed",
+    "wrote": "37-43",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "37-48",
+    "why": "last digit 3 or 8 unclear in this type"
+   },
+   {
+    "value": "clue:A39^Printed",
+    "reading": 2,
+    "where": "A39^Printed",
+    "wrote": "98-99",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "88-99",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 2,
+    "where": "D13^Printed",
+    "wrote": "56-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "5 of 59 blotted"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 2,
+    "where": "D18^Printed",
+    "wrote": "81-92",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit partly cut by column rule"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "King of the Jews at the time of Christ's birth.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "ot",
+    "why": "last letter of \"of\" damaged at column edge"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 2,
+    "where": "D20",
+    "wrote": "Abbreviation for a Northwestern State.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "final n damaged at column edge"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "To revolve.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blot over the e of revolve"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r9c19",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "reading 2 guessed “88-91” (misprint? second digit 3 or 8 unclear; word runs between squares 83 and 91)"
+   },
+   {
+    "value": "clue:A21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D45",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D45^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "reading 2 proposes '88-91' be corrected to '83-91' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c15": 10,
+   "r1c16": 11,
+   "r1c17": 12,
+   "r1c18": 13,
+   "r2c2": 14,
+   "r2c6": 15,
+   "r2c9": 16,
+   "r2c14": 17,
+   "r3c1": 18,
+   "r3c3": 19,
+   "r3c7": 20,
+   "r3c13": 21,
+   "r3c19": 22,
+   "r4c1": 23,
+   "r4c2": 24,
+   "r4c4": 25,
+   "r4c8": 26,
+   "r4c12": 27,
+   "r4c18": 28,
+   "r5c1": 29,
+   "r5c3": 30,
+   "r5c5": 31,
+   "r5c8": 32,
+   "r5c9": 33,
+   "r5c11": 34,
+   "r5c14": 35,
+   "r5c17": 36,
+   "r6c1": 37,
+   "r6c8": 38,
+   "r6c16": 39,
+   "r7c1": 40,
+   "r7c5": 41,
+   "r7c6": 42,
+   "r7c8": 43,
+   "r7c14": 44,
+   "r7c15": 45,
+   "r7c17": 46,
+   "r8c1": 47,
+   "r8c4": 48,
+   "r8c7": 49,
+   "r8c12": 50,
+   "r8c13": 51,
+   "r8c16": 52,
+   "r8c18": 53,
+   "r9c3": 54,
+   "r9c13": 55,
+   "r9c17": 56,
+   "r10c2": 57,
+   "r10c9": 58,
+   "r10c11": 59,
+   "r10c14": 60,
+   "r10c18": 61,
+   "r11c1": 62,
+   "r11c8": 63,
+   "r11c15": 64
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:cf1e85530c570e122f10f6f81917cc85159047fd40b1a5f3955be6808d529f98",
+  "inputs": {
+   "readings/1.xd": "sha256:47326ab443aa2952c0666729d568e01ddb2e7a76c3b0b52a4dc510b7e0b3a20f",
+   "readings/1.doubts.tsv": "sha256:19f04eebbd6303625fe5c9be61572dedce1dd137b85eaf6815c6f434036c69e0",
+   "readings/2.xd": "sha256:56fef2ba499a4daaea5ec52ff0f704a32d3330a4e3a2dc24d457d158e9945acd",
+   "readings/2.doubts.tsv": "sha256:f88401c34340660cfa2c9320dcec4f4d0eb3e830ac56612df3ae687343e8a5b3",
+   "compare.json": "sha256:991406bd8fa175ebd1306eb2df0e125c05283dd1c79569b5087afe5a20963048",
+   "trace.json": "sha256:80cd9502c7d2fcab481db13b3a7e4e409686613a4ef8f46dd6ec751f12679e5e",
+   "checks.json": "sha256:b8b1dd34c6d0fac14c4f5cdd65a89f0d58484d4abb249ed115a41b0c7ac4ecc2",
+   "calls.jsonl": "sha256:044d33e78f44a8d9dcdc38ff6ed14cd95f11133720c5db1ddf0a8927a27fedc8",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

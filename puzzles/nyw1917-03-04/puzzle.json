@@ -58,7 +58,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:20Z",
@@ -66,6 +66,447 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 168: grid The_Boston_Globe_1917_03_04_49.jpg, key The_Boston_Globe_1917_03_11_49.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:33Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:34Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:43:50Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "467 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:43:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 56, loose 26, page only 6; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:43:54Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:43:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 12 clue(s): D1, D1^Printed, D13, D13^Printed, D26, D26^Printed, D42, D42^Printed, D60, D60^Printed, D81, D81^Printed",
+   "clue:D14: reading 1 proposes 'Above,' be corrected to 'Above.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D26: reading 1 proposes 'life,' be corrected to 'life.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D36^Printed: reading 1 proposes '33-35' be corrected to '33-55' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D39: reading 1 proposes 'beasts,' be corrected to 'beasts.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D64: reading 1 proposes 'Encircles,' be corrected to 'Encircles.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D14",
+    "printed": "Above,",
+    "meant": "Above.",
+    "by": "reading 1",
+    "why": "misprint? clue ends in what looks like a comma",
+    "class": "a comma, a period",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D26",
+    "printed": "life,",
+    "meant": "life.",
+    "by": "reading 1",
+    "why": "misprint? clue ends in what looks like a comma",
+    "class": "a comma, a period",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D36^Printed",
+    "printed": "33-35",
+    "meant": "33-55",
+    "by": "reading 1",
+    "why": "misprint? word DOTES runs from square 33 (r7c8) to square 55 (r11c8); 35 is printed at r7c12",
+    "class": "other: '3', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D39",
+    "printed": "beasts,",
+    "meant": "beasts.",
+    "by": "reading 1",
+    "why": "misprint? clue ends in what looks like a comma",
+    "class": "a comma, a period",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D64",
+    "printed": "Encircles,",
+    "meant": "Encircles.",
+    "by": "reading 1",
+    "why": "misprint? clue ends in comma; a stray tick mark after it ignored as a speck",
+    "class": "a comma, a period",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D36^Printed",
+    "reading": 1,
+    "where": "D36^Printed",
+    "wrote": "33-35",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "33-55",
+    "why": "misprint? word DOTES runs from square 33 (r7c8) to square 55 (r11c8); 35 is printed at r7c12"
+   },
+   {
+    "value": "clue:D14",
+    "reading": 1,
+    "where": "D14",
+    "wrote": "Above,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Above.",
+    "why": "misprint? clue ends in what looks like a comma"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 1,
+    "where": "D26",
+    "wrote": "Wilful, indiscriminate destruction of life,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Wilful, indiscriminate destruction of life.",
+    "why": "misprint? clue ends in what looks like a comma"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 1,
+    "where": "D39",
+    "wrote": "Haunts of wild beasts,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Haunts of wild beasts.",
+    "why": "misprint? clue ends in what looks like a comma"
+   },
+   {
+    "value": "clue:D64",
+    "reading": 1,
+    "where": "D64",
+    "wrote": "Encircles,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Encircles.",
+    "why": "misprint? clue ends in comma; a stray tick mark after it ignored as a speck"
+   },
+   {
+    "value": "cell:r11c9",
+    "reading": 1,
+    "where": "cell r11c9",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "K",
+    "why": "key letter in SHE slightly malformed"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 2,
+    "where": "D36^Printed",
+    "wrote": "33-35",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "33-55",
+    "why": "misprint? DOTES runs between squares 33 and 55; second number reads 35"
+   },
+   {
+    "value": "clue:D77^Printed",
+    "reading": 2,
+    "where": "D77^Printed",
+    "wrote": "83-87",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "88-87",
+    "why": "worn first digit, 3 vs 8; WE runs 83-87"
+   },
+   {
+    "value": "clue:D14",
+    "reading": 2,
+    "where": "D14",
+    "wrote": "Above,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Above.",
+    "why": "comma vs period at end of clue, small type"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 2,
+    "where": "D26",
+    "wrote": "Wilful, indiscriminate destruction of life,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Wilful, indiscriminate destruction of life.",
+    "why": "comma vs period at end of clue"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 2,
+    "where": "D39",
+    "wrote": "Haunts of wild beasts,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Haunts of wild beasts.",
+    "why": "comma vs period at end of clue"
+   },
+   {
+    "value": "clue:D64",
+    "reading": 2,
+    "where": "D64",
+    "wrote": "Encircles,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Encircles.",
+    "why": "comma vs period at end; a stray mark after it"
+   },
+   {
+    "value": "cell:r15c16",
+    "reading": 2,
+    "where": "cell r15c16",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key prints an apostrophe with this A (A'S); grid holds letters only"
+   },
+   {
+    "value": "cell:r11c9",
+    "reading": 2,
+    "where": "cell r11c9",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "key letter is oddly formed in SHE"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D81",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D81^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14",
+    "why": "reading 1 proposes 'Above,' be corrected to 'Above.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D26",
+    "why": "reading 1 proposes 'life,' be corrected to 'life.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "reading 1 proposes '33-35' be corrected to '33-55' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D39",
+    "why": "reading 1 proposes 'beasts,' be corrected to 'beasts.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D64",
+    "why": "reading 1 proposes 'Encircles,' be corrected to 'Encircles.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c4": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c8": 5,
+   "r1c10": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c15": 10,
+   "r2c3": 11,
+   "r2c12": 12,
+   "r3c1": 13,
+   "r3c2": 14,
+   "r3c6": 15,
+   "r3c7": 16,
+   "r3c10": 17,
+   "r3c11": 18,
+   "r3c16": 19,
+   "r3c17": 20,
+   "r4c1": 21,
+   "r4c5": 22,
+   "r4c9": 23,
+   "r4c15": 24,
+   "r5c1": 25,
+   "r5c4": 26,
+   "r5c7": 27,
+   "r5c14": 28,
+   "r5c16": 29,
+   "r6c1": 30,
+   "r6c3": 31,
+   "r6c14": 32,
+   "r6c15": 33,
+   "r7c3": 34,
+   "r7c5": 35,
+   "r7c8": 36,
+   "r7c10": 37,
+   "r7c12": 38,
+   "r7c13": 39,
+   "r8c1": 40,
+   "r8c7": 41,
+   "r8c11": 42,
+   "r8c13": 43,
+   "r9c4": 44,
+   "r9c10": 45,
+   "r10c1": 46,
+   "r10c3": 47,
+   "r10c7": 48,
+   "r10c9": 49,
+   "r10c13": 50,
+   "r10c15": 51,
+   "r11c3": 52,
+   "r11c8": 53,
+   "r11c12": 54,
+   "r12c1": 55,
+   "r12c2": 56,
+   "r12c7": 57,
+   "r12c11": 58,
+   "r12c14": 59,
+   "r12c16": 60,
+   "r13c1": 61,
+   "r13c7": 62,
+   "r13c8": 63,
+   "r13c10": 64,
+   "r13c16": 65,
+   "r14c1": 66,
+   "r14c5": 67,
+   "r14c6": 68,
+   "r14c12": 69,
+   "r14c15": 70,
+   "r15c1": 71,
+   "r15c4": 72,
+   "r15c6": 73,
+   "r15c10": 74,
+   "r15c14": 75,
+   "r15c16": 76,
+   "r16c3": 77,
+   "r16c5": 78,
+   "r16c12": 79,
+   "r16c13": 80,
+   "r16c15": 81,
+   "r17c3": 82
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:63e393b8694ea71df9dcd49ffbeb6255a5586cfcd79b73b8af4fe695c07872ae",
+  "inputs": {
+   "readings/1.xd": "sha256:21c7c7fb4341028f39ab746e68a1a9b2eb843fa592031446b85f9f31c94e9396",
+   "readings/1.doubts.tsv": "sha256:49800f05cec8ff13e5f301305935c05dd139a38d9c7adacf7633a1dc5c2497f3",
+   "readings/2.xd": "sha256:21c7c7fb4341028f39ab746e68a1a9b2eb843fa592031446b85f9f31c94e9396",
+   "readings/2.doubts.tsv": "sha256:c034dd3663393b89f52a33fb5500c4a00a29dd32ea03423c89ce73cf745f9a61",
+   "compare.json": "sha256:a2c1e10e893722ea1c15e512286135d6526c25c14d264b99dc9d07d0301a8f16",
+   "trace.json": "sha256:b7dc196283fbbdd05893e97070677412473303e76279ad673b36471d2fac1404",
+   "checks.json": "sha256:155086173051ee7b07e8b9c5495433ef3f4884db54d67ce5ce43da310c4b28a0",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

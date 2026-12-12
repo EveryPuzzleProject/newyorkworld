@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:2f2f6d5ca04ba5d3a806c651c558c23b0e6e1b014f347792be11491f3fd3bb4d",
+  "s2-leaf0000": "sha256:fef050e3ed8dd76a11fc9a95f0c68600762c21d4fe8af881ab3fa5596d2ddf8c"
+ },
+ "tokens": 3175985,
+ "seconds": 192.2,
+ "made": "2026-12-12T08:42:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d512c97dbd00ed1e98a9068373243bef678b8717fb1b3b4fcc86fee613378994",
+ "doubts": "sha256:ccc49e2be0373791524e61712ce9f34b682c8281f04a5a6eab68c8a41bc306bb",
+ "notes": "# Notes\n\n- GRID: 17x17 (17 across by 17 down), counted from the blank puzzle on leaf0000; full square outline, black squares symmetric (rotational and mirror). No centre panel.\n- NUMBER: none\n- Page: The Boston Sunday Globe, April 22, 1917 (reprint). Heading over the grid: \"CROSS-WORD PUZZLE\". No byline printed.\n- Key used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S PUZZLE (Boston Sunday Globe, April 29, 1917, bottom left, under that week's new \"CROSS-WORD PUZZLE\"). Its 17x17 outline and black squares match this puzzle's grid square for square.\n- The \"SOLUTION OF LAST WEEK'S PUZZLE\" on leaf0000 belongs to another puzzle; not used.\n- Clues are printed as HORIZONTAL (49) and VERTICAL (49) lists with World-style square-pair labels; every slot has a clue, no unclued words.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- Modern clue numbers were computed with a small script over my grid.\n- The key is small and worn; r9c1 (T, smeared) and r13c6 (A, white blot) were the only letters not crisp.\n- A25 printed \"Radiates light or heat.\" for GLOWED (tense differs); written as printed.\n- A stray mark \",\" sits in r1c9 of the blank grid (not a number).\n\nSELF-CHECK: script over out.xd: 98 clues for 98 slots (49 across, 49 down), every answer matches its slot's letters and length, clue numbers match the grid's modern numbering: all OK.\n",
+ "usage": {
+  "input": 64,
+  "output": 20726,
+  "cache_read": 3066756,
+  "cache_write": 88439
+ },
+ "dollars": 1.4703,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2a40ec6791133a62.jsonl): every model call's usage, at list prices"
+}

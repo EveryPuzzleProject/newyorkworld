@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d110ece59afa965c11059a834330dd2be95b3c0ffad0ebd53338fe631b568547",
+  "s2-leaf0000": "sha256:8059e51cf7a2d8068461318722ba44986bf15ba7b65d362288ccdcc788dbb3b7"
+ },
+ "tokens": 1620350,
+ "seconds": 115.2,
+ "made": "2026-12-12T08:42:37Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3e2f898986aaeb5888958bb1ad0da1d6ec8c2c5ab7b4936a064021bcb37a8e82",
+ "doubts": "sha256:2b02077daf0c16af031ef3e859de2166a455dddb0168337b61e52e42d36d7a12",
+ "notes": "# Notes\n\n- GRID: 12x12 (12 across by 12 down), counted on the puzzle grid on leaf0000 (Boston Sunday Globe, March 25, 1917, p. 42, \"CROSS-WORD PUZZLE\"). Square lattice, no diamond outline, no centre panel; no `_` positions.\n- NUMBER: none\n- No byline or credit line printed; no Author/Byline headers.\n- Key used: s2-leaf0000.jpg: \"Solution of Last Week's Puzzle\" (Boston Sunday Globe, April 1, 1917, p. 47). Its black-square pattern matches this puzzle's grid exactly, and its first row FIG/NODE/FIT fits 1-3 \"A fruit\", 4-7 \"A knot\", 8-10 \"A convulsion\". The other figure on that page (a larger grid numbered to 108) is that week's new puzzle and was not used.\n- Clues printed in two lists, HORIZONTAL and VERTICAL, labelled by square pairs. All 54 slots have a printed clue; no unclued words. No special (circled/shaded) squares.\n- The printed pair for A30 (\"50-5?\") is worn; read as 50-53 (see doubts).\n- Modern numbering computed with a small script (work/build.py), which also built the clue lines from the grid.\nSELF-CHECK: script over out.xd: 54 slots (26 across, 28 down), 26 across + 28 down clues, every answer matches its slot length and letters, clue numbers match the grid's modern numbering, no unclued slots. 0 `?`, 0 `[unreadable]`.\n",
+ "usage": {
+  "input": 36,
+  "output": 12866,
+  "cache_read": 1535870,
+  "cache_write": 71578
+ },
+ "dollars": 0.9225,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a303256ece802c718.jsonl): every model call's usage, at list prices"
+}

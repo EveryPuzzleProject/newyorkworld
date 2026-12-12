@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T04:43:24Z",
+ "made": "2026-12-12T08:57:07Z",
  "inputs": {
   "readings/1.xd": "sha256:9ef614f1cac40d4efcf36b7b2a0f2f3f2e8afa64d13954242b89c3b767f6faa5",
   "readings/2.xd": "sha256:4ba3b9e95d0fdaab6ee4df828964dfe95fa376c8d67fb70863b340c27d909060",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:d28677cc62193e25687cb4a604f5f810aa3d5e660849a3116b1420fcdbf7cae2"
  },
  "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
- "passed": 5,
- "failed": 4,
+ "passed": 6,
+ "failed": 3,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A composition in verse.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A composition in verse.” at A47, D150; “Past tense of ring.” at A62, D182; “Fine dry earth.” at A81, D74; “A measure of length.” at A100, A131"
   },
   {
    "code": "no-clue-inside-clue",

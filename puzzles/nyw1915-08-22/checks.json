@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T04:43:25Z",
+ "made": "2026-12-12T08:57:14Z",
  "inputs": {
   "readings/1.xd": "sha256:2c9d0ef839cfb6c39a0c5e09cfe14bb4424b08b8e59fe1a3e320858aa62ae3a2",
   "readings/2.xd": "sha256:ad0a6585b85e70d6aa94a47763e36585c972c444d65269c6b8aaff1b9aac23a8",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:1c16d1820d46be5ae90ca60968fd5c34494a55b640cab20530c90edb369842b3"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 8,
- "failed": 1,
+ "passed": 9,
+ "failed": 0,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “Toward the thing to be accomplished.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “Toward the thing to be accomplished.” at A11, D31; “In or into such a position.” at A27, D2"
   },
   {
    "code": "no-clue-inside-clue",

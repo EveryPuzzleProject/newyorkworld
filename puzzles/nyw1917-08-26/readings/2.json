@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:ef157fe1e558d9306ec3310bf53019b4d54caa18749cfa2db287235a486d7dc1",
+  "s2-leaf0000": "sha256:fbc6ec915bc624961b513cf21a9309a11bc0178de09cde4051e9ae552b0abe97"
+ },
+ "tokens": 2618748,
+ "seconds": 250.7,
+ "made": "2026-12-12T08:43:01Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:091cc6e5a05c0c5233028d9f853b0dcb2db3f4b226eefdcf04018cd594fde917",
+ "doubts": "sha256:8a8643c76cc4d23056a285f24156bbec75a61347cdd6a6f34d1b77657780dd91",
+ "notes": "GRID: 19x19 (across by down), counted from the printed puzzle grid on leaf0000 (Boston Sunday Globe, Aug 26 1917, p. 43, \"CROSS-WORD PUZZLE\").\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST CROSS-WORD PUZZLE (Boston Sunday Globe, Sept 2 1917, p. 47, bottom right). Its outline (19x19, same black-square pattern, PAD / SSW top corners, END / WED bottom corners) matches this puzzle. The filled figure on leaf0000 is a different puzzle's key and was not used; the new grid on s2 was not used.\n\n- No Byline/Author printed. No letters printed in the blank grid. No circled or shaded squares.\n- Grid is symmetric; every word has a printed number at both ends, and every slot has a printed clue (54 across, 54 down). No unclued words.\n- Key is small and worn; five squares were blotted or faint and were settled with the crossing words (listed in doubts.tsv).\n- 96-97 key prints DETAINDER (clear), clue \"A writ of detinue.\"\n- 71-88 has a stray vertical mark between \"A\" and \"Chinese\"; treated as a scratch, not text.\n- Modern numbers computed with a script (work/build.py) and checked against the printed pairs.\n\nSELF-CHECK: work/check.py over out.xd: grid 19x19, 108 slots, 108 clues (54 A, 54 D), every answer length/letters match its slot, clue numbers match the grid numbering, no missing or extra clues.\n",
+ "usage": {
+  "input": 50,
+  "output": 28090,
+  "cache_read": 2494222,
+  "cache_write": 96386
+ },
+ "dollars": 1.5428,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a9fd614a9989948e2.jsonl): every model call's usage, at list prices"
+}

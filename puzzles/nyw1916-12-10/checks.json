@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T07:01:42Z",
+ "made": "2026-12-12T08:58:26Z",
  "inputs": {
   "readings/1.xd": "sha256:160cc83ff4febece1c85bfec1e8ed03523c2d326652d3cf0b36bc925867ac715",
   "readings/2.xd": "sha256:3058749cb5a5c9b40a147b659826c27579e9cdeb3a8518181c314f762b70b20b",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:dbd02163389b32990efc62ba8279159ee90fbad3711b4583819bdb250ce92b29"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
- "passed": 5,
- "failed": 2,
+ "passed": 6,
+ "failed": 1,
  "skipped": 3,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “Abbreviation of a man's name.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “Abbreviation of a man's name.” at A41, A47"
   },
   {
    "code": "no-clue-inside-clue",

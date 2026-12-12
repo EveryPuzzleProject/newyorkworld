@@ -55,7 +55,7 @@
  "batches": [
   "nyw-1917"
  ],
- "state": "located",
+ "state": "waiting",
  "log": [
   {
    "at": "2026-12-12T02:57:19Z",
@@ -63,6 +63,408 @@
    "tool": "blitz 0.1.0",
    "state": "located",
    "says": "World No. 166: grid The_Times_1917_03_04_Page_34.jpg, key The_Times_1917_03_11_Page_32.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:31Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:31Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:43:44Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "450 values agreed, 5 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:43:47Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 58, loose 24, page only 0; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:43:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:43:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:30Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "3 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:35Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "2 settled from sight, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:48:35Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:48:35Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:45Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
- ]
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r7c17: the readings differ (the solution square's box is page)",
+   "clue:A28: the readings differ (the text's box is loose)",
+   "clue:D29: the readings differ (the adjudicator could not tell)"
+  ],
+  "solved_not_read": [
+   "cell:r7c14",
+   "clue:A3"
+  ],
+  "settled_by_model": [
+   "clue:A38",
+   "clue:D52"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A45",
+    "printed": "appliied.",
+    "meant": "applied.",
+    "by": "reading 1",
+    "why": "misprint? doubled i printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r7c17",
+   "clue:A28",
+   "clue:D29"
+  ],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Fun's Cross-Word Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross=Word Puzzle",
+    "why": "hyphen printed as a stylised double stroke"
+   },
+   {
+    "value": "clue:A3",
+    "reading": 1,
+    "where": "A3",
+    "wrote": "A word expressive of denial.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "denia1.",
+    "why": "worn type: the l of \"denial\" is short and broken"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 1,
+    "where": "A28",
+    "wrote": "A plant or shrub. the dried leaves and roots of which are used in tanning, dyeing. &c.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A plant or shrub, the dried leaves and roots of which are used in tanning, dyeing, &c.",
+    "why": "worn punctuation: marks after shrub and dyeing look like periods, may be commas"
+   },
+   {
+    "value": "clue:A38",
+    "reading": 1,
+    "where": "A38",
+    "wrote": "A high. pointed hill.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A high, pointed hill.",
+    "why": "mark after \"high\" looks like a period, may be a worn comma"
+   },
+   {
+    "value": "clue:A45",
+    "reading": 1,
+    "where": "A45",
+    "wrote": "Force appliied.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Force applied.",
+    "why": "misprint? doubled i printed"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "An inclosure for pigs.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An inclosure for pig.",
+    "why": "last letters faint (worn type)"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 1,
+    "where": "D29",
+    "wrote": "An elementary substance having certain physical characteristics, as lustre, malleability. &c.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An elementary substance having certain physical characteristics, as lustre, malleability, &c.",
+    "why": "mark after malleability looks like a period, may be a worn comma"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 1,
+    "where": "D52",
+    "wrote": "Artful. cunning.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Artful, cunning.",
+    "why": "mark after Artful looks like a period, may be a worn comma"
+   },
+   {
+    "value": "clue:D63",
+    "reading": 1,
+    "where": "D63",
+    "wrote": "A pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "final n broken (worn type)"
+   },
+   {
+    "value": "cell:r7c14",
+    "reading": 1,
+    "where": "cell r7c14",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D",
+    "why": "key letter's bowl is large, reads close to D; TYPE (32-45) needs P"
+   },
+   {
+    "value": "cell:r10c12",
+    "reading": 1,
+    "where": "cell r10c12",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter's bottom bar faint"
+   },
+   {
+    "value": "cell:r7c17",
+    "reading": 2,
+    "where": "cell r7c17",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "S",
+    "why": "worn key letter, bowl reads like P but tail looks S-like"
+   },
+   {
+    "value": "clue:A45",
+    "reading": 2,
+    "where": "A45",
+    "wrote": "Force appliied.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Force applied.",
+    "why": "misprint? the print shows two i's in appliied"
+   },
+   {
+    "value": "clue:A3",
+    "reading": 2,
+    "where": "A3",
+    "wrote": "A word expressive of denial.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "deniai.",
+    "why": "worn type: final l of denial looks like i"
+   },
+   {
+    "value": "clue:A38",
+    "reading": 2,
+    "where": "A38",
+    "wrote": "A high, pointed hill.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A high. pointed hill.",
+    "why": "worn comma: tail barely visible"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 2,
+    "where": "D52",
+    "wrote": "Artful, cunning.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Artful. cunning.",
+    "why": "worn comma: tail barely visible"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 2,
+    "where": "D12",
+    "wrote": "An inclosure for pigs.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint ink at end of line: s and period barely visible"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 2,
+    "where": "D29",
+    "wrote": "An elementary substance having certain physical characteristics, as lustre, malleability, &c.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "malléability",
+    "why": "a speck over the e of malleability looks like an accent"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r7c17",
+    "why": "the readings differ (the solution square's box is page)"
+   },
+   {
+    "value": "clue:A28",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:D29",
+    "why": "the readings differ (the adjudicator could not tell)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c11": 6,
+   "r1c12": 7,
+   "r1c15": 8,
+   "r1c17": 9,
+   "r2c6": 10,
+   "r2c8": 11,
+   "r2c10": 12,
+   "r3c1": 13,
+   "r3c2": 14,
+   "r3c5": 15,
+   "r3c7": 16,
+   "r3c9": 17,
+   "r3c13": 18,
+   "r3c16": 19,
+   "r4c8": 20,
+   "r5c4": 21,
+   "r5c7": 22,
+   "r5c11": 23,
+   "r5c14": 24,
+   "r6c2": 25,
+   "r6c13": 26,
+   "r7c1": 27,
+   "r7c7": 28,
+   "r7c9": 29,
+   "r7c17": 30,
+   "r8c1": 31,
+   "r8c2": 32,
+   "r8c4": 33,
+   "r8c11": 34,
+   "r8c16": 35,
+   "r9c1": 36,
+   "r9c7": 37,
+   "r9c15": 38,
+   "r10c1": 39,
+   "r10c4": 40,
+   "r10c11": 41,
+   "r10c14": 42,
+   "r10c16": 43,
+   "r11c7": 44,
+   "r12c2": 45,
+   "r12c5": 46,
+   "r12c13": 47,
+   "r12c16": 48,
+   "r13c4": 49,
+   "r13c9": 50,
+   "r13c11": 51,
+   "r14c8": 52,
+   "r14c10": 53,
+   "r15c1": 54,
+   "r15c3": 55,
+   "r15c7": 56,
+   "r15c11": 57,
+   "r15c13": 58,
+   "r15c15": 59,
+   "r15c17": 60,
+   "r16c6": 61,
+   "r16c10": 62,
+   "r16c12": 63,
+   "r17c1": 64,
+   "r17c5": 65,
+   "r17c11": 66,
+   "r17c15": 67
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:535973d7414717abd8831ca8dea5dfb1bcc6f3c0407e479c978d4817ffe4d83e",
+  "inputs": {
+   "readings/1.xd": "sha256:90be7180bcdfe80d15b50b67bdf01c70bd5dd5e6eb5c409b2577aa87a7488b36",
+   "readings/1.doubts.tsv": "sha256:9820794c30dc09887a8fef7e12ef1b5f2fb7d6eaeed16963dc9375b0e7c06235",
+   "readings/2.xd": "sha256:688dc222ce247a0726edaf4ceb3ac3bda2897974164dc3d5fca3e77def581c90",
+   "readings/2.doubts.tsv": "sha256:f524ef646abeb6008eefcd1686b3af74dea67344f966e6c1ff0d0ac2326012b7",
+   "compare.json": "sha256:3bfc102ddd036b43423f5da3ad4f141034e067c7cd4662b076044818fadcd951",
+   "trace.json": "sha256:941a7108696e09e0c49b1159162b0bc20592837851bb8ee075f9df7ab4f63381",
+   "checks.json": "sha256:69db12c922fbad52dc41eb4141c545012f8b360941163d322a8a9712dccd7842",
+   "calls.jsonl": "sha256:1446bed8678b0f37bf40e24a1a47452fbf5bf477b17a13cf59eeee5048054dce",
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
 }

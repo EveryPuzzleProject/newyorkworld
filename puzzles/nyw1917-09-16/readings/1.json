@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e169f7118213ee55bceaae44a470d19f0c0da0989c22cab1f0403b0c1f1b73b8",
+  "s2-leaf0000": "sha256:9a5f96356e74d9da6837b1d0d5c56e24d3d5dfdcb06a942b83c14d48a5a85995"
+ },
+ "tokens": 1689213,
+ "seconds": 108.4,
+ "made": "2026-12-12T08:43:04Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:41795e7c3b65da4129ab330e8807ba5768b6a0cad300fd3c5e2692604c705084",
+ "doubts": "sha256:52219f30b96e5b09cba213bf910a9ac857635bf41b8971ebc4b3e60e8ad69db8",
+ "notes": "GRID: 15x15 (diamond figure; 1 square in rows 1 and 15, full 15-square row 8). Counted from the puzzle grid on leaf0000.\nNUMBER: none (no number printed in or over the grid; the centre has no panel).\nKey used: s2-leaf0000.jpg: SOLUTION OF PUZZLE OF SEPT 16 (puzzle page is the Boston Sunday Globe of Sept 16, 1917; the key's outline and black squares match this grid). The other filled figure on that page, \"SOLUTION OF PUZZLE SEPT 9\", is a different puzzle.\nHeaders: title \"CROSS-WORD PUZZLE\"; no byline or credit printed.\nBlack squares: the shaded squares round the figure's middle (rows 4-12) are written as #; positions outside the diamond as _.\nNo letters printed in the blank puzzle. Every word in the grid has a printed clue; no special squares.\nClues were printed in one list of 26 numbered pairs; modern numbers checked with a script over my grid.\nSELF-CHECK: script over out.xd: 13 across and 13 down slots, 13 + 13 clues; every answer length matches its slot; modern clue numbers match the grid's numbering; every printed pair names the end squares of its word.\n",
+ "usage": {
+  "input": 38,
+  "output": 10803,
+  "cache_read": 1610819,
+  "cache_write": 67553
+ },
+ "dollars": 0.8761,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac2da2877f8d89172.jsonl): every model call's usage, at list prices"
+}

@@ -111,6 +111,19 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:58:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:06Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -119,7 +132,7 @@
   "grade": null,
   "held": [],
   "waits": [
-   "clue:D14^Printed: the readings differ (not adjudicated)",
+   "clue:D14^Printed: the readings differ (the text's box is page)",
    "clue:D51^Printed: reading 1 guessed “26-37” (second number badly blurred; YEAR runs 26 to 37)",
    "clue:D51^Printed: reading 2 guessed “26-37” (both numbers blotted)",
    "clue:A53^Printed: reading 2 guessed “27-28” (both numbers blotted)",
@@ -639,7 +652,7 @@
   "waits_on": [
    {
     "value": "clue:D14^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is page)"
    },
    {
     "value": "clue:D51^Printed",
@@ -953,9 +966,9 @@
    "readings/1.doubts.tsv": "sha256:6689e703649de6e472e7a7cba8c06a97826a0f3dd2c3993dedf6198f274cab70",
    "readings/2.xd": "sha256:aafad4ebe3e1d12e2fd3967cc9f477394f0caf4c7d600d46fbb3b93e3e59c797",
    "readings/2.doubts.tsv": "sha256:54e06633bc22637b69bc23eb842def85df9a9bc84902f219afe04239bd8d4843",
-   "compare.json": "sha256:a2a6b3a49a17c0b6467fbfe2c801556b8d99bf75338a4d08d146648837f58927",
+   "compare.json": "sha256:0a7e79b3c86a78d2835187a60dcb750ab114f87383692822d1286bcd7d6e0e8e",
    "trace.json": "sha256:2c7c359f7cbc94f35782344e1576714a243a89eee8029d3beb3b3ae3c622bdfd",
-   "checks.json": "sha256:ace487ec4df9294051f6fc9eb665e5696a800367aa8266c9a719c7a9358cfa16",
+   "checks.json": "sha256:d33f13c3f4498626aa0f94e0c63fb6ab53d7afc0bf2dfb4e5f81e4f15e5bc243",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }

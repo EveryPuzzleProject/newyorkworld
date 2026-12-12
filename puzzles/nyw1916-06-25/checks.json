@@ -2,7 +2,7 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T07:01:35Z",
+ "made": "2026-12-12T08:57:50Z",
  "inputs": {
   "readings/1.xd": "sha256:44390ecf0842cee2f5d0a0fdc13a06b2caa896f5d758cf3480d1d85eef1c1175",
   "readings/2.xd": "sha256:26c201ba8ce7b3b3ecc0ee7a6c56830dfc9519ea10c80c189b98fef6100a0cb0",
@@ -11,8 +11,8 @@
   "puzzle.json#pages": "sha256:6e129fcabccdcdc603767d149673748131a6c5a7502e85ba621d8342c46e8cbf"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +42,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “An impersonal pronoun.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “An impersonal pronoun.” at A20, A66; “A preposition.” at A24, D98; “A personal pronoun.” at A68, D6, D101; “Denoting closeness.” at A91, D8"
   },
   {
    "code": "no-clue-inside-clue",
