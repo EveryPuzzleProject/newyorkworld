@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:2251bfd911ce9ee8b9c1896958607f765568d6a45941fd3c31f4743846f229af",
+  "s2-leaf0000": "sha256:4f49f1ed8350fc130d9aae36baded6799426f89e160e06b92aaab8d6e5768023"
+ },
+ "tokens": 3887540,
+ "seconds": 300.7,
+ "made": "2026-12-12T06:56:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5243d65e77d7478d591ab64f8a8d8e233158b2f1ae7764abe7e9d167c8d0d5ed",
+ "doubts": "sha256:b248a56ce29045766cf25b57f6404756905969283dcf39da1f75fb0951409cdf",
+ "notes": "GRID: 21x21 (counted on the puzzle grid on leaf0000: 21 squares across, 21 down; a lattice with black squares forming a large X, no unused positions, so no `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S CROSS WORD PUZZLE\" (Minneapolis Journal, July 16, 1916). Its black-square pattern matches this puzzle's grid square for square (checked by script against the black squares sampled from leaf0000), and every answer fits the clue list.\nHeaders: title \"Fun's Cross-Word Puzzle\" printed over the grid; no byline.\nClue labels: across pairs printed in order 1-2 ... 151-152 (in two columns below the grid); down pairs (plus \"1-19 To sin.\") in a column to the right of the grid and at the end of the second column. Modern numbers computed by script; each printed pair checked against the numbers printed in the grid.\nHard parts: the key is tiny (about 16 px per square at full resolution); three key squares blotted (r8c21, r12c11, r21c1), filled from crossing answers and listed as doubts. In the clue numbers the digits 3/8 (and 6/8/9) are hard to tell apart; where the shape was ambiguous I wrote the pair that matches the grid's printed numbers and listed those doubts. The first numbers of the first across clues are worn at the page edge. D14 \"173-32\" (Rest. / EASE) does not match the grid, where EASE starts in square 179.\nNo circled or shaded squares; no unclued words (single unchecked letters like r2c11 E belong only to down words).\nSELF-CHECK: script over out.xd: grid 21x21, 76 across + 76 down slots, 152 clues, every answer matches its slot's letters and length, clue numbers match the modern numbering, no slot without a clue.\n",
+ "usage": {
+  "input": 72,
+  "output": 33384,
+  "cache_read": 3737758,
+  "cache_write": 116326
+ },
+ "dollars": 1.9971,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a938309a4b4d7adfe.jsonl): every model call's usage, at list prices"
+}

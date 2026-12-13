@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:37cac8ace63dbb992f176ffa49feb909a074658d13df593ce3f1142ca6a8dc2b",
+  "s2-leaf0000": "sha256:f668d9d61c227ce201faeb8a3142949a68b3d88cf3c6cff053f70d77661328f7"
+ },
+ "tokens": 2685291,
+ "seconds": 208.2,
+ "made": "2026-12-12T06:56:01Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f916eb1254a0e62f59686e49684f13c4730b574b16a20bf38ccc36162f71316b",
+ "doubts": "sha256:0a571bb1a16f3bf2c3f88071382c6eb9a32b3927729d60e37728daa838d566e9",
+ "notes": "GRID: 15x17 (across by down), 129 letter squares; a cross/heart-shaped figure with four black blocks around a white (non-square) centre column (col 8, rows 5-13), written as `_`.\nNUMBER: none\nKey used: s2-leaf0000: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (Minneapolis Journal 1916-03-12); its outline and black blocks match this puzzle's grid, and its words fit every printed pair (e.g. 14-17 MEATS, 99-104 YES).\nTitle from the heading over the grid on leaf0000 (Minneapolis Journal 1916-03-05). No byline printed.\nClue list printed in two columns as square pairs; every grid word has a printed clue (60 clues, 60 slots). No starter letters printed in the blank grid.\nKey square r6c12 prints F, giving SLIF for 23-28 \"To lose one's footing.\" (SLIP expected): written as printed, listed as misprint?.\nModern numbering checked with a script (work/build.py logic) against the grid; each printed pair matched to the slot running between those numbered squares.\nSELF-CHECK: script over out.xd: 30 across + 30 down clues = 60 slots; every clue number is a word start in the grid numbering; every answer equals its slot's letters (lengths match). OK.\n",
+ "usage": {
+  "input": 56,
+  "output": 23094,
+  "cache_read": 2578756,
+  "cache_write": 83385
+ },
+ "dollars": 1.3948,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a3ef240451da5f12f.jsonl): every model call's usage, at list prices"
+}

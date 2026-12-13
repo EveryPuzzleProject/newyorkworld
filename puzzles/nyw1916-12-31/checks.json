@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:58:32Z",
+ "inputs": {
+  "readings/1.xd": "sha256:9fd82fb4af4212f1a2624ce3a3044ae8d241121349c63748bdf4f391f3d692fc",
+  "readings/2.xd": "sha256:ffd2b5174562c5076ca0ec44583216a48336a4cfb2706b941f913667b7214463",
+  "compare.json": "sha256:68082f5c383d9ba3227b85965d18bd72fbd072aa3088e10a7183a8087e99a3bf",
+  "calls.jsonl": "sha256:73b361ffd5e3872420fea71cafb8cb54c5460a78f500460c51152be0ec2ce599",
+  "puzzle.json#pages": "sha256:9bcff2beb924b6dc00f3b86de5a12f15486e25ecf2f8a0d5395982e91ce47953"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (7 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "32 clues for 32 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 32 clues for 32 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "29 clues for 32 slots; no clue for D20, D21, D23"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 29 clues for 32 slots; no ^Printed clue for D20, D21, D23"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

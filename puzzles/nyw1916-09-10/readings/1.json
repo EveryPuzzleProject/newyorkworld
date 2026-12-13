@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:dbc4dfeb9d50a0b5fb89aa8a6b8c76fd88a9cc81d584cf2cc63ac908110b32cb",
+  "s2-leaf0000": "sha256:9bb327f35c07acb099f7be7d645ed690f73e752b92e761c04ff92a0c709be009"
+ },
+ "tokens": 1652733,
+ "seconds": 168.9,
+ "made": "2026-12-12T06:56:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7692ce48429adfddc27aa60ae01e164e4b44e12eeda2d9438e3800fbc37ad0f8",
+ "doubts": "sha256:f2704391735d0770b00988df3f3f378f0ac2c6334cd79bdd7e47d9d1e3f03dc7",
+ "notes": "GRID: 19x19 (diamond outline with arms; 173 letter squares, 28 black, 160 positions of the bounding box are `_`).\nNUMBER: none (no number printed in or over the grid; the centre is a letter diamond, not a panel).\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle (bottom right; its outline, black squares and the 15-letter arms match this grid).\n\n- Title is the heading \"CROSS-WORD PUZZLE\" over the grid; no byline printed.\n- Clues are printed in two lists, \"OUTER PART.\" (numbers 1-68) and \"INNER PART.\" (its own numbers 1-12 inside the central diamond). Both sets of printed labels are kept as ^Printed; the inner-part labels refer to the inner numbers.\n- Printed label \"1,-12\" (inner, One who doubts) has a stray comma-like mark; written 1-12.\n- Every grid word has a printed clue; 62 slots, 62 clues.\n- Modern numbering checked with a script (work/build.py), and each printed pair matched to the slot running between those printed squares.\n- Clue \"57-61 Grande is balance of name of this river.\" written as printed.\n\nSELF-CHECK: script over out.xd: 31 across + 31 down clues = 62 slots; every answer length matches its slot; clue numbers match the grid's modern numbering; no unclued slots.\n",
+ "usage": {
+  "input": 34,
+  "output": 19352,
+  "cache_read": 1552788,
+  "cache_write": 80559
+ },
+ "dollars": 1.1005,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab94c950761d82dd3.jsonl): every model call's usage, at list prices"
+}

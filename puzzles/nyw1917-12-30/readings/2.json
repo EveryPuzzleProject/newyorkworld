@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:c3a967fec11d4ca15cee91031f39290b0b6f41aec6f6bbfabac3411142974943",
+  "s2-leaf0000": "sha256:ed7c4c87571e3c412068abcb7b3c965c70b764e2d994d002699f270f54d802ed"
+ },
+ "tokens": 2727664,
+ "seconds": 148.4,
+ "made": "2026-12-12T08:43:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:09f2b98206e6d65b789e3d5f74bb70bd092f19a114dc1a2b48ce2d0d0c0741b1",
+ "doubts": "sha256:d41cb5d3a1c6da4f8449b9b54a8b8704834850af43918294a8d48492c3a2dc92",
+ "notes": "# Notes\n\n- GRID: 15x15 (across by down), counted from the puzzle grid on leaf0000 (Boston Sunday Globe, Dec 30 1917, p. 38, \"CROSS-WORD PUZZLE\"). A square with notched corners, black lattice squares forming a diamond pattern; every position is a letter square or `#`, no `_`.\n- NUMBER: none (no puzzle number printed in or over the grid).\n- Key used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (Boston Sunday Globe, Jan 6 1918). Its outline and black squares match this puzzle's grid and its words (STONE, DANTE, TRIO...) fit the clues. The other grid on that page (top, \"CROSS-WORD PUZZLE\") is that week's new puzzle, not used. The small filled figure at the bottom of leaf0000 is a previous week's solution, not used.\n- No byline or author printed.\n- No circled/shaded squares; no letters printed in the blank grid.\n- Every word slot has a printed clue; every printed pair names the two end squares of its word.\n- Clue misprint: \"negatvie\" (17-18) written as printed. \"Substance\" (31-32) prints with the b looking like an o; written as Substance (see doubts).\n- Key: r4c7 (I of NAILING) and r8c4 (T of GILT) are blotted in the key.\n- Modern clue numbers were computed with a small script over the grid (work/build.py), which also mapped each printed pair to its slot.\n\nSELF-CHECK: script over out.xd: 37 across clues for 37 across slots, 37 down clues for 37 down slots; every answer's length matches its slot; modern numbers match the grid's numbering; every printed pair matches its word's end squares; no unclued slots.\n",
+ "usage": {
+  "input": 54,
+  "output": 15087,
+  "cache_read": 2624093,
+  "cache_write": 88430
+ },
+ "dollars": 1.2689,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a9ed4d4b867d37a7b.jsonl): every model call's usage, at list prices"
+}

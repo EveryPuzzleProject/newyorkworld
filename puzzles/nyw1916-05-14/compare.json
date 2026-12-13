@@ -1,0 +1,57 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:57:25Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0fbd703e9ba228600a6612332240b857d6d0a833f60fdf3daeee6e72aafaf2dc",
+  "readings/2.xd": "sha256:af2131fb55dee08b68b4af3614b648fd762bea7fde04b16af5e67a3a28642cbe"
+ },
+ "counts": {
+  "values": 551,
+  "agreed": 549,
+  "differ": 2,
+  "agreement": 0.9964,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 440
+   },
+   "clue": {
+    "values": 108,
+    "agreed": 107
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r16c10",
+   "kind": "cell",
+   "values": {
+    "1": "F",
+    "2": "E"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D38",
+   "kind": "clue",
+   "values": {
+    "1": "Meaning \"His Majesty's Shin.\"",
+    "2": "Meaning \"His Majesty's Ship.\""
+   },
+   "settled": null
+  }
+ ]
+}

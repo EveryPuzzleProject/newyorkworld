@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:dbe683b82bd3024f34f4088ab8a08f02c6d5e34880e3ecbfe28d4f8e82e4f21a",
+  "s2-leaf0000": "sha256:45735d26133e9180030097310b655a8e97b2052a0a2fee06cd65223fd5aa31cd"
+ },
+ "tokens": 2707768,
+ "seconds": 250.1,
+ "made": "2026-12-12T06:56:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d9d0c9d3583b9a7e9b9989707c4b4b12b3aad3dcf0e55de09a0b700ba688fa77",
+ "doubts": "sha256:8c1e944599f9e9f01a51ca6c900eca75eb3743941237aefed8d5ccd650a250a7",
+ "notes": "# Notes\n\nGRID: 17x17 (across by down), counted from the puzzle grid on leaf0000: a central 9x9 block (cols 5-13, rows 5-13) with a black ring and centre, a cross-shaped arm above and below it (cols 7-11), and four cross/diamond figures at the corners (cols 1-5 / 13-17, rows 1-5 / 13-17); the middle-left and middle-right crosses (rows 7-11) join the centre through the 49-50 and 51-52 rows. 166 letter squares and 27 black squares; every other position is `_`.\n\nNUMBER: none (no number printed in or over the grid).\n\nTitle is the heading over the grid, \"FUN'S CROSS-WORD PUZZLE\". No byline or credit printed. Page: Minneapolis Journal, Sunday June 4, 1916, \"Fun and Puzzles\".\n\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (Minneapolis Journal, June 11, 1916). Its outline matches this grid square for square, and its words match the clues. The other figure on s2-leaf0000 is that week's new (diamond) puzzle and was not used. The \"solution to last week's\" figure on leaf0000 belongs to another puzzle and was not used.\n\nSpecial squares: the central squares of the puzzle grid print with a light gray tint that grows denser toward the middle (darkest at 34, 35, 66, 67 and the squares beside the black ring). The key shows no shading. I could not tell whether this is a deliberate tint or ink/scan density, so I wrote no lower case and no Special header (shape doubt, guess).\n\nKey letters: r11c15 (end of 39-65) looks like I in the key; clue \"Sense of smell.\" gives SCENT, written T (doubt). r17c15 (end of 76-100) is a worn T.\n\nPrinted labels: \"35 102\" is printed with a space, written 35-102. All other pairs match the words' end squares. Clues are listed in printed order (DOWNWARD list order is not strictly numeric: 40-53 comes before 36-62).\n\nWords with no printed clue: none (single-letter runs only).\n\nModern numbering checked with a script (work/build.py) that numbers start squares left to right, top to bottom.\n\nSELF-CHECK: 34 across clues for 34 across slots, 40 down clues for 40 down slots; every answer matches its slot letters and length; clue numbers match the script's grid numbering; all 17 grid rows are 17 characters. All passed.\n",
+ "usage": {
+  "input": 52,
+  "output": 26175,
+  "cache_read": 2587659,
+  "cache_write": 93882
+ },
+ "dollars": 1.5106,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a51a42445c9695d60.jsonl): every model call's usage, at list prices"
+}

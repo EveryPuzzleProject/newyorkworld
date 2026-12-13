@@ -1,0 +1,115 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:59:49Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
+  "readings/2.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
+  "compare.json": "sha256:6e8744f41969c9928fbcaa58e7a7189681c6c04e1a0bc6f7c84aa140d71a26d3",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:d26d618e313e1a413375284ccddb1dbc1d35289504569ddc0d17dec11ab2afb4"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 6,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "20x20"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "135 clues for 136 slots; no clue for D14"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 135 clues for 136 slots; no ^Printed clue for D14"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A Southern State.” at A33, D18; “Part of the day.” at A38, A88; “A northern State.” at A59, A74, A94; “A Western State.” at A106, D7"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "135 clues for 136 slots; no clue for D14"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 135 clues for 136 slots; no ^Printed clue for D14"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A Southern State.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "135 clues for 136 slots; no clue for D14"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 135 clues for 136 slots; no ^Printed clue for D14"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A Southern State.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

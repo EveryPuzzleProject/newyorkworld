@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0fc1346c435b008318ca471fdaab8840d1fc4007a77dbb015e77a93f8e312d37",
+  "s2-leaf0000": "sha256:5ed8603fc4e37bef1687af2f4c15b4b7a41f6540dd46cef17333e7b5d3ad60a1"
+ },
+ "tokens": 3878470,
+ "seconds": 315.3,
+ "made": "2026-12-12T06:56:32Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a2a630b9b1907031138f114c4fcf26249378f43e4ee8da7851ac22915f398513",
+ "doubts": "sha256:f84d3bbdb7fee28269946c2fcd78d5d1655cd2b486e679be3c6c56080193b821",
+ "notes": "# nyw-1916 e039a9bc: FUN'S CROSS-WORD PUZZLE (Minneapolis Journal, Sunday, September 3, 1916)\n\nGRID: 23x21 (across by down), 191 letter squares, counted on leaf0000_full.jpg with a lattice overlay.\nNUMBER: none printed in or over the grid. (At the foot of the clue list, right end of the last line, a blotted mark that may read \"No. 21\"; unclear whether it belongs to this puzzle.)\n\nKey used: none: the only filled figure on s2-leaf0000 (\"Solution of Last Week's Puzzle\", Sept. 17, 1916) is a diamond with UNAUTHENTICATED / PROCRASTINATION across its middle, not this X-shaped figure (it is the key to the Sept. 10 puzzle). No other solution is printed on that page, so every letter square is `.`.\n\nLayout: the figure is an X of four diagonal arms (each a small diamond joined to a 5-wide band running toward the centre), a cross-shaped \"centre ornament\" set on a large black disc, and two small diamonds (\"left/right inside ornament\") between the arms. The seven parts do not touch each other. The black disc and everything outside the outlines are `_`. The title letters FUN'S / CROSS- / WORD / PUZZLE are drawn around the figure.\n\nNumbering: the clue list is in seven sections, each numbered on its own (UPPER LEFT DIAGONAL, UPPER RIGHT DIAGONAL, LOWER LEFT DIAGONAL, LOWER RIGHT DIAGONAL, CENTRE ORNAMENT, LEFT INSIDE ORNAMENT, RIGHT INSIDE ORNAMENT), so printed numbers repeat across sections (e.g. three clues \"1-2\"). Each clue was mapped to its slot within its own section; the labels in out.xd are the modern numbers over the whole 23x21 rectangle (checked with a script). Section headings are not kept in out.xd.\n\nWord with no printed clue: the left inside ornament's top across word (printed squares 11-12; A29, 3 letters) has no clue in the list.\n\nPrinted pairs that do not match their word (written as printed, in doubts): A18 Wept \"28-30\" (28-29), D12 In advance \"25-21\" (25-33), D18 Free from impurity \"28-29\" (28-36), D55 The resin \"27-24\" (27-34). Lower right \"21.23\" printed with a period as separator (written 21-23).\n\nHard to read: the lower half of the clue column is covered with scratch marks and blots; several label numbers are worn (3 and 8, 2 and 3 confusable). \"A label.\" and \"breath in\" are under heavy ink.\n\nSELF-CHECK: script over out.xd: grid 23x21, all rows equal length; numbering recomputed from the grid: 41 across slots / 40 across clues (missing A29, no printed clue), 41 down slots / 41 down clues; every clue number is a slot start in the right direction; no answers to length-check (no key, grid all `.`).\n",
+ "usage": {
+  "input": 68,
+  "output": 33218,
+  "cache_read": 3730561,
+  "cache_write": 114623
+ },
+ "dollars": 1.9839,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a780899f2b7b0f748.jsonl): every model call's usage, at list prices"
+}

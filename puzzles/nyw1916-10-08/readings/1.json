@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:06d926052df86ced17f5d238c2340b8f032e39ff9566896641f8da4ee15b6f9f",
+  "s2-leaf0000": "sha256:04f3325f2ce8bdf0420ef33576d60fd0bc3357c56ce7379aba7aa6653af28213"
+ },
+ "tokens": 3032691,
+ "seconds": 222.5,
+ "made": "2026-12-12T06:56:36Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b9d29beefdea963826b04a42491ca95db649c112eab94d0e6dde3884e24c662e",
+ "doubts": "sha256:b6fc16d13b5f02d930b1f5083d810680906a8dd0f63bb69c243662673d26c2d5",
+ "notes": "GRID: 19x19 (counted on the puzzle grid on leaf0000: an X-like figure with a top-centre notch and bottom-centre gap; 19 columns, 19 rows).\nNUMBER: none\nKey used: s2-leaf0000: \"Solution to Last Week's Cross-Word Puzzle.\" (bottom right of the FUN page, Shreveport Times 1916-10-29). Its outline and black squares match this grid cell for cell (LIFTING / HOBOKEN top row, WESTERN / PYRAMID bottom row).\nTitle: the box heading over the grid reads \"Cross Word Puzzle\". No credit line is printed; intro says only that the solution will be printed in the next issue of The Sunday Journal.\nNo circled or shaded squares. No starter letters in the blank grid.\nAll 106 grid words have a printed clue (one list of square pairs, two columns); none unclued.\nPrinted square numbers do not follow modern numbering; labels assigned by modern numbering, checked with a script (work/build.py).\nThe clue type is small and worn; 3 and 8 look alike in the label numbers; read with the grid's printed numbers as a guide.\nClue oddities kept as printed: 145-146 \"The globe.\" is EARTH and 147-148 \"What we live on.\" is WORLD; 69-70 reads \"A proposition.\" for UNTO.\nSELF-CHECK: work/check.py over out.xd: 19 rows all 19 wide; 53 across clues for 53 across slots, 53 down clues for 53 down slots; every answer matches its slot in length and letters; clue numbers match the modern numbering; no unclued slots. PASS\n",
+ "usage": {
+  "input": 56,
+  "output": 23437,
+  "cache_read": 2906891,
+  "cache_write": 102307
+ },
+ "dollars": 1.5619,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aafd979ddae7f85c0.jsonl): every model call's usage, at list prices"
+}

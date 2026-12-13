@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3b01709fafc50599592f0cbc1657a703301f8de4877dbb9c743df3389b427fc9",
+  "s2-leaf0000": "sha256:79027d38f2bbd8fff85396c51f472195e08e42f0837aacd52c5c055da2d6c02c"
+ },
+ "tokens": 2809756,
+ "seconds": 295.1,
+ "made": "2026-12-12T06:55:52Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6cf5574eec14a16a292ad0fe2995bfc8f6a4dbac0f4d5fdf2a781b3b17247e89",
+ "doubts": "sha256:d20d1b5f3d3165d0428bc588b23915ca577f50ac8ccbd20cac77f7755264d7b5",
+ "notes": "# Notes: Minneapolis Journal FUN, 1916-01-16, \"FUN' CROSS-WORD PUZZLES\"\n\nGRID: 18x16 (across by down), the smallest rectangle around the whole figure.\nNUMBER: none\n\n- Form: five separate diagrams printed as one figure: a CENTER FIGURE (an X: four stepped diagonal arms joined by\n  the 10-square row SINECURIST) and four small cross-shaped figures A (top), B (left), C (right), D (bottom),\n  each numbered from 1 with its own clue list (CENTER FIGURE, FIGURE A, B, C, D). I wrote them as one grid with\n  `_` between them; clue labels use modern numbering over the whole grid and the printed pair (within its own\n  figure) is on the ^Printed line. See the `shape` doubt.\n- Key used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (Jan. 23, 1916); its outline (X with\n  figures A-D, same square layout) matches this grid. The page's own small solution on leaf0000 is a different\n  puzzle (last week's).\n- Key print is heavy: T's look like I's (top bar merged with the cell border) and C/G are hard to tell; those\n  cells are in doubts.tsv, decided with the crossings.\n- Printed label 1-2 for \"Type confusedly mixed.\" (PI) names squares 1 and 2; the word runs 1 to 3 (misprint?).\n- The lower half of the center clue list is badly faded: labels and some words are barely legible; end periods\n  on several faint lines could not be seen (written without, doubted).\n- Odd print kept: \"Sjck.\", \"A small Stream.\", \"A portionof land.\", \"Atmospheric moisture..\", \"burden,\".\n- No circled or shaded squares. No words without a printed clue. No letters printed in the blank grid.\n- Numbering checked with a script (work/check.py).\n\nSELF-CHECK: work/check.py over out.xd: grid 18x16, 75 slots, 75 clues (39 A, 36 D), every answer matches its\nslot, every clue number is a slot start in the grid's numbering, no unclued slots.\n",
+ "usage": {
+  "input": 52,
+  "output": 31634,
+  "cache_read": 2675368,
+  "cache_write": 102702
+ },
+ "dollars": 1.6815,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a238d92db82795885.jsonl): every model call's usage, at list prices"
+}

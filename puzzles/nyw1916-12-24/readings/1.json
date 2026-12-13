@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d96b415d5fd6f16be6d960fb79b104e329e35290c8f2484a87e5e81a71f884c0",
+  "s2-leaf0000": "sha256:691dd449434a82eb98011e910c53f2ccc96a87a4022a680657aa5f7ed75f5cde"
+ },
+ "tokens": 3170217,
+ "seconds": 194.0,
+ "made": "2026-12-12T06:56:47Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:fdc21ab6cc6e5ad549a01f4453a8474821074f1ac8915b065c9bfbf6f287b558",
+ "doubts": "sha256:081619caeb8054b06284e889e34a4a7826a1e9c64aad261f0aafb46da3013dbe",
+ "notes": "GRID: 15x15 (diamond with a black cross through the centre; every letter square carries its own printed number, 1-92; 92 letter squares counted).\nNUMBER: none (no puzzle number printed in or over the grid; heading is \"CROSS WORD PUZZLE\").\nSource: Minneapolis Journal, Sunday Dec. 24, 1916, page four (leaf0000).\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S PUZZLE (Minneapolis Journal, Dec. 31, 1916). Its diamond outline and black squares match this puzzle's grid square for square.\nNo Byline/Author printed.\nClues: one list without Horizontal/Vertical headings; the first 20 (2-4 .. 89-91) are across words, the rest (1-7 .. 86-92) down words. The last four (59-83, 72-84, 75-88, 86-92) are printed in the right-hand column below last week's solution.\nEvery word slot has a clue; no unclued words. Single letter squares (e.g. the D and E at the ends of row 8, the 27 square) are not words.\nClue type is very faint and worn; many words were read from partial traces (see doubts.tsv).\nModern A/D numbers were computed with a script over the grid; every printed pair matched the run of its word.\nSELF-CHECK: script over out.xd: 40 slots (20 across, 20 down), 40 clues (20 A, 20 D); every answer length matches its slot; modern numbers match grid numbering; every ^Printed pair names the end squares of its word under the row-major printed numbering (1-92). PASS.\n",
+ "usage": {
+  "input": 66,
+  "output": 19656,
+  "cache_read": 3064920,
+  "cache_write": 85575
+ },
+ "dollars": 1.4342,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a92bec8268964f59a.jsonl): every model call's usage, at list prices"
+}

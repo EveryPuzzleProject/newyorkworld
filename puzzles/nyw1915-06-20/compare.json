@@ -1,0 +1,228 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:44Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0b3a8fee197f3fde0508aabbb1401a03c8b0a8bfb573c61b3717d2f2ba96c468",
+  "readings/2.xd": "sha256:511c2c32e3690316d3e441318bf112d640bf5507b50eb294347344469722759e"
+ },
+ "counts": {
+  "values": 548,
+  "agreed": 539,
+  "differ": 9,
+  "agreement": 0.9836,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 320,
+    "agreed": 320
+   },
+   "clue": {
+    "values": 224,
+    "agreed": 216
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "FUN'S CROSS WORD PUZZLE",
+    "2": "FUN'S CROSS WORD PUZZLE."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "FUN'S CROSS WORD PUZZLE.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v001",
+    "crop": "sha256:2ca30ad85e88a6316ded411f5e7f67c6ebabe8cd13198164e07c9011b1d3c59f"
+   }
+  },
+  {
+   "id": "clue:A5^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "67-68",
+    "2": "67-62"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "67-62",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:fc2d83f9cc544412b298aa5235bb47246a7a1efac3ac9045fef4dc6b88db8786"
+   }
+  },
+  {
+   "id": "clue:A47^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "86-87",
+    "2": "86-57"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "86-57",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:7f286143a1100b86d0b9eb405f0151de6e3c150a73bcac3a28aa22d65705e5e5"
+   }
+  },
+  {
+   "id": "clue:A67",
+   "kind": "clue",
+   "values": {
+    "1": "A small particle.",
+    "2": "A small particie."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "A small particie.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v004",
+    "crop": "sha256:a34878e2a760c50a3951c5d793f761f6b19a92dcc83d0f931abb4c5de1209ac6"
+   }
+  },
+  {
+   "id": "clue:D9^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "65-66",
+    "2": "55-66"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "65-66",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v005",
+    "crop": "sha256:a835ed136081ff89c5831ca0fd6b67a6468326ab753b1aa87baa9c78b70d8e7b"
+   }
+  },
+  {
+   "id": "clue:D12^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "66-60",
+    "2": "56-60"
+   },
+   "settled": {
+    "waits": "the adjudicator could not tell"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v006",
+    "crop": "sha256:3287f5546fcf5d619525b4a8cc0598c09d6528769c8faae051e46f08193bb348"
+   }
+  },
+  {
+   "id": "clue:D26",
+   "kind": "clue",
+   "values": {
+    "1": "Crimes.",
+    "2": "Crimee."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Crimee.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v007",
+    "crop": "sha256:bcce2cbeb4da2760e36a3eda3d48613081c2c84bec34834c1e4e48722fe4cc73"
+   }
+  },
+  {
+   "id": "clue:D36^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "14-123",
+    "2": "14-133"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "14-123",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v008",
+    "crop": "sha256:38371096c7fce847ea90def30ea87a2f9eba8b6c94e3fc61310d1b786990145b"
+   }
+  },
+  {
+   "id": "clue:D38",
+   "kind": "clue",
+   "values": {
+    "1": "Errors.",
+    "2": "Errcrs."
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Errcrs.",
+    "reading": "2"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v009",
+    "crop": "sha256:0f9174945eec0a9efd99ec121c337af63f17f838ddeb5f427b4e91557967ada0"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 782583,
+  "seconds": 56.8,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 8,
+  "waits": 1,
+  "unanswered": 0,
+  "usage": {
+   "input": 20,
+   "output": 5589,
+   "cache_read": 726202,
+   "cache_write": 50772
+  },
+  "dollars": 0.511,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-a5002297e3d0cebf7.jsonl): every model call's usage, at list prices"
+ }
+}

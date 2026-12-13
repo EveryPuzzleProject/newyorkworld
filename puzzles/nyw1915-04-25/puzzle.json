@@ -1,0 +1,354 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-04-25",
+ "publication": "nyw",
+ "issue": "1915-04-25",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-04-25",
+   "scan": "milwaukee-sentinel-1915-04-25",
+   "leaf": 1,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_04_25_69.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-04-25",
+   "page": "69",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCEF0837B57367%402420613-16CCE8EA4699B589%4068-16CCE8EA4699B589%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_04_25_69.png is World No. 71 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-04-25"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-05-02",
+   "scan": "milwaukee-sentinel-1915-05-02",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_05_02_71.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-05-02",
+   "page": "71",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCEF256875FA4B%402420620-16CCEA23A696A733%4070-16CCEA23A696A733%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_05_02_71.png answers Milwaukee_Sentinel_1915_04_25_69.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 71,
+  "date_inferred": "1915-04-25",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE (lettering)",
+  "credit": "The cross-word puzzle published in today's Fun was submitted by J. Leroy Gibson of 1 Parkside court, Brooklyn, N. Y.",
+  "copyright_line": "",
+  "shape": "diamond about 15 wide x 15 rows with shaded cross in centre, numbered 1-36",
+  "copies": [
+   "Milwaukee_Sentinel_1915_04_25_69.png",
+   "The_Minneapolis_Journal_1915_04_25_79.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_05_02_71.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_05_02_71.png answers Milwaukee_Sentinel_1915_04_25_69.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:11Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 71: grid Milwaukee_Sentinel_1915_04_25_69.png, key Milwaukee_Sentinel_1915_05_02_71.png"
+  },
+  {
+   "at": "2026-12-12T04:38:48Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:48Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:29Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "237 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:30Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 16, loose 2, page only 14; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:30Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:30Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:57:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:07Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 28 clue(s): A2, A2^Printed, A4, A4^Printed, A6, A6^Printed, A9, A9^Printed, A12, A12^Printed, A14, A14^Printed"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D2",
+    "printed": "tribuute",
+    "meant": "tribute",
+    "by": "reading 1",
+    "why": "misprint? \"tribuute\" printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "A worm's tribuute to man.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A worm's tribute to man.",
+    "why": "misprint? \"tribuute\" printed"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 1,
+    "where": "A25",
+    "wrote": "Proof of a vacation.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Proof of, a vacation.",
+    "why": "speck like a comma after \"of\"; taken as dirt"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 1,
+    "where": "D17",
+    "wrote": "Erudition.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Erudition",
+    "why": "final period faint, merged with the n"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "A worm's tribuute to man.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A worm's tribute to man.",
+    "why": "misprint? (doubled u, printed so)"
+   },
+   {
+    "value": "clue:A25",
+    "reading": 2,
+    "where": "A25",
+    "wrote": "Proof of a vacation.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Proof of, a vacation.",
+    "why": "speck after \"of\" looks like a comma; likely a blot"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A2",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A12",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r2c6": 2,
+   "r2c8": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r4c4": 6,
+   "r4c10": 7,
+   "r5c3": 8,
+   "r5c8": 9,
+   "r5c11": 10,
+   "r6c2": 11,
+   "r6c9": 12,
+   "r6c12": 13,
+   "r7c1": 14,
+   "r7c10": 15,
+   "r8c2": 16,
+   "r8c5": 17,
+   "r8c9": 18,
+   "r9c3": 19,
+   "r9c6": 20,
+   "r9c8": 21,
+   "r10c4": 22,
+   "r10c7": 23,
+   "r11c5": 24,
+   "r12c6": 25
+  },
+  "transcription": "sha256:db12235a1cd1b1a3097a9ef8a95ee3b86ac2322ef510b1585dde26d811e44920",
+  "inputs": {
+   "readings/1.xd": "sha256:db12235a1cd1b1a3097a9ef8a95ee3b86ac2322ef510b1585dde26d811e44920",
+   "readings/1.doubts.tsv": "sha256:9b8f189d5a8ed0e387fb7161ffc98a741289299142b7bb0be84373505195cee6",
+   "readings/2.xd": "sha256:db12235a1cd1b1a3097a9ef8a95ee3b86ac2322ef510b1585dde26d811e44920",
+   "readings/2.doubts.tsv": "sha256:462ffd9fb5ec9758d9419995a4a34172d20697439e668fb7618697049ca7adad",
+   "compare.json": "sha256:d8894f7fc22f7de89cd1b739d01000b85720da0197ae98cbca27c9f79a2d9508",
+   "trace.json": "sha256:d5aa5e0ac13da842e87301b899f94402997602d4192b613602992612d3fa1647",
+   "checks.json": "sha256:1e4730e20bc5180981d6ff32b4b7b7aa79d478d021bc109c61d16d7729acad63",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

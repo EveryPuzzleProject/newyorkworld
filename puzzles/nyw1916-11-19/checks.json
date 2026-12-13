@@ -1,0 +1,96 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T17:55:28Z",
+ "inputs": {
+  "readings/3.xd": "sha256:f9bfbeeeb70a7bd047fc8c849f45c67707d77945bbe6e6db5ac07e9e224e599a",
+  "readings/4.xd": "sha256:f9bfbeeeb70a7bd047fc8c849f45c67707d77945bbe6e6db5ac07e9e224e599a",
+  "compare.json": "sha256:f8a68b8d948538536e32bd704cfc2ca63689745b1b373ce16c2d2443fb36e7b3",
+  "calls.jsonl": "sha256:c6e7eedf4de983320cd9053268a388b4199be6c9f3e88e5b277de0a18b623831",
+  "puzzle.json#pages": "sha256:0a6923cb3bfe810be12f9bb0ea185ccd77c068dfabce9f8d72a8689e4aac8901",
+  "trace.json": "sha256:e0cf7a87b29fa71e80a26e399163529e677445bd786a3abea90507a27c59aef9"
+ },
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "12x14"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "74 clues for 74 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 74 clues for 74 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Used in baseball.” at A32, D21; “A note of the musical scale.” at A40, D19; “Part of verb \"to be.\"” at A52, A58"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "3": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Used in baseball.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "4": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Used in baseball.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

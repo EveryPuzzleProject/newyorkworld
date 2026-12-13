@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:39eedb04df82c5751deab802fec728f81a2d9a8dd58e8b5504def80677ba43b6",
+  "s2-leaf0000": "sha256:62a43a1dd42431f968fbff2548319ffc1320224e948da4b7926d254beaea8bea"
+ },
+ "tokens": 3579541,
+ "seconds": 212.5,
+ "made": "2026-12-12T08:42:24Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:19e678e7d871d1591c490a0756acdded19789f3edf3cb0dfec4f11bfb56b7977",
+ "doubts": "sha256:f5162e48ac87ddf022269762b5d471de37cc56501efaf1c0e78461c034fd5c4b",
+ "notes": "# Notes\n\nGRID: 19x19 (across by down), counted from the printed figure on leaf0000 (Minneapolis Journal, Sunday, January 7, 1917, page four). The figure is point-symmetric; rows 11-19 were read and match the rotation of rows 1-9.\n\nNUMBER: none\n\nKey used: none: s2-leaf0000's \"Solution to Last Week's Cross-Word Puzzle\" is a 17x17 figure (first row CHEESE ... ORGANIZING) whose outline does not match this 19x19 puzzle (this puzzle's first across word is 4 squares, 1-2), and the other figure on that page (\"Fun's Cross-Word Puzzle\", by H. H. Johnson) is a new, unfilled puzzle with a different outline. So every letter square is written `.` and no answers are given.\n\n- Title is the heading over the grid, \"CROSS WORD PUZZLE\". No credit line or constructor is printed, so no Byline/Author.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- Every word in the grid has a printed clue (96 clues for 96 slots). Clue list is one list in two columns (left column below the grid, continuing in the right column under the previous week's solution).\n- Clue text and labels are small, worn type; many labels are blurred (listed in doubts). The last clue in the list (A50, label read as 74-76) is heavily blotted and scratched; \"A sycophant.\" is a reading from the word shape.\n- D51's printed label looks like \"95-122\"; the word runs 75-122.\n- Modern numbers were assigned with a script over the grid and checked against the printed end-square numbers (script reproduces the printed 1-128 numbering exactly).\n\nSELF-CHECK: script over out.xd: grid 19x19, rows equal length; 96 slots (48 across, 48 down) and 96 clues (48 A, 48 D); every clue label matches a modern slot number and every slot has a clue; answer lengths not checked because no solution was supplied (no answers written).\n",
+ "usage": {
+  "input": 68,
+  "output": 21346,
+  "cache_read": 3462311,
+  "cache_write": 95816
+ },
+ "dollars": 1.5987,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac2313ca65a29b1a6.jsonl): every model call's usage, at list prices"
+}

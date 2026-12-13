@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:59:01Z",
+ "inputs": {
+  "readings/1.xd": "sha256:1f58adc7d20409cd0ab0663e1256579c36326f798658bb73c942a5e19d00eb4f",
+  "readings/2.xd": "sha256:6465c5e16a9d66fac4c18a52579a8f7f3e2540e5dea0f9eae985730e4afc0374",
+  "compare.json": "sha256:4d618d5c05c044cd54e4f046b064df2d9eab74d7a0d8fd7148315c5f7d17a2d4",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:6887f755747e95d550e0f597d9956f80b7ae075f5be6a027719995855a743b3d"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": false,
+   "says": "1 square(s) not read ('?')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "56 clues for 56 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 56 clues for 56 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "1 square(s) not read ('?')"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "1 square(s) not read ('?')"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

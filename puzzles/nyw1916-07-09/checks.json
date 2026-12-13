@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:57:52Z",
+ "inputs": {
+  "readings/1.xd": "sha256:5243d65e77d7478d591ab64f8a8d8e233158b2f1ae7764abe7e9d167c8d0d5ed",
+  "readings/2.xd": "sha256:261883a4b82ed8eb7805e5fd09a472cea354a3c6f3dcb5e00a9c30076f5b9233",
+  "compare.json": "sha256:8ef1206f2c32b79ea1f7373157df75dd9654fac89901423267d45a82fe866c53",
+  "calls.jsonl": "sha256:57549e7ffc6152daf3a6a2ad1eb141675cd106bd7f33f72b4b4443817483bb0f",
+  "puzzle.json#pages": "sha256:8b76d9b4aac03a9de5b6e807ef60c3b300eb74f9b5b92ce1750ec81bebacda97"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "21x21"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "152 clues for 152 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 152 clues for 152 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

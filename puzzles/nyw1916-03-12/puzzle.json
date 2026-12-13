@@ -1,0 +1,336 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-03-12",
+ "publication": "nyw",
+ "issue": "1916-03-12",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-03-12",
+   "scan": "minneapolis-journal-1916-03-12",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_12_59.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-12",
+   "page": "59",
+   "url": "https://www.newspapers.com/image/810763019/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_03_12_59.jpg is World No. 117 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-03-19",
+   "scan": "minneapolis-journal-1916-03-19",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_19_73.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-19",
+   "page": "73",
+   "url": "https://www.newspapers.com/image/810766184/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_03_19_73.jpg, minneapolis-journal 1916-03-19, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; cross-shaped grid with lobes (INCONSI”), the next Sunday after The_Minneapolis_Journal_1916_03_12_59.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 117,
+  "date_inferred": "1916-03-12",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "cross of lobes: central open frame with long vertical and horizontal bars and four small diamond lobes, about 27 wide, numbered to 32",
+  "copies": [
+   "The_Minneapolis_Journal_1916_03_12_59.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_03_19_73.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_03_19_73.jpg, minneapolis-journal 1916-03-19, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; cross-shaped grid with lobes (INCONSI”), the next Sunday after The_Minneapolis_Journal_1916_03_12_59.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 117: grid The_Minneapolis_Journal_1916_03_12_59.jpg, key The_Minneapolis_Journal_1916_03_19_73.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:08Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "377 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:09Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 17, loose 4, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:09Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:57:37Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:38Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 10 clue(s): A15, A15^Printed, A20, A20^Printed, A21, A21^Printed, D3, D3^Printed, D8, D8^Printed"
+  ],
+  "solved_not_read": [
+   "clue:D12"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D7",
+    "reading": 1,
+    "where": "D7",
+    "wrote": "Applicable to use.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Appileable",
+    "why": "ink stroke over the word; pp/li letters blurred"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "A temporary cessation of hostilities.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "hostilites",
+    "why": "last word faint, letters broken"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 1,
+    "where": "D11",
+    "wrote": "Twenty hundredweight",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Twents hundredweight.",
+    "why": "worn type: y looks like s; no period visible at line end"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "A small insect.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A smal, insect.",
+    "why": "second l of small broken, prints like a comma"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 1,
+    "where": "A18",
+    "wrote": "A whole quantity.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A whoie quantity;",
+    "why": "worn type, end punctuation faint"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 1,
+    "where": "D13",
+    "wrote": "A small venomous snake.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "venomous faint"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "A temporary cessation of hostilities.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "hostilltles",
+    "why": "blotted type; the i's of 'hostilities' print like l's"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 2,
+    "where": "D7",
+    "wrote": "Applicable to use.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Appllcable",
+    "why": "worn type and a stray stroke over 'pp'"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "Twenty hundredweight",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Twenty hundredweight.",
+    "why": "faint, worn line; no final period visible"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 2,
+    "where": "D12",
+    "wrote": "A small insect.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A smal, insect.",
+    "why": "second l of 'small' prints as a slanted comma-like mark"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 2,
+    "where": "A18",
+    "wrote": "A whole quantity.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A whole quantity;",
+    "why": "worn line end; final mark looks like ';' (possibly broken y plus period)"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A21",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A21^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D3^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c9": 1,
+   "r2c8": 2,
+   "r2c10": 3,
+   "r3c7": 4,
+   "r4c8": 5,
+   "r6c6": 6,
+   "r6c12": 7,
+   "r8c3": 8,
+   "r8c15": 9,
+   "r9c2": 10,
+   "r9c4": 11,
+   "r9c14": 12,
+   "r9c16": 13,
+   "r10c1": 14,
+   "r11c2": 15,
+   "r11c14": 16,
+   "r14c6": 17,
+   "r16c8": 18,
+   "r16c10": 19,
+   "r17c7": 20,
+   "r18c8": 21
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:f10c20224d5f305cf3feae01c6b668e587679bcc496a2f042e0de76c7e5bc10d",
+  "inputs": {
+   "readings/1.xd": "sha256:e1cfc503ccd919684958b226c516d9cf2bd6919e123b0614efd08e2994ba635d",
+   "readings/1.doubts.tsv": "sha256:2d7280a5e895f8caf61655bc8c4c05856d32e64199baadab7d20a512fa6061a6",
+   "readings/2.xd": "sha256:e1cfc503ccd919684958b226c516d9cf2bd6919e123b0614efd08e2994ba635d",
+   "readings/2.doubts.tsv": "sha256:894367dce8992d01b2ea91206a2b9a7fe056db8bf334d0a2072948357795a01b",
+   "compare.json": "sha256:de9bc4e4e23855c240b36de5943c5602fa0f2418c4a8e6ff22864326ee00e673",
+   "trace.json": "sha256:40e8e906d93c2b4ab1ad44aadd3f6ac00f334cb5674885de6528805aa574ffcf",
+   "checks.json": "sha256:adc6fee6110bcde3902cddd36ef0423828c1d58470a632779a51a02f256a5078",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

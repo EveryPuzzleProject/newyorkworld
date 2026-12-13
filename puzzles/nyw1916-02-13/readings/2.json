@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:65509cc1b7d62d719ed78339afbeb07a049280797f81d95fe126250b570d68b3",
+  "s2-leaf0000": "sha256:7a871fdb4640f4c584273a0acc63b147b42ee0f91a484ed8c287e7a38656455b"
+ },
+ "tokens": 1843105,
+ "seconds": 133.9,
+ "made": "2026-12-12T06:55:57Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:333282f3027dc4a035c06cb9004ab5274eaada245bd6f161604de42b16e8cca0",
+ "doubts": "sha256:67b7e78828b81bc9ec3fdfd1d32cfd58e2010729f09c67a27d200da2346e878d",
+ "notes": "GRID: 15x13 (across by down); five separate blocks joined by single cells: an H-shaped top (left block with RETORT, centre ABHOR/ESSAY block, right block with TORRID), a one-cell stem (col 8, HASTEN) down to the bottom-centre ESSENCE block, and two bottom corner blocks with tails (TEASE/ENDURE, TENSE/RESCUE).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSSWORD PUZZLE\" (Minneapolis Journal, Feb. 20, 1916); its outline matches this puzzle square for square.\nTitle is the heading over the grid: \"FUN'S CROSS-WORD PUZZLES\". No byline printed.\nNo circled or shaded letter squares; the black squares are lattice blacks.\nWords with no printed clue: RESCUE (A32, printed squares 43-44). The clue \"Stretched tight.\" is printed as 43-44 but belongs to TENSE (45-44).\nPrinted clue list is one list of square pairs; modern numbering computed with a script (work/build.py) and checked.\nHard to read: the label numbers at the bottom of the clue list (33-40, 43-44, 49-48) are faint.\nSELF-CHECK: script over out.xd: all 37 answers match their slot lengths and grid letters; clue numbers match grid numbering; 20 across clues for 21 across slots (RESCUE unclued), 17 down clues for 17 down slots.\n",
+ "usage": {
+  "input": 40,
+  "output": 14102,
+  "cache_read": 1759451,
+  "cache_write": 69512
+ },
+ "dollars": 0.9817,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa8908201af972bdf.jsonl): every model call's usage, at list prices"
+}

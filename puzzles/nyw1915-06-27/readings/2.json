@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:579bfd93478e5a7fc740fc9eca5dfa51def8b834eb6957172d8693c478716878",
+  "s2-leaf0000": "sha256:bb60e487a22fc1ed1366b8722ab157c575f7e411331cdd72caf94fbe45658679"
+ },
+ "tokens": 1134579,
+ "seconds": 135.6,
+ "made": "2026-12-12T04:38:56Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7484a245f6e356768069399be909c434e68e68e68ff0f216106b999b50898b39",
+ "doubts": "sha256:d4c5e56a79753e7a4d41453e3815ee9c73f3561d8c139a023e6f7a731cc8ecea",
+ "notes": "GRID: 14x14 (a plus/cross: arms 4 squares wide and 5 long, central band 14x4; no black squares, no centre panel). Corners outside the cross are `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE. (filled cross with the same outline, lower right of the page; the other figure on that page is the new star puzzle)\n\nNumbering: the printed words overlap within each row of the central band (21-25, 25-26, 26-30, etc.: the end square of one word starts the next), so the usual edge/# numbering leaves several printed words without a number. Clue numbers here number every square that starts a printed word, left to right, top to bottom (1..35); checked with a script (work/make.py).\n\nWords with no printed clue: the down runs through the central 4x4 (columns 6-9, rows 5/6-9/10, e.g. KVLNAN in column 6 rows 5-10); in the usual sense the full 14-letter rows 6-9 and columns 6-9 are also unclued as wholes.\n\nPrinted label oddities: 25-56 and 25-57 printed for the REAP and OLEO downs (they run from 26 and 27). \"Entitlcd.\" printed with a worn e. 41-45 key reads LENTE.\n\nByline: the first sentence of the note under the grid.\n\nSELF-CHECK: script over out.xd: 22 across + 18 down clues = 40 printed words, all answers match slot lengths read from the grid, numbering matches the printed-word-start numbering; no ? squares, no [unreadable].\n",
+ "usage": {
+  "input": 24,
+  "output": 14043,
+  "cache_read": 1045647,
+  "cache_write": 74865
+ },
+ "dollars": 0.8644,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a827ee534e9bf2bb7.jsonl): every model call's usage, at list prices"
+}

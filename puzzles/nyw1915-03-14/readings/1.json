@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0001": "sha256:8ba2a9c6621add8f2073e305ae7cb0421c516127fa1cdfca8ac43cbc529eb55d",
+  "s2-leaf0000": "sha256:7c5c4f4b64f0c920aeed1af8a679d6b5b553ab46b3c41a503a6343de912bcaab"
+ },
+ "tokens": 1609076,
+ "seconds": 144.5,
+ "made": "2026-12-12T04:38:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ab9fb1bbb83c1d4a61abdaa0d8b88a5b1df7ea2f642d391a2203d37fcf1d1579",
+ "doubts": "sha256:8180be419853e29e519750390ed63a6e68077a0743008c75bbc67fd8b7b8d432",
+ "notes": "# Notes\n\nGRID: 13x13 (across by down), 105 letter squares. Figure: three full-width rows (3, 7, 11) and three full-height columns (3, 7, 11), plus 3x3 blocks of squares between them; four stippled decorative crosses (centred r5c5, r5c9, r9c5, r9c9) carry no letters and no number and are written `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTIONS TO LAST WEEK'S PUZZLES.\" -- the filled figure under \"The solution to the cross-word puzzle is shown herewith.\" Its outline (same 13x13 plan with the stippled crosses) matches this puzzle's grid square for square; it is the only filled figure on the page. Key print is clear; no doubtful letters.\n\nHeaders: Title is the heading over the grid, \"FUN'S CROSS WORD PUZZLE.\" (with its printed period). Byline is the credit clause of the paragraph under the grid; the sentence goes on (\"is different in two ways ...\"), cut at the address.\n\nLayout / numbering: each 13-square row and column holds three printed 5-letter words that share end squares (TIGER/REINS/SPOON etc.), as the paragraph under the grid explains. The strict modern rule would give one 13-letter slot per run (33 starts), which cannot carry the three clues. I numbered every square where a printed word starts (45 starts), and listed this as a `shape` doubt. Numbering checked by script.\n\nWords with no printed clue: A21 ACE (printed squares 30-31) and D33 RACES (printed squares 54-60).\nMisprinted label: \"54-56 A domesticated animal.\" is CAT, which runs between squares 55 and 56 (A38); written as printed, doubt listed.\n\nSELF-CHECK: script over out.xd: grid 13x13, all rows equal length; 54 word slots (27 across, 27 down), 52 clues (26 A, 26 D) + 2 unclued; every clue number matches a slot start in the printed-word numbering and every answer equals that slot's letters (0 mismatches); 52 ^Printed lines.\n",
+ "usage": {
+  "input": 34,
+  "output": 15673,
+  "cache_read": 1518205,
+  "cache_write": 75164
+ },
+ "dollars": 0.9931,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-adaf45f9e370b4876.jsonl): every model call's usage, at list prices"
+}

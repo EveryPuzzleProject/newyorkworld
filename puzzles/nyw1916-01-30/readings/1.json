@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:1626224cd8ab86ae1a1019f63524084ded54557829ca326cb19e4b43c428bfc7",
+  "s2-leaf0000": "sha256:89886e37b45789dc3400ecb7d09c13ab4c94568150e4a8d8bd2b7c7863805ee6"
+ },
+ "tokens": 1363942,
+ "seconds": 127.7,
+ "made": "2026-12-12T06:55:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9debac2555916fe19a41a65390e483414797dc9e22314805c581deb44fba4036",
+ "doubts": "sha256:38286479abd3a4aa87620a8574c4b3259315b87c6386123342c84d4b588abb57",
+ "notes": "# Notes\n\nGRID: 15x15 (across by down), a diamond: rows of 1, 3, 5, 7, 9, 11, 13, 15, 13, 11, 9, 7, 5, 3, 1 positions; corners outside the outline are `_`. Black squares form a central cross plus pairs (r6/r10 cols 4, 6, 10, 12; r8 cols 4-5, 7-9, 11-12). 40 letter-square words.\n\nNUMBER: none (no number printed in or over the grid; heading is \"FUN'S CROSS-WORD PUZZLES\", Minneapolis Journal, Sunday Jan. 30, 1916).\n\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (Feb. 6, 1916 page, bottom centre). Its diamond outline and black squares match this puzzle exactly; the other figure on that page (an X shape with UPPER/LOWER/LEFT/RIGHT CROSS) is that week's new puzzle. Last week's solution on leaf0000 (the cross with GRAB/RACE...) is another puzzle.\n\nNo byline printed. No circled/shaded squares; no letters printed in the blank grid.\n\nClue labels: modern numbers computed with a script (work/build.py, work/check.py). Printed pairs that do not match the grid: \"24-40. A boy's name.\" (ERNEST runs 25-40) and \"55 60. A son of Africa.\" (NEGRO runs 59-60). In the blank grid itself, the square at r9c6 is numbered like \"4o\" (46 per the clue 45-46) and r13c6 looks like \"57\" while the clue says 54-37 (37-38 starts there); these are grid-number print issues only.\n\nHard spots: 21-22 clue text smeared (\"A c?asm\", read as \"A chasm.\"); the \"G\" of \"Gray\" faint; first digit of \"3-53\" faint.\n\nSELF-CHECK: script over out.xd: grid 15x15, all rows equal length; 40 slots (20 across, 20 down), 40 clues (20 A, 20 D); every clue number matches a slot's modern number and every answer equals its slot's letters; no slot without a clue.\n",
+ "usage": {
+  "input": 30,
+  "output": 13804,
+  "cache_read": 1279636,
+  "cache_write": 70472
+ },
+ "dollars": 0.8845,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af04f5799f3bedb84.jsonl): every model call's usage, at list prices"
+}

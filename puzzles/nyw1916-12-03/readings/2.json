@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0548ea2f706cc319d138c779ce0a81641b430403c31cca5bbabf48bd1c1566d3",
+  "s2-leaf0000": "sha256:d15b56a6877d22a269276e145177b41d3055a07a429c4b06d797f5365c9a37b7"
+ },
+ "tokens": 2200845,
+ "seconds": 226.5,
+ "made": "2026-12-12T06:56:44Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:727909fbde6f22a09c150ddee9166bfb13a5df622e1a9acfe4f28b012214dcbd",
+ "doubts": "sha256:b22ca465f0105c3d6818916b3ca072036a71137027bec2a04b54dcf6591b6514",
+ "notes": "GRID: 17x20 (17 across by 20 down), smallest rectangle around the open lattice figure; counted on leaf0000 and matched square-for-square to the key.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S PUZZLE (its outline matches this puzzle's figure exactly, incl. the three black blocks at rows 10-11; the other figure on that page is the new unsolved puzzle).\nTitle is the heading over the grid on leaf0000 (\"Cross Word Puzzle\"); no byline printed.\nBlack squares (#): rows 10-11 cols 3-4 and 14-15, row 10 col 9. All other non-letter positions are outside the figure (_).\nClue list is one list of printed pairs in two columns; across/down assigned from the grid. HOB (110-109) and MOOD (104-105) are across words printed at the end of the second column.\nEvery slot has a printed clue; no letters are printed in the blank puzzle.\nHard: tiny worn type in the clue list, many blotted bold label digits (3 looks like 8); 93-101 clue worn away after \"Those who ta\"; \"Poetic word for open.\" last words smeared.\nModern numbering checked with a script (work/make.py).\nSELF-CHECK: script over out.xd: 83 slots (39 across, 44 down), 83 clues, every answer matches its slot letters and length, clue numbers equal the computed modern numbering, no unclued slots. OK.\n",
+ "usage": {
+  "input": 42,
+  "output": 24843,
+  "cache_read": 2078640,
+  "cache_write": 97320
+ },
+ "dollars": 1.3994,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af7e35b42f7dd9f07.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:005f0f63b789ddfcdbf830152a45268e9eb89d32e934207ccb5ea84693ca75fc",
+  "s2-leaf0000": "sha256:d110ece59afa965c11059a834330dd2be95b3c0ffad0ebd53338fe631b568547"
+ },
+ "tokens": 1546519,
+ "seconds": 111.4,
+ "made": "2026-12-12T08:42:35Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2f76cb63a38eac680aa8a0045b902ea33e2b70d8a93ce5470a7feb8cfb936a73",
+ "doubts": "sha256:ed661e3388deba6fbc71bc64080f060583e057e2a343c900626cf3771bb84a20",
+ "notes": "# Notes\n\n- Source page: The Boston Sunday Globe, March 18, 1917, p. 16 (a reprint), headed \"CROSS-WORD PUZZLE\" (printed with \"=\" for the hyphen). There is no byline and no credit line.\n- NUMBER: none. No puzzle number is printed in or over the grid.\n- GRID: 13x13 (across by down). The shape is two diamonds side by side, joined at the middle by a small cross (squares 17-24 / 18-19 / 20-21 / 22-23) and repeated below as a second pair of diamonds. The rectangle includes the single black tip squares at the top, bottom, left and right of each diamond. 65 letter squares.\n- Key used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S PUZZLE\" (Boston Sunday Globe, March 25, 1917, p. 42, below the Copley Theatre ad). Its outline is the same as this puzzle's (two double-diamond halves with the same black squares). The key is clean, and every letter could be read. The new puzzle on that page (the 79-square one) was not used.\n- Last week's solution, printed on leaf0000 beside the clues, belongs to another puzzle and was ignored.\n- No circled or shaded squares. No letters are printed in the blank grid.\n- Words with no printed clue: none. The single-letter runs (for example row 4 col 6 N) are not words.\n- Printed pairs that look wrong: \"22-25\" for DAD (it runs 22 to 23) and \"34-39\" for RAM (it runs 35 to 39). Both are written as printed and listed in doubts.\n- \"A fowl\" (34-41) has no final period in print.\n- Modern numbering was checked with a script (work/check.py).\n- SELF-CHECK: work/check.py over out.xd: grid 13x13, all rows the same length; 30 slots (15 across, 15 down), 30 clues; every answer matches its slot's letters and length; clue numbers match the grid's numbering; no slot is missing a clue.\n",
+ "usage": {
+  "input": 34,
+  "output": 11868,
+  "cache_read": 1468081,
+  "cache_write": 66536
+ },
+ "dollars": 0.8638,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aeac2cc8c86743129.jsonl): every model call's usage, at list prices"
+}

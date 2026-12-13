@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:59:37Z",
+ "inputs": {
+  "readings/1.xd": "sha256:106a15066f6f58ff668dbec7cbe47ac5452a33b9ef72f19eb10eac8303f1c45c",
+  "readings/2.xd": "sha256:2253d07c928d20625ac911e21a32ef4c5a7ca70a71fd766645e39a487ea486ce",
+  "compare.json": "sha256:2d791c0f179c78faef9799b2a2e673dfc78f70dcf01dc9759ccd26d2e673cb82",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:219e83e9feb32ce66777d1f7c3adf67e0c988cdf4c61de9c466ea7c1058bd8c2"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "19x19"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "132 clues for 132 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 132 clues for 132 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A Southern State.” at A8, D72; “A boy's name.” at A43, D17; “A point of the compass.” at A48, A63; “A Western State.” at A81, D14"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A Southern State.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A Southern State.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

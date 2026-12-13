@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d6fe03c1196f03d46c38842dc8c8783c2c983d0a7a97719083d46f898ec4c610",
+  "s2-leaf0000": "sha256:54153b0d2ea0886f3b1c6c8d39e0b03e18a3f39e183a7e3602062cab10821a42"
+ },
+ "tokens": 4154420,
+ "seconds": 302.9,
+ "made": "2026-12-12T06:56:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:08d5c6e6f9d154837a97259cb903e5a444c7bc3e88ec8c3093834dcf33f8cbc0",
+ "doubts": "sha256:4e46bee2a73636f2e6dca5b56350db9322b622bdc64bc68d123fd32c04b09e96",
+ "notes": "# Notes\n\nGRID: 19x20 (19 across by 20 down), a full rectangle with a black-square lattice; no `_` positions.\nNUMBER: none (no puzzle number printed in or over the grid).\n\nTitle from the heading over the grid on leaf0000 (Minneapolis Journal, Sunday, June 18, 1916, \"Fun and Puzzles\" page). No byline or credit line is printed.\n\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (Minneapolis Journal, June 25, 1916). Its outline matches this puzzle's lattice square for square (checked by sampling every cell of the blank grid against the key). The other grid on s2-leaf0000 (\"LIKE PUZZLES? TRY THIS ONE\", FUN'S CROSS WORD PUZZLE) is that week's new puzzle and was not used.\n\nKey letters vs clues:\n- r18c14: the key prints B, giving BUO (117-118 \"A song in two parts\") and BRY (117-133 \"Not wet\"); written as printed, doubt filed (DUO/DRY intended?).\n- r20c6: the key letter is faint on the left and looks like J; read as U (EMU), doubt filed.\n\nClue list: one list of square pairs in three columns (two under the grid, the third column to the right, starting \"48-49\"). Modern A/D labels computed from my grid with a script; every printed pair's end squares checked against the grid's printed numbers.\n- 33-38 \"One of the arteries of the neck.\" is printed twice: once in the first column (between 19-20 and 23-24, complete) and again in the second column in order, as \"One of the arteries o fthe neck .\" I used the first-column text for A22.\n- Printed pairs that do not name the word's squares: 52-58 (ERE runs 52-53), 78-80 (MA runs 79-80). Filed as doubts.\n- Grid number at r20c18 is printed \"136\" (should be 135; the square right of it is also 136). Clue 124-135 still fits r19c18-r20c18 (HE).\n- Lines 50-51 \"To drag.\" and 54-55 \"A Hawaiian food\" have their upper halves missing in the print.\n\nWords in the grid with no printed clue: D15 TOR (squares 19-31, r3c4-r5c4) and D67 LEO (squares 104-118, r16c16-r18c16).\n\nNo circled or shaded letter squares; no letters printed in the blank grid.\n\nNumbering checked with a script (work/build.py, work/selfcheck.py).\n\nSELF-CHECK: grid 19x20; 96 slots (47 across, 49 down); 94 clues (47 A, 47 D); every answer matches its slot's letters and length; all clue numbers are slot starts; 2 slots unclued (D15, D67), as noted above.\n",
+ "usage": {
+  "input": 74,
+  "output": 32744,
+  "cache_read": 4011169,
+  "cache_write": 110433
+ },
+ "dollars": 2.0096,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab6b09a84c1fd0edf.jsonl): every model call's usage, at list prices"
+}

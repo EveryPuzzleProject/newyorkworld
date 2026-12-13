@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:fbcc054cc07d1f9706423dea95789283e9a7cc4bae66eed041a71de3264d98ff",
+  "s2-leaf0000": "sha256:87f7c2d9bb95593502d0b83521db5fb5317d0da9b394afc50ae9c7ab65c0dcdc"
+ },
+ "tokens": 1633080,
+ "seconds": 165.5,
+ "made": "2026-12-12T04:38:59Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c8e7156924be0f626931112b4e04b11e786370e40a3f08a50bcbf06c9af2356b",
+ "doubts": "sha256:d96298b624b82a8eea0cfa21be3e48b6d58d6ace383fd39d9557060868d45c42",
+ "notes": "GRID: 13x21 (13 across by 21 down), counted on the puzzle grid; outline matches the key.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution of Last Week's Cross-Word Puzzle\" (bottom left). Its diamond outline, with the shaded cross in the centre, matches this puzzle square for square; the other figure on that page (a wheel) is the new puzzle.\nTitle from the ornamental heading \"Fun's CROSS-WORD PUZZLE\" over the grid. Byline is the first sentence of the paragraph under the grid.\nShaded centre cross (rows 9-13 col 7 and row 11 cols 6-8) is a panel, not squares: written as `_`; no number printed in it.\nNo circled or shaded letter squares; no letters printed in the blank puzzle.\nClues are printed in six lists (Upper/Center/Bottom Cross Words; Upper/Center/Bottom Vertical Words), each numbered on its own, so printed pairs repeat across lists.\nCenter Vertical Words prints two clues labelled 21-22 (\"Good insight.\" and \"Adroitness.\"); only one slot, TACT, runs between 21 and 22, so both are written as D22 lines.\nEvery grid word has a printed clue. Every printed pair was checked against the numbers in the puzzle grid; all name the squares the word runs between.\nSmudged: \"vocal\" in A14 (20-21); end of \"Finishes.\" in D12 (19-24).\nModern numbering computed with a script (work/slots.py) from the grid.\nSELF-CHECK: work/check.py: grid rectangular 13x21; 40 across and 38 down slots; every slot has at least one clue line with matching number and answer letters (0 mismatches); 40 across clue lines, 39 down clue lines (D22 twice).\n",
+ "usage": {
+  "input": 34,
+  "output": 18169,
+  "cache_read": 1537425,
+  "cache_write": 77452
+ },
+ "dollars": 1.0583,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae8dce59cf017909a.jsonl): every model call's usage, at list prices"
+}

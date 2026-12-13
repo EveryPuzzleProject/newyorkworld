@@ -1,0 +1,84 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:57:18Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:cb726ec32f180643704d0818de4e7510350d407ed922adae2fbf1cbffcf403c4",
+  "readings/2.xd": "sha256:131279ac50d7cab8476c09f4929e3ee41ef28553cba4ea8b35838ca02847da23"
+ },
+ "counts": {
+  "values": 1044,
+  "agreed": 1039,
+  "differ": 5,
+  "agreement": 0.9952,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 782,
+    "agreed": 782
+   },
+   "clue": {
+    "values": 260,
+    "agreed": 255
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A97",
+   "kind": "clue",
+   "values": {
+    "1": "Professing ignorance,",
+    "2": "Professing ignorance."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D39",
+   "kind": "clue",
+   "values": {
+    "1": "I am",
+    "2": "I am."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D53",
+   "kind": "clue",
+   "values": {
+    "1": "Mad.",
+    "2": "Mud."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D63^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "36-34",
+    "2": "36-44"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D67",
+   "kind": "clue",
+   "values": {
+    "1": "An abbreviation often seen on sigu posts.",
+    "2": "An abbreviation often seen on sign posts."
+   },
+   "settled": null
+  }
+ ]
+}

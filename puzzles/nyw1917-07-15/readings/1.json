@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:bd4b37569e20f326ee34871d0151ed3b847755c55769da95ac18bc92b1d3f164",
+  "s2-leaf0000": "sha256:43eb8524243a4e9559baa3df0d5bf9d622435fc851ba9c4092dd46dfd6326a05"
+ },
+ "tokens": 1760574,
+ "seconds": 178.3,
+ "made": "2026-12-12T08:42:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:de07657601990233e36e7713555f053dd0c72e0f83b65e1f87ea6f322c178fff",
+ "doubts": "sha256:a125ec745669ba3eb4e00063b03e5c7f0fbb4180950fd92e123a6a9f17d60ea4",
+ "notes": "# Notes\n\nGRID: 15x15 (across by down), counted from the blank puzzle on leaf0000 (Boston Sunday Globe, July 15, 1917, p. 38, \"CROSS-WORD PUZZLE\"). A square frame with solid black corner areas and a symmetric pattern of black squares; I wrote the corner areas as `#` (see the `grid` doubt).\n\nNUMBER: none\n\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST CROSS-WORD PUZZLE\" (Boston Sunday Globe, July 22, 1917, p. 37, bottom left). Its outline and black squares match this grid, and its words match this puzzle's clues (BAN / An edict, VIMINEOUS / Producing twigs or shoots, COMPENSATED / Repaid). The \"ANSWER TO LAST CROSS-WORD PUZZLE\" on leaf0000 is a different puzzle's key and was not used.\n\nClue layout: HORIZONTAL list and the first part of VERTICAL (1-11 to 63-82) under the grid; the rest of VERTICAL (66-83 to 89-79) continues at the top of the next column to the right, above \"ANSWER TO LAST CROSS-WORD PUZZLE\".\n\nSpecial squares: none. No letters printed in the blank grid. No byline.\n\nPrinted pair 56-62 (\"A pronoun.\") names the bottom two squares of a three-square down word that starts at 50 (SHE in the key); written as D37 ~ SHE with a doubt. All 70 grid words have a printed clue.\n\nHard to read: in the key, last letter of BUTEO (blurred), first letter of GUILT, first letter of THEME (damaged).\n\nNumbering checked with a script (work/check.py).\n\nSELF-CHECK: script over out.xd: 15x15, 70 slots (35 across, 35 down), 70 clues; every answer equals its slot's letters (so lengths match), every clue number matches the modern numbering, no slot without a clue, no clue without a slot.\n",
+ "usage": {
+  "input": 36,
+  "output": 19053,
+  "cache_read": 1661023,
+  "cache_write": 80462
+ },
+ "dollars": 1.1157,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af4fae386b7ae567c.jsonl): every model call's usage, at list prices"
+}

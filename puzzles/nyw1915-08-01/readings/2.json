@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:87f7c2d9bb95593502d0b83521db5fb5317d0da9b394afc50ae9c7ab65c0dcdc",
+  "s2-leaf0000": "sha256:1d5d21c759427f14dc552198a2ce3c85107f4c91481ce913c85ff68d6b2d9e30"
+ },
+ "tokens": 1083025,
+ "seconds": 113.9,
+ "made": "2026-12-12T04:39:01Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b28d673724ff383bce8a809fcfaf74f8b0031fcaad266d5b7a54661c9ee97707",
+ "doubts": "sha256:d158ed5fb17f703435cb93662e5b81ebf4e7076de3ff6c701c090784ef9d0bb9",
+ "notes": "GRID: 35x5 (as written: six 5x5 word squares side by side, separated by `_` columns). Printed figure is a circle: 5 concentric rings x 30 cells (6 sectors A-F of 5 cells each) = 150 letter squares around a central disc lettered A-F.\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (the circular figure with sectors A-F; outline matches).\n\nLayout mapping: grid row r = ring r counted from the outside (printed pairs 1-2 outer ring, 3-4, 5-6, 7-8, 9-10 innermost). Each ring word reads clockwise from the odd number to the even number at the sector's two thick boundary lines. Columns = radial words read outward-in; since each sector is a word square, each radial word equals the ring word of the same index. Sectors in order A, B, C, D, E, F clockwise.\n\nIn the puzzle the sector A sits at 10-12 o'clock; in the printed solution the sector labelled A (with HANDS etc.) sits at 12-2 o'clock, i.e. the key is rotated one sector. Letters were taken by the key's own sector letters, which match each section's clues.\n\nWords with no printed clue: the 30 radial (down) words D1-D30 (each sector's radials repeat its ring words: HANDS AVAIL NACRE DIRGE SLEEP, etc.). Only the ring words carry printed pairs.\n\nClues printed under SECTION A..F headings, each section numbered 1-2..9-10; written as A-labels with modern numbers (numbering checked with a script).\n\nSELF-CHECK: script over out.xd: 30 across slots, 30 across clues, every answer matches its slot's letters and length (5); clue numbers match modern numbering; 30 down slots have no clue (word-square radials, by design); each sector verified as a symmetric word square.\n",
+ "usage": {
+  "input": 24,
+  "output": 11385,
+  "cache_read": 1002710,
+  "cache_write": 68906
+ },
+ "dollars": 0.7729,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a05f8689b0a6d85cc.jsonl): every model call's usage, at list prices"
+}

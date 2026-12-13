@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:c5e5448e04ca5b2697919d99b69ee000d6a0307ed31702933a38a16371d092c0",
+  "s2-leaf0000": "sha256:287b2c4ed3d7995214e719fecf7c7badbba33482612b5f2ecf500d179c338f53"
+ },
+ "tokens": 1082963,
+ "seconds": 124.9,
+ "made": "2026-12-12T04:38:47Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0e595d1fd7b2684490dff84cb0991d44b2e215380183ff4ed92a9e261f6e952d",
+ "doubts": "sha256:888afcbe8e067cf5f656204016b5e1713714db2a23e9a6c6443400391d47deac",
+ "notes": "GRID: 13x13 (diamond outline, counted on leaf0000: rows of 1,3,5,7,9,11,13,11,9,7,5,3,1 positions; centre is an open cross-shaped panel, written `_`). 128 letter squares.\nNUMBER: none (no puzzle number printed in or over the grid; the centre panel is blank).\nKey used: s2-leaf0000: \"SOLUTIONS TO LAST WEEK'S PUZZLES\" (the filled diamond under that heading; its text says \"The solution to last week's cross-word puzzle is shown herewith\"). Its outline (13x13 diamond with the same cross-shaped hole) matches this puzzle's grid exactly.\nTitle: the only heading is the drawn display lettering \"CROSS-WORD PUZZLE\" beside the grid (page banner is \"PUZZLES and HUMOR\"). No byline printed.\nLabels: printed pair numbers sit at the outer edges/notches of the end squares; every printed pair was matched to a slot of the key (e.g. 27-3 = row 2 LOT, 24-29 = row 5 left LOOT, 29 being in the centre panel). All 32 clues map one-to-one to the 32 slots. Single squares (row 1 C, row 13 R, row 7 col 1 M and col 13 B) are not words.\nNo special squares, no starter letters printed in the blank grid.\nHard bits: worn bold type: \"shoe\" and \"bite\" end letters look like \"a\"; the hyphen in \"24-20\" is blotted. Label 8 is at the page's right edge beside the grid.\nModern numbering was computed with a small script (work/build.py) from the grid.\nSELF-CHECK: work/check.py over out.xd: 13 rows of 13; across 16 clues / 16 slots, down 16 clues / 16 slots; every clue number matches the grid numbering and every answer matches its slot's letters and length: OK.\n",
+ "usage": {
+  "input": 24,
+  "output": 13410,
+  "cache_read": 1001625,
+  "cache_write": 67904
+ },
+ "dollars": 0.8081,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aacb886e74fd3d38d.jsonl): every model call's usage, at list prices"
+}

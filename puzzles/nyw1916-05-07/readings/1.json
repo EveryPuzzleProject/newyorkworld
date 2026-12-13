@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:c6c59ecffefc6f62d8350abcbae86ac4952783c3d8f9be6021feef8b95c13588",
+  "s2-leaf0000": "sha256:4e89a926720699653b66f460c70c1e2934066ed113ed98a62a794eafade3a027"
+ },
+ "tokens": 3044336,
+ "seconds": 204.0,
+ "made": "2026-12-12T06:56:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ff94ec2307e613fb15c5bdd57b13414d657238c046a0ab0d97fcc19bbd8a6fe7",
+ "doubts": "sha256:002d5a50ffa21819bc832f304d9d068ade7339c558c4992654d42d55b0d0b671",
+ "notes": "GRID: 17x17 (counted 17 columns by 17 rows in the smallest rectangle around the figure on leaf0000).\nShape: an X/cross figure: four corner blocks, top and bottom tabs, left and right wings, an open central lattice. Positions outside the outline are `_`.\nNUMBER: none (no number printed in or over the grid; the centre is ordinary squares and black squares).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (its outline matches this puzzle's square for square). The small filled figure on leaf0000 is another puzzle's solution and was not used.\nTitle: \"FUN'S CROSS-WORD PUZZLE\" printed over the grid. No byline or credit printed.\nSpecial squares: none. No letters printed in the blank puzzle.\nUnclued word: WASP (D34, printed squares 25-35) has no clue in the printed list.\nPrinted labels: grid squares on the right wing read 74, 75/76 and 76/75 (worn); the list prints 74-76, 75-71, 76-72, consistent with HEM, REX, MA. The list prints 45-48 for VILLA, which runs 45-49 (doubt).\nModern numbering computed with a small script over the grid (work/build.py).\nSELF-CHECK: script over out.xd grid: 62 slots (all answer lengths match their slots by construction), 61 clues (31 across, 30 down) map one-to-one to slots, clue numbers equal the grid's modern numbering; one slot (D34 WASP) unclued as printed.\n",
+ "usage": {
+  "input": 62,
+  "output": 20990,
+  "cache_read": 2943472,
+  "cache_write": 79812
+ },
+ "dollars": 1.4078,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-acdc569270b4a8800.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:098319d6b67f8a22852c6af2f1f2e9cdde778c1d28edbc9e0a8f23b5d44df2e6",
+  "s2-leaf0000": "sha256:1e9486d04b0a4b807821084eb98b0b8694f19a8cd83e11f8e4eec9fdde47f03d"
+ },
+ "tokens": 2539598,
+ "seconds": 235.9,
+ "made": "2026-12-12T04:39:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b27c54ade1ff8538288743e69f7f07fdd60958424d45c551ca17fe0695c96c8f",
+ "doubts": "sha256:7d907606ef7d7f6a71d549e809c8635e6d3fe41e6f95b8dedf04209bbcebd7b6",
+ "notes": "GRID: 20x15 (across by down), cross/rosette outline; 148 letter squares, 14 blank squares (#), rest outside the figure (_).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (the filled figure in the middle column; its outline matches this grid square for square, and its words fit the clue pairs).\n\n- Title is the boxed heading over the grid, \"FUN'S CROSSWORD PUZZLE\". No byline printed.\n- 14 squares inside the outline are printed white and numberless in the puzzle and left empty in the key (row 2/4/12/14 cols 9 and 12; row 5/11 cols 8 and 13; row 8 cols 5 and 16). Written as `#`.\n- Words with no printed clue: ER (A8), UN (A13), UN (A46), IE (A51) across; ELM (D7) down. Single isolated letters (e.g. col 9 and col 12 of the top block) form no words.\n- Printed number 64 is not printed in the grid; clue \"24-64\" runs to the unnumbered bottom square of the right arm (row 11 col 18), which fits CYNICAL.\n- Clue 8-16 has a blank gap after \"Used\" with no visible word; written [unreadable].\n- Labels with blurred digits (1-19, 2-3, 25-53) are written as the word's real end squares; see doubts.\n- Numbering checked with a script (work/build.py, work/check.py): all 56 printed pairs map to the word's real end squares.\n\nSELF-CHECK: 61 slots (33 across incl. 4 unclued, 28 down incl. 1 unclued); 56 clues (29 across, 27 down), every clue matches a slot, every answer's length and letters match its slot, clue numbers match the grid's modern numbering; 0 mismatches.\n",
+ "usage": {
+  "input": 50,
+  "output": 25344,
+  "cache_read": 2423762,
+  "cache_write": 90442
+ },
+ "dollars": 1.444,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af658c2c4dfff4dca.jsonl): every model call's usage, at list prices"
+}

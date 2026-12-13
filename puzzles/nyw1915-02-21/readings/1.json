@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0001": "sha256:e631a798e0d9f315db088b84f9f737b6eac8215850605764c5377d2e51596f78",
+  "s2-leaf0001": "sha256:821e2c03294cfc90c07ee996187233ce9740a982d33093e046fc799685e50ddb"
+ },
+ "tokens": 1122927,
+ "seconds": 94.4,
+ "made": "2026-12-12T04:38:38Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c7e157f3d3339607bb6def2caeb79f75c799b0de7fe235cd9728c0a70d1a6fb5",
+ "doubts": "sha256:c7ffcb3dfa7161837b03121c33bfe07a31052b3269f65e03e23bcde215093b09",
+ "notes": "GRID: 9x9 as written (five 9-letter words, one per odd row, even rows all `_`). The printed figure is a five-pointed star of 35 circles (counted), not a rectangular grid: 5 lines of 9 circles; the 5 points (numbered 4 top, 1 left, 2 right, 3 bottom left, 5 bottom right) and the 5 inner crossings are each shared by two words.\nNUMBER: none\nKey used: s2-leaf0001.jpg: SOLUTIONS TO LAST WEEK'S PUZZLES. (the star figure; the text beside it says \"The solutions to last week's pentacle and square word puzzles\"; its outline is this star.)\nLayout: each word is written left to right in the order its clue reads, from the first printed number to the second (5 to 1 = YESTERDAY read from point 5 to point 1). Shared letters in the key are consistent: points S(2/3), S(4), Y(5) etc.; inner crossings R (YEARNINGS/SPARERIBS), I (YEARNINGS/SPRINGILY), G (SONGSTERS/SPRINGILY), T (SONGSTERS/YESTERDAY), R (SPARERIBS/YESTERDAY).\nSquares are printed as circles throughout (the form of the puzzle), so no letters are lower-cased and no Special header is given.\nTitle: the heading \"FUN'S PENTACLE PUZZLE\" is drawn around the top circle (point 4). No byline.\nSame leaf also has \"A SEASONABLE SQUARE-WORD PUZZLE\" (MARCH word square, no clues); not this task's crossword. The intro paragraph (not a clue) prints \"a lits of clews\".\nModern numbering checked with a script: A1-A5, no down slots.\nSELF-CHECK: script over out.xd: 5 across slots, 0 down; all 5 answers are 9 letters and match their rows; clue numbers A1-A5 match the grid numbering; 5 clues for 5 slots. OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 8851,
+  "cache_read": 1052397,
+  "cache_write": 61653
+ },
+ "dollars": 0.6959,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8023594fd1f1cf55.jsonl): every model call's usage, at list prices"
+}

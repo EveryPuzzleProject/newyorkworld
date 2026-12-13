@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:1626224cd8ab86ae1a1019f63524084ded54557829ca326cb19e4b43c428bfc7",
+  "s2-leaf0000": "sha256:89886e37b45789dc3400ecb7d09c13ab4c94568150e4a8d8bd2b7c7863805ee6"
+ },
+ "tokens": 2572732,
+ "seconds": 158.2,
+ "made": "2026-12-12T06:55:55Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9debac2555916fe19a41a65390e483414797dc9e22314805c581deb44fba4036",
+ "doubts": "sha256:1b4919e81885e2fb8efe8d85e3e613dfd885d7ebff416cae13349fe4281d2f0d",
+ "notes": "GRID: 15x15 (diamond outline of 113 squares: 92 letter squares, 21 black)\nNUMBER: none (no number printed in or over the grid; the centre is an ordinary black cross, not a panel)\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (the only filled figure on that page; its diamond outline and black squares match this grid exactly, and its words fit the clues)\n\n- Title is the box heading over the grid, \"FUN'S CROSS-WORD PUZZLES\". No byline or credit printed.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- Every word of 2+ letters has a printed clue (20 across, 20 down). Single unchecked squares (row 6 and row 10 cols 3,5,8,11,13; row 8 cols 6,10; edge squares) are not words.\n- Printed labels 24-40 (A boy's name, ERNEST) and 55-60 (A son of Africa) name squares the word does not run between (25-40, 59-60): kept as printed, in doubts.\n- Clue type is worn: \"A chasm.\" (21-22) reads close to \"A cousin\"/\"cuasm\"; Enraged/Euraged, meaning/meanlug similar.\n- Modern numbers were computed and checked with a script (work/build.py).\nSELF-CHECK: script over out.xd: all 40 answers match their slots in length and letters; clue numbers match modern grid numbering; 20 across + 20 down clues = 20 + 20 slots. OK.\n",
+ "usage": {
+  "input": 52,
+  "output": 16204,
+  "cache_read": 2472476,
+  "cache_write": 84000
+ },
+ "dollars": 1.2388,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab901a4f725643b93.jsonl): every model call's usage, at list prices"
+}

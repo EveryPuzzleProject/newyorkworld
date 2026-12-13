@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:8fd4ab5025490d9448c9c17ac13d6300358dfecbc8b761d4e65f6585022cc8e2",
+  "s2-leaf0000": "sha256:fede767ea32f2ace05fa5252c3be4fe30c390b842c50c5fd9ef4c9b226c3cad9"
+ },
+ "tokens": 2316522,
+ "seconds": 177.4,
+ "made": "2026-12-12T08:42:39Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c0d89615218b6fe1dcbd44e3fe0fa243532f8d75627e7549bd3803bdbf098625",
+ "doubts": "sha256:92af4e8261653543f9c3195521e4d45408f0f132085ac33cd4add3ec595d7216",
+ "notes": "# Notes\n\nGRID: 17x17 (17 across by 17 down), counted on the puzzle grid on leaf0000 (Boston Sunday Globe, April 8, 1917, p. 43). Square figure, no `_` positions.\nNUMBER: none (no puzzle number printed in or over the grid).\n\n- Title printed \"CROSS=WORD PUZZLE\" in display type (hyphen drawn as a double stroke); written CROSS-WORD PUZZLE. No byline or credit line printed.\n- Key used: s2-leaf0000.jpg: no heading printed over it (filled 17x17 figure printed below the new week's 128-square puzzle and above its clue list, in the right-hand column). Its outline and black squares match this puzzle's grid square for square. The \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" on leaf0000 is another puzzle's key and was not used.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- Every word in the grid has a printed clue (41 across, 45 down); no unclued words.\n- Printed pairs: all 86 pairs name the end squares of their words; 93-94's first digit is blotted.\n- Clue layout: Horizontal list, then Vertical list continuing into a second column. Line-end hyphens removed in \"ob-jects\", \"dis-pensed\", \"serv-ices\", \"Co-lumbia\".\n- The key is printed very small (about 21 px per square at full resolution); letters read at 3-5x enlargement. Worn letters: r11c1 (I vs T), r1c9, r8c1.\n- Modern clue numbers computed with a small script over the grid (work/build.py), which also matched each printed pair to the slot whose end squares carry those printed numbers.\n\nSELF-CHECK: work/check.py over out.xd: grid 17x17, all rows equal length; 86 slots, 86 clues (41 A + 45 D); every answer matches its slot's letters and length; every clue number matches the grid's modern numbering; no slot without a clue.\n",
+ "usage": {
+  "input": 46,
+  "output": 19972,
+  "cache_read": 2210585,
+  "cache_write": 85919
+ },
+ "dollars": 1.2713,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a90798aaa4ec7050a.jsonl): every model call's usage, at list prices"
+}

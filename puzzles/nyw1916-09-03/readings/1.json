@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0fc1346c435b008318ca471fdaab8840d1fc4007a77dbb015e77a93f8e312d37",
+  "s2-leaf0000": "sha256:5ed8603fc4e37bef1687af2f4c15b4b7a41f6540dd46cef17333e7b5d3ad60a1"
+ },
+ "tokens": 3681938,
+ "seconds": 327.9,
+ "made": "2026-12-12T06:56:31Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d7522db5528b4ee3cc29ab5c8bec431e1825e05631f61e8182a468c52baef9d2",
+ "doubts": "sha256:b89c6ab8441ac49be97592bfb510732aa0b96dd1a49e4b539595be1a34319765",
+ "notes": "# Notes: FUN'S CROSS-WORD PUZZLE (Minneapolis Journal, Sunday, September 3, 1916, Fun and Puzzles page)\n\nGRID: 23x21 (across by down), counted from the scan; 191 letter squares.\nNUMBER: none (no number in or over the grid). A blotted mark that may read \"No. 21...\" is printed at the right end of the last clue line (\"21-22. A label.\"); not transcribed.\nKey used: none: the only filled figure on s2-leaf0000 (headed \"Solution of Last Week's Puzzle\", Sept. 17, 1916) is a diamond-shaped puzzle (UNAUTHENTICATED, PROCRASTINATION...), not this X-shaped figure; this puzzle's own solution would have run Sept. 10, which is not in the folder. Every letter square is `.`; clue lines carry no answers.\n\nLayout:\n- Four diagonal arms (Upper Left, Upper Right, Lower Left, Lower Right Diagonal) form an X around a large black circle printed with \"CROSS-\" / \"WORD\" lettering; inside the circle are a small diamond \"Centre Ornament\", and beside the arms \"Left Inside Ornament\" and \"Right Inside Ornament\" diamonds. The circle and all space outside the squares are `_`.\n- The printed numbers restart in each of the seven sections (clue list has a heading per section), so the same printed pair occurs in several sections (e.g. \"1-2\" three times, \"19-20\" three times). Each clue was matched to its section's figure.\n- The figure is left-right and top-bottom symmetric. Each arm ends at a single square inside the circle (UL 18, UR 36, LL 1, LR 19).\n- Title is the display lettering \"FUN'S CROSS- WORD PUZZLE\" arched around the grid. No byline.\n\nWord with no printed clue: Left Inside Ornament across 11-12 (A29, 3 letters, row 10 cols 3-5); the section's list gives 9-10, 13-14, 11-15, 12-16, 15-16 only.\n\nPrinted labels that look wrong or are blurred (see doubts): West printed like \"28-30\" (word is 28-29); \"Free from impurity\" printed like \"28-29\" (word is 28-36, down); resin clue printed \"27-24\" (word is 27-34); \"In advance\" blurred \"25-?3\". Clue labels are in small, worn type; several pairs were read with help from the figure's numbering.\n\nLine-end hyphen removed: \"Med-iterranean\", \"eager-ness\" (no hyphen printed there).\n\nModern numbering computed with a script (work/build.py, work/clues.py) over the grid.\nSELF-CHECK: grid 23x21, all rows same length; 82 slots (41 across, 41 down); 81 clues (40 across, 41 down), every clue label matches a slot's modern number in direction, no duplicates; 81 ^Printed lines; the one unclued slot is A29; no answers (no key), so no length check of answers needed — each clue's printed pair was checked to span a slot of the right length in work/clues.py.\n",
+ "usage": {
+  "input": 66,
+  "output": 34445,
+  "cache_read": 3538292,
+  "cache_write": 109135
+ },
+ "dollars": 1.9425,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aae006fb8b3983cc7.jsonl): every model call's usage, at list prices"
+}

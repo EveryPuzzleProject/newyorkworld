@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:96db8e27a677da6071169c12f749b48a9d149fe7444672a542c2f668af37238e",
+  "s2-leaf0000": "sha256:fbcc054cc07d1f9706423dea95789283e9a7cc4bae66eed041a71de3264d98ff"
+ },
+ "tokens": 1596768,
+ "seconds": 212.7,
+ "made": "2026-12-12T04:38:59Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:22edbf71ea2178137162c69046c907f8dbca1ca0b10bc630b7e983cb23b2b8f3",
+ "doubts": "sha256:bcfd71b70725c85fd625b50e86d7654998117bf98ee0d8b0ff5bce5858cac590",
+ "notes": "GRID: 11x11 (Maltese cross; counted 101 letter squares, matching printed numbers 1-101)\nNUMBER: none (no puzzle number printed; centre square 51 has a thick black frame but is a letter square, S in the key)\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (right column; its Maltese-cross outline matches this grid square for square)\n\n- Title printed \"FUN'S CROSS-WORD PUZZLE.\" over the grid. No constructor named: the intro thanks \"a reader of FUN who prefers not to give his (or perhaps it's her) name\", so no Byline/Author.\n- Clues are one printed list of number pairs. Many words are read backwards against the grid: right-to-left (53-61 EP, 58-72 POT, 59-67 ET) or bottom-to-top (10-2 BO, 17-3 BAR, 21-7 HEM, 49-47 HUT, 79-93 ORE, 80-98 LENA, 82-100 AMEN, 83-97 RED). Answers are written in grid order (OB, RAB, MEH, TUH, ...).\n- Nested words: 1-4 FORE inside FOREWOMAN; 10-12 BAR and 14-16 NET inside BARONET; 52-55 NEWS and 56-60 PAPER inside NEWSPAPER; 61-63 PAT inside PATRIOT; 72-58 TOP and 58-72 POT on one slot. Whole rows/columns through the centre: row 6 ISSUESTHORP is clued only as 30-50 ISSUE and 76-56 THORP; column 6 WORLDSUNDAY only as 5-25 WORLD (twice: newspaper, universe), 51-81 SUNDAY, 51-93 SUN; row 11 WOOLYARNS as 77-80 WOOL and 81-85 YARNS. Words starting mid-slot (NET, THORP, SUNDAY, SUN, PAPER, YARNS) are labelled with the number of the slot they lie in.\n- Words with no printed clue: column 9 rows 10-11 \"RN\" (D35). Square 101 (below 51) is numbered in the puzzle but no clue uses it.\n- Key's bottom-left squares are blotted (first letter looks like J, third like C); read WOOL.\n- Numbering checked with a script (work/build.py).\nSELF-CHECK: answer lengths match their printed words (not the full slot for the 6 mid-slot and 3 nested-prefix words; FORE, BAR, NEWS, PAT, WORLD are shorter than their slots by design); every label number is a modern start number in the grid; 42 slots (21 A, 21 D), 41 clued; 53 clue lines (27 A, 26 D), more than slots because several slots carry 2-4 printed clues.\n",
+ "usage": {
+  "input": 32,
+  "output": 22752,
+  "cache_read": 1489469,
+  "cache_write": 84515
+ },
+ "dollars": 1.1756,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4bf182d398e585e7.jsonl): every model call's usage, at list prices"
+}

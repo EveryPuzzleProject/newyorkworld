@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9d2365ef5add2095f2f5cd620416fd6ee6edc9b6960a844fcce354acd8cb311c",
+  "s2-leaf0000": "sha256:a8d17ca87526d7f10bdc6434984cb9c12fdedf356225644c009f2d34bc5ab203"
+ },
+ "tokens": 8913422,
+ "seconds": 574.0,
+ "made": "2026-12-12T06:56:10Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:131279ac50d7cab8476c09f4929e3ee41ef28553cba4ea8b35838ca02847da23",
+ "doubts": "sha256:a44f87a7e4c62231c729926825fc6aaac8c32d76d543140c2f64720a4cdc27c0",
+ "notes": "GRID: 34x23 (across by down), 306 letter squares counted by script over my grid (white squares on a solid black panel; every non-square position written `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (the filled figure spelling EASTER / ornaments / SUNDAY; its outline matches this grid square for square).\n\nLayout: the figure spells \"EASTER\" (top), five joined ornaments (middle), \"SUNDAY\" (bottom). The printed clue list is in five sections (EASTER, SUNDAY, CENTER ORNAMENT, RIGHT ORNAMENT, LEFT ORNAMENT), each numbered from 1, so printed numbers repeat across sections. The CENTER ORNAMENT list covers the centre column plus the two inner diamonds. Square positions were fixed with a lattice overlay on the full-resolution scan and checked against the key word by word.\n\nClues the xd form cannot hold (not in out.xd):\n- EASTER \"16 Indefinite article.\" : the single square r2c10 (A), apex of the A, touching nothing.\n- SUNDAY \"40 A personal pronoun.\" : the single square r18c25 (I), apex of the A.\n- SUNDAY \"48-52 Misuse.\" : diagonal ABUSE, r17c28 to r21c32 (down-right) in the Y.\n- SUNDAY \"53-54 Confidence.\" : diagonal TRUST, r17c34 to r21c30 (down-left) in the Y.\n  The isolated squares r19c30 and r19c32 (both U) belong only to these diagonals.\n\nWords in the grid with no printed clue: D5 YE (r1c22-r2c22), D90 OR (r17c33-r18c33, Y, printed 56-57), D106 TOM (r20c23-r22c23, SUNDAY printed 37-38).\n\nOther: \"Part of a window.\" (PANE, printed 15-16) is printed in the CENTER ORNAMENT list right after the centre's own 15-16, but the word is in the left ornament (its squares 15-16), whose own list has no 15-16 line. A \"=\" mark printed at r18c32 is not a square. Many pair labels in the CENTER ORNAMENT list are blurred; readings checked against the grid numbers are listed as doubts.\nNumbering (modern A/D numbers) computed with a small script over out.xd.\n\nSELF-CHECK: script over out.xd: 23 rows all 34 wide; 133 slots; 130 clues (64 A, 66 D); every answer equals its slot in the grid and every A/D number matches the computed numbering; 3 slots without clues (YE, OR, TOM) listed above.\n",
+ "usage": {
+  "input": 140,
+  "output": 60879,
+  "cache_read": 8711160,
+  "cache_write": 141243
+ },
+ "dollars": 3.6666,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7f41d2c7897ff04a.jsonl): every model call's usage, at list prices"
+}

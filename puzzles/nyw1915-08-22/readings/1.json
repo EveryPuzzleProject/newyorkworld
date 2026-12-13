@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0d22ea85fc17e9e272f0b8fee4b3ab1d38a202e816688a3c1be84586b6bd1fcc",
+  "s2-leaf0000": "sha256:5c61fae9f579b1a3be2c61880673756063e10e257590311b340adf3f3c3e78b0"
+ },
+ "tokens": 882031,
+ "seconds": 75.8,
+ "made": "2026-12-12T04:39:03Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2c9d0ef839cfb6c39a0c5e09cfe14bb4424b08b8e59fe1a3e320858aa62ae3a2",
+ "doubts": "sha256:5eb4271231d599f1a4d315dcdfe073d3af7a8439c5e9a60a33441ffdeaf9d704",
+ "notes": "GRID: 11x10 (11 across by 10 down; 64 numbered squares). Two halves (left 5 columns, right 5 columns) separated by an empty column (c6) and an empty centre area; all non-squares written `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (bottom left; its outline matches this grid square for square; the right edge of the key is near the column gutter but fully legible).\nSpecial squares: none. No letters printed in the blank puzzle.\nWords with no printed clue: none (38 slots, 38 clues).\nClue list printed as one list of square pairs; A/D assigned from the pair's squares, modern numbers computed by a script (work/build.py), which also checked each printed pair against the grid.\nHard spots: 22-23 has a blot where the word after \"Of\" should be; 36-39 is letter-spaced with a stray hyphen-like mark; the key's E at r4c11 has a mark over it.\nSELF-CHECK: script over out.xd: all 38 answer lengths match their slots; modern numbering matches the A/D labels; 20 across + 18 down clues = 20 across + 18 down slots; every printed pair runs between the squares of its word. OK.\n",
+ "usage": {
+  "input": 20,
+  "output": 8439,
+  "cache_read": 806517,
+  "cache_write": 67055
+ },
+ "dollars": 0.6654,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad786fd8d8f9d32c6.jsonl): every model call's usage, at list prices"
+}

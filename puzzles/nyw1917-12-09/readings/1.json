@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3d77a2dd4d22e224059ab13539adf96cb211ff18f5b0c04592a022137df4b364",
+  "s2-leaf0000": "sha256:9d368a66825fc198eba1cb03c417ed0e8d1dd89607f5ca782583913694edb1e8"
+ },
+ "tokens": 4375340,
+ "seconds": 349.5,
+ "made": "2026-12-12T08:43:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
+ "doubts": "sha256:508bdc8df123c070060d23e9465de56729d60fb84b9c6f825bf432d57b09bde5",
+ "notes": "GRID: 20x20 (across by down). Two 7x7 blocks on top (cols 1-7 and 14-20, rows 1-2 only; cols 8-13 of rows 1-2 are outside), full-width rows 3-7 and 14-18, a 16-wide middle band (cols 3-18) in rows 8-13, mirrored at the bottom. Outside positions are `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE (Boston Sunday Globe, Dec 16, 1917; outline and words match this puzzle).\nPage: Boston Sunday Globe, Dec 9, 1917, p. 47 (a reprint). Title as printed over the grid; no credit line printed.\nSpecial squares: none. No letters printed in the blank grid.\nWord with no printed clue: D14 (down from square 16 to 38, letters TOP).\nPrinted grid numbers: square (r7,c8) and (r7,c9) are both printed \"62\"; the across 59-62 ends at (r7,c9). Square (r12,c16) prints 105 (looks like 108); clue 104-106 names 106 for that word's end (doubt). Clue 8-34 names 34 for the end of RED, which is square 24 (doubt).\nPuzzle flaws kept as printed: D76 key letters ENOS for \"Comes in Winter\" (SNOW?); D34 KO for \"Army slang for officer commanding\" (CO?).\nClue typos kept as printed: compasss, beastts, Englishh, proposition. A stray slash-like mark after \"Abbreviation\" in 153-154 was left out.\nClue labels converted to modern numbering with a script over my grid (start/end squares matched to the printed pair numbers); checked.\nSELF-CHECK: script over out.xd: 136 slots (70 A, 66 D), 135 clues (70 A, 65 D); every answer matches its slot letters and length; numbering matches; only D14 unclued.\n",
+ "usage": {
+  "input": 78,
+  "output": 35897,
+  "cache_read": 4223799,
+  "cache_write": 115566
+ },
+ "dollars": 2.1408,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a850d731388afd584.jsonl): every model call's usage, at list prices"
+}

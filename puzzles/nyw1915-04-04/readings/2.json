@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:900719dbb586eee6216fa371993f39103c6a4fc4e5fad817e6f185bc44ec661f",
+  "s2-leaf0000": "sha256:55a63ca292781ad33c9ae85f96fe8d2d1b5c9caed1e77834d899eec4c2ae7c24"
+ },
+ "tokens": 1325269,
+ "seconds": 112.4,
+ "made": "2026-12-12T04:38:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:414d80cfe904fc801203728b8c3962b05ebf478dfe16436f5955f49430b4ef81",
+ "doubts": "sha256:09221bc7e824731d8eb318ff4be01465076d364e1fe7612fa92b73454c0ebc96",
+ "notes": "GRID: 13x13 (across by down), a diamond of 113 letter squares with a shaded cross in the centre (written `_`).\nNUMBER: none (no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"Solutions to Last Week's Puzzles.\" (Minneapolis Journal, April 11, 1915). Its filled diamond has the same outline and centre cross as this puzzle; its words fit this puzzle's clues. The other grid on that page (CROSS-WORD PUZZLE, the X shape with squares 1-105) is the new puzzle, not used.\nTitle is hand-lettered beside the grid as \"CROSS- / WORD / PUZZLE\". No byline printed.\nClues are one list of square pairs (Minneapolis Journal, Sunday April 4, 1915, page ten). The type's flat-topped 3 looks like 8 (23-24, 23-32, 33-34 read as 28-, 38-84); the pairs are written as the grid's squares show; 1-20's first digit is blotted.\nKey: the P of SPAR (row 5, col 9) is partly blotted. D8 reads MASIE as printed in the key.\nNo special squares; no words without clues. Modern numbering checked with a script.\nSELF-CHECK: script over out.xd: grid 13x13, all rows equal length; 32 slots, 32 clues (16 A, 16 D); every answer matches its slot length and letters; clue numbers match the grid's numbering; no slot without a clue.\n",
+ "usage": {
+  "input": 30,
+  "output": 11570,
+  "cache_read": 1247931,
+  "cache_write": 65738
+ },
+ "dollars": 0.8098,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7c0cf842fc66e325.jsonl): every model call's usage, at list prices"
+}

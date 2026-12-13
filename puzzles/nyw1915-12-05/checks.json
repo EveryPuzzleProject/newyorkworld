@@ -1,0 +1,85 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:57:22Z",
+ "inputs": {
+  "readings/1.xd": "sha256:e35b2f0c32912b5e689473acbef0d63edca83b67bbd4a13b096b0fcf39778578",
+  "readings/2.xd": "sha256:8f06d3cd6fe23bddd361ad87292ee4e0661a2f83ba28822bcec7daad1baf3667",
+  "compare.json": "sha256:8306d7abd11fd2b4314b2ac3fbaade72c07e9fcfee2331a70432916d2b565865",
+  "calls.jsonl": "sha256:8d570b9715db89d752b44a8bcb7f5731ade53345b77c70c8d4331e95fbc2afe9",
+  "puzzle.json#pages": "sha256:d8644eacb1baf40a654ae20cbafc15bfcd90db8a337a945623ddcbfe70563694"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (4 differences unsettled: reading 1's value stands in)",
+ "passed": 9,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "17x23"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "80 clues for 80 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 80 clues for 80 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “A boy's name.” at A17, D25; “A girl's name.” at A22, D5"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A boy's name.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A boy's name.”"
+   }
+  ]
+ }
+}

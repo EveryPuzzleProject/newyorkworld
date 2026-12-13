@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:a95c46b22d00865952015b042c5d967395efafff72e49c58593712261dcce7bb",
+  "s2-leaf0000": "sha256:7089b9c426d576da793dbe04f8878a63d4fc0b5f8608eb1bc8490e94522da7b3"
+ },
+ "tokens": 1780401,
+ "seconds": 148.7,
+ "made": "2026-12-12T08:42:47Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7d44753ca1ea649689bebcf28c09e24578071795ad8e01d6c05e71e34bd6e123",
+ "doubts": "sha256:a398690fee857e1a9e7cfbbc29fb847a42526247ec1afe1089b77508594a76e4",
+ "notes": "GRID: 15x15 (counted on leaf0000: 15 columns, 15 rows; symmetric diamond lattice, no `_` positions).\nNUMBER: none (heading is \"CROSS-WORD PUZZLE\"; no number printed in or over the grid).\nSource: The Boston Sunday Globe, June 3, 1917, p. 62 (reprint); key on Boston Sunday Globe June 10, 1917, p. 54.\nKey used: s2-leaf0000.jpg: \"Answer to Last Week's Puzzle\" (the small filled figure under the clues of that week's new puzzle; its black-square outline matches this grid exactly).\nNo circled or shaded squares; no letters printed in the blank grid.\nAll 74 grid words (37 across, 37 down) have a printed clue; no unclued words. Single-letter runs (e.g. r1c8 S, r8c1 S) are not words.\nInk blot on the blank grid near r8c6 (a black square); does not affect reading.\nKey cell r3c15 is blurred (P vs D); P read, matches D10 TEPOR / A18 LAP.\nD59 clue prints \"Snort\" (likely misprint of \"Short\"), written as printed.\nModern numbering computed by script (work/build.py) from the grid; each printed pair was mapped to its end squares and checked to bound exactly one slot.\nSELF-CHECK: all answer lengths match their slots; clue numbers match the grid's modern numbering; 37 across clues = 37 across slots, 37 down clues = 37 down slots; every printed pair runs between the word's end squares.\n",
+ "usage": {
+  "input": 38,
+  "output": 16150,
+  "cache_read": 1686209,
+  "cache_write": 78004
+ },
+ "dollars": 1.0504,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad5c8cb82677299d6.jsonl): every model call's usage, at list prices"
+}

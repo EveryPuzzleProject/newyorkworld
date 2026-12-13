@@ -1,0 +1,805 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-04-30",
+ "publication": "nyw",
+ "issue": "1916-04-30",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-04-30",
+   "scan": "minneapolis-journal-1916-04-30",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_04_30_70.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-04-30",
+   "page": "70",
+   "url": "https://www.newspapers.com/image/810708301/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_04_30_70.jpg is World No. 124 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-05-07",
+   "scan": "minneapolis-journal-1916-05-07",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_05_07_68.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-05-07",
+   "page": "68",
+   "url": "https://www.newspapers.com/image/810709349/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_05_07_68.jpg, minneapolis-journal 1916-05-07, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (irregular grid, about 20 wide)”), the next Sunday after The_Minneapolis_Journal_1916_04_30_70.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 124,
+  "date_inferred": "1916-04-30",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: four corner clusters around a central cross, about 21 squares wide, ~170 numbered cells",
+  "copies": [
+   "The_Minneapolis_Journal_1916_04_30_70.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_05_07_68.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_05_07_68.jpg, minneapolis-journal 1916-05-07, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (irregular grid, about 20 wide)”), the next Sunday after The_Minneapolis_Journal_1916_04_30_70.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 124: grid The_Minneapolis_Journal_1916_04_30_70.jpg, key The_Minneapolis_Journal_1916_05_07_68.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:21Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "642 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 70, loose 36, page only 14; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:24Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:57:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:44Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 28 clue(s): A31, A31^Printed, A35, A35^Printed, A43, A43^Printed, A62, A62^Printed, A72, A72^Printed, A74, A74^Printed",
+   "clue:D5: reading 1 proposes 'be.' be corrected to 'me.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r14c11",
+   "cell:r17c1",
+   "cell:r17c10",
+   "cell:r17c15",
+   "cell:r18c14",
+   "cell:r18c16",
+   "cell:r18c19",
+   "cell:r20c6",
+   "cell:r6c11",
+   "cell:r6c17",
+   "cell:r7c10",
+   "cell:r8c2",
+   "cell:r9c19",
+   "clue:A10"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D58",
+    "printed": "Abbreviattion",
+    "meant": "Rbbreviattion",
+    "by": "reading 1",
+    "why": "misprint? first letter blotted (looks R), doubled t as printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:D5",
+    "printed": "be.",
+    "meant": "me.",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r17c1",
+    "reading": 1,
+    "where": "cell r17c1",
+    "wrote": "J",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "U",
+    "why": "key letter blotted, looks like U; JR for \"Junior\""
+   },
+   {
+    "value": "cell:r9c19",
+    "reading": 1,
+    "where": "cell r9c19",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "B",
+    "why": "key letter blotted; OH / AH"
+   },
+   {
+    "value": "cell:r7c10",
+    "reading": 1,
+    "where": "cell r7c10",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square blotted; STOP"
+   },
+   {
+    "value": "cell:r8c2",
+    "reading": 1,
+    "where": "cell r8c2",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "B",
+    "why": "key letter faint; HA"
+   },
+   {
+    "value": "cell:r18c14",
+    "reading": 1,
+    "where": "cell r18c14",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter smudged; AMT / TR"
+   },
+   {
+    "value": "cell:r17c15",
+    "reading": 1,
+    "where": "cell r17c15",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key letter worn; BAT / BET"
+   },
+   {
+    "value": "cell:r20c6",
+    "reading": 1,
+    "where": "cell r20c6",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "key letter blurred; WE"
+   },
+   {
+    "value": "cell:r15c4",
+    "reading": 1,
+    "where": "cell r15c4",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "key letter worn; PEW"
+   },
+   {
+    "value": "cell:r6c11",
+    "reading": 1,
+    "where": "cell r6c11",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter blotted; ROOF / OF"
+   },
+   {
+    "value": "cell:r18c16",
+    "reading": 1,
+    "where": "cell r18c16",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "G",
+    "why": "key letter worn; RACE"
+   },
+   {
+    "value": "cell:r7c18",
+    "reading": 1,
+    "where": "cell r7c18",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter partly blotted; SNAP"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "Belonging to be.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Belonging to me.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D58",
+    "reading": 1,
+    "where": "D58",
+    "wrote": "Abbreviattion for the name of a state.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Rbbreviattion for the name of a state.",
+    "why": "misprint? first letter blotted (looks R), doubled t as printed"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "Equipment of a horse.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Eauinment of a horse.",
+    "why": "blurred type, q and p not clear"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "reading": 1,
+    "where": "A18^Printed",
+    "wrote": "38-39",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "38-89",
+    "why": "3 and 8 hard to tell in the labels"
+   },
+   {
+    "value": "clue:A77^Printed",
+    "reading": 1,
+    "where": "A77^Printed",
+    "wrote": "73-174",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? the word runs between squares 173 and 174"
+   },
+   {
+    "value": "cell:r7c10",
+    "reading": 2,
+    "where": "cell r7c10",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "blotted in key; STOP fits printed clue 19-20 'To stuff or close up'"
+   },
+   {
+    "value": "cell:r9c19",
+    "reading": 2,
+    "where": "cell r9c19",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "B",
+    "why": "key letter blurred, looks like B; OH / AH fit clues 41-42 and 164-42"
+   },
+   {
+    "value": "cell:r17c1",
+    "reading": 2,
+    "where": "cell r17c1",
+    "wrote": "J",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "U",
+    "why": "key letter looks like U; JR fits 178-179 'Abbreviation for Junior'"
+   },
+   {
+    "value": "cell:r14c11",
+    "reading": 2,
+    "where": "cell r14c11",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter thin, looks like I; TALC fits 73-74 'A mineral'"
+   },
+   {
+    "value": "cell:r17c10",
+    "reading": 2,
+    "where": "cell r17c10",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter blurred, looks like I; HALE and LC fit clues 75-76, 175-74"
+   },
+   {
+    "value": "cell:r18c14",
+    "reading": 2,
+    "where": "cell r18c14",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter blurred; AMT and TR fit clues 71-67, 67-68"
+   },
+   {
+    "value": "cell:r18c16",
+    "reading": 2,
+    "where": "cell r18c16",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "G",
+    "why": "key letter blotted (S/G/C); RACE fits 63-64 'A trial of speed'"
+   },
+   {
+    "value": "cell:r18c19",
+    "reading": 2,
+    "where": "cell r18c19",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "N",
+    "why": "key letter blurred to vertical strokes; KNOT and IT fit clues 55-56, 57-56"
+   },
+   {
+    "value": "cell:r17c15",
+    "reading": 2,
+    "where": "cell r17c15",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "E",
+    "why": "key letter blurred, looks like E; BAT/BET fit clues 169-60, 59-60"
+   },
+   {
+    "value": "cell:r6c17",
+    "reading": 2,
+    "where": "cell r6c17",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter thin, looks like I; KIT fits 35-36 'Where tools are kept'"
+   },
+   {
+    "value": "cell:r6c11",
+    "reading": 2,
+    "where": "cell r6c11",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "smudged in key"
+   },
+   {
+    "value": "cell:r5c10",
+    "reading": 2,
+    "where": "cell r5c10",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "tiny type, crossbar faint"
+   },
+   {
+    "value": "cell:r4c1",
+    "reading": 2,
+    "where": "cell r4c1",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "odd glyph in key"
+   },
+   {
+    "value": "cell:r18c2",
+    "reading": 2,
+    "where": "cell r18c2",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged in key"
+   },
+   {
+    "value": "cell:r10c15",
+    "reading": 2,
+    "where": "cell r10c15",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blotted in key"
+   },
+   {
+    "value": "cell:r10c12",
+    "reading": 2,
+    "where": "cell r10c12",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "crossbar faint in key"
+   },
+   {
+    "value": "cell:r20c6",
+    "reading": 2,
+    "where": "cell r20c6",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "tiny type in key"
+   },
+   {
+    "value": "cell:r20c4",
+    "reading": 2,
+    "where": "cell r20c4",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "tiny type in key"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "Belonging to be.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Belonging to me.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D58",
+    "reading": 2,
+    "where": "D58",
+    "wrote": "Abbreviattion for the name of a state.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation for the name of a state.",
+    "why": "misprint? first letter blotted, double t printed"
+   },
+   {
+    "value": "clue:A77^Printed",
+    "reading": 2,
+    "where": "A77^Printed",
+    "wrote": "73-174",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? the word runs between squares 173 and 174"
+   },
+   {
+    "value": "clue:D74^Printed",
+    "reading": 2,
+    "where": "D74^Printed",
+    "wrote": "55-56",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the grid prints 65 (not 55) in the square where KNOT starts; word runs 65(grid)-56"
+   },
+   {
+    "value": "clue:A74^Printed",
+    "reading": 2,
+    "where": "A74^Printed",
+    "wrote": "55-167",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the grid prints 65 (not 55) in the square where KY starts"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A62",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A62^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A72",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A72^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A74",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A74^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A96",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A96^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D56",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D56^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D72",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D72^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D90",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D90^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D97",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D97^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D5",
+    "why": "reading 1 proposes 'be.' be corrected to 'me.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c4": 1,
+   "r1c6": 2,
+   "r1c15": 3,
+   "r1c17": 4,
+   "r2c3": 5,
+   "r2c5": 6,
+   "r2c7": 7,
+   "r2c8": 8,
+   "r2c9": 9,
+   "r2c12": 10,
+   "r2c13": 11,
+   "r2c14": 12,
+   "r2c16": 13,
+   "r2c18": 14,
+   "r3c2": 15,
+   "r3c7": 16,
+   "r3c11": 17,
+   "r3c18": 18,
+   "r3c19": 19,
+   "r4c1": 20,
+   "r4c4": 21,
+   "r4c10": 22,
+   "r4c15": 23,
+   "r4c17": 24,
+   "r4c19": 25,
+   "r5c2": 26,
+   "r5c10": 27,
+   "r5c16": 28,
+   "r6c1": 29,
+   "r6c10": 30,
+   "r6c19": 31,
+   "r7c3": 32,
+   "r7c18": 33,
+   "r8c2": 34,
+   "r8c8": 35,
+   "r8c9": 36,
+   "r8c11": 37,
+   "r8c12": 38,
+   "r8c13": 39,
+   "r8c18": 40,
+   "r8c19": 41,
+   "r9c2": 42,
+   "r9c8": 43,
+   "r9c10": 44,
+   "r9c18": 45,
+   "r10c4": 46,
+   "r10c5": 47,
+   "r10c6": 48,
+   "r10c9": 49,
+   "r10c12": 50,
+   "r10c15": 51,
+   "r10c16": 52,
+   "r10c17": 53,
+   "r11c3": 54,
+   "r11c8": 55,
+   "r11c11": 56,
+   "r11c14": 57,
+   "r12c2": 58,
+   "r12c8": 59,
+   "r12c10": 60,
+   "r12c13": 61,
+   "r12c18": 62,
+   "r12c19": 63,
+   "r13c2": 64,
+   "r13c8": 65,
+   "r13c12": 66,
+   "r13c18": 67,
+   "r14c11": 68,
+   "r15c1": 69,
+   "r15c2": 70,
+   "r15c4": 71,
+   "r15c10": 72,
+   "r15c17": 73,
+   "r15c19": 74,
+   "r16c2": 75,
+   "r16c5": 76,
+   "r16c10": 77,
+   "r16c16": 78,
+   "r17c1": 79,
+   "r17c4": 80,
+   "r17c10": 81,
+   "r17c15": 82,
+   "r17c19": 83,
+   "r18c2": 84,
+   "r18c3": 85,
+   "r18c7": 86,
+   "r18c8": 87,
+   "r18c9": 88,
+   "r18c12": 89,
+   "r18c13": 90,
+   "r18c14": 91,
+   "r18c18": 92,
+   "r19c3": 93,
+   "r19c4": 94,
+   "r19c6": 95,
+   "r19c12": 96,
+   "r19c15": 97,
+   "r19c17": 98
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:d50f90568ea821443d1e1f7c7f7fda3685fa07e471226e0b84d9c9eed2d0bf24",
+  "inputs": {
+   "readings/1.xd": "sha256:4b7a4880fdf6bdb24f9d94340d9e39cbf89fd26c78b3c06da463cfdef9aac9ed",
+   "readings/1.doubts.tsv": "sha256:0ed79adbfd458a4986920ba895e0821bfc6d43b5e5a63fa0a42717dfd9165783",
+   "readings/2.xd": "sha256:4b7a4880fdf6bdb24f9d94340d9e39cbf89fd26c78b3c06da463cfdef9aac9ed",
+   "readings/2.doubts.tsv": "sha256:b8a51b737f53f5a6fb6c3823e87cd3cfc02fd17cbfb824a1f8dd598826bd4d8d",
+   "compare.json": "sha256:883000f5ee5124492d471dbba9ac545c7d17b25d70982837e8f650441bddad3e",
+   "trace.json": "sha256:f094a6333110042b71ef33200e4bb1c542bba47ae0417dd1558be5604a0c4f8e",
+   "checks.json": "sha256:ad3f89b2dc763bb619f212c5c86f56e5c882c799d479482d476a0d1ffb04f8c2",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T06:56:55Z",
+ "inputs": {
+  "readings/1.xd": "sha256:6cf5574eec14a16a292ad0fe2995bfc8f6a4dbac0f4d5fdf2a781b3b17247e89",
+  "readings/2.xd": "sha256:984a6b268080f5630634a83d25c8bcda20f22018c1f81b95bb1804a077adadbd",
+  "compare.json": "sha256:8da7e70ab219a62ecc93f6856a6977c051be796844e083e4c826fbdd2f45c291",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:1c13159a2313784f86595e91c5b88ebc484189fc25360ffea274e35b3bd3e703"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (9 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "18x16"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "75 clues for 75 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 75 clues for 75 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A preposition.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

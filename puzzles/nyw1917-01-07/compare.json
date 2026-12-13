@@ -1,0 +1,573 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T18:00:17Z",
+ "readings": [
+  3,
+  4
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:9665f5c86c9e1dc6dc68d7bdaca7aaee9e337e86247e4c274d29d8b0c1145258",
+  "readings/2.xd": "sha256:19e678e7d871d1591c490a0756acdded19789f3edf3cb0dfec4f11bfb56b7977",
+  "readings/3.xd": "sha256:0f75d6e574f3255bd929247bacf5fdc741c686d19054bb9ed1eb297b84e3e60b",
+  "readings/4.xd": "sha256:dde00720666fcd2d673718b3b80fea7deba126fea6e9805337e0a78e496e154c"
+ },
+ "counts": {
+  "values": 555,
+  "agreed": 545,
+  "differ": 10,
+  "agreement": 0.982,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 361,
+    "agreed": 355
+   },
+   "clue": {
+    "values": 192,
+    "agreed": 188
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r1c19",
+   "kind": "cell",
+   "values": {
+    "3": "N",
+    "4": "?"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r3c12",
+   "kind": "cell",
+   "values": {
+    "3": "?",
+    "4": "D"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r3c14",
+   "kind": "cell",
+   "values": {
+    "3": "S",
+    "4": "?"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r4c19",
+   "kind": "cell",
+   "values": {
+    "3": "T",
+    "4": "?"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r6c6",
+   "kind": "cell",
+   "values": {
+    "3": "E",
+    "4": "?"
+   },
+   "settled": null
+  },
+  {
+   "id": "cell:r8c3",
+   "kind": "cell",
+   "values": {
+    "3": "B",
+    "4": "?"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A50",
+   "kind": "clue",
+   "values": {
+    "3": "A sycophant.",
+    "4": "Trees make it."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A80",
+   "kind": "clue",
+   "values": {
+    "3": "A name.",
+    "4": "A pause."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D8",
+   "kind": "clue",
+   "values": {
+    "3": "Boys name.",
+    "4": "Boy's name."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D39",
+   "kind": "clue",
+   "values": {
+    "3": "Bees make it.",
+    "4": "A sycophant."
+   },
+   "settled": null
+  }
+ ],
+ "extra": {
+  "1": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.5387,
+   "agrees with 4": 0.5369,
+   "on the pair's agreed values": {
+    "values": 545,
+    "differs": 248,
+    "differs_by_kind": {
+     "cell": 246,
+     "clue": 2
+    },
+    "first": [
+     {
+      "id": "cell:r1c1",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c2",
+      "extra": ".",
+      "pair": "H"
+     },
+     {
+      "id": "cell:r1c3",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r1c6",
+      "extra": ".",
+      "pair": "B"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c8",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r1c9",
+      "extra": ".",
+      "pair": "K"
+     },
+     {
+      "id": "cell:r1c10",
+      "extra": ".",
+      "pair": "B"
+     },
+     {
+      "id": "cell:r1c11",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c12",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c13",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c14",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c16",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r1c17",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r1c18",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r2c1",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c5",
+      "extra": ".",
+      "pair": "M"
+     },
+     {
+      "id": "cell:r2c7",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r2c9",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r2c10",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r2c11",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r2c12",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c13",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c15",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r2c19",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c1",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c4",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c6",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r3c8",
+      "extra": ".",
+      "pair": "W"
+     },
+     {
+      "id": "cell:r3c9",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c10",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r3c11",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c15",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r3c16",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r3c19",
+      "extra": ".",
+      "pair": "X"
+     },
+     {
+      "id": "cell:r4c1",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r4c3",
+      "extra": ".",
+      "pair": "B"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 2,
+    "took 2": 1,
+    "neither": 7
+   }
+  },
+  "2": {
+   "model": "claude-opus-5-5",
+   "agrees with 3": 0.5405,
+   "agrees with 4": 0.5333,
+   "on the pair's agreed values": {
+    "values": 545,
+    "differs": 249,
+    "differs_by_kind": {
+     "cell": 246,
+     "clue": 3
+    },
+    "first": [
+     {
+      "id": "cell:r1c1",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c2",
+      "extra": ".",
+      "pair": "H"
+     },
+     {
+      "id": "cell:r1c3",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c4",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r1c6",
+      "extra": ".",
+      "pair": "B"
+     },
+     {
+      "id": "cell:r1c7",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r1c8",
+      "extra": ".",
+      "pair": "C"
+     },
+     {
+      "id": "cell:r1c9",
+      "extra": ".",
+      "pair": "K"
+     },
+     {
+      "id": "cell:r1c10",
+      "extra": ".",
+      "pair": "B"
+     },
+     {
+      "id": "cell:r1c11",
+      "extra": ".",
+      "pair": "I"
+     },
+     {
+      "id": "cell:r1c12",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r1c13",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r1c14",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r1c16",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r1c17",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r1c18",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r2c1",
+      "extra": ".",
+      "pair": "R"
+     },
+     {
+      "id": "cell:r2c5",
+      "extra": ".",
+      "pair": "M"
+     },
+     {
+      "id": "cell:r2c7",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c8",
+      "extra": ".",
+      "pair": "O"
+     },
+     {
+      "id": "cell:r2c9",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r2c10",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r2c11",
+      "extra": ".",
+      "pair": "T"
+     },
+     {
+      "id": "cell:r2c12",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r2c13",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r2c15",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r2c19",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c1",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c4",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r3c5",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c6",
+      "extra": ".",
+      "pair": "D"
+     },
+     {
+      "id": "cell:r3c8",
+      "extra": ".",
+      "pair": "W"
+     },
+     {
+      "id": "cell:r3c9",
+      "extra": ".",
+      "pair": "A"
+     },
+     {
+      "id": "cell:r3c10",
+      "extra": ".",
+      "pair": "N"
+     },
+     {
+      "id": "cell:r3c11",
+      "extra": ".",
+      "pair": "E"
+     },
+     {
+      "id": "cell:r3c15",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r3c16",
+      "extra": ".",
+      "pair": "?"
+     },
+     {
+      "id": "cell:r3c19",
+      "extra": ".",
+      "pair": "X"
+     },
+     {
+      "id": "cell:r4c1",
+      "extra": ".",
+      "pair": "P"
+     },
+     {
+      "id": "cell:r4c3",
+      "extra": ".",
+      "pair": "B"
+     }
+    ]
+   },
+   "on the pair's differences": {
+    "took 1": 4,
+    "took 2": 0,
+    "neither": 6
+   }
+  }
+ }
+}

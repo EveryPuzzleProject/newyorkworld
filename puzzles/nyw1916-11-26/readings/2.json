@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:78cd648e061dcc4523e65f660b7babdb4dc996b4c039cbbcc8e23f3e8be2e68c",
+  "s2-leaf0000": "sha256:60b05dcd1f4fff9390cca11b91bd19b661986ddd7b8ae3782990001bc47d726b"
+ },
+ "tokens": 1396631,
+ "seconds": 160.7,
+ "made": "2026-12-12T06:56:43Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f51f4c849de30868a3b4905a34d149a80c7e05ff5170df8caa720cdce1d2d2fc",
+ "doubts": "sha256:5709f0f7cc18a85feef2346471e69956f50874c17812a393fdc370c67144768d",
+ "notes": "GRID: 17x12 (across by down). Three separate figures: a central X (stepped hourglass with a one-square stem, rows 1-12, cols 3-13), and two small crosses at left (cols 0-6) and right (cols 10-16), each with one black square in its middle (r6c4, r6c14). Letter squares: 100; black squares: 2.\nNUMBER: none\nKey used: s2-leaf0000: \"Solution to Last Week's Cross-Wo.d Puzzle.\" (filled figure DUET/PUMP ... DIPS/DEEP; same X plus two side crosses as this puzzle). The other grid on s2-leaf0000 is next week's blank puzzle.\nByline: printed under the grid with a drop-cap M (\"MISS RAY SALSBURG, 156 West ...\").\nLayout: in the blank puzzle the side crosses are drawn about half a row lower than the X's rows; the answer key aligns them with the X (top square on the FLAIL row), and the grid follows the key. They do not touch the X, so the offset changes no words.\nPrinted labels: \"518\" for PUMP (read as 5-8); \"45-46\" for TEA, which ends at the unnumbered square after 46.\nWords with no printed clue: none. Clue 40-49 has a stray dot after the label (ignored).\nModern numbers computed by a script (work/build.py) from the grid, which also mapped each printed pair to its slot.\nSELF-CHECK: script over out.xd: 22 across + 29 down = 51 clues = 51 slots; every answer length matches its slot; clue numbers match the grid's modern numbering; all printed pairs map to their slot (45-46 by start square only).\n",
+ "usage": {
+  "input": 30,
+  "output": 17302,
+  "cache_read": 1304649,
+  "cache_write": 74650
+ },
+ "dollars": 0.9803,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-acf181a220100d80e.jsonl): every model call's usage, at list prices"
+}

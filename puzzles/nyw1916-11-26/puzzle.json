@@ -1,0 +1,898 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-11-26",
+ "publication": "nyw",
+ "issue": "1916-11-26",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:pittsburgh-press-1916-12-03",
+   "scan": "pittsburgh-press-1916-12-03",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Pittsburgh_Press_1916_12_03_Page_74.jpg",
+   "paper": "pittsburgh-press",
+   "date": "1916-12-03",
+   "page": "74",
+   "url": "https://www.newspapers.com/image/144016977/",
+   "how": "printings.tsv: The_Pittsburgh_Press_1916_12_03_Page_74.jpg is World No. 154 (inferred: between Nos. 153 and 155 in the Pittsburgh Press's run, 1916-12-03); also printed in shreveport-times 1916-12-03, tacoma-daily-ledger 1916-12-03, los-angeles-tribune 1916-12-31"
+  },
+  {
+   "source": "folder:pittsburgh-press-1916-12-10",
+   "scan": "pittsburgh-press-1916-12-10",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Pittsburgh_Press_1916_12_10_Page_74.jpg",
+   "paper": "pittsburgh-press",
+   "date": "1916-12-10",
+   "page": "74",
+   "url": "https://www.newspapers.com/image/144031385/",
+   "how": "the printed pointer: The_Pittsburgh_Press_1916_12_10_Page_74.jpg, pittsburgh-press 1916-12-10, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; X-shaped grid (DUET, PUMP, SNUG, DRUN”), the next Sunday after The_Pittsburgh_Press_1916_12_03_Page_74.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 154,
+  "date_inferred": "1916-11-26",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "Miss Ray Salsburg, 156 West Seventy-fifth Street, New York, is the author of this week's Cross-Word Puzzle",
+  "copyright_line": "",
+  "shape": "irregular X/butterfly shape with two shaded black squares, approx 25 wide; no central shaded cross",
+  "copies": [
+   "The_Pittsburgh_Press_1916_12_03_Page_74.jpg",
+   "The_Times_1916_12_03_Page_39.jpg",
+   "The_Tacoma_Daily_Ledger_1916_12_03_36.jpg",
+   "Morning_Tribune_1916_12_31_60.jpg"
+  ],
+  "solution": "The_Pittsburgh_Press_1916_12_10_Page_74.jpg",
+  "solution_how": "the printed pointer: The_Pittsburgh_Press_1916_12_10_Page_74.jpg, pittsburgh-press 1916-12-10, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; X-shaped grid (DUET, PUMP, SNUG, DRUN”), the next Sunday after The_Pittsburgh_Press_1916_12_03_Page_74.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:17Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 154: grid The_Pittsburgh_Press_1916_12_03_Page_74.jpg, key The_Pittsburgh_Press_1916_12_10_Page_74.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:43Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:43Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:58:32Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "230 values agreed, 92 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:58:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 22, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:58:34Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:58:34Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the two side crosses (39-54, 55-70) sit half a square higher than rows 5-9 of the central figure (between its rows 4 and 5); the grid cannot hold a half-row offset; reading 2: the puzzle is an X plus two separate small crosses, not connected to it; the rectangle holds all three with _ between them",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: the two side crosses (39-54, 55-70) sit half a square higher than rows 5-9 of the central figure (between its rows 4 and 5); the grid cannot hold a half-row offset; reading 2: the puzzle is an X plus two separate small crosses, not connected to it; the rectangle holds all three with _ between them"
+  ],
+  "waits": [
+   "cell:r4c4: the readings differ (not adjudicated)",
+   "cell:r4c14: the readings differ (not adjudicated)",
+   "cell:r5c2: the readings differ (not adjudicated)",
+   "cell:r5c3: the readings differ (not adjudicated)",
+   "cell:r5c4: the readings differ (not adjudicated)",
+   "cell:r5c5: the readings differ (not adjudicated)",
+   "cell:r5c6: the readings differ (not adjudicated)",
+   "cell:r5c12: the readings differ (not adjudicated)",
+   "cell:r5c13: the readings differ (not adjudicated)",
+   "cell:r5c14: the readings differ (not adjudicated)",
+   "cell:r5c15: the readings differ (not adjudicated)",
+   "cell:r5c16: the readings differ (not adjudicated)",
+   "cell:r6c1: the readings differ (not adjudicated)",
+   "cell:r6c2: the readings differ (not adjudicated)",
+   "cell:r6c3: the readings differ (not adjudicated)",
+   "cell:r6c4: the readings differ (not adjudicated)",
+   "cell:r6c5: the readings differ (not adjudicated)",
+   "cell:r6c6: the readings differ (not adjudicated)",
+   "cell:r6c7: the readings differ (not adjudicated)",
+   "cell:r6c11: the readings differ (not adjudicated)",
+   "cell:r6c12: the readings differ (not adjudicated)",
+   "cell:r6c14: the readings differ (not adjudicated)",
+   "cell:r6c15: the readings differ (not adjudicated)",
+   "cell:r6c16: the readings differ (not adjudicated)",
+   "cell:r6c17: the readings differ (not adjudicated)",
+   "cell:r7c1: the readings differ (not adjudicated)",
+   "cell:r7c2: the readings differ (not adjudicated)",
+   "cell:r7c3: the readings differ (not adjudicated)",
+   "cell:r7c4: the readings differ (not adjudicated)",
+   "cell:r7c5: the readings differ (not adjudicated)",
+   "cell:r7c6: the readings differ (not adjudicated)",
+   "cell:r7c7: the readings differ (not adjudicated)",
+   "cell:r7c11: the readings differ (not adjudicated)",
+   "cell:r7c12: the readings differ (not adjudicated)",
+   "cell:r7c13: the readings differ (not adjudicated)",
+   "cell:r7c14: the readings differ (not adjudicated)",
+   "cell:r7c15: the readings differ (not adjudicated)",
+   "cell:r7c16: the readings differ (not adjudicated)",
+   "cell:r7c17: the readings differ (not adjudicated)",
+   "cell:r8c2: the readings differ (not adjudicated)",
+   "cell:r8c3: the readings differ (not adjudicated)",
+   "cell:r8c4: the readings differ (not adjudicated)",
+   "cell:r8c5: the readings differ (not adjudicated)",
+   "cell:r8c6: the readings differ (not adjudicated)",
+   "cell:r8c12: the readings differ (not adjudicated)",
+   "cell:r8c13: the readings differ (not adjudicated)",
+   "cell:r8c14: the readings differ (not adjudicated)",
+   "cell:r8c15: the readings differ (not adjudicated)",
+   "cell:r8c16: the readings differ (not adjudicated)",
+   "cell:r9c4: the readings differ (not adjudicated)",
+   "cell:r9c14: the readings differ (not adjudicated)",
+   "clue:A5^Printed: the readings differ (not adjudicated)",
+   "clue:A13: the readings differ (not adjudicated)",
+   "clue:A13^Printed: the readings differ (not adjudicated)",
+   "clue:A15: the readings differ (not adjudicated)",
+   "clue:A15^Printed: the readings differ (not adjudicated)",
+   "clue:A17: the readings differ (not adjudicated)",
+   "clue:A17^Printed: the readings differ (not adjudicated)",
+   "clue:A31: the readings differ (not adjudicated)",
+   "clue:A31^Printed: the readings differ (not adjudicated)",
+   "clue:A33: the readings differ (not adjudicated)",
+   "clue:A33^Printed: the readings differ (not adjudicated)",
+   "clue:D14: the readings differ (not adjudicated)",
+   "clue:D14^Printed: the readings differ (not adjudicated)",
+   "clue:D16: the readings differ (not adjudicated)",
+   "clue:D16^Printed: the readings differ (not adjudicated)",
+   "clue:D17: the readings differ (not adjudicated)",
+   "clue:D17^Printed: the readings differ (not adjudicated)",
+   "clue:D18: the readings differ (not adjudicated)",
+   "clue:D18^Printed: the readings differ (not adjudicated)",
+   "clue:D19: the readings differ (not adjudicated)",
+   "clue:D19^Printed: the readings differ (not adjudicated)",
+   "clue:D20: the readings differ (not adjudicated)",
+   "clue:D20^Printed: the readings differ (not adjudicated)",
+   "clue:D31: the readings differ (not adjudicated)",
+   "clue:D31^Printed: the readings differ (not adjudicated)",
+   "clue:D32: the readings differ (not adjudicated)",
+   "clue:D32^Printed: the readings differ (not adjudicated)",
+   "clue:D34: the readings differ (not adjudicated)",
+   "clue:D34^Printed: the readings differ (not adjudicated)",
+   "clue:A14: the readings differ (not adjudicated)",
+   "clue:A14^Printed: the readings differ (not adjudicated)",
+   "clue:A16: the readings differ (not adjudicated)",
+   "clue:A16^Printed: the readings differ (not adjudicated)",
+   "clue:A20: the readings differ (not adjudicated)",
+   "clue:A20^Printed: the readings differ (not adjudicated)",
+   "clue:D13: the readings differ (not adjudicated)",
+   "clue:D13^Printed: the readings differ (not adjudicated)",
+   "clue:D15: the readings differ (not adjudicated)",
+   "clue:D15^Printed: the readings differ (not adjudicated)",
+   "clue:D33: the readings differ (not adjudicated)",
+   "clue:D33^Printed: the readings differ (not adjudicated)",
+   "clue:A5^Printed: reading 1 guessed “5-18” (printed \"518\" with no separator; the word PUMP runs between squares 5 and 8 (misprint?))",
+   "no box on the page for 8 clue(s): A15, A15^Printed, A17, A17^Printed, D20, D20^Printed, D31, D31^Printed",
+   "clue:A5^Printed: reading 1 proposes '5-18' be corrected to '5-8' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A5^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A5^Printed",
+    "printed": "5-18",
+    "meant": "5-8",
+    "by": "reading 1",
+    "why": "printed \"518\" with no separator; the word PUMP runs between squares 5 and 8 (misprint?)",
+    "class": "other: '1'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r4c4",
+   "cell:r4c14",
+   "cell:r5c2",
+   "cell:r5c3",
+   "cell:r5c4",
+   "cell:r5c5",
+   "cell:r5c6",
+   "cell:r5c12",
+   "cell:r5c13",
+   "cell:r5c14",
+   "cell:r5c15",
+   "cell:r5c16",
+   "cell:r6c1",
+   "cell:r6c2",
+   "cell:r6c3",
+   "cell:r6c4",
+   "cell:r6c5",
+   "cell:r6c6",
+   "cell:r6c7",
+   "cell:r6c11",
+   "cell:r6c12",
+   "cell:r6c14",
+   "cell:r6c15",
+   "cell:r6c16",
+   "cell:r6c17",
+   "cell:r7c1",
+   "cell:r7c2",
+   "cell:r7c3",
+   "cell:r7c4",
+   "cell:r7c5",
+   "cell:r7c6",
+   "cell:r7c7",
+   "cell:r7c11",
+   "cell:r7c12",
+   "cell:r7c13",
+   "cell:r7c14",
+   "cell:r7c15",
+   "cell:r7c16",
+   "cell:r7c17",
+   "cell:r8c2",
+   "cell:r8c3",
+   "cell:r8c4",
+   "cell:r8c5",
+   "cell:r8c6",
+   "cell:r8c12",
+   "cell:r8c13",
+   "cell:r8c14",
+   "cell:r8c15",
+   "cell:r8c16",
+   "cell:r9c4",
+   "cell:r9c14",
+   "clue:A5^Printed",
+   "clue:A13",
+   "clue:A13^Printed",
+   "clue:A15",
+   "clue:A15^Printed",
+   "clue:A17",
+   "clue:A17^Printed",
+   "clue:A31",
+   "clue:A31^Printed",
+   "clue:A33",
+   "clue:A33^Printed",
+   "clue:D14",
+   "clue:D14^Printed",
+   "clue:D16",
+   "clue:D16^Printed",
+   "clue:D17",
+   "clue:D17^Printed",
+   "clue:D18",
+   "clue:D18^Printed",
+   "clue:D19",
+   "clue:D19^Printed",
+   "clue:D20",
+   "clue:D20^Printed",
+   "clue:D31",
+   "clue:D31^Printed",
+   "clue:D32",
+   "clue:D32^Printed",
+   "clue:D34",
+   "clue:D34^Printed",
+   "clue:A14",
+   "clue:A14^Printed",
+   "clue:A16",
+   "clue:A16^Printed",
+   "clue:A20",
+   "clue:A20^Printed",
+   "clue:D13",
+   "clue:D13^Printed",
+   "clue:D15",
+   "clue:D15^Printed",
+   "clue:D33",
+   "clue:D33^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "clue:A5^Printed",
+    "reading": 1,
+    "where": "A5^Printed",
+    "wrote": "5-18",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "5-8",
+    "why": "printed \"518\" with no separator; the word PUMP runs between squares 5 and 8 (misprint?)"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Fun's Cross-Word Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross=Word Puzzle",
+    "why": "display type prints the hyphen as a double stroke \"=\""
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "side crosses placed in rows 5-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "side crosses one row higher (rows 4-8)",
+    "why": "the two side crosses (39-54, 55-70) sit half a square higher than rows 5-9 of the central figure (between its rows 4 and 5); the grid cannot hold a half-row offset"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "RAY SALSBURG",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ray Salsburg",
+    "why": "printed in capitals in the credit line"
+   },
+   {
+    "value": "clue:A5^Printed",
+    "reading": 2,
+    "where": "A5^Printed",
+    "wrote": "5-8",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "518",
+    "why": "label printed \"518\" with no hyphen; word PUMP runs between squares 5 and 8 (no 18 in that word)"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 2,
+    "where": "A25^Printed",
+    "wrote": "45-46",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? TEA runs from 45 to the unnumbered square right of 46, not 45 to 46"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Fun's Cross-Word Puzzle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross=Word Puzzle",
+    "why": "hyphen printed as a double hyphen \"=\""
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "RAY SALSBURG",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ray Salsburg",
+    "why": "name printed in capitals in the byline"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "side crosses on rows 4-8",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "side crosses half a row lower",
+    "why": "in the blank puzzle the two side crosses sit half a row below the X's rows; rows taken from the answer key, where they align"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "three figures in one grid",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "the puzzle is an X plus two separate small crosses, not connected to it; the rectangle holds all three with _ between them"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r4c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r4c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c5",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r5c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c5",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c1",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c5",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r7c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c5",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r9c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A5^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A13^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A33",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D32",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D34",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D34^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D33",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A5^Printed",
+    "why": "reading 1 guessed “5-18” (printed \"518\" with no separator; the word PUMP runs between squares 5 and 8 (misprint?))"
+   },
+   {
+    "value": "clue:A15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A5^Printed",
+    "why": "reading 1 proposes '5-18' be corrected to '5-8' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c4": 1,
+   "r1c5": 2,
+   "r1c6": 3,
+   "r1c7": 4,
+   "r1c11": 5,
+   "r1c12": 6,
+   "r1c13": 7,
+   "r2c5": 8,
+   "r2c8": 9,
+   "r2c10": 10,
+   "r3c6": 11,
+   "r3c9": 12,
+   "r4c7": 13,
+   "r5c4": 14,
+   "r5c8": 15,
+   "r5c14": 16,
+   "r6c2": 17,
+   "r6c3": 18,
+   "r6c5": 19,
+   "r6c6": 20,
+   "r6c12": 21,
+   "r6c13": 22,
+   "r6c15": 23,
+   "r6c16": 24,
+   "r7c1": 25,
+   "r7c5": 26,
+   "r7c11": 27,
+   "r7c15": 28,
+   "r8c2": 29,
+   "r8c4": 30,
+   "r8c8": 31,
+   "r8c10": 32,
+   "r8c12": 33,
+   "r8c14": 34,
+   "r9c7": 35,
+   "r9c11": 36,
+   "r10c6": 37,
+   "r10c12": 38,
+   "r11c5": 39,
+   "r11c10": 40,
+   "r11c13": 41,
+   "r12c4": 42,
+   "r12c11": 43
+  },
+  "transcription": "sha256:3db7d63bd9ec2ba18726af2213f42a4bfb2ed38ed670bb928253ea43e4636098",
+  "inputs": {
+   "readings/1.xd": "sha256:c59681fa4fdad4f3dfb7d5fc909fe45226f24b2a33f58b305f2d32b88ab46b11",
+   "readings/1.doubts.tsv": "sha256:0cb75c880b6ee1a2bbf05074389796f701a37eab1a7c269de40516c8a9b834e5",
+   "readings/2.xd": "sha256:f51f4c849de30868a3b4905a34d149a80c7e05ff5170df8caa720cdce1d2d2fc",
+   "readings/2.doubts.tsv": "sha256:5709f0f7cc18a85feef2346471e69956f50874c17812a393fdc370c67144768d",
+   "compare.json": "sha256:c77769dc048bdf931a8a8c843ee2d9f544f58cdd9aa62b49e665033ef8f9d673",
+   "trace.json": "sha256:782d0c1ac684474c007ac73602e5f7a0258c908900b16434d6cc2390d6bdd157",
+   "checks.json": "sha256:8f1e48a6fffc824eb337d217120e5157838bbb3b5b6980beb8b7058c7236affd",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

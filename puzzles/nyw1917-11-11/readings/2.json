@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9fb2c14449a1cb5e057dbb068effb2638ecf7d5c23cf2487cbcc337d4bcad86a",
+  "s2-leaf0000": "sha256:59b95c937c35d1b08668fe9cda18c818436d6fd322228e16bcb5bd7f2eb0ff68"
+ },
+ "tokens": 2178981,
+ "seconds": 149.3,
+ "made": "2026-12-12T08:43:14Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:799c8cc06baf6699fb1851c64dab32785f6e7cd19cc0e92c4dd0cbdb3ca3ff21",
+ "doubts": "sha256:b9d14a1c5d5821d7864faba4edae46cad5772b6f56f4f4cb10c49308ba5759a2",
+ "notes": "GRID: 15x15 (counted on leaf0000: 15 squares across, 15 down; a full square grid, symmetric, no central panel).\nNUMBER: none (heading is \"CROSS-WORD PUZZLE\"; no puzzle number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"Solution to Last Cross-Word Puzzle.\" (its 15x15 outline and black squares match this puzzle's grid square for square; the page's other grid is the new unfilled puzzle).\n\n- The printed grid numbers every white square that begins or ends a word (1-118); clue labels are pairs of those numbers. Across clues are printed first (no heading visible), then \"VERTICAL\".\n- Square r1c15 is numbered \"13\" but the print looks like \"15\" (blotted); clues 8-13 and 13-27 confirm 13.\n- Printed label \"50 64\" has a space instead of a hyphen; written as 50-64.\n- Printed label 46-47 (A31, ARE) should be 46-48: listed as a doubt.\n- Clue \"Cubic centimer\" printed so (misprint?). Key prints POE for \"A food from the taro plant\" (crossers agree).\n- Every grid word has a printed clue; no letters printed in the blank grid; no circled or shaded squares.\n- Modern clue numbers computed with a script over the grid (work/build.py) and checked (work/check.py).\n\nSELF-CHECK: 77 slots, 77 clues (37 across, 37 slots; 40 down, 40 slots); every answer matches its slot length and letters; clue numbers match the grid numbering; all printed pairs match word ends except 46-47.\n",
+ "usage": {
+  "input": 46,
+  "output": 15766,
+  "cache_read": 2084398,
+  "cache_write": 78771
+ },
+ "dollars": 1.1262,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a3ba188655b760618.jsonl): every model call's usage, at list prices"
+}

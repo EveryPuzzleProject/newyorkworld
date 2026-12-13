@@ -1,0 +1,319 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-05-27",
+ "publication": "nyw",
+ "issue": "1917-05-27",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-05-27",
+   "scan": "boston-globe-1917-05-27",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_05_27_51.jpg",
+   "paper": "boston-globe",
+   "date": "1917-05-27",
+   "page": "51",
+   "url": "https://www.newspapers.com/image/430658790/",
+   "how": "printings.tsv: The_Boston_Globe_1917_05_27_51.jpg is World No. 180 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same first clue as pittsburgh-press 1917-06-10 (automatic)); also printed in new-orleans-states 1917-06-10, pittsburgh-press 1917-06-10, tacoma-daily-ledger 1917-06-10, los-angeles-tribune 1917-06-17"
+  },
+  {
+   "source": "folder:boston-globe-1917-06-03",
+   "scan": "boston-globe-1917-06-03",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_06_03_62.jpg",
+   "paper": "boston-globe",
+   "date": "1917-06-03",
+   "page": "62",
+   "url": "https://www.newspapers.com/image/430632929/",
+   "how": "the printed pointer: The_Boston_Globe_1917_06_03_62.jpg, boston-globe 1917-06-03, carries a solution box (printings.tsv solution_label “Solution to Last Cross-Word Puzzle; square 15 filled grid (EAST/MOSES/KAGO top r”), the next Sunday after The_Boston_Globe_1917_05_27_51.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 180,
+  "date_inferred": "1917-05-27",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square 15 wide, numbers to 122, grid numbers appear in non-reading order",
+  "copies": [
+   "The_Boston_Globe_1917_05_27_51.jpg",
+   "New_Orleans_States_1917_06_10_37.jpg",
+   "The_Pittsburgh_Press_1917_06_10_Page_67.jpg",
+   "The_Tacoma_Daily_Ledger_1917_06_10_23.jpg",
+   "Morning_Tribune_1917_06_17_63.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_06_03_62.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_06_03_62.jpg, boston-globe 1917-06-03, carries a solution box (printings.tsv solution_label “Solution to Last Cross-Word Puzzle; square 15 filled grid (EAST/MOSES/KAGO top r”), the next Sunday after The_Boston_Globe_1917_05_27_51.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:24Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 180: grid The_Boston_Globe_1917_05_27_51.jpg, key The_Boston_Globe_1917_06_03_62.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:46Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:47Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:44:29Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "378 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:36Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 9, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:36Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:36Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:07Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:07Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 2 clue(s): D65, D65^Printed"
+  ],
+  "solved_not_read": [
+   "clue:A22^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "Measures of weight.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Measures qf weight.",
+    "why": "broken type: the o of \"of\" prints like a q"
+   },
+   {
+    "value": "clue:A22^Printed",
+    "reading": 1,
+    "where": "A22^Printed",
+    "wrote": "39-40",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "33-40",
+    "why": "first number blurred; 39 is the number in the square where ONE starts"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "reading": 1,
+    "where": "D63^Printed",
+    "wrote": "118-122",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit of 118 damaged in print"
+   },
+   {
+    "value": "cell:r10c14",
+    "reading": 1,
+    "where": "cell r10c14",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "smudged letter in the answer key"
+   },
+   {
+    "value": "cell:r10c14",
+    "reading": 2,
+    "where": "cell r10c14",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "smudged letter in the key; OASIS (100-105) agrees"
+   },
+   {
+    "value": "clue:A54^Printed",
+    "reading": 2,
+    "where": "A54^Printed",
+    "wrote": "111-121",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digits faint at the left edge of the column"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "reading": 2,
+    "where": "D63^Printed",
+    "wrote": "118-122",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit faint at the left edge of the column"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D65",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D65^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c6": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c6": 15,
+   "r2c12": 16,
+   "r3c1": 17,
+   "r3c6": 18,
+   "r3c12": 19,
+   "r4c1": 20,
+   "r4c5": 21,
+   "r4c9": 22,
+   "r4c11": 23,
+   "r4c13": 24,
+   "r5c2": 25,
+   "r5c13": 26,
+   "r6c1": 27,
+   "r6c4": 28,
+   "r6c6": 29,
+   "r6c7": 30,
+   "r6c9": 31,
+   "r6c10": 32,
+   "r6c12": 33,
+   "r6c15": 34,
+   "r7c1": 35,
+   "r7c2": 36,
+   "r7c3": 37,
+   "r7c6": 38,
+   "r7c8": 39,
+   "r7c12": 40,
+   "r7c13": 41,
+   "r7c14": 42,
+   "r8c1": 43,
+   "r8c6": 44,
+   "r8c12": 45,
+   "r9c4": 46,
+   "r9c5": 47,
+   "r9c9": 48,
+   "r9c11": 49,
+   "r10c2": 50,
+   "r10c3": 51,
+   "r10c13": 52,
+   "r10c14": 53,
+   "r11c1": 54,
+   "r11c5": 55,
+   "r11c6": 56,
+   "r11c7": 57,
+   "r11c9": 58,
+   "r11c10": 59,
+   "r11c13": 60,
+   "r11c15": 61,
+   "r12c1": 62,
+   "r12c4": 63,
+   "r12c6": 64,
+   "r12c8": 65,
+   "r12c12": 66,
+   "r13c1": 67,
+   "r13c6": 68,
+   "r13c12": 69,
+   "r14c1": 70,
+   "r14c6": 71,
+   "r14c12": 72
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:e7c251d0ac579b63ffdd836ebe5d8846e99423cec29e79ead71e47ac6a3ee521",
+  "inputs": {
+   "readings/1.xd": "sha256:76ffaf780dbb6deb829965d9529a9b4ded25272c2a83f14b8824a6657f4a7b7c",
+   "readings/1.doubts.tsv": "sha256:aef4b2e4a7989a377dbf3d41b8a8b94a4ddf7a2a2a7071346fdc49ecb5f109df",
+   "readings/2.xd": "sha256:76ffaf780dbb6deb829965d9529a9b4ded25272c2a83f14b8824a6657f4a7b7c",
+   "readings/2.doubts.tsv": "sha256:fdfce34a74ecc74a172a45606e1e7935247fa298193d24eba6c111aae9bb028c",
+   "compare.json": "sha256:2e672a8ab08fe5fa43dee3ed1bf2a333090da066c2559e6be23ec3a468d51dd6",
+   "trace.json": "sha256:ee67d51990e2897bf73b3f5ded646f419ea52964a9614c2b7b40aa868e02dd34",
+   "checks.json": "sha256:58ae2e9e4b05f86b52f5a1f3d45f3c1171aec50859ed9fc83b185fe487b5d21e",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

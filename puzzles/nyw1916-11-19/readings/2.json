@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e2e20f5ccf706ccffde852423e7e33105998f57aeb7d40b7759d7630130e7b41",
+  "s2-leaf0000": "sha256:d15b56a6877d22a269276e145177b41d3055a07a429c4b06d797f5365c9a37b7"
+ },
+ "tokens": 2445841,
+ "seconds": 172.6,
+ "made": "2026-12-12T06:56:42Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:15edc8cfdeae02e5f151d1b6b7376c32537c287f2d7dd7662dd602440f0c89be",
+ "doubts": "sha256:a9936780bef5657b387002ef7e63c306cd62c2250fdd7f381e2e7bcb7a07f21e",
+ "notes": "GRID: 12x14 (12 across by 14 down), a full rectangle with black squares; no `_` positions.\nNUMBER: none\nKey used: none: the only solution on s2-leaf0000 (Minneapolis Journal 1916-12-10, \"SOLUTION TO LAST WEEK'S PUZZLE\") is an irregular open-outline figure (TBRABO / SOIL OAT LADY / TROUBLESOME ... QUARRELSOME), not this 12x14 rectangle; the other figure on that page is that week's new, blank puzzle. So every letter square is `.` and clues have no answers.\n\n- Title is the heading \"Cross Word Puzzle\" over the grid (Minneapolis Journal, 1916-11-26, page 7). No byline or credit printed.\n- No circled or shaded squares; no letters printed in the blank grid.\n- Every word in the grid has a printed clue (38 horizontal, 36 vertical). Single unchecked squares (e.g. r2c5 \"9\") are not words.\n- In this type 3 and 8 look nearly identical; printed pairs were matched to the grid's end-square numbers. The vertical \"34-94\" reads more like \"84-94\" (doubt listed).\n- Modern numbering computed with a small script over the grid (work/build.py, work/check.py).\n\nSELF-CHECK: work/check.py over out.xd: grid 12x14, rows equal length; 74 slots (38 A, 36 D) = 74 clues (38 A, 36 D); every clue label matches a slot's modern number; 74 ^Printed lines; no answers to length-check (no key).\n",
+ "usage": {
+  "input": 50,
+  "output": 18293,
+  "cache_read": 2344331,
+  "cache_write": 83167
+ },
+ "dollars": 1.2508,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4ad1bd15423800fe.jsonl): every model call's usage, at list prices"
+}

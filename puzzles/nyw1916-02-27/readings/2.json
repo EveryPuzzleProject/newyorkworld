@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:89be77bd617dace28baed2b87984f29629b766639bc8c477c5e17f9710cfce6e",
+  "s2-leaf0000": "sha256:37cac8ace63dbb992f176ffa49feb909a074658d13df593ce3f1142ca6a8dc2b"
+ },
+ "tokens": 1253304,
+ "seconds": 99.6,
+ "made": "2026-12-12T06:56:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:af56550c8516794bc0656f9e15ecf7d0056f0e903c1232716f27a5ab190ae654",
+ "doubts": "sha256:3226927b7da0a7b9b097822ef295593b5460b384a9d516fe3873d75c0806bdb6",
+ "notes": "GRID: 13x13 (across by down), counted from the puzzle grid on leaf0000; the key has the same outline.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (the filled figure in the centre column; same 13x13 outline with the four edge notches, and its words fit every printed clue pair)\n\n- Outline: a 13x13 square with one position cut out at the middle of each edge (r1c7, r7c1, r7c13, r13c7): no border line there and blank in the key; written `_`. The centre 3x3 (rows 6-8, cols 6-8) is a solid black block, written `#`; no number is printed in it.\n- Title is the heading over the grid: FUN'S CROSS-WORD PUZZLE. No byline printed.\n- Clues are printed in one list of square pairs; labels converted to modern A/D numbers with a script over my grid; each printed pair's start and end squares were checked against the slot.\n- Every word in the grid has a printed clue. Printed separator for 62-63 and 69-70 is blotted, the numbers are clear.\n- Nothing unreadable; no `?` squares.\n\nSELF-CHECK: script (work/build.py) over out.xd's grid: 56 slots (28 across, 28 down), 56 clues (28 A, 28 D); every printed pair maps to a slot start and end; every answer length matches its slot; modern numbering computed by the script; no unclued slots. OK.\n",
+ "usage": {
+  "input": 28,
+  "output": 10490,
+  "cache_read": 1168551,
+  "cache_write": 74235
+ },
+ "dollars": 0.8148,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a05a07cea76b719b6.jsonl): every model call's usage, at list prices"
+}

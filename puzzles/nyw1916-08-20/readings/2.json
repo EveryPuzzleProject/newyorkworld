@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:f5460428f61d77eb8125c6d4755b4626bcf1140af14d40d399efd3c3180a5311",
+  "s2-leaf0000": "sha256:00c370d75840285872cf07462bdf14509017d98d5b30d5f393896bc6fa453695"
+ },
+ "tokens": 2401846,
+ "seconds": 213.6,
+ "made": "2026-12-12T06:56:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:aafad4ebe3e1d12e2fd3967cc9f477394f0caf4c7d600d46fbb3b93e3e59c797",
+ "doubts": "sha256:54e06633bc22637b69bc23eb842def85df9a9bc84902f219afe04239bd8d4843",
+ "notes": "GRID: 17x17 (across by down), counted on the puzzle grid on leaf0000; a double-X/cross figure with a black square frame around a central 5x5 word square.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (right column; its outline matches this grid exactly; the other figure on that page, \"Fun's Cross-Word Puzzle\", is the new week's blank puzzle).\nTitle: \"Fun's Cross-Word Puzzle\" printed over the grid. No byline.\nLayout: clues are one list labelled by square pairs, split between a block under the grid (1-11 ... 35-36) and a column to the right of the grid (37-38 ... 88-89), with a sub-heading \"CENTRAL WORD SQUARE\" before 80-81.\nBlack squares: the solid frame (row 6 and row 12 cols 6-12, cols 6 and 12 rows 6-12) and the four squares r5c5, r5c13, r13c5, r13c13 are written #. No circled or shaded letter squares; no letters printed in the blank grid.\nThe printed number in r5c4 reads only \"4\" in the puzzle grid; the clue list calls it 45 (41-45, 45-56).\nWords with no printed clue: the five Down words of the central word square (HEART, EMBER, ABUSE, RESIN, TREND, D24-D28); only the Across words are clued. Squares in one word only (r5c1, r5c9, r5c17, r9c5, r9c13, r13c1, r13c9, r13c17) are part of their across or down word.\nHard to read: the lower clue block is heavily worn and scratched; several printed pairs there are blotted (see doubts.tsv). Clue numbering checked with a script (modern numbering).\nSELF-CHECK: script over out.xd: 17x17, 35 across slots / 35 across clues, 35 down slots / 30 down clues (5 unclued word-square downs), all 65 answers match their slot letters and lengths, 0 mismatches.\n",
+ "usage": {
+  "input": 44,
+  "output": 23092,
+  "cache_read": 2275560,
+  "cache_write": 103150
+ },
+ "dollars": 1.4329,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5ef1c676b13e93d0.jsonl): every model call's usage, at list prices"
+}

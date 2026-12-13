@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9c9e72c0b555290659ed5ee0a703e7442610f2fd2b756267e1e90e29fcade485",
+  "s2-leaf0000": "sha256:e4911850bd5fb8f0a41a58fd98e770adfed567d0c1b5b6d6695b6b389c800acb"
+ },
+ "tokens": 2582952,
+ "seconds": 237.4,
+ "made": "2026-12-12T08:43:07Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2c71e1a63d685319dec5bae1bfdeb31d63e3f87764f144f7a992a631e52d75bb",
+ "doubts": "sha256:ac35b8a1e1793d2a27f579eaa249017ea41564a16b888d9512681e02ea4b0eca",
+ "notes": "GRID: 21x21 (counted on leaf0000: 21 squares across, 21 down; symmetric lattice).\nNUMBER: none (no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"ANSWER TO LAST CROSS-WORD PUZZLE\" (Boston Sunday Globe, Oct. 7, 1917). Its 21x21 outline and black squares match this puzzle's grid, and the printed end-square numbers on leaf0000 (e.g. 33-34 SEPAL, 182-183 SOL, 96-184 OMEN) fit its words. The other filled figure on leaf0000 is last week's solution, not used.\nPage: The Boston Sunday Globe, September 30, 1917, p. 53. Title \"CROSS-WORD PUZZLE\"; no byline or credit printed.\nClues: one list of 152 printed pairs; first 76 are across words (1-2 .. 151-152), then 76 down words. All slots clued; no unclued words.\nSpecial squares: none. No letters printed in the blank grid.\nHard spots: key is small and worn: r12c8 (E vs F, in SOMNIFEROUS) and r21c1 (W) partly faint. Clue line ends faded for D10 (wood), D103 (bird), D26 (good). Possible misprints kept as printed: \"caly\" (A34), \"Entire.\" for LURE (D35), label 134-136 for ELSE (A112), label 12-14 for TINES (D17).\nModern numbering computed with a script over the grid (work/build.py).\nSELF-CHECK: script over out.xd: 76 across + 76 down slots, 76 + 76 clues; every clue number is a slot start in the modern numbering; every answer equals the grid letters of its slot (lengths match); OK.\n",
+ "usage": {
+  "input": 50,
+  "output": 25951,
+  "cache_read": 2456879,
+  "cache_write": 100072
+ },
+ "dollars": 1.511,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a366c592d53842710.jsonl): every model call's usage, at list prices"
+}

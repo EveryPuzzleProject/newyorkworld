@@ -1,0 +1,1066 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-07-18",
+ "publication": "nyw",
+ "issue": "1915-07-18",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-07-18",
+   "scan": "milwaukee-sentinel-1915-07-18",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_07_18_63.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-07-18",
+   "page": "63",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CDB13D63EFC8AE%402420697-16CCB9854B0F26B1%4062-16CCB9854B0F26B1%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_07_18_63.png is World No. 83 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-07-18"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-07-25",
+   "scan": "milwaukee-sentinel-1915-07-25",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_07_25_61.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-07-25",
+   "page": "61",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CDB1717860E7DD%402420704-16CCB98B6970F6BC%4060-16CCB98B6970F6BC%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_07_25_61.png answers Milwaukee_Sentinel_1915_07_18_63.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 83,
+  "date_inferred": "1915-07-18",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE.",
+  "credit": "Thanks to a reader of FUN who prefers not to give his (or perhaps it's her) name",
+  "copyright_line": "",
+  "shape": "Maltese cross, ~19 wide, shaded square block at center (cell 51)",
+  "copies": [
+   "Milwaukee_Sentinel_1915_07_18_63.png",
+   "The_Minneapolis_Journal_1915_07_18_56.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_07_25_61.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_07_25_61.png answers Milwaukee_Sentinel_1915_07_18_63.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 83: grid Milwaukee_Sentinel_1915_07_18_63.png, key Milwaukee_Sentinel_1915_07_25_61.png"
+  },
+  {
+   "at": "2026-12-12T04:38:58Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:59Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:51Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "30 values agreed, 90 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:52Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 32, loose 13, page only 14; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:52Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "4 passed, 5 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: Maltese cross: the four arms sit half a square off each other's lattice and the centre (51) is a single square inside a black ring; snapped to one 13x12 lattice. Several clues are sub-words of one run (FORE/FOREWOMAN, BAR/NET/BARONET, NEWS/PAPER/NEWSPAPER, PAT/PATRIOT, SUN/SUNDAY, WOOL+YARNS share one row), labelled with the containing slot's number; many clues read right-to-left or bottom-to-top (answers given as grid letters); reading 2: 11 clues read right-to-left or bottom-to-top (printed pairs 10-2, 17-3, 21-7, 49-47, 53-61, 58-72, 59-67, 79-93, 80-98, 82-100, 83-97): answers written in grid order (e.g. HUT as TUH); 6 words start mid-slot (14-16, 51-81, 51-93, 56-60, 76-56, 81-85) and carry their slot's number; several slots have more than one clue",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: Maltese cross: the four arms sit half a square off each other's lattice and the centre (51) is a single square inside a black ring; snapped to one 13x12 lattice. Several clues are sub-words of one run (FORE/FOREWOMAN, BAR/NET/BARONET, NEWS/PAPER/NEWSPAPER, PAT/PATRIOT, SUN/SUNDAY, WOOL+YARNS share one row), labelled with the containing slot's number; many clues read right-to-left or bottom-to-top (answers given as grid letters); reading 2: 11 clues read right-to-left or bottom-to-top (printed pairs 10-2, 17-3, 21-7, 49-47, 53-61, 58-72, 59-67, 79-93, 80-98, 82-100, 83-97): answers written in grid order (e.g. HUT as TUH); 6 words start mid-slot (14-16, 51-81, 51-93, 56-60, 76-56, 81-85) and carry their slot's number; several slots have more than one clue"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "grid: the readings differ (not adjudicated)",
+   "clue:A9: the readings differ (not adjudicated)",
+   "clue:A9^Printed: the readings differ (not adjudicated)",
+   "clue:A11: the readings differ (not adjudicated)",
+   "clue:A11^Printed: the readings differ (not adjudicated)",
+   "clue:A13: the readings differ (not adjudicated)",
+   "clue:A13^Printed: the readings differ (not adjudicated)",
+   "clue:A15: the readings differ (not adjudicated)",
+   "clue:A15^Printed: the readings differ (not adjudicated)",
+   "clue:A16: the readings differ (not adjudicated)",
+   "clue:A16^Printed: the readings differ (not adjudicated)",
+   "clue:A17: the readings differ (not adjudicated)",
+   "clue:A17^Printed: the readings differ (not adjudicated)",
+   "clue:A25: the readings differ (not adjudicated)",
+   "clue:A25^Printed: the readings differ (not adjudicated)",
+   "clue:A26: the readings differ (not adjudicated)",
+   "clue:A26^Printed: the readings differ (not adjudicated)",
+   "clue:A27: the readings differ (not adjudicated)",
+   "clue:A27^Printed: the readings differ (not adjudicated)",
+   "clue:A28: the readings differ (not adjudicated)",
+   "clue:A28^Printed: the readings differ (not adjudicated)",
+   "clue:A29: the readings differ (not adjudicated)",
+   "clue:A29^Printed: the readings differ (not adjudicated)",
+   "clue:A31: the readings differ (not adjudicated)",
+   "clue:A31^Printed: the readings differ (not adjudicated)",
+   "clue:A32: the readings differ (not adjudicated)",
+   "clue:A32^Printed: the readings differ (not adjudicated)",
+   "clue:A33: the readings differ (not adjudicated)",
+   "clue:A33^Printed: the readings differ (not adjudicated)",
+   "clue:A35: the readings differ (not adjudicated)",
+   "clue:A35^Printed: the readings differ (not adjudicated)",
+   "clue:A36: the readings differ (not adjudicated)",
+   "clue:A36^Printed: the readings differ (not adjudicated)",
+   "clue:A38: the readings differ (not adjudicated)",
+   "clue:A38^Printed: the readings differ (not adjudicated)",
+   "clue:D10: the readings differ (not adjudicated)",
+   "clue:D10^Printed: the readings differ (not adjudicated)",
+   "clue:D12: the readings differ (not adjudicated)",
+   "clue:D12^Printed: the readings differ (not adjudicated)",
+   "clue:D14: the readings differ (not adjudicated)",
+   "clue:D14^Printed: the readings differ (not adjudicated)",
+   "clue:D16: the readings differ (not adjudicated)",
+   "clue:D16^Printed: the readings differ (not adjudicated)",
+   "clue:D18: the readings differ (not adjudicated)",
+   "clue:D18^Printed: the readings differ (not adjudicated)",
+   "clue:D24: the readings differ (not adjudicated)",
+   "clue:D24^Printed: the readings differ (not adjudicated)",
+   "clue:D29: the readings differ (not adjudicated)",
+   "clue:D29^Printed: the readings differ (not adjudicated)",
+   "clue:D30: the readings differ (not adjudicated)",
+   "clue:D30^Printed: the readings differ (not adjudicated)",
+   "clue:D33: the readings differ (not adjudicated)",
+   "clue:D33^Printed: the readings differ (not adjudicated)",
+   "clue:D34: the readings differ (not adjudicated)",
+   "clue:D34^Printed: the readings differ (not adjudicated)",
+   "clue:D36: the readings differ (not adjudicated)",
+   "clue:D36^Printed: the readings differ (not adjudicated)",
+   "clue:A10: the readings differ (not adjudicated)",
+   "clue:A10^Printed: the readings differ (not adjudicated)",
+   "clue:A12: the readings differ (not adjudicated)",
+   "clue:A12^Printed: the readings differ (not adjudicated)",
+   "clue:A14: the readings differ (not adjudicated)",
+   "clue:A14^Printed: the readings differ (not adjudicated)",
+   "clue:A18: the readings differ (not adjudicated)",
+   "clue:A18^Printed: the readings differ (not adjudicated)",
+   "clue:A24: the readings differ (not adjudicated)",
+   "clue:A24^Printed: the readings differ (not adjudicated)",
+   "clue:A30: the readings differ (not adjudicated)",
+   "clue:A30^Printed: the readings differ (not adjudicated)",
+   "clue:A34: the readings differ (not adjudicated)",
+   "clue:A34^Printed: the readings differ (not adjudicated)",
+   "clue:D9: the readings differ (not adjudicated)",
+   "clue:D9^Printed: the readings differ (not adjudicated)",
+   "clue:D11: the readings differ (not adjudicated)",
+   "clue:D11^Printed: the readings differ (not adjudicated)",
+   "clue:D13: the readings differ (not adjudicated)",
+   "clue:D13^Printed: the readings differ (not adjudicated)",
+   "clue:D15: the readings differ (not adjudicated)",
+   "clue:D15^Printed: the readings differ (not adjudicated)",
+   "clue:D17: the readings differ (not adjudicated)",
+   "clue:D17^Printed: the readings differ (not adjudicated)",
+   "clue:D27: the readings differ (not adjudicated)",
+   "clue:D27^Printed: the readings differ (not adjudicated)",
+   "clue:D28: the readings differ (not adjudicated)",
+   "clue:D28^Printed: the readings differ (not adjudicated)",
+   "clue:D31: the readings differ (not adjudicated)",
+   "clue:D31^Printed: the readings differ (not adjudicated)",
+   "clue:D32: the readings differ (not adjudicated)",
+   "clue:D32^Printed: the readings differ (not adjudicated)",
+   "check labels-match: 43 clues for 44 slots; no clue for D37",
+   "check labels-match^Printed: ^Printed 43 clues for 44 slots; no ^Printed clue for D37",
+   "check no-text-twice: text twice: “A girl's name.”",
+   "check answers-fit: reading 1: answer not the slot's: A1, A9, A38, D12, D16; reading 2: answer not the slot's: A1, A10, A23, A36, D5, D11, D15",
+   "no box on the page for 14 clue(s): A17, A17^Printed, A27, A27^Printed, A28, A28^Printed, A32, A32^Printed, A38, A38^Printed, D33, D33^Printed"
+  ],
+  "solved_not_read": [
+   "cell:r11c2",
+   "cell:r12c3"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D16",
+    "printed": "ligh",
+    "meant": "light",
+    "by": "reading 1",
+    "why": "misprint? (the PAT clue, 61-63)",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:D6",
+    "printed": "Withou",
+    "meant": "Without",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "grid",
+   "clue:A9",
+   "clue:A9^Printed",
+   "clue:A11",
+   "clue:A11^Printed",
+   "clue:A13",
+   "clue:A13^Printed",
+   "clue:A15",
+   "clue:A15^Printed",
+   "clue:A16",
+   "clue:A16^Printed",
+   "clue:A17",
+   "clue:A17^Printed",
+   "clue:A25",
+   "clue:A25^Printed",
+   "clue:A26",
+   "clue:A26^Printed",
+   "clue:A27",
+   "clue:A27^Printed",
+   "clue:A28",
+   "clue:A28^Printed",
+   "clue:A29",
+   "clue:A29^Printed",
+   "clue:A31",
+   "clue:A31^Printed",
+   "clue:A32",
+   "clue:A32^Printed",
+   "clue:A33",
+   "clue:A33^Printed",
+   "clue:A35",
+   "clue:A35^Printed",
+   "clue:A36",
+   "clue:A36^Printed",
+   "clue:A38",
+   "clue:A38^Printed",
+   "clue:D10",
+   "clue:D10^Printed",
+   "clue:D12",
+   "clue:D12^Printed",
+   "clue:D14",
+   "clue:D14^Printed",
+   "clue:D16",
+   "clue:D16^Printed",
+   "clue:D18",
+   "clue:D18^Printed",
+   "clue:D24",
+   "clue:D24^Printed",
+   "clue:D29",
+   "clue:D29^Printed",
+   "clue:D30",
+   "clue:D30^Printed",
+   "clue:D33",
+   "clue:D33^Printed",
+   "clue:D34",
+   "clue:D34^Printed",
+   "clue:D36",
+   "clue:D36^Printed",
+   "clue:A10",
+   "clue:A10^Printed",
+   "clue:A12",
+   "clue:A12^Printed",
+   "clue:A14",
+   "clue:A14^Printed",
+   "clue:A18",
+   "clue:A18^Printed",
+   "clue:A24",
+   "clue:A24^Printed",
+   "clue:A30",
+   "clue:A30^Printed",
+   "clue:A34",
+   "clue:A34^Printed",
+   "clue:D9",
+   "clue:D9^Printed",
+   "clue:D11",
+   "clue:D11^Printed",
+   "clue:D13",
+   "clue:D13^Printed",
+   "clue:D15",
+   "clue:D15^Printed",
+   "clue:D17",
+   "clue:D17^Printed",
+   "clue:D27",
+   "clue:D27^Printed",
+   "clue:D28",
+   "clue:D28^Printed",
+   "clue:D31",
+   "clue:D31^Printed",
+   "clue:D32",
+   "clue:D32^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "see notes",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Maltese cross: the four arms sit half a square off each other's lattice and the centre (51) is a single square inside a black ring; snapped to one 13x12 lattice. Several clues are sub-words of one run (FORE/FOREWOMAN, BAR/NET/BARONET, NEWS/PAPER/NEWSPAPER, PAT/PATRIOT, SUN/SUNDAY, WOOL+YARNS share one row), labelled with the containing slot's number; many clues read right-to-left or bottom-to-top (answers given as grid letters)"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "ring as #",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "ring left out or drawn larger",
+    "why": "black ring around square 51 drawn as # above and beside S only, so WORLD and SUNDAY stay separate and ISSUE/THORP do not join S"
+   },
+   {
+    "value": "cell:r12c3",
+    "reading": 1,
+    "where": "cell r12c3",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "J",
+    "why": "key letter blotted; traces of a worn W; clue Fleece (77-80) gives WOOL"
+   },
+   {
+    "value": "cell:r12c5",
+    "reading": 1,
+    "where": "cell r12c5",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "G",
+    "why": "key letter smeared, looks like O with a blot (could be read C/G)"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 1,
+    "where": "D24^Printed",
+    "wrote": "51-93",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "51-99",
+    "why": "misprint? An orb (SUN) runs 51 to 99; second digit looks like 3"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 1,
+    "where": "D36^Printed",
+    "wrote": "86-78",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "86-72",
+    "why": "last digit worn, could be 2 or 8; word runs 86 to 78"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 1,
+    "where": "D22^Printed",
+    "wrote": "73-75",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "13-75",
+    "why": "first digit worn, looks like 1 or 7"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "Withou repetition.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Without repetition.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D16",
+    "reading": 1,
+    "where": "D16",
+    "wrote": "A ligh blow.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A light blow.",
+    "why": "misprint? (the PAT clue, 61-63)"
+   },
+   {
+    "value": "clue:D16",
+    "reading": 1,
+    "where": "D16",
+    "wrote": "One what loves his country.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One who loves his country.",
+    "why": "misprint? (the PATRIOT clue, 61-67)"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 1,
+    "where": "A28",
+    "wrote": "Fortunate. rich.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fortunate, rich.",
+    "why": "small type; period vs comma after Fortunate"
+   },
+   {
+    "value": "clue:D30",
+    "reading": 1,
+    "where": "D30",
+    "wrote": "An expression",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An expression.",
+    "why": "no period visible at end"
+   },
+   {
+    "value": "cell:r11c2",
+    "reading": 2,
+    "where": "cell r11c2",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "J",
+    "why": "key letter blotted, looks like J; WOOL for Fleece and crossing column"
+   },
+   {
+    "value": "cell:r11c4",
+    "reading": 2,
+    "where": "cell r11c4",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "smudged in key; ORE (A mineral, read upward) fits O"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "11x11 with centre square 51 a letter square",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "51 as an ornament",
+    "why": "square 51 drawn with a thick black frame; the key prints S in it, so it is a letter square"
+   },
+   {
+    "value": "clue:D5^Printed",
+    "reading": 2,
+    "where": "D5^Printed",
+    "wrote": "51-93",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "51-99",
+    "why": "misprint? the orb clue (SUN) runs 51 to 99; printed second number looks like 93"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 2,
+    "where": "D8^Printed",
+    "wrote": "8-16",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "6-16",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:D22^Printed",
+    "reading": 2,
+    "where": "D22^Printed",
+    "wrote": "73-75",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "13-75",
+    "why": "first digit worn, looks like 13"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 2,
+    "where": "A12",
+    "wrote": "Prefix meaning beck.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Prefix meaning back.",
+    "why": "misprint? beck for back"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "Withou repetition.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Without repetition.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "A ligh blow.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A light blow.",
+    "why": "misprint? (the 61-63 clue)"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "One what loves his country.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "One who loves his country.",
+    "why": "misprint? (the 61-67 clue)"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 2,
+    "where": "A26",
+    "wrote": "Fortunate. rich.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fortunate, rich.",
+    "why": "period or comma after Fortunate, small type"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD PUZZLE.",
+    "why": "trailing period printed after the title, left out"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "reversed and nested words",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "11 clues read right-to-left or bottom-to-top (printed pairs 10-2, 17-3, 21-7, 49-47, 53-61, 58-72, 59-67, 79-93, 80-98, 82-100, 83-97): answers written in grid order (e.g. HUT as TUH); 6 words start mid-slot (14-16, 51-81, 51-93, 56-60, 76-56, 81-85) and carry their slot's number; several slots have more than one clue"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "grid",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A9",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A11^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A13^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A15^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A25",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A26",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A27",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A28",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A29",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A29^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A32",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A33",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A35",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A36",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A38",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D10",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D10^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D12^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D14^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D24",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D29",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D29^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D30",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D30^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D33",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D34",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D34^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D36",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A10",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A10^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A14^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A24",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A30",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A34",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D9",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D11",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D27",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D28",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D28^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D31",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D31^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D32",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D32^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A17",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A17^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A28",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A28^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c4": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r2c4": 9,
+   "r3c1": 10,
+   "r3c5": 11,
+   "r3c13": 12,
+   "r4c1": 13,
+   "r4c2": 14,
+   "r4c6": 15,
+   "r4c12": 16,
+   "r5c1": 17,
+   "r5c3": 18,
+   "r5c11": 19,
+   "r6c1": 20,
+   "r6c4": 21,
+   "r6c10": 22,
+   "r7c1": 23,
+   "r7c7": 24,
+   "r7c9": 25,
+   "r8c1": 26,
+   "r8c10": 27,
+   "r9c1": 28,
+   "r9c6": 29,
+   "r9c8": 30,
+   "r9c11": 31,
+   "r10c1": 32,
+   "r10c5": 33,
+   "r10c9": 34,
+   "r10c12": 35,
+   "r11c4": 36,
+   "r11c10": 37,
+   "r12c3": 38
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:d127f27d3b0baf37731feddd01d3128f7dbd867fbdf3b29c97c0812d758ed6c4",
+  "inputs": {
+   "readings/1.xd": "sha256:0463617c2a7b6faec78d85bf00f652fe4624d6a8b0fd4ef08a7724654380521c",
+   "readings/1.doubts.tsv": "sha256:1e2489d101c0a0a45712a5dc257a7a732406704d4956952b2c7b1f1146574445",
+   "readings/2.xd": "sha256:22edbf71ea2178137162c69046c907f8dbca1ca0b10bc630b7e983cb23b2b8f3",
+   "readings/2.doubts.tsv": "sha256:bcfd71b70725c85fd625b50e86d7654998117bf98ee0d8b0ff5bce5858cac590",
+   "compare.json": "sha256:36959f48a57a537977a3181932015dc5a172bf1136d4bbb983b60d1bc209e2fd",
+   "trace.json": "sha256:53e28e105b6c13de2572b7e7138f82042251c91256e9a4d5aa6dd84b6b7e5191",
+   "checks.json": "sha256:8bda4a4d351df90f25a446b25101731cf16e24826cb78691c0613b080eb601dd",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

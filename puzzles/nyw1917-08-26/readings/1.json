@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:ef157fe1e558d9306ec3310bf53019b4d54caa18749cfa2db287235a486d7dc1",
+  "s2-leaf0000": "sha256:fbc6ec915bc624961b513cf21a9309a11bc0178de09cde4051e9ae552b0abe97"
+ },
+ "tokens": 2647815,
+ "seconds": 271.1,
+ "made": "2026-12-12T08:43:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:091cc6e5a05c0c5233028d9f853b0dcb2db3f4b226eefdcf04018cd594fde917",
+ "doubts": "sha256:d9319866ed1f05bde9b50c21ba63a16913ca942ef71947c3a107e743392b5da6",
+ "notes": "GRID: 19x19 (counted on the puzzle grid on leaf0000: 19 columns, 19 rows; full rectangle with black squares, no `_` positions)\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST CROSS-WORD PUZZLE\" (bottom right of the page, under the new puzzle's clues); its outline matches this grid square for square.\n\n- Title is the heading over the grid, \"CROSS-WORD PUZZLE\". No credit line printed.\n- Clues: one Horizontal list and one Vertical list labelled by end-square pairs; written with modern numbers computed by script from my grid, printed pair on the ^Printed line. Numbering checked with a script.\n- Every word slot (2+ letters) has a printed clue; no unclued words.\n- 96-97 key prints DETAINDER (9 squares in the grid), written as printed.\n- 98-99 clue prints \"Look, sea.\" (likely for \"see\"): written as printed, in doubts.\n- Key is small and worn; several squares blurred or blotted (r11c18, r12c16), listed in doubts.\n- 47-58 and 103-114 both \"Short for Edward.\" ~ ED; matched to slots by printed squares.\n\nSELF-CHECK: script over out.xd: 54 across clues = 54 across slots, 54 down clues = 54 down slots; every answer equals its slot's letters (lengths match); clue numbers match computed grid numbering; all rows 19 wide.\n",
+ "usage": {
+  "input": 54,
+  "output": 28804,
+  "cache_read": 2523169,
+  "cache_write": 95788
+ },
+ "dollars": 1.5599,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a720fd4ae0ad912ef.jsonl): every model call's usage, at list prices"
+}

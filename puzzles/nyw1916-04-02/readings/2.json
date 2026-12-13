@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:68273a9226ee4de655a3949c899d197ca94a07547aa775aea905af2fb608b023",
+  "s2-leaf0000": "sha256:40ea67cb91835e54eedc2d1f20cdb8596e01fc352cfc2bb1cc6e81f0e379add1"
+ },
+ "tokens": 1475382,
+ "seconds": 103.3,
+ "made": "2026-12-12T06:56:06Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8543c6235d909b8dcbdd1ef2d5a3a826183e56907da7c6a5dd696008bb79f74a",
+ "doubts": "sha256:125acf8bceb87d1980b6e39c32c055899299e20ff34829e47c631e14da11bd83",
+ "notes": "GRID: 11x11 (across by down), counted from the puzzle grid on leaf0000; a full rectangle with black squares, no outside positions.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (11x11 filled figure; its black squares match this puzzle's grid square for square; the other figure on that page is the new unfilled puzzle).\nTitle is the heading over the grid. No person is named: the text says only \"offered by a 13-year-old boy\", so no Author/Byline.\nClue list is printed in sections (LARGE CENTRE FIGURE, SMALL CENTRE FIGURE, UPPER RIGHT/LEFT, LOWER RIGHT/LEFT HAND CORNER); section headings not transcribed.\nSingle unchecked letter squares (r1c6 D start of DAB etc.) are all within clued words; no grid word lacks a clue (27 across, 27 down, 54 printed clues).\n\"A contest.\" (GAME) is printed 55-53; the word runs 55-58.\n62-57 printed with a comma-like separator; written 62-57.\nNo circled or shaded letter squares; no letters printed in the blank grid.\nModern numbering checked with a script (work/build.py).\nSELF-CHECK: script over out.xd grid: 27 across + 27 down slots, 54 clues, every answer matches its slot letters and length, labels equal modern numbering: OK.\n",
+ "usage": {
+  "input": 32,
+  "output": 11139,
+  "cache_read": 1389893,
+  "cache_write": 74318
+ },
+ "dollars": 0.8725,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a31142cb027af7a22.jsonl): every model call's usage, at list prices"
+}

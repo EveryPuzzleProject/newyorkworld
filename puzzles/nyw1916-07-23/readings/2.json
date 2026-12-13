@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:cf17415f9bbfee38ac62d54dc09b9a7b53de59cc5ba9f30e16ad66372ebddd95",
+  "s2-leaf0000": "sha256:90ad6ca9faa1488e9b145509c49c0e772fc78685f9f17d052fe6dc4572f6e1bc"
+ },
+ "tokens": 2796914,
+ "seconds": 165.2,
+ "made": "2026-12-12T06:56:25Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
+ "doubts": "sha256:25773c6556c5e79018849125fc83d84139465f75de325d0f4384c1ed85b7389e",
+ "notes": "GRID: 13x13 (counted on leaf0000: 13 squares across, 13 down). Symmetric figure: a diagonal X of black squares, a hollow black square band in the middle (rows 5-9, cols 5-9) holding an 8-square ring (rows 6-8, cols 6-8) around one black square.\n\nNUMBER: none (no puzzle number printed in or over the grid).\n\nKey used: none: s2-leaf0000 (Minneapolis Journal, Aug. 6, 1916) prints one filled figure, \"Solution to Last Week's Cross-Word Puzzle\", but its outline is a different puzzle (row 1 reads STRIPE#M#SUNSET-style, no hollow centre), and the other figure on that page is the new blank puzzle. So every letter square is `.` and no answers are given.\n\nThe puzzle page (leaf0000, Journal of July 23, 1916) also prints \"Solution of Last Week's Cross Word Puzzle\", another puzzle's key: not used.\n\nHeaders: Title \"Fun's Cross-Word Puzzle\" printed over the grid. No byline or author.\n\nClues: one printed list of 64 square pairs; split into 32 across and 32 down by the direction each word runs in the grid. Clue labels use modern numbering, computed by a script over the grid (work/build.py), with the printed pair as ^Printed.\n\nWords with no printed clue: none (every slot of 2+ squares has a clue). Single squares (e.g. r1c4 \"2\", r1c10 \"5\", r11c4 \"49\", r11c10 \"50\") are not words in the other direction.\n\nHard to read: some label digits smudged (25-23 for Earth, the word runs 25-26; 22-42, 23-43, 77-78, 24-44 near a crease at the bottom of the left column). Broken type in \"Abbreviation\" (first b shows as o) and \"liquor\". \"Chinest\" is printed as such (misprint? for Chinese).\n\nSELF-CHECK: script over out.xd's grid: 32 across slots and 32 down slots, 32 across and 32 down clues, every clue's start square maps to a slot of that direction, no slot left without a clue; numbering checked by script. No answer-length check: no solution supplied, so no answers written.\n",
+ "usage": {
+  "input": 58,
+  "output": 17039,
+  "cache_read": 2698546,
+  "cache_write": 81271
+ },
+ "dollars": 1.2871,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a55a066fe16097731.jsonl): every model call's usage, at list prices"
+}

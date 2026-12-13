@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:27508db9cfe7df8b35a14ef3809a162ccbbd8ccb59753e65f568a83da6f87ed1",
+  "s2-leaf0000": "sha256:09a6c63bbe063b002a09d1f2996b91ae92c4bc4cce0ae6930a58c6803f6222fc"
+ },
+ "tokens": 3048360,
+ "seconds": 204.0,
+ "made": "2026-12-12T08:42:44Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:00c740288e27cb878fd7af1d464c2021320923cc9c0a862504443a5d59cd3bae",
+ "doubts": "sha256:260905295fb982a63dd5c05bbfd4ed5348f3e6a28268559546489e09162c19e8",
+ "notes": "# Notes\n\nGRID: 15x15 (across by down), symmetric lattice, every position a square (no `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Puzzle.\" (Boston Sunday Globe, May 13, 1917; its 15x15 outline and black squares match this puzzle's grid square for square). The other grid on s2-leaf0000 is that week's new puzzle (unfilled).\n\n- Page is the Boston Sunday Globe, May 6, 1917, p. 68 (reprint); heading \"CROSS-WORD PUZZLE\"; no byline or credit line printed.\n- The top-left square (printed number 1) shows no visible number; the 1-5 clue starts there.\n- Word with no printed clue: D59 FOR (squares 90 down to 102). No clue for it in the VERTICAL list.\n- Key r12c2: printed like an L with faint marks at the top; written E (HE / LIE), listed in doubts.\n- Printed labels 72-78 (PIE, squares 72-73) and 19-18 (HAGIOGRAPHY, squares 19-89) do not match their words; written as printed, listed in doubts.\n- Clue 92-93 prints \"A deep blue grass.\" (answer SMALT); written as printed, listed as misprint?.\n- Numbering: modern numbers computed by script over the grid and checked against each clue's printed pair (start square) and slot end.\n\nSELF-CHECK: script over out.xd: grid 15x15, all rows same length; 40 across clues for 40 across slots, 39 down clues for 40 down slots (D59 FOR unclued); every answer matches its slot's letters and length; clue numbers match the grid's numbering; only printed-pair mismatches are A48 (72-78) and D15 (19-18).\n",
+ "usage": {
+  "input": 60,
+  "output": 22261,
+  "cache_read": 2938865,
+  "cache_write": 87174
+ },
+ "dollars": 1.4691,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a34023bd41dde2476.jsonl): every model call's usage, at list prices"
+}

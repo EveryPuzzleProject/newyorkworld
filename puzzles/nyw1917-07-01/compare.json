@@ -1,0 +1,65 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:44:44Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:88e4c98c198ef8d14e7ebccfb0fe96ef7cccb7eb88b2a827b9fdc9643ed00ce8",
+  "readings/2.xd": "sha256:f896fac52c8cd35d9f391e2612892b7c0781104624e5380a52b73fc13074f18f"
+ },
+ "counts": {
+  "values": 521,
+  "agreed": 519,
+  "differ": 2,
+  "agreement": 0.9962,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 289,
+    "agreed": 289
+   },
+   "clue": {
+    "values": 228,
+    "agreed": 226
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D15",
+   "kind": "clue",
+   "values": {
+    "1": "A resinous substance",
+    "2": "A resinous substance."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D66",
+   "kind": "clue",
+   "values": {
+    "1": "A note of the musical scale",
+    "2": "A note of the musical scale."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

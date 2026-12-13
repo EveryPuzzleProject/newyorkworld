@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:54Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b28d673724ff383bce8a809fcfaf74f8b0031fcaad266d5b7a54661c9ee97707",
+  "readings/2.xd": "sha256:b28d673724ff383bce8a809fcfaf74f8b0031fcaad266d5b7a54661c9ee97707",
+  "compare.json": "sha256:28c9676dda2fc66dd169294310197d52c68852bef7a3b9e5975ed0a7a1d5a1f5",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:cb139e5ba4ca96266a2f467475833ee560fc468c6c6a1f0cd3ff13a31b935b5c"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "35x5"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "30 clues for 60 slots; no clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 30 clues for 60 slots; no ^Printed clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "30 clues for 60 slots; no clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 30 clues for 60 slots; no ^Printed clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "30 clues for 60 slots; no clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 30 clues for 60 slots; no ^Printed clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12"
+   }
+  ]
+ }
+}

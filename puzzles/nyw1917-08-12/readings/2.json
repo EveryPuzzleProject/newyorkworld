@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:34d97d3b759320eda10bbbc9c4e9b00f1600a7533b7709875b3102366befd2d5",
+  "s2-leaf0000": "sha256:4205f3a80ef8c033eaaf3afc74d74967144fa17f6d1c6ef1681f4f1071dbb09a"
+ },
+ "tokens": 1161133,
+ "seconds": 82.2,
+ "made": "2026-12-12T08:42:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e7a7659d414230f449f8959919e861eea40596be2a839a5f62e9c9eb356ae0a3",
+ "doubts": "sha256:6f9929ae14d4e891ca2aae971a8f404b6d2d4ac0f4225fb71227dbd8adde0b55",
+ "notes": "GRID: 12x12 (12 across by 12 down), square lattice, no outline shape, no centre panel.\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION OF LAST CROSS-WORD PUZZLE (Boston Globe 1917-08-19, beside that week's new puzzle). Its black-square pattern matches this grid square for square. The \"Solution to last cross-word puzzle\" on leaf0000 is a different puzzle's key and was not used.\n\n- No byline or credit printed; title is the heading \"CROSS-WORD PUZZLE\" over the grid.\n- No circled/shaded squares, no pre-filled letters.\n- Every word in the grid has a printed clue; none unclued.\n- Printed label 17-18 (RITES) is a misprint: the word runs 17 to 19 (doubt listed).\n- Printed \"1- 3\" has a space after the hyphen; written 1-3.\n- Clue labels are modern numbers, computed and checked with a script (work/build.py); every other printed pair names the word's end squares.\n\nSELF-CHECK: script (work/check.py) over out.xd: all 54 answers match their slots in length and letters; modern numbering matches the A/D labels; 26 across clues = 26 across slots, 28 down clues = 28 down slots.\n",
+ "usage": {
+  "input": 26,
+  "output": 8575,
+  "cache_read": 1086557,
+  "cache_write": 65975
+ },
+ "dollars": 0.7188,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a05749bebc1fe741b.jsonl): every model call's usage, at list prices"
+}

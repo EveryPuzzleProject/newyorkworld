@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:acc6ac6cda971c27bd8bcddb0957679912ab50cdeaccea0d89f1a976a6976466",
+  "s2-leaf0000": "sha256:2251bfd911ce9ee8b9c1896958607f765568d6a45941fd3c31f4743846f229af"
+ },
+ "tokens": 3121015,
+ "seconds": 289.1,
+ "made": "2026-12-12T06:56:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ad5aa5e933c2fa08126e791df92d2dbea99454581971351b78b2ac6715d60ebc",
+ "doubts": "sha256:be0d72f1cbdf23bcf070134303d639db1b08c0d61e1822ed0659c14626678f04",
+ "notes": "# Notes\n\nGRID: 22x17 (across by down), the smallest rectangle around the whole figure; counted from the puzzle grid on leaf0000 with a lattice overlay (work/overlay.png). 176 letter squares.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S CROSS WORD PUZZLE (its outline matches this figure: three sections, crosses and T-blocks).\n\nLayout: the figure is three separate crossword sections in one outline, with separate clue lists headed UPPER SECTION, MIDDLE SECTION, LOWER SECTION, each numbered from 1. The sections do not share squares; I wrote them as one grid and numbered it once (modern numbering, checked with a script, work/check.py). ^Printed keeps each section's own pair, so printed pairs repeat (e.g. 15-16 in all three sections).\n\nBlack squares (#) are the solid bars between words in rows 4, 9 and 14. Middle row 9 has two single letter squares (P, A) between black bars; they are only in down words.\n\nWords with no printed clue (lower section downs, printed pairs from the grid): 1-37 QUARTER (D37), 2-38 CANELLA (D38), 3-43 JUMPING (D40), 4-44 COMMUTE (D41), 18-40 ONCE (D51), 19-41 LOON (D52). The clue list ends at \"39-42. Used in camping.\"\n\nPrinted label \"21-32\" for \"Abbreviation for company\" (lower section); the word runs between squares 31 and 32.\n\nThe answer key is small and blurred (about 15 px per square at full resolution); many letters were confirmed against the crossing words and clues; see doubts.tsv.\n\nSELF-CHECK: script over out.xd: grid 22x17, all rows equal length; numbering recomputed; 56 clues, every answer equals its slot's letters (0 mismatches); 62 slots = 42 across (all clued) + 20 down (14 clued, 6 unclued lower-section downs listed above).\n",
+ "usage": {
+  "input": 58,
+  "output": 30046,
+  "cache_read": 2985927,
+  "cache_write": 104984
+ },
+ "dollars": 1.7233,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a238453ca04d1cb67.jsonl): every model call's usage, at list prices"
+}

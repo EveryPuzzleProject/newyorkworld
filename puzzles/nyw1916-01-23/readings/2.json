@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:79027d38f2bbd8fff85396c51f472195e08e42f0837aacd52c5c055da2d6c02c",
+  "s2-leaf0000": "sha256:1626224cd8ab86ae1a1019f63524084ded54557829ca326cb19e4b43c428bfc7"
+ },
+ "tokens": 1633927,
+ "seconds": 155.5,
+ "made": "2026-12-12T06:55:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:cda9cefbfe116763a68da5ba6b6a676beea25e78a8f3c8e6044123f3d1a59f8e",
+ "doubts": "sha256:badb2a3d11b5ff5aeaa7be9bf611b253a180d32937b6e54496771c4c7a486460",
+ "notes": "GRID: 10x28 (across by down). A cross-shaped column: a 4-wide stem (cols 4-7) with four 10-wide cross arms (rows 4-7, 10-13, 16-19, 22-25), each arm with a 2x2 black block at its centre (cols 5-6). 192 letter squares counted. Outside positions are `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (outline matches: same stem and four arms; its letters satisfy all 13 word squares).\nByline: none printed. Title is the column heading \"FUN'S CROSS-WORD PUZZLES\".\n\nForm: the puzzle is 13 overlapping 4x4 word squares; the intro says the down words equal the across words, so definitions are given only for across words. There are no down clues: every down word (cols 1-10 in their runs; cols 4 and 7 run unbroken for all 28 rows) has no printed clue. Full-width rows are printed as three overlapping 4-letter words (e.g. row 4: 7-8 CRIB, 8-15 BESS, 15-16 SOLD), the middle ones listed at the end of the definitions (8-15, 14-21, 36-41, 48-55, 54-61, 74-81, 28-29, 68-75). In modern xd numbering these rows are one 10-letter slot, so I numbered squares that start a modern slot OR a printed 4-letter word (left to right, top to bottom) and gave each printed word its own A clue with that number; numbering checked with a script (work/build.py).\nPrinted labels \"48 55\"/\"74 81\" show a faint or no hyphen; written with a hyphen.\nIntroductory text (not clues) explains word squares and says \"the word indicated by the numbers 1-2 is the same as that indicated by the numbers 1-15\".\n\nSELF-CHECK: 52 across clues = 52 printed 4-letter across words in the grid; every answer is 4 letters and matches its segment; all 13 4x4 word squares read the same across and down. Under standard xd numbering the clue numbers and slot lengths do NOT match (full-width rows are 10-letter slots, down slots unclued) -- covered by the shape doubt.\n",
+ "usage": {
+  "input": 36,
+  "output": 15944,
+  "cache_read": 1548415,
+  "cache_write": 69532
+ },
+ "dollars": 0.9764,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a264257378bd348e7.jsonl): every model call's usage, at list prices"
+}

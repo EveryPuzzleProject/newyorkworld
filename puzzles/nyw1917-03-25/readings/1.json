@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d110ece59afa965c11059a834330dd2be95b3c0ffad0ebd53338fe631b568547",
+  "s2-leaf0000": "sha256:8059e51cf7a2d8068461318722ba44986bf15ba7b65d362288ccdcc788dbb3b7"
+ },
+ "tokens": 1973104,
+ "seconds": 136.0,
+ "made": "2026-12-12T08:42:37Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7494275f15de0ae8269017388281d198e04726239e9ca9f0029498305fbee32a",
+ "doubts": "sha256:6d3aa1b4f42f6e6440a3f676a95d1a5b3f560caea9e43eaded270be80699bc37",
+ "notes": "GRID: 12x12 (counted 12 across by 12 down; symmetric lattice, no unused positions).\nNUMBER: none (heading over the grid is \"CROSS-WORD PUZZLE\"; no number printed in or over it).\nSource page: The Boston Sunday Globe, March 25, 1917, p. 42 (reprint). No byline printed.\nKey used: s2-leaf0000.jpg: \"Solution of Last Week's Puzzle\" (Boston Sunday Globe, April 1, 1917, p. 47); its outline matches this grid square for square. The other grid on that page (\"CROSS-WORD PUZZLE\", empty, numbered) is that week's new puzzle and was not used.\nSpecial squares: none. No letters printed in the blank puzzle.\nWords with no printed clue: none.\nPrinted pair 50-55 for \"A strategem.\" names a square 55 that is not the word's end; the word MANEUVER runs from 50 to 53 (smudged digit or misprint).\nDown clue numbers are printed in faint type; each was read and checks against the grid.\nModern numbering checked with a small script (work/build.py), which also maps every printed pair to its slot.\nSELF-CHECK: 26 across clues for 26 across slots, 28 down clues for 28 down slots; every answer length matches its slot (answers taken from the grid); clue numbers match the grid's modern numbering; every printed pair matches its word's end squares except A30 (50-55, word ends at 53).\n",
+ "usage": {
+  "input": 44,
+  "output": 13773,
+  "cache_read": 1887407,
+  "cache_write": 71880
+ },
+ "dollars": 1.0125,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a1cbe564b5a4ed568.jsonl): every model call's usage, at list prices"
+}

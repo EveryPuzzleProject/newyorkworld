@@ -1,0 +1,43 @@
+{
+ "scan:boston-globe-1917-10-21/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T03:08:27+00:00",
+   "output": "sha256:29adf2e94d2e0562fa72794a8cdc9bbb9b58e3a989f85d11a0c914a881604800",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:29adf2e94d2e0562fa72794a8cdc9bbb9b58e3a989f85d11a0c914a881604800"
+   },
+   "made": "2026-12-12T03:08:27+00:00",
+   "output": "sha256:6d1a2ddca0f082702458193af32a16676caa53e52e6f7a964257baa72bd142d0",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:29adf2e94d2e0562fa72794a8cdc9bbb9b58e3a989f85d11a0c914a881604800"
+   },
+   "made": "2026-12-12T03:08:42+00:00",
+   "output": "sha256:ac672d273c1bd42b214beb35ad19a82bb6d0bfe858ff0204b85a9ef7a5bb07a7",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

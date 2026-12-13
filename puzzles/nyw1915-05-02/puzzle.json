@@ -1,0 +1,1666 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-05-02",
+ "publication": "nyw",
+ "issue": "1915-05-02",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-05-02",
+   "scan": "milwaukee-sentinel-1915-05-02",
+   "leaf": 1,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_05_02_72.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-05-02",
+   "page": "72",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCEF256875FA4B%402420620-16CC41B12BE3E791%4071-16CC41B12BE3E791%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_05_02_72.png is World No. 72 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-05-02"
+  },
+  {
+   "source": "folder:minneapolis-journal-1915-05-09",
+   "scan": "minneapolis-journal-1915-05-09",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_05_09_84.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-05-09",
+   "page": "84",
+   "url": "https://www.newspapers.com/image/810710068/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1915_05_09_84.jpg, minneapolis-journal 1915-05-09, carries a solution box (printings.tsv solution_label “'Solutions to Last Week's Puzzles': pin-wheel grid A-H (last week's May 2 puzzle”), the next Sunday after The_Minneapolis_Journal_1915_05_02_81.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 72,
+  "date_inferred": "1915-05-02",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE (lettering), sub-puzzles lettered A-H around a central T",
+  "credit": "The ingenious pinwheel cross-word puzzle printed today is furnished by Charles P. Huntington of 41 West Eighty-third street",
+  "copyright_line": "",
+  "shape": "irregular pinwheel: central hub T with spokes, four large diamonds A-D (each about 15 wide, numbered 1-44) plus four small diamonds E-H; clues in Parts A, B, C and more",
+  "copies": [
+   "Milwaukee_Sentinel_1915_05_02_72.png",
+   "The_Minneapolis_Journal_1915_05_02_81.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1915_05_09_84.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1915_05_09_84.jpg, minneapolis-journal 1915-05-09, carries a solution box (printings.tsv solution_label “'Solutions to Last Week's Puzzles': pin-wheel grid A-H (last week's May 2 puzzle”), the next Sunday after The_Minneapolis_Journal_1915_05_02_81.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:11Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 72: grid Milwaukee_Sentinel_1915_05_02_72.png, key The_Minneapolis_Journal_1915_05_09_84.jpg"
+  },
+  {
+   "at": "2026-12-12T04:38:49Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:38:49Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:30Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1695 values agreed, 60 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:32Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 104, loose 10, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:32Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:32Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: pinwheel: four diagonal arms (labelled Z, T, X, V) and four small 3x3 diamonds rotated 45 degrees (E, F, G, H) cannot be held in a rectangular grid and are left out; centre octagon written as one square T; shaded label squares S, Y, U, W written as #; reading 2: Pinwheel: 4 diamonds (A-D) plus 4 small X-shaped figures (E-H) set at 45 degrees and 8 spokes through a large octagonal centre square T. Only the axis-aligned part (A-D, the vertical and horizontal spokes, T as one square) fits the grid; E-H and the two diagonal spokes are left out. Each diamond has its own printed numbering 1-44 (and E-H 1-8). Clues for Part C (rest), Part D, E-H and the spokes are on the next page, not supplied",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: pinwheel: four diagonal arms (labelled Z, T, X, V) and four small 3x3 diamonds rotated 45 degrees (E, F, G, H) cannot be held in a rectangular grid and are left out; centre octagon written as one square T; shaded label squares S, Y, U, W written as #; reading 2: Pinwheel: 4 diamonds (A-D) plus 4 small X-shaped figures (E-H) set at 45 degrees and 8 spokes through a large octagonal centre square T. Only the axis-aligned part (A-D, the vertical and horizontal spokes, T as one square) fits the grid; E-H and the two diagonal spokes are left out. Each diamond has its own printed numbering 1-44 (and E-H 1-8). Clues for Part C (rest), Part D, E-H and the spokes are on the next page, not supplied"
+  ],
+  "waits": [
+   "header:Byline: the readings differ (not adjudicated)",
+   "cell:r17c20: the readings differ (not adjudicated)",
+   "cell:r23c20: the readings differ (not adjudicated)",
+   "cell:r25c20: the readings differ (not adjudicated)",
+   "cell:r26c19: the readings differ (not adjudicated)",
+   "cell:r28c17: the readings differ (not adjudicated)",
+   "cell:r28c18: the readings differ (not adjudicated)",
+   "cell:r28c19: the readings differ (not adjudicated)",
+   "cell:r28c20: the readings differ (not adjudicated)",
+   "cell:r28c21: the readings differ (not adjudicated)",
+   "cell:r28c22: the readings differ (not adjudicated)",
+   "cell:r28c23: the readings differ (not adjudicated)",
+   "cell:r29c16: the readings differ (not adjudicated)",
+   "cell:r29c17: the readings differ (not adjudicated)",
+   "cell:r29c18: the readings differ (not adjudicated)",
+   "cell:r29c19: the readings differ (not adjudicated)",
+   "cell:r29c21: the readings differ (not adjudicated)",
+   "cell:r30c22: the readings differ (not adjudicated)",
+   "cell:r31c23: the readings differ (not adjudicated)",
+   "cell:r32c14: the readings differ (not adjudicated)",
+   "cell:r32c15: the readings differ (not adjudicated)",
+   "cell:r32c16: the readings differ (not adjudicated)",
+   "cell:r32c24: the readings differ (not adjudicated)",
+   "cell:r32c25: the readings differ (not adjudicated)",
+   "cell:r32c26: the readings differ (not adjudicated)",
+   "cell:r32c27: the readings differ (not adjudicated)",
+   "cell:r33c15: the readings differ (not adjudicated)",
+   "cell:r33c17: the readings differ (not adjudicated)",
+   "cell:r33c23: the readings differ (not adjudicated)",
+   "cell:r33c24: the readings differ (not adjudicated)",
+   "cell:r33c25: the readings differ (not adjudicated)",
+   "cell:r33c26: the readings differ (not adjudicated)",
+   "cell:r34c15: the readings differ (not adjudicated)",
+   "cell:r34c16: the readings differ (not adjudicated)",
+   "cell:r34c22: the readings differ (not adjudicated)",
+   "cell:r34c23: the readings differ (not adjudicated)",
+   "cell:r34c24: the readings differ (not adjudicated)",
+   "cell:r34c25: the readings differ (not adjudicated)",
+   "cell:r35c17: the readings differ (not adjudicated)",
+   "cell:r35c19: the readings differ (not adjudicated)",
+   "cell:r35c21: the readings differ (not adjudicated)",
+   "cell:r35c22: the readings differ (not adjudicated)",
+   "cell:r35c23: the readings differ (not adjudicated)",
+   "cell:r35c24: the readings differ (not adjudicated)",
+   "cell:r36c17: the readings differ (not adjudicated)",
+   "cell:r36c18: the readings differ (not adjudicated)",
+   "cell:r36c19: the readings differ (not adjudicated)",
+   "cell:r36c20: the readings differ (not adjudicated)",
+   "cell:r36c21: the readings differ (not adjudicated)",
+   "cell:r36c22: the readings differ (not adjudicated)",
+   "cell:r36c23: the readings differ (not adjudicated)",
+   "cell:r37c18: the readings differ (not adjudicated)",
+   "cell:r37c19: the readings differ (not adjudicated)",
+   "cell:r37c20: the readings differ (not adjudicated)",
+   "cell:r37c21: the readings differ (not adjudicated)",
+   "cell:r37c22: the readings differ (not adjudicated)",
+   "cell:r38c19: the readings differ (not adjudicated)",
+   "cell:r38c20: the readings differ (not adjudicated)",
+   "cell:r38c21: the readings differ (not adjudicated)",
+   "cell:r39c20: the readings differ (not adjudicated)",
+   "shape: reading 1 guessed “grid of diamonds A-D, the four orthogonal arms and the centre T” (pinwheel: four diagonal arms (labelled Z, T, X, V) and four small 3x3 diamonds rotated 45 degrees (E, F, G, H) cannot be held in a rectangular grid and are left out; centre octagon written as one square T; shaded label squares S, Y, U, W written as #)",
+   "cell:r22c20: reading 1 guessed “L” (small blurred key letter in bottom arm)",
+   "cell:r29c22: reading 1 guessed “A” (Part D key dark and blurred)",
+   "cell:r29c23: reading 1 guessed “R” (Part D key dark and blurred)",
+   "cell:r29c24: reading 1 guessed “E” (Part D key dark and blurred)",
+   "cell:r30c16: reading 1 guessed “O” (Part D key dark and blurred)",
+   "cell:r30c17: reading 1 guessed “A” (Part D key dark and blurred)",
+   "cell:r30c18: reading 1 guessed “L” (Part D key dark and blurred)",
+   "cell:r30c23: reading 1 guessed “A” (Part D key dark and blurred)",
+   "cell:r30c24: reading 1 guessed “L” (Part D key dark and blurred)",
+   "cell:r30c25: reading 1 guessed “A” (Part D key dark and blurred)",
+   "cell:r31c24: reading 1 guessed “A” (Part D key dark and blurred)",
+   "cell:r31c25: reading 1 guessed “S” (Part D key dark and blurred)",
+   "cell:r31c26: reading 1 guessed “P” (Part D key dark and blurred)",
+   "shape: reading 2 guessed “grid” (Pinwheel: 4 diamonds (A-D) plus 4 small X-shaped figures (E-H) set at 45 degrees and 8 spokes through a large octagonal centre square T. Only the axis-aligned part (A-D, the vertical and horizontal spokes, T as one square) fits the grid; E-H and the two diagonal spokes are left out. Each diamond has its own printed numbering 1-44 (and E-H 1-8). Clues for Part C (rest), Part D, E-H and the spokes are on the next page, not supplied)",
+   "cell:r29c16: reading 2 guessed “C” (dark print; looks like K)",
+   "cell:r32c14: reading 2 guessed “A” (Part D key very dark)",
+   "cell:r32c15: reading 2 guessed “I” (Part D key very dark)",
+   "cell:r32c16: reading 2 guessed “S” (Part D key very dark)",
+   "cell:r33c15: reading 2 guessed “A” (Part D key very dark)",
+   "cell:r33c17: reading 2 guessed “N” (Part D key very dark)",
+   "cell:r33c23: reading 2 guessed “L” (dark print; looks like N (LION/LIEN))",
+   "cell:r33c25: reading 2 guessed “E” (dark print; looks like C (ASSET))",
+   "cell:r33c26: reading 2 guessed “N” (dark print (PAN))",
+   "cell:r34c15: reading 2 guessed “S” (Part D key very dark)",
+   "cell:r34c16: reading 2 guessed “N” (Part D key very dark)",
+   "cell:r35c17: reading 2 guessed “O” (Part D key very dark)",
+   "cell:r35c22: reading 2 guessed “O” (dark print)",
+   "cell:r35c23: reading 2 guessed “O” (dark print (LION))",
+   "cell:r36c18: reading 2 guessed “M” (dark print)",
+   "cell:r38c19: reading 2 guessed “E” (dark print)",
+   "cell:r38c20: reading 2 guessed “R” (dark print (TARN))",
+   "cell:r39c20: reading 2 guessed “N” (dark tip square)",
+   "check squares-known: 69 square(s) not read ('?')",
+   "check labels-match: 115 clues for 162 slots; no clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113",
+   "check labels-match^Printed: ^Printed 115 clues for 162 slots; no ^Printed clue for A67, A96, A99, A101, A103, A104, A106, A107, A109, A110, A112, A113",
+   "check no-text-twice: text twice: “To raise at one end.”",
+   "no box on the page for 2 clue(s): D33, D33^Printed",
+   "clue:D71^Printed: reading 1 proposes '22-37' be corrected to '26-37' (other: '2', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r13c32",
+   "cell:r19c35",
+   "cell:r20c39",
+   "cell:r22c10",
+   "cell:r22c4",
+   "cell:r24c35",
+   "cell:r25c20",
+   "cell:r27c32",
+   "cell:r27c8",
+   "cell:r28c22",
+   "cell:r32c27",
+   "cell:r34c25",
+   "cell:r35c19",
+   "cell:r35c21",
+   "clue:A78",
+   "clue:A88",
+   "clue:A92",
+   "clue:D71^Printed",
+   "clue:D89^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A28",
+    "printed": "\"Barkus\"",
+    "meant": "\"Barkis\"",
+    "by": "reading 2",
+    "why": "misprint? (Barkis, Dickens)",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:D71^Printed",
+    "printed": "22-37",
+    "meant": "26-37",
+    "by": "reading 1",
+    "why": "misprint? the word POOL runs between squares 26 and 37 of Part B",
+    "class": "other: '2', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Byline",
+   "cell:r17c20",
+   "cell:r23c20",
+   "cell:r25c20",
+   "cell:r26c19",
+   "cell:r28c17",
+   "cell:r28c18",
+   "cell:r28c19",
+   "cell:r28c20",
+   "cell:r28c21",
+   "cell:r28c22",
+   "cell:r28c23",
+   "cell:r29c16",
+   "cell:r29c17",
+   "cell:r29c18",
+   "cell:r29c19",
+   "cell:r29c21",
+   "cell:r30c22",
+   "cell:r31c23",
+   "cell:r32c14",
+   "cell:r32c15",
+   "cell:r32c16",
+   "cell:r32c24",
+   "cell:r32c25",
+   "cell:r32c26",
+   "cell:r32c27",
+   "cell:r33c15",
+   "cell:r33c17",
+   "cell:r33c23",
+   "cell:r33c24",
+   "cell:r33c25",
+   "cell:r33c26",
+   "cell:r34c15",
+   "cell:r34c16",
+   "cell:r34c22",
+   "cell:r34c23",
+   "cell:r34c24",
+   "cell:r34c25",
+   "cell:r35c17",
+   "cell:r35c19",
+   "cell:r35c21",
+   "cell:r35c22",
+   "cell:r35c23",
+   "cell:r35c24",
+   "cell:r36c17",
+   "cell:r36c18",
+   "cell:r36c19",
+   "cell:r36c20",
+   "cell:r36c21",
+   "cell:r36c22",
+   "cell:r36c23",
+   "cell:r37c18",
+   "cell:r37c19",
+   "cell:r37c20",
+   "cell:r37c21",
+   "cell:r37c22",
+   "cell:r38c19",
+   "cell:r38c20",
+   "cell:r38c21",
+   "cell:r39c20"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "grid of diamonds A-D, the four orthogonal arms and the centre T",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "pinwheel: four diagonal arms (labelled Z, T, X, V) and four small 3x3 diamonds rotated 45 degrees (E, F, G, H) cannot be held in a rectangular grid and are left out; centre octagon written as one square T; shaded label squares S, Y, U, W written as #"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "reading": 1,
+    "where": "D71^Printed",
+    "wrote": "22-37",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "26-37",
+    "why": "misprint? the word POOL runs between squares 26 and 37 of Part B"
+   },
+   {
+    "value": "clue:D89^Printed",
+    "reading": 1,
+    "where": "D89^Printed",
+    "wrote": "43-44",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first digit blotted (looks like 4ɔ); IDOL runs 43-44"
+   },
+   {
+    "value": "clue:A78",
+    "reading": 1,
+    "where": "A78",
+    "wrote": "The best man does it.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "last letter and period blotted by an ink spot"
+   },
+   {
+    "value": "cell:r22c10",
+    "reading": 1,
+    "where": "cell r22c10",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "M",
+    "why": "key square blurred; WINS / WANE"
+   },
+   {
+    "value": "cell:r27c8",
+    "reading": 1,
+    "where": "cell r27c8",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "N",
+    "why": "key square at bottom tip of B blurred; IDOL"
+   },
+   {
+    "value": "cell:r13c32",
+    "reading": 1,
+    "where": "cell r13c32",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key square at top tip of C blurred; BEAT (To win)"
+   },
+   {
+    "value": "cell:r27c32",
+    "reading": 1,
+    "where": "cell r27c32",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square at bottom tip of C blurred; LIAR"
+   },
+   {
+    "value": "cell:r17c20",
+    "reading": 1,
+    "where": "cell r17c20",
+    "wrote": "K",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "small blurred key letter in top arm"
+   },
+   {
+    "value": "cell:r18c20",
+    "reading": 1,
+    "where": "cell r18c20",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "small blurred key letter in top arm"
+   },
+   {
+    "value": "cell:r19c20",
+    "reading": 1,
+    "where": "cell r19c20",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "small blurred key letter in top arm"
+   },
+   {
+    "value": "cell:r21c20",
+    "reading": 1,
+    "where": "cell r21c20",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "small blurred key letter in bottom arm"
+   },
+   {
+    "value": "cell:r22c20",
+    "reading": 1,
+    "where": "cell r22c20",
+    "wrote": "L",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "small blurred key letter in bottom arm"
+   },
+   {
+    "value": "cell:r27c18",
+    "reading": 1,
+    "where": "cell r27c18",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r27c19",
+    "reading": 1,
+    "where": "cell r27c19",
+    "wrote": "U",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r27c20",
+    "reading": 1,
+    "where": "cell r27c20",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r27c21",
+    "reading": 1,
+    "where": "cell r27c21",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r27c22",
+    "reading": 1,
+    "where": "cell r27c22",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r29c22",
+    "reading": 1,
+    "where": "cell r29c22",
+    "wrote": "A",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r29c23",
+    "reading": 1,
+    "where": "cell r29c23",
+    "wrote": "R",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r29c24",
+    "reading": 1,
+    "where": "cell r29c24",
+    "wrote": "E",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r30c16",
+    "reading": 1,
+    "where": "cell r30c16",
+    "wrote": "O",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r30c17",
+    "reading": 1,
+    "where": "cell r30c17",
+    "wrote": "A",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r30c18",
+    "reading": 1,
+    "where": "cell r30c18",
+    "wrote": "L",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r30c23",
+    "reading": 1,
+    "where": "cell r30c23",
+    "wrote": "A",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r30c24",
+    "reading": 1,
+    "where": "cell r30c24",
+    "wrote": "L",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r30c25",
+    "reading": 1,
+    "where": "cell r30c25",
+    "wrote": "A",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r31c24",
+    "reading": 1,
+    "where": "cell r31c24",
+    "wrote": "A",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r31c25",
+    "reading": 1,
+    "where": "cell r31c25",
+    "wrote": "S",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "cell:r31c26",
+    "reading": 1,
+    "where": "cell r31c26",
+    "wrote": "P",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key dark and blurred"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "grid",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Pinwheel: 4 diamonds (A-D) plus 4 small X-shaped figures (E-H) set at 45 degrees and 8 spokes through a large octagonal centre square T. Only the axis-aligned part (A-D, the vertical and horizontal spokes, T as one square) fits the grid; E-H and the two diagonal spokes are left out. Each diamond has its own printed numbering 1-44 (and E-H 1-8). Clues for Part C (rest), Part D, E-H and the spokes are on the next page, not supplied"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 2,
+    "where": "A28",
+    "wrote": "What \"Barkus\" was.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "What \"Barkis\" was.",
+    "why": "misprint? (Barkis, Dickens)"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "reading": 2,
+    "where": "D71^Printed",
+    "wrote": "22-37",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "26-37",
+    "why": "misprint? word POOL runs between squares 26 and 37 of Part B; 22 is the end of 21-22"
+   },
+   {
+    "value": "clue:D89^Printed",
+    "reading": 2,
+    "where": "D89^Printed",
+    "wrote": "43-44",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "45-44",
+    "why": "first number blotted"
+   },
+   {
+    "value": "cell:r24c6",
+    "reading": 2,
+    "where": "cell r24c6",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A",
+    "why": "tiny type; key gives WEEL for 'Common good' (WEAL) and LENIENT across: misprint? in key"
+   },
+   {
+    "value": "clue:A78",
+    "reading": 2,
+    "where": "A78",
+    "wrote": "WINS",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letters blurred (Part B 31-32)"
+   },
+   {
+    "value": "clue:A88",
+    "reading": 2,
+    "where": "A88",
+    "wrote": "LENIENT",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letters blurred"
+   },
+   {
+    "value": "clue:A92",
+    "reading": 2,
+    "where": "A92",
+    "wrote": "LADLE",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letters blurred"
+   },
+   {
+    "value": "cell:r22c4",
+    "reading": 2,
+    "where": "cell r22c4",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "R",
+    "why": "blurred in key (SNOW)"
+   },
+   {
+    "value": "cell:r27c8",
+    "reading": 2,
+    "where": "cell r27c8",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred tip square (IDOL)"
+   },
+   {
+    "value": "cell:r19c35",
+    "reading": 2,
+    "where": "cell r19c35",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Y",
+    "why": "key letter looks like Y; TAAL/BEET"
+   },
+   {
+    "value": "cell:r24c35",
+    "reading": 2,
+    "where": "cell r24c35",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "K",
+    "why": "blurred (NAILING/FROG)"
+   },
+   {
+    "value": "cell:r20c39",
+    "reading": 2,
+    "where": "cell r20c39",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "tip square printed as a black blob"
+   },
+   {
+    "value": "cell:r27c32",
+    "reading": 2,
+    "where": "cell r27c32",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "tip square nearly black (LIAR)"
+   },
+   {
+    "value": "cell:r17c20",
+    "reading": 2,
+    "where": "cell r17c20",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, spoke square"
+   },
+   {
+    "value": "cell:r23c20",
+    "reading": 2,
+    "where": "cell r23c20",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, spoke square"
+   },
+   {
+    "value": "cell:r25c20",
+    "reading": 2,
+    "where": "cell r25c20",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint; Part D key very dark, no clues on this page"
+   },
+   {
+    "value": "cell:r26c19",
+    "reading": 2,
+    "where": "cell r26c19",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "L",
+    "why": "dark print (RIP/LIP)"
+   },
+   {
+    "value": "cell:r27c18",
+    "reading": 2,
+    "where": "cell r27c18",
+    "wrote": "F",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r28c17",
+    "reading": 2,
+    "where": "cell r28c17",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "M",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r28c19",
+    "reading": 2,
+    "where": "cell r28c19",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r28c22",
+    "reading": 2,
+    "where": "cell r28c22",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "R",
+    "why": "dark print (SNAG)"
+   },
+   {
+    "value": "cell:r29c16",
+    "reading": 2,
+    "where": "cell r29c16",
+    "wrote": "C",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "K",
+    "why": "dark print; looks like K"
+   },
+   {
+    "value": "cell:r29c21",
+    "reading": 2,
+    "where": "cell r29c21",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "dark print (LARE/RARE)"
+   },
+   {
+    "value": "cell:r30c22",
+    "reading": 2,
+    "where": "cell r30c22",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r31c23",
+    "reading": 2,
+    "where": "cell r31c23",
+    "wrote": "W",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r32c14",
+    "reading": 2,
+    "where": "cell r32c14",
+    "wrote": "A",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r32c15",
+    "reading": 2,
+    "where": "cell r32c15",
+    "wrote": "I",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "L",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r32c16",
+    "reading": 2,
+    "where": "cell r32c16",
+    "wrote": "S",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r32c24",
+    "reading": 2,
+    "where": "cell r32c24",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "S",
+    "why": "dark print (TSAR/ELATION)"
+   },
+   {
+    "value": "cell:r32c25",
+    "reading": 2,
+    "where": "cell r32c25",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "T",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r32c27",
+    "reading": 2,
+    "where": "cell r32c27",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "G",
+    "why": "tip square dark; looks like G"
+   },
+   {
+    "value": "cell:r33c15",
+    "reading": 2,
+    "where": "cell r33c15",
+    "wrote": "A",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r33c17",
+    "reading": 2,
+    "where": "cell r33c17",
+    "wrote": "N",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r33c23",
+    "reading": 2,
+    "where": "cell r33c23",
+    "wrote": "L",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "N",
+    "why": "dark print; looks like N (LION/LIEN)"
+   },
+   {
+    "value": "cell:r33c24",
+    "reading": 2,
+    "where": "cell r33c24",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r33c25",
+    "reading": 2,
+    "where": "cell r33c25",
+    "wrote": "E",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "C",
+    "why": "dark print; looks like C (ASSET)"
+   },
+   {
+    "value": "cell:r33c26",
+    "reading": 2,
+    "where": "cell r33c26",
+    "wrote": "N",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "E",
+    "why": "dark print (PAN)"
+   },
+   {
+    "value": "cell:r34c15",
+    "reading": 2,
+    "where": "cell r34c15",
+    "wrote": "S",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r34c16",
+    "reading": 2,
+    "where": "cell r34c16",
+    "wrote": "N",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r34c25",
+    "reading": 2,
+    "where": "cell r34c25",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "dark print (ASSET)"
+   },
+   {
+    "value": "cell:r35c17",
+    "reading": 2,
+    "where": "cell r35c17",
+    "wrote": "O",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "Part D key very dark"
+   },
+   {
+    "value": "cell:r35c19",
+    "reading": 2,
+    "where": "cell r35c19",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "dark print (TONE)"
+   },
+   {
+    "value": "cell:r35c21",
+    "reading": 2,
+    "where": "cell r35c21",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "N",
+    "why": "dark print (MICA)"
+   },
+   {
+    "value": "cell:r35c22",
+    "reading": 2,
+    "where": "cell r35c22",
+    "wrote": "O",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r35c23",
+    "reading": 2,
+    "where": "cell r35c23",
+    "wrote": "O",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "dark print (LION)"
+   },
+   {
+    "value": "cell:r36c18",
+    "reading": 2,
+    "where": "cell r36c18",
+    "wrote": "M",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "R",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r37c18",
+    "reading": 2,
+    "where": "cell r37c18",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r38c19",
+    "reading": 2,
+    "where": "cell r38c19",
+    "wrote": "E",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "L",
+    "why": "dark print"
+   },
+   {
+    "value": "cell:r38c20",
+    "reading": 2,
+    "where": "cell r38c20",
+    "wrote": "R",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "dark print (TARN)"
+   },
+   {
+    "value": "cell:r39c20",
+    "reading": 2,
+    "where": "cell r39c20",
+    "wrote": "N",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "dark tip square"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Byline",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r17c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r23c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r25c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r26c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r28c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r28c18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r28c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r28c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r28c21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r28c22",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r28c23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r29c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r29c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r29c18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r29c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r29c21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r30c22",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r31c23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r32c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r32c15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r32c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r32c24",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r32c25",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r32c26",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r32c27",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r33c15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r33c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r33c23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r33c24",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r33c25",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r33c26",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r34c15",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r34c16",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r34c22",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r34c23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r34c24",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r34c25",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r35c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r35c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r35c21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r35c22",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r35c23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r35c24",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r36c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r36c18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r36c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r36c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r36c21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r36c22",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r36c23",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r37c18",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r37c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r37c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r37c21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r37c22",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r38c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r38c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r38c21",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r39c20",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "shape",
+    "why": "reading 1 guessed “grid of diamonds A-D, the four orthogonal arms and the centre T” (pinwheel: four diagonal arms (labelled Z, T, X, V) and four small 3x3 diamonds rotated 45 degrees (E, F, G, H) cannot be held in a rectangular grid and are left out; centre octagon written as one square T; shaded label squares S, Y, U, W written as #)"
+   },
+   {
+    "value": "cell:r22c20",
+    "why": "reading 1 guessed “L” (small blurred key letter in bottom arm)"
+   },
+   {
+    "value": "cell:r29c22",
+    "why": "reading 1 guessed “A” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r29c23",
+    "why": "reading 1 guessed “R” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r29c24",
+    "why": "reading 1 guessed “E” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r30c16",
+    "why": "reading 1 guessed “O” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r30c17",
+    "why": "reading 1 guessed “A” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r30c18",
+    "why": "reading 1 guessed “L” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r30c23",
+    "why": "reading 1 guessed “A” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r30c24",
+    "why": "reading 1 guessed “L” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r30c25",
+    "why": "reading 1 guessed “A” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r31c24",
+    "why": "reading 1 guessed “A” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r31c25",
+    "why": "reading 1 guessed “S” (Part D key dark and blurred)"
+   },
+   {
+    "value": "cell:r31c26",
+    "why": "reading 1 guessed “P” (Part D key dark and blurred)"
+   },
+   {
+    "value": "shape",
+    "why": "reading 2 guessed “grid” (Pinwheel: 4 diamonds (A-D) plus 4 small X-shaped figures (E-H) set at 45 degrees and 8 spokes through a large octagonal centre square T. Only the axis-aligned part (A-D, the vertical and horizontal spokes, T as one square) fits the grid; E-H and the two diagonal spokes are left out. Each diamond has its own printed numbering 1-44 (and E-H 1-8). Clues for Part C (rest), Part D, E-H and the spokes are on the next page, not supplied)"
+   },
+   {
+    "value": "cell:r29c16",
+    "why": "reading 2 guessed “C” (dark print; looks like K)"
+   },
+   {
+    "value": "cell:r32c14",
+    "why": "reading 2 guessed “A” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r32c15",
+    "why": "reading 2 guessed “I” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r32c16",
+    "why": "reading 2 guessed “S” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r33c15",
+    "why": "reading 2 guessed “A” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r33c17",
+    "why": "reading 2 guessed “N” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r33c23",
+    "why": "reading 2 guessed “L” (dark print; looks like N (LION/LIEN))"
+   },
+   {
+    "value": "cell:r33c25",
+    "why": "reading 2 guessed “E” (dark print; looks like C (ASSET))"
+   },
+   {
+    "value": "cell:r33c26",
+    "why": "reading 2 guessed “N” (dark print (PAN))"
+   },
+   {
+    "value": "cell:r34c15",
+    "why": "reading 2 guessed “S” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r34c16",
+    "why": "reading 2 guessed “N” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r35c17",
+    "why": "reading 2 guessed “O” (Part D key very dark)"
+   },
+   {
+    "value": "cell:r35c22",
+    "why": "reading 2 guessed “O” (dark print)"
+   },
+   {
+    "value": "cell:r35c23",
+    "why": "reading 2 guessed “O” (dark print (LION))"
+   },
+   {
+    "value": "cell:r36c18",
+    "why": "reading 2 guessed “M” (dark print)"
+   },
+   {
+    "value": "cell:r38c19",
+    "why": "reading 2 guessed “E” (dark print)"
+   },
+   {
+    "value": "cell:r38c20",
+    "why": "reading 2 guessed “R” (dark print (TARN))"
+   },
+   {
+    "value": "cell:r39c20",
+    "why": "reading 2 guessed “N” (dark tip square)"
+   },
+   {
+    "value": "clue:D33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "why": "reading 1 proposes '22-37' be corrected to '26-37' (other: '2', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c20": 1,
+   "r2c19": 2,
+   "r2c21": 3,
+   "r3c18": 4,
+   "r3c22": 5,
+   "r4c17": 6,
+   "r4c23": 7,
+   "r5c16": 8,
+   "r5c21": 9,
+   "r5c24": 10,
+   "r6c15": 11,
+   "r6c22": 12,
+   "r6c25": 13,
+   "r7c14": 14,
+   "r7c23": 15,
+   "r7c26": 16,
+   "r8c13": 17,
+   "r8c24": 18,
+   "r9c14": 19,
+   "r9c17": 20,
+   "r9c23": 21,
+   "r10c15": 22,
+   "r10c18": 23,
+   "r10c22": 24,
+   "r11c16": 25,
+   "r11c19": 26,
+   "r11c21": 27,
+   "r12c17": 28,
+   "r12c20": 29,
+   "r13c8": 30,
+   "r13c18": 31,
+   "r13c32": 32,
+   "r14c7": 33,
+   "r14c9": 34,
+   "r14c19": 35,
+   "r14c31": 36,
+   "r14c33": 37,
+   "r15c6": 38,
+   "r15c10": 39,
+   "r15c30": 40,
+   "r15c34": 41,
+   "r16c5": 42,
+   "r16c11": 43,
+   "r16c29": 44,
+   "r16c35": 45,
+   "r17c4": 46,
+   "r17c9": 47,
+   "r17c12": 48,
+   "r17c20": 49,
+   "r17c28": 50,
+   "r17c33": 51,
+   "r17c36": 52,
+   "r18c3": 53,
+   "r18c10": 54,
+   "r18c13": 55,
+   "r18c27": 56,
+   "r18c34": 57,
+   "r18c37": 58,
+   "r19c2": 59,
+   "r19c11": 60,
+   "r19c14": 61,
+   "r19c26": 62,
+   "r19c35": 63,
+   "r19c38": 64,
+   "r20c1": 65,
+   "r20c12": 66,
+   "r20c17": 67,
+   "r20c25": 68,
+   "r20c36": 69,
+   "r21c2": 70,
+   "r21c5": 71,
+   "r21c11": 72,
+   "r21c26": 73,
+   "r21c29": 74,
+   "r21c35": 75,
+   "r22c3": 76,
+   "r22c6": 77,
+   "r22c10": 78,
+   "r22c27": 79,
+   "r22c30": 80,
+   "r22c34": 81,
+   "r23c4": 82,
+   "r23c7": 83,
+   "r23c9": 84,
+   "r23c28": 85,
+   "r23c31": 86,
+   "r23c33": 87,
+   "r24c5": 88,
+   "r24c8": 89,
+   "r24c29": 90,
+   "r24c32": 91,
+   "r25c6": 92,
+   "r25c20": 93,
+   "r25c30": 94,
+   "r26c7": 95,
+   "r26c19": 96,
+   "r26c21": 97,
+   "r26c31": 98,
+   "r27c18": 99,
+   "r27c22": 100,
+   "r28c17": 101,
+   "r28c23": 102,
+   "r29c16": 103,
+   "r29c21": 104,
+   "r29c24": 105,
+   "r30c15": 106,
+   "r30c22": 107,
+   "r30c25": 108,
+   "r31c14": 109,
+   "r31c23": 110,
+   "r31c26": 111,
+   "r32c13": 112,
+   "r32c24": 113,
+   "r33c14": 114,
+   "r33c17": 115,
+   "r33c23": 116,
+   "r34c15": 117,
+   "r34c18": 118,
+   "r34c22": 119,
+   "r35c16": 120,
+   "r35c19": 121,
+   "r35c21": 122,
+   "r36c17": 123,
+   "r36c20": 124,
+   "r37c18": 125,
+   "r38c19": 126
+  },
+  "transcription": "sha256:8b4f173d4de4a44d01df63c07286592aec5acb288ca9cd1a1a50d077974842c9",
+  "inputs": {
+   "readings/1.xd": "sha256:2f27c9c4fb8ff392b525f09b84b1d6473eaa7cd57c797c9b7ea9c0b5783721ae",
+   "readings/1.doubts.tsv": "sha256:ac9f783d72f9cc734a5371de3be1dc18dcda6ac638ae8fb13759a3eb2b62bdab",
+   "readings/2.xd": "sha256:975ba238048266a378b13227bc479efc3cd86544c13ef54ff863564a2a09fbda",
+   "readings/2.doubts.tsv": "sha256:f1cc152fea4d34ab9af44ad348e3b5c180e93e649e3196396c6a7d8bb3b5ba2d",
+   "compare.json": "sha256:087a1582477956cb0950b3906ec2963d8bcdbcaa1e704bc4e5499bb7ec5da577",
+   "trace.json": "sha256:af95efa1dc690bd87d6f893c463c206e56d5fc5092083833ecd004ca797dce0f",
+   "checks.json": "sha256:f555b93708e0130f40ee62dbcba91c46ebb8633df15117ca06e5bdf048d3412a",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

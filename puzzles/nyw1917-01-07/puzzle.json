@@ -1,0 +1,1427 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-01-07",
+ "publication": "nyw",
+ "issue": "1917-01-07",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1917-01-07",
+   "scan": "minneapolis-journal-1917-01-07",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1917_01_07_12.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1917-01-07",
+   "page": "12",
+   "url": "https://www.newspapers.com/image/810988037/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1917_01_07_12.jpg is World No. 160 (inferred: World date = the minneapolis-journal date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same puzzle as the Los Angeles Tribune 1917-03-04 (credited there to May E. Nugent): 1-2 Meager); also printed in pittsburgh-press 1917-01-14, tacoma-daily-ledger 1917-01-14, los-angeles-tribune 1917-03-04"
+  },
+  {
+   "source": "folder:los-angeles-tribune-1917-03-11",
+   "scan": "los-angeles-tribune-1917-03-11",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Morning_Tribune_1917_03_11_68.jpg",
+   "paper": "los-angeles-tribune",
+   "date": "1917-03-11",
+   "page": "68",
+   "url": "https://www.newspapers.com/image/1174688754/",
+   "how": "links.tsv: Morning_Tribune_1917_03_11_68.jpg answers Morning_Tribune_1917_03_04_64.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md)) (passed over: Morning_Tribune_1917_04_01_66.jpg, which links.tsv says does not answer it)"
+  }
+ ],
+ "world": {
+  "number": 160,
+  "date_inferred": "1917-01-07",
+  "number_printed": "",
+  "heading": "CROSS WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square about 17-19 wide, numbered 1-128, irregular black pattern with center block",
+  "copies": [
+   "The_Minneapolis_Journal_1917_01_07_12.jpg",
+   "The_Pittsburgh_Press_1917_01_14_Page_54.jpg",
+   "The_Tacoma_Daily_Ledger_1917_01_14_35.jpg",
+   "Morning_Tribune_1917_03_04_64.jpg"
+  ],
+  "solution": "Morning_Tribune_1917_03_11_68.jpg",
+  "solution_how": "links.tsv: Morning_Tribune_1917_03_11_68.jpg answers Morning_Tribune_1917_03_04_64.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md)) (passed over: Morning_Tribune_1917_04_01_66.jpg, which links.tsv says does not answer it)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:83488eff8e9a501801ed1a40ec6992696ab5c986dd916904eaf3ae4efa1df105"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:19Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 160: grid The_Minneapolis_Journal_1917_01_07_12.jpg, key Morning_Tribune_1917_04_01_66.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:23Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:24Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:43:25Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "552 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:43:28Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 34, loose 48, page only 14; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:43:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-12T08:43:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 12 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:46:28Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 3 wait for a person"
+  },
+  {
+   "at": "2026-12-12T08:58:33Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:34Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 12 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T17:43:22Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "says": "key linked anew: Morning_Tribune_1917_04_01_66.jpg → Morning_Tribune_1917_03_11_68.jpg (links.tsv: Morning_Tribune_1917_03_11_68.jpg answers Morning_Tribune_1917_03_04_64.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md)) (passed over: Morning_Tribune_1917_04_01_66.); its readings were made with the old key: read again",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-13T18:00:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T18:00:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-13T18:00:17Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "545 values agreed, 10 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-13T18:00:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 34, loose 48, page only 14; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T18:00:21Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T18:00:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 33 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "cell:r1c19: the readings differ (not adjudicated)",
+   "cell:r3c12: the readings differ (not adjudicated)",
+   "cell:r3c14: the readings differ (not adjudicated)",
+   "cell:r4c19: the readings differ (not adjudicated)",
+   "cell:r6c6: the readings differ (not adjudicated)",
+   "cell:r8c3: the readings differ (not adjudicated)",
+   "clue:A50: the readings differ (not adjudicated)",
+   "clue:A80: the readings differ (not adjudicated)",
+   "clue:D8: the readings differ (not adjudicated)",
+   "clue:D39: the readings differ (not adjudicated)",
+   "grid: reading 3 guessed “most squares ?” (answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?)",
+   "clue:A38^Printed: reading 3 guessed “53-55” (digits blurred; Abroad placed at the only free 53-55 slot)",
+   "clue:D38^Printed: reading 3 guessed “53-74” (first number blurred, looks like 52 or 53; 52 does not start a word ending at 74)",
+   "clue:D39^Printed: reading 3 guessed “55-76” (first number unreadable, scratched area; 76 legible)",
+   "clue:A50^Printed: reading 3 guessed “74-76” (first number unreadable, scratched area)",
+   "clue:D60^Printed: reading 3 guessed “89-99” (digits blurred; placed at the only unclued slot 89-99)",
+   "clue:D23^Printed: reading 4 guessed “29-39” (label smudged)",
+   "clue:D24^Printed: reading 4 guessed “30-40” (label smudged)",
+   "clue:A43^Printed: reading 4 guessed “61-62” (label blotted by ink)",
+   "clue:A45^Printed: reading 4 guessed “65-66” (label blotted by ink)",
+   "clue:A47^Printed: reading 4 guessed “69-70” (label blotted by ink)",
+   "clue:A60^Printed: reading 4 guessed “89-90” (label blotted)",
+   "clue:D60^Printed: reading 4 guessed “89-99” (label blotted)",
+   "clue:A64^Printed: reading 4 guessed “94-95” (label blotted)",
+   "clue:A64: reading 4 guessed “Worn on arms and ankles.” (heavy ink blur; last word barely legible)",
+   "clue:A57^Printed: reading 4 guessed “84-85” (label blotted)",
+   "clue:A38^Printed: reading 4 guessed “53-55” (label worn)",
+   "clue:D38^Printed: reading 4 guessed “53-74” (first number illegible)",
+   "clue:A50^Printed: reading 4 guessed “74-76” (label illegible; scratched paper)",
+   "clue:D39^Printed: reading 4 guessed “55-76” (label illegible; scratched paper)",
+   "check squares-known: 190 square(s) not read ('?')",
+   "no box on the page for 28 clue(s): A18, A18^Printed, A20, A20^Printed, A25, A25^Printed, A33, A33^Printed, A35, A35^Printed, A38, A38^Printed",
+   "clue:D51^Printed: reading 3 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r2c5",
+   "cell:r3c12",
+   "cell:r4c7",
+   "clue:A41^Printed",
+   "clue:A53^Printed",
+   "clue:A55^Printed",
+   "clue:A59^Printed",
+   "clue:A70^Printed",
+   "clue:A80",
+   "clue:D11^Printed",
+   "clue:D35^Printed",
+   "clue:D49^Printed",
+   "clue:D55^Printed",
+   "clue:D56^Printed",
+   "clue:D61^Printed",
+   "clue:D7^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D51^Printed",
+    "printed": "95-122",
+    "meant": "75-122",
+    "by": "reading 3",
+    "why": "misprint? word runs between 75 and 122; 95 is not in this column",
+    "class": "other: '7', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r2c5",
+    "printed": "T",
+    "meant": "M",
+    "by": "reading 4",
+    "why": "key square partly legible, looks like T; MARINER (A seaman) and crossing letters A,R,I,N read below"
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r1c19",
+   "cell:r3c12",
+   "cell:r3c14",
+   "cell:r4c19",
+   "cell:r6c6",
+   "cell:r8c3",
+   "clue:A50",
+   "clue:A80",
+   "clue:D8",
+   "clue:D39"
+  ],
+  "doubts": [
+   {
+    "value": "grid",
+    "reading": 3,
+    "where": "grid",
+    "wrote": "most squares ?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "",
+    "why": "answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?"
+   },
+   {
+    "value": "cell:r1c6",
+    "reading": 3,
+    "where": "cell r1c6",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "left half of the letter clipped in the key"
+   },
+   {
+    "value": "cell:r2c12",
+    "reading": 3,
+    "where": "cell r2c12",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "P",
+    "why": "blurred in the key"
+   },
+   {
+    "value": "cell:r2c13",
+    "reading": 3,
+    "where": "cell r2c13",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred in the key"
+   },
+   {
+    "value": "cell:r3c14",
+    "reading": 3,
+    "where": "cell r3c14",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "only an S-shaped curve visible in dark key"
+   },
+   {
+    "value": "cell:r4c3",
+    "reading": 3,
+    "where": "cell r4c3",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint in the key"
+   },
+   {
+    "value": "cell:r4c7",
+    "reading": 3,
+    "where": "cell r4c7",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint, partly blotted; BARON fits"
+   },
+   {
+    "value": "cell:r4c9",
+    "reading": 3,
+    "where": "cell r4c9",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint in the key"
+   },
+   {
+    "value": "cell:r6c6",
+    "reading": 3,
+    "where": "cell r6c6",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "smudged in the key"
+   },
+   {
+    "value": "cell:r8c3",
+    "reading": 3,
+    "where": "cell r8c3",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint in the key"
+   },
+   {
+    "value": "cell:r10c1",
+    "reading": 3,
+    "where": "cell r10c1",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "only a left curve visible; MONOCHORD fits"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 3,
+    "where": "D8",
+    "wrote": "Boys name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Boy's name.",
+    "why": "y blurred; apostrophe not visible"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 3,
+    "where": "A13",
+    "wrote": "Bestowed.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "o blurred, reads like Best-wed"
+   },
+   {
+    "value": "clue:D32",
+    "reading": 3,
+    "where": "D32",
+    "wrote": "To contribute.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To cortribute.",
+    "why": "n looks like r in print"
+   },
+   {
+    "value": "clue:A67^Printed",
+    "reading": 3,
+    "where": "A67^Printed",
+    "wrote": "99-100",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "96-100",
+    "why": "first digits blurred"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "reading": 3,
+    "where": "D51^Printed",
+    "wrote": "95-122",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "75-122",
+    "why": "misprint? word runs between 75 and 122; 95 is not in this column"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "reading": 3,
+    "where": "A38^Printed",
+    "wrote": "53-55",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "53-65",
+    "why": "digits blurred; Abroad placed at the only free 53-55 slot"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "reading": 3,
+    "where": "D38^Printed",
+    "wrote": "53-74",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "52-74",
+    "why": "first number blurred, looks like 52 or 53; 52 does not start a word ending at 74"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 3,
+    "where": "D39^Printed",
+    "wrote": "55-76",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "first number unreadable, scratched area; 76 legible"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "reading": 3,
+    "where": "A50^Printed",
+    "wrote": "74-76",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "first number unreadable, scratched area"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "reading": 3,
+    "where": "D60^Printed",
+    "wrote": "89-99",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "80-90",
+    "why": "digits blurred; placed at the only unclued slot 89-99"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "reading": 3,
+    "where": "A60^Printed",
+    "wrote": "89-90",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "69-90",
+    "why": "first digit blurred"
+   },
+   {
+    "value": "clue:D60",
+    "reading": 3,
+    "where": "D60",
+    "wrote": "Ultimate.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first letter blotted"
+   },
+   {
+    "value": "clue:A64",
+    "reading": 3,
+    "where": "A64",
+    "wrote": "Worn on arms and ankles.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "heavy smudge over ankles"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "reading": 3,
+    "where": "A57^Printed",
+    "wrote": "84-85",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "94-95",
+    "why": "first digits blurred"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "reading": 3,
+    "where": "A45^Printed",
+    "wrote": "65-66",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "reading": 3,
+    "where": "A47^Printed",
+    "wrote": "69-70",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "reading": 3,
+    "where": "A43^Printed",
+    "wrote": "61-62",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 3,
+    "where": "A26",
+    "wrote": "A pictorial sketch.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "small type"
+   },
+   {
+    "value": "clue:D74",
+    "reading": 3,
+    "where": "D74",
+    "wrote": "Worn on the head.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "small type"
+   },
+   {
+    "value": "grid",
+    "reading": 4,
+    "where": "grid",
+    "wrote": "mostly ?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "answer key (Los Angeles Tribune 1917-03-11) is printed almost entirely black; only the top-left rows and a few edge squares show letters; every other letter square is ?"
+   },
+   {
+    "value": "cell:r2c5",
+    "reading": 4,
+    "where": "cell r2c5",
+    "wrote": "M",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "T",
+    "why": "key square partly legible, looks like T; MARINER (A seaman) and crossing letters A,R,I,N read below"
+   },
+   {
+    "value": "cell:r3c12",
+    "reading": 4,
+    "where": "cell r3c12",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square mostly dark, faint trace; end of WANED and TED"
+   },
+   {
+    "value": "cell:r3c11",
+    "reading": 4,
+    "where": "cell r3c11",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "worn type in key"
+   },
+   {
+    "value": "cell:r4c7",
+    "reading": 4,
+    "where": "cell r4c7",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "I",
+    "why": "worn type in key, faint"
+   },
+   {
+    "value": "cell:r4c9",
+    "reading": 4,
+    "where": "cell r4c9",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint"
+   },
+   {
+    "value": "cell:r4c10",
+    "reading": 4,
+    "where": "cell r4c10",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "L",
+    "why": "faint"
+   },
+   {
+    "value": "cell:r6c5",
+    "reading": 4,
+    "where": "cell r6c5",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred"
+   },
+   {
+    "value": "cell:r8c2",
+    "reading": 4,
+    "where": "cell r8c2",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "blurred"
+   },
+   {
+    "value": "cell:r10c1",
+    "reading": 4,
+    "where": "cell r10c1",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "G",
+    "why": "blurred"
+   },
+   {
+    "value": "cell:r2c19",
+    "reading": 4,
+    "where": "cell r2c19",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "right edge of key, faint"
+   },
+   {
+    "value": "cell:r3c19",
+    "reading": 4,
+    "where": "cell r3c19",
+    "wrote": "X",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "right edge of key, faint"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "reading": 4,
+    "where": "D7^Printed",
+    "wrote": "8-28",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "8-25",
+    "why": "last digit worn"
+   },
+   {
+    "value": "clue:D8",
+    "reading": 4,
+    "where": "D8",
+    "wrote": "Boy's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Bo-s name.",
+    "why": "y and apostrophe smudged"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 4,
+    "where": "D11^Printed",
+    "wrote": "13-31",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "23-31",
+    "why": "first digit smudged"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 4,
+    "where": "A13",
+    "wrote": "Bestowed.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "o damaged"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 4,
+    "where": "D23^Printed",
+    "wrote": "29-39",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "39-39",
+    "why": "label smudged"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "reading": 4,
+    "where": "D24^Printed",
+    "wrote": "30-40",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "26-40",
+    "why": "label smudged"
+   },
+   {
+    "value": "clue:D27",
+    "reading": 4,
+    "where": "D27",
+    "wrote": "Instrument of one string",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "no final period visible"
+   },
+   {
+    "value": "clue:A41^Printed",
+    "reading": 4,
+    "where": "A41^Printed",
+    "wrote": "59-60",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "69-60",
+    "why": "first digit blotted"
+   },
+   {
+    "value": "clue:D35^Printed",
+    "reading": 4,
+    "where": "D35^Printed",
+    "wrote": "48-86",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "48-88",
+    "why": "second number blotted"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "reading": 4,
+    "where": "A43^Printed",
+    "wrote": "61-62",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted by ink"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "reading": 4,
+    "where": "A45^Printed",
+    "wrote": "65-66",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted by ink"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "reading": 4,
+    "where": "A47^Printed",
+    "wrote": "69-70",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted by ink"
+   },
+   {
+    "value": "clue:A53^Printed",
+    "reading": 4,
+    "where": "A53^Printed",
+    "wrote": "78-79",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:A59^Printed",
+    "reading": 4,
+    "where": "A59^Printed",
+    "wrote": "86-87",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "reading": 4,
+    "where": "A60^Printed",
+    "wrote": "89-90",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "89-99",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:D55^Printed",
+    "reading": 4,
+    "where": "D55^Printed",
+    "wrote": "82-106",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D49^Printed",
+    "reading": 4,
+    "where": "D49^Printed",
+    "wrote": "73-112",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D56^Printed",
+    "reading": 4,
+    "where": "D56^Printed",
+    "wrote": "83-107",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 4,
+    "where": "D61^Printed",
+    "wrote": "90-100",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A55^Printed",
+    "reading": 4,
+    "where": "A55^Printed",
+    "wrote": "82-83",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "reading": 4,
+    "where": "D60^Printed",
+    "wrote": "89-99",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "80-90",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:D60",
+    "reading": 4,
+    "where": "D60",
+    "wrote": "Ultimate.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "U damaged"
+   },
+   {
+    "value": "clue:A64^Printed",
+    "reading": 4,
+    "where": "A64^Printed",
+    "wrote": "94-95",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "94-96",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:A64",
+    "reading": 4,
+    "where": "A64",
+    "wrote": "Worn on arms and ankles.",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "Were on arms and ...",
+    "why": "heavy ink blur; last word barely legible"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "reading": 4,
+    "where": "D51^Printed",
+    "wrote": "95-122",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "75-122",
+    "why": "misprint? the word runs between 75 and 122"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "reading": 4,
+    "where": "A57^Printed",
+    "wrote": "84-85",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:A70^Printed",
+    "reading": 4,
+    "where": "A70^Printed",
+    "wrote": "103-104",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label faint"
+   },
+   {
+    "value": "clue:A80",
+    "reading": 4,
+    "where": "A80",
+    "wrote": "A pause.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A nause.",
+    "why": "first letter of second word unclear"
+   },
+   {
+    "value": "clue:A80^Printed",
+    "reading": 4,
+    "where": "A80^Printed",
+    "wrote": "127-128",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "reading": 4,
+    "where": "A38^Printed",
+    "wrote": "53-55",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "53-65",
+    "why": "label worn"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "reading": 4,
+    "where": "D38^Printed",
+    "wrote": "53-74",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "first number illegible"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 4,
+    "where": "D38",
+    "wrote": "To be buoyed up.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "reading": 4,
+    "where": "A50^Printed",
+    "wrote": "74-76",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label illegible; scratched paper"
+   },
+   {
+    "value": "clue:A50",
+    "reading": 4,
+    "where": "A50",
+    "wrote": "Trees make it.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, scratched"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 4,
+    "where": "D39^Printed",
+    "wrote": "55-76",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "label illegible; scratched paper"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 4,
+    "where": "D39",
+    "wrote": "A sycophant.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, scratched"
+   },
+   {
+    "value": "clue:A79",
+    "reading": 4,
+    "where": "A79",
+    "wrote": "An angel of high rank.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "As angel",
+    "why": "ruled line through the text"
+   },
+   {
+    "value": "clue:D73",
+    "reading": 4,
+    "where": "D73",
+    "wrote": "Thus.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "ruled line through label and text"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 4,
+    "where": "D57",
+    "wrote": "A competitor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blurred"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r1c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r3c12",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r3c14",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r4c19",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r6c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r8c3",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A50",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A80",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D39",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "grid",
+    "why": "reading 3 guessed “most squares ?” (answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?)"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "reading 3 guessed “53-55” (digits blurred; Abroad placed at the only free 53-55 slot)"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "why": "reading 3 guessed “53-74” (first number blurred, looks like 52 or 53; 52 does not start a word ending at 74)"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "reading 3 guessed “55-76” (first number unreadable, scratched area; 76 legible)"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "why": "reading 3 guessed “74-76” (first number unreadable, scratched area)"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "why": "reading 3 guessed “89-99” (digits blurred; placed at the only unclued slot 89-99)"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "why": "reading 4 guessed “29-39” (label smudged)"
+   },
+   {
+    "value": "clue:D24^Printed",
+    "why": "reading 4 guessed “30-40” (label smudged)"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "reading 4 guessed “61-62” (label blotted by ink)"
+   },
+   {
+    "value": "clue:A45^Printed",
+    "why": "reading 4 guessed “65-66” (label blotted by ink)"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "why": "reading 4 guessed “69-70” (label blotted by ink)"
+   },
+   {
+    "value": "clue:A60^Printed",
+    "why": "reading 4 guessed “89-90” (label blotted)"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "why": "reading 4 guessed “89-99” (label blotted)"
+   },
+   {
+    "value": "clue:A64^Printed",
+    "why": "reading 4 guessed “94-95” (label blotted)"
+   },
+   {
+    "value": "clue:A64",
+    "why": "reading 4 guessed “Worn on arms and ankles.” (heavy ink blur; last word barely legible)"
+   },
+   {
+    "value": "clue:A57^Printed",
+    "why": "reading 4 guessed “84-85” (label blotted)"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "reading 4 guessed “53-55” (label worn)"
+   },
+   {
+    "value": "clue:D38^Printed",
+    "why": "reading 4 guessed “53-74” (first number illegible)"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "why": "reading 4 guessed “74-76” (label illegible; scratched paper)"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "why": "reading 4 guessed “55-76” (label illegible; scratched paper)"
+   },
+   {
+    "value": "clue:A18",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A18^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A38^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A64",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A64^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D6^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D58",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D58^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D63^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D66",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D66^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D51^Printed",
+    "why": "reading 3 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c6": 2,
+   "r1c7": 3,
+   "r1c8": 4,
+   "r1c9": 5,
+   "r1c10": 6,
+   "r1c11": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r1c16": 10,
+   "r1c19": 11,
+   "r2c5": 12,
+   "r2c7": 13,
+   "r2c15": 14,
+   "r3c4": 15,
+   "r3c6": 16,
+   "r3c8": 17,
+   "r3c14": 18,
+   "r3c16": 19,
+   "r4c3": 20,
+   "r4c7": 21,
+   "r4c9": 22,
+   "r4c13": 23,
+   "r4c17": 24,
+   "r5c2": 25,
+   "r5c12": 26,
+   "r6c1": 27,
+   "r6c3": 28,
+   "r6c13": 29,
+   "r6c19": 30,
+   "r7c1": 31,
+   "r7c2": 32,
+   "r7c4": 33,
+   "r7c14": 34,
+   "r7c18": 35,
+   "r8c1": 36,
+   "r8c3": 37,
+   "r8c8": 38,
+   "r8c12": 39,
+   "r8c17": 40,
+   "r9c1": 41,
+   "r9c4": 42,
+   "r9c16": 43,
+   "r10c1": 44,
+   "r10c12": 45,
+   "r11c1": 46,
+   "r11c16": 47,
+   "r12c1": 48,
+   "r12c5": 49,
+   "r12c8": 50,
+   "r12c10": 51,
+   "r12c15": 52,
+   "r12c17": 53,
+   "r13c1": 54,
+   "r13c4": 55,
+   "r13c6": 56,
+   "r13c14": 57,
+   "r13c16": 58,
+   "r13c18": 59,
+   "r14c3": 60,
+   "r14c7": 61,
+   "r14c13": 62,
+   "r14c17": 63,
+   "r15c2": 64,
+   "r15c12": 65,
+   "r16c1": 66,
+   "r16c3": 67,
+   "r16c9": 68,
+   "r16c11": 69,
+   "r16c13": 70,
+   "r16c19": 71,
+   "r17c4": 72,
+   "r17c8": 73,
+   "r17c12": 74,
+   "r17c14": 75,
+   "r18c7": 76,
+   "r18c13": 77,
+   "r19c1": 78,
+   "r19c6": 79,
+   "r19c16": 80
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:f3149f74f179f3a4e8a7fbf09d9b768cf6d1f352fabc16826bfaee8bed333616",
+  "inputs": {
+   "readings/3.xd": "sha256:0f75d6e574f3255bd929247bacf5fdc741c686d19054bb9ed1eb297b84e3e60b",
+   "readings/3.doubts.tsv": "sha256:45e3400f7379769fc2a65170a3a1810444410a31d58f82134ece8e8444887651",
+   "readings/4.xd": "sha256:dde00720666fcd2d673718b3b80fea7deba126fea6e9805337e0a78e496e154c",
+   "readings/4.doubts.tsv": "sha256:ad0a6ca1eef7d7d54e4ff7a4ca4de29851acb96b0530797900808380605c8fde",
+   "compare.json": "sha256:7c38c066e1e59f39dc73e6b3700cb2d8e712e2abe5d3efdcee23ba34cc098f85",
+   "trace.json": "sha256:86392afa69749e1128effb842e722a92fb6885708677e419363b4a1dd3be196c",
+   "checks.json": "sha256:4b90e0917b6d277e342e4002033b97c9a508b7126d66218ab14a7fb076ee2b0a",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ },
+ "voting": [
+  3,
+  4
+ ]
+}

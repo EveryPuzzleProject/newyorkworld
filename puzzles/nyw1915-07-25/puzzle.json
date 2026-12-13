@@ -1,0 +1,391 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-07-25",
+ "publication": "nyw",
+ "issue": "1915-07-25",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-07-25",
+   "scan": "milwaukee-sentinel-1915-07-25",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_07_25_61.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-07-25",
+   "page": "61",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CDB1717860E7DD%402420704-16CCB98B6970F6BC%4060-16CCB98B6970F6BC%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_07_25_61.png is World No. 84 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-07-25"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-01",
+   "scan": "milwaukee-sentinel-1915-08-01",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_01_64.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-01",
+   "page": "64",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCB9C155F1B69B%402420711-16CC4199D61E50E3%4063-16CC4199D61E50E3%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_08_01_64.png answers Milwaukee_Sentinel_1915_07_25_61.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 84,
+  "date_inferred": "1915-07-25",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE (hand-lettered title graphic)",
+  "credit": "William E. Kinghorn of No. 202 Hamilton street, Hartford, Conn., has furnished the cross-word puzzle for this week",
+  "copyright_line": "",
+  "shape": "diamond/lozenge ~17 wide, shaded cross block in center, narrow tabs at top and bottom",
+  "copies": [
+   "Milwaukee_Sentinel_1915_07_25_61.png",
+   "The_Minneapolis_Journal_1915_07_25_56.jpg"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_08_01_64.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_08_01_64.png answers Milwaukee_Sentinel_1915_07_25_61.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 84: grid Milwaukee_Sentinel_1915_07_25_61.png, key Milwaukee_Sentinel_1915_08_01_64.png"
+  },
+  {
+   "at": "2026-12-12T04:38:59Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:39:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:52Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "432 values agreed, 1 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:53Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 4, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:53Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: slot D22 (TACT) has two printed clues labelled 21-22; one center-vertical clue has no other slot",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: slot D22 (TACT) has two printed clues labelled 21-22; one center-vertical clue has no other slot"
+  ],
+  "waits": [
+   "clue:D2: the readings differ (not adjudicated)",
+   "check no-text-twice: text twice: “To clip off suddenly.”",
+   "no box on the page for 2 clue(s): A36, A36^Printed"
+  ],
+  "solved_not_read": [
+   "clue:A14",
+   "clue:A32^Printed",
+   "clue:A9^Printed",
+   "clue:D12"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D2"
+  ],
+  "doubts": [
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross-Word Puzzle",
+    "why": "ornamental hand lettering; \"Fun's\" in script, case unclear"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "Rendering of vocal music.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"vocal\" badly smudged; only first letters visible"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "reading": 1,
+    "where": "A9^Printed",
+    "wrote": "18-19",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "12-19",
+    "why": "first number blurred; grid has 18 at the start of MITE"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "reading": 1,
+    "where": "A32^Printed",
+    "wrote": "9-4",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "2-4",
+    "why": "first digit blurred; grid has 9 at the start of SIGN"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "Finishes.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Finished.",
+    "why": "end of word blotted (\"Finishe\" plus a blot); answer ENDS"
+   },
+   {
+    "value": "clue:D22",
+    "reading": 1,
+    "where": "D22",
+    "wrote": "Good insight. / Adroitness.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "two center-vertical clues both printed 21-22; only one slot (TACT) runs 21-22; both kept as D22 lines"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "duplicate clue",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "slot D22 (TACT) has two printed clues labelled 21-22; one center-vertical clue has no other slot"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "_ for shaded cross",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "#",
+    "why": "shaded cross in the centre (rows 9-13 col 7, row 11 cols 6-8) has no number; written as _ per WORLD.md"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fun's Cross-Word Puzzle",
+    "why": "hand-lettered art heading; capitalization and apostrophe of \"Fun's\" are stylized"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "reading": 2,
+    "where": "A32^Printed",
+    "wrote": "9-4",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "2-4",
+    "why": "first digit looks like 2 or 9 (same glyph as in 9-10); SIGN runs from square 9 to 4"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 2,
+    "where": "A14",
+    "wrote": "Rendering of vocal music.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "[unreadable]",
+    "why": "\"vocal\" blotted, only faint traces; settled by answer SONG"
+   },
+   {
+    "value": "clue:A35",
+    "reading": 2,
+    "where": "A35",
+    "wrote": "A specified time.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A specified tims.",
+    "why": "last letter of \"time\" smudged"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 2,
+    "where": "D12",
+    "wrote": "Finishes.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Finish",
+    "why": "end of word smudged and period blotted; ENDS fits"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 2,
+    "where": "D2",
+    "wrote": "A pet animal,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A pet animal.",
+    "why": "end mark looks like a comma; could be a smudged period"
+   },
+   {
+    "value": "clue:D22",
+    "reading": 2,
+    "where": "D22",
+    "wrote": "Good insight.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Adroitness.",
+    "why": "two clues printed as 21-22 in Center Vertical Words (\"Good insight.\" and \"Adroitness.\"); only one slot (TACT) runs 21-22; second clue left out"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "center shaded cross written as _",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "#",
+    "why": "shaded cross at r9-r13 c7 and r11 c6/c8 carries no number; WORLD.md says it is not squares"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D2",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "no box on the page"
+   }
+  ],
+  "numbers": {
+   "r1c6": 1,
+   "r1c7": 2,
+   "r1c8": 3,
+   "r2c6": 4,
+   "r3c6": 5,
+   "r4c3": 6,
+   "r4c4": 7,
+   "r4c5": 8,
+   "r4c8": 9,
+   "r4c9": 10,
+   "r4c10": 11,
+   "r4c11": 12,
+   "r5c2": 13,
+   "r5c9": 14,
+   "r5c12": 15,
+   "r6c1": 16,
+   "r6c7": 17,
+   "r6c10": 18,
+   "r6c13": 19,
+   "r7c1": 20,
+   "r7c6": 21,
+   "r7c8": 22,
+   "r7c11": 23,
+   "r8c1": 24,
+   "r8c4": 25,
+   "r8c5": 26,
+   "r8c9": 27,
+   "r8c12": 28,
+   "r9c4": 29,
+   "r9c8": 30,
+   "r9c10": 31,
+   "r10c3": 32,
+   "r10c8": 33,
+   "r10c11": 34,
+   "r11c2": 35,
+   "r11c9": 36,
+   "r12c3": 37,
+   "r12c6": 38,
+   "r12c8": 39,
+   "r13c1": 40,
+   "r13c4": 41,
+   "r13c8": 42,
+   "r13c13": 43,
+   "r14c1": 44,
+   "r14c2": 45,
+   "r14c5": 46,
+   "r14c7": 47,
+   "r14c12": 48,
+   "r15c1": 49,
+   "r15c3": 50,
+   "r15c6": 51,
+   "r15c11": 52,
+   "r16c1": 53,
+   "r16c4": 54,
+   "r16c10": 55,
+   "r17c2": 56,
+   "r17c5": 57,
+   "r17c9": 58,
+   "r18c3": 59,
+   "r18c6": 60,
+   "r18c8": 61,
+   "r19c6": 62,
+   "r19c7": 63,
+   "r20c6": 64,
+   "r21c6": 65
+  },
+  "transcription": "sha256:f8b26626575b047c8fb6f95ee870132fe242fa3dad08cead56aa9e4a6092c1ff",
+  "inputs": {
+   "readings/1.xd": "sha256:c8e7156924be0f626931112b4e04b11e786370e40a3f08a50bcbf06c9af2356b",
+   "readings/1.doubts.tsv": "sha256:d96298b624b82a8eea0cfa21be3e48b6d58d6ace383fd39d9557060868d45c42",
+   "readings/2.xd": "sha256:54eb3304f7998ead222758ee5c847e3bda32aa996f00eccdcb37fd48bc7f0496",
+   "readings/2.doubts.tsv": "sha256:66cda4787e35ffed45e4c1586ffce6690874d04d301df476377595dd725ea116",
+   "compare.json": "sha256:6de032d9ca307089b32cde2f9602242b35aa718cf6ae78a00efe9346023cc36e",
+   "trace.json": "sha256:a02e49b4ccda8cd7bcdc5c98a90b71e39d186a731d0829b34d5b5b75625039b1",
+   "checks.json": "sha256:1c2d15df1904bcfd2ac84b284b9c010f6e90c8451a0e06cfdfdf6b4623576091",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

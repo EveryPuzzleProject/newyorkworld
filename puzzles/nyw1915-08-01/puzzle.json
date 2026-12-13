@@ -1,0 +1,429 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-08-01",
+ "publication": "nyw",
+ "issue": "1915-08-01",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-01",
+   "scan": "milwaukee-sentinel-1915-08-01",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_01_64.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-01",
+   "page": "64",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCB9C155F1B69B%402420711-16CC4199D61E50E3%4063-16CC4199D61E50E3%40",
+   "how": "printings.tsv: Milwaukee_Sentinel_1915_08_01_64.png is World No. 85 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py)"
+  },
+  {
+   "source": "folder:milwaukee-sentinel-1915-08-08",
+   "scan": "milwaukee-sentinel-1915-08-08",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/Milwaukee_Sentinel_1915_08_08_59.png",
+   "paper": "milwaukee-sentinel",
+   "date": "1915-08-08",
+   "page": "59",
+   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCBABC783179CD%402420718-16CCB481485F930D%4058-16CCB481485F930D%40",
+   "how": "links.tsv: Milwaukee_Sentinel_1915_08_08_59.png answers Milwaukee_Sentinel_1915_08_01_64.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+  }
+ ],
+ "world": {
+  "number": 85,
+  "date_inferred": "1915-08-01",
+  "number_printed": "",
+  "heading": "FUN'S CROSS-WORD PUZZLE.",
+  "credit": "Thomas C. Kelly of No. 58 (or 53) West One Hundred and Eighteenth street has furnished a cross-word puzzle",
+  "copyright_line": "",
+  "shape": "circular (round) grid, six wedge sections A-F around a center disc, 10 rings; ~23 cells across",
+  "copies": [
+   "Milwaukee_Sentinel_1915_08_01_64.png"
+  ],
+  "solution": "Milwaukee_Sentinel_1915_08_08_59.png",
+  "solution_how": "links.tsv: Milwaukee_Sentinel_1915_08_08_59.png answers Milwaukee_Sentinel_1915_08_01_64.png (grid, checked by Sonnet subagent per CHAIN-BRIEF, 2026-11-16)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 85: grid Milwaukee_Sentinel_1915_08_01_64.png, key Milwaukee_Sentinel_1915_08_08_59.png"
+  },
+  {
+   "at": "2026-12-12T04:39:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:39:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:39:53Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "239 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 18, loose 2, page only 10; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:39:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: circular wheel of six word squares (sectors A-F, 5 rings); ring arcs straightened into rows, sectors split by _ columns not in print; radial words (down) have no printed clues; reading 2: circular figure: six 5x5 word squares as 60-degree sectors (A-F) of a ring of 5 rings x 30 cells; unrolled as rows = rings (outer ring first), sectors side by side separated by _; radial words (down) have no printed number or clue",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: circular wheel of six word squares (sectors A-F, 5 rings); ring arcs straightened into rows, sectors split by _ columns not in print; radial words (down) have no printed clues; reading 2: circular figure: six 5x5 word squares as 60-degree sectors (A-F) of a ring of 5 rings x 30 cells; unrolled as rows = rings (outer ring first), sectors side by side separated by _; radial words (down) have no printed number or clue"
+  ],
+  "waits": [
+   "check labels-match: 30 clues for 60 slots; no clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12",
+   "check labels-match^Printed: ^Printed 30 clues for 60 slots; no ^Printed clue for D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12",
+   "no box on the page for 20 clue(s): A26, A26^Printed, A35, A35^Printed, A36, A36^Printed, A40, A40^Printed, A41, A41^Printed, A43, A43^Printed",
+   "clue:A31: reading 1 proposes 'ward' be corrected to 'toward' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r1c13"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A33",
+    "printed": "Alive",
+    "meant": "A live",
+    "by": "reading 1",
+    "why": "misprint? (printed as one word)",
+    "class": "space",
+    "applies": true,
+    "unconfirmed": false
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A31",
+    "printed": "ward",
+    "meant": "toward",
+    "by": "reading 1",
+    "why": "misprint? (\"ward\" as printed)",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "5x35 grid, six 5x5 sectors separated by _ columns",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "circular wheel of six word squares (sectors A-F, 5 rings); ring arcs straightened into rows, sectors split by _ columns not in print; radial words (down) have no printed clues"
+   },
+   {
+    "value": "clue:A33",
+    "reading": 1,
+    "where": "A33",
+    "wrote": "Alive coal.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A live coal.",
+    "why": "misprint? (printed as one word)"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 1,
+    "where": "A31",
+    "wrote": "Use for a purpose or ward success.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Use for a purpose or toward success.",
+    "why": "misprint? (\"ward\" as printed)"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "Thomas C. Kelly of No. 58 West One Hundred and Eighteenth street has furnished a cross-word puzzle you will enjoy solving.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "No. 53",
+    "why": "small type; 58 vs 53; credit is a sentence in a paragraph"
+   },
+   {
+    "value": "cell:r1c11",
+    "reading": 1,
+    "where": "cell r1c11",
+    "wrote": "Y",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged letter in key (YEAST), confirmed by word square"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "HANDS_WORLD_YEAST_HABIT_COAST_PACHA",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "circular figure: six 5x5 word squares as 60-degree sectors (A-F) of a ring of 5 rings x 30 cells; unrolled as rows = rings (outer ring first), sectors side by side separated by _; radial words (down) have no printed number or clue"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 2,
+    "where": "A31",
+    "wrote": "Use for a purpose or ward success.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Use for a purpose or toward success.",
+    "why": "misprint? \"or ward\" for \"toward\""
+   },
+   {
+    "value": "clue:A33",
+    "reading": 2,
+    "where": "A33",
+    "wrote": "Alive coal.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A live coal.",
+    "why": "misprint? / tight word spacing"
+   },
+   {
+    "value": "cell:r1c13",
+    "reading": 2,
+    "where": "cell r1c13",
+    "wrote": "Y",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "X",
+    "why": "faint letter at sector boundary in key; YEAST from clue"
+   },
+   {
+    "value": "cell:r5c17",
+    "reading": 2,
+    "where": "cell r5c17",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged in key"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "FUN'S CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "FUN'S CROSS-WORD PUZZLE.",
+    "why": "printed with trailing period; dropped as heading punctuation"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "Thomas C. Kelly of No. 58 West One Hundred and Eighteenth street has furnished a cross-word puzzle you will enjoy solving.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "No. 53",
+    "why": "small type: 58 vs 53; extent of credit sentence chosen"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A26",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A35^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A40",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A40^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A41",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A41^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A46",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A46^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A47^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A53",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A53^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A54",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A54^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A31",
+    "why": "reading 1 proposes 'ward' be corrected to 'toward' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c7": 6,
+   "r1c8": 7,
+   "r1c9": 8,
+   "r1c10": 9,
+   "r1c11": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r1c16": 14,
+   "r1c17": 15,
+   "r1c19": 16,
+   "r1c20": 17,
+   "r1c21": 18,
+   "r1c22": 19,
+   "r1c23": 20,
+   "r1c25": 21,
+   "r1c26": 22,
+   "r1c27": 23,
+   "r1c28": 24,
+   "r1c29": 25,
+   "r1c31": 26,
+   "r1c32": 27,
+   "r1c33": 28,
+   "r1c34": 29,
+   "r1c35": 30,
+   "r2c1": 31,
+   "r2c7": 32,
+   "r2c13": 33,
+   "r2c19": 34,
+   "r2c25": 35,
+   "r2c31": 36,
+   "r3c1": 37,
+   "r3c7": 38,
+   "r3c13": 39,
+   "r3c19": 40,
+   "r3c25": 41,
+   "r3c31": 42,
+   "r4c1": 43,
+   "r4c7": 44,
+   "r4c13": 45,
+   "r4c19": 46,
+   "r4c25": 47,
+   "r4c31": 48,
+   "r5c1": 49,
+   "r5c7": 50,
+   "r5c13": 51,
+   "r5c19": 52,
+   "r5c25": 53,
+   "r5c31": 54
+  },
+  "transcription": "sha256:02ba87b4995b1d398c3210102b436e12f17e174b483d2982c88b550dd34ee007",
+  "inputs": {
+   "readings/1.xd": "sha256:b28d673724ff383bce8a809fcfaf74f8b0031fcaad266d5b7a54661c9ee97707",
+   "readings/1.doubts.tsv": "sha256:902c12ff1a977d4cd51d5c21c2a5cb9cbef6effdcb306ff33f1efd55e6d540d3",
+   "readings/2.xd": "sha256:b28d673724ff383bce8a809fcfaf74f8b0031fcaad266d5b7a54661c9ee97707",
+   "readings/2.doubts.tsv": "sha256:d158ed5fb17f703435cb93662e5b81ebf4e7076de3ff6c701c090784ef9d0bb9",
+   "compare.json": "sha256:28c9676dda2fc66dd169294310197d52c68852bef7a3b9e5975ed0a7a1d5a1f5",
+   "trace.json": "sha256:6087448554d63f4fd98534d4888173d51366d315ca7b31f5315cb649d5118a52",
+   "checks.json": "sha256:2c04a2a55c3e8e00837a1e466408e6705b5668110e7d83a603b6789429bccfc6",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

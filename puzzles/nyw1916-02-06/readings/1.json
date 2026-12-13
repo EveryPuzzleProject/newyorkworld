@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:89886e37b45789dc3400ecb7d09c13ab4c94568150e4a8d8bd2b7c7863805ee6",
+  "s2-leaf0000": "sha256:65509cc1b7d62d719ed78339afbeb07a049280797f81d95fe126250b570d68b3"
+ },
+ "tokens": 2529053,
+ "seconds": 323.3,
+ "made": "2026-12-12T06:55:56Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:7edbaeee865253dcfebbf7aab6a52ffa8ce463add22ba72462b35c737897ee2f",
+ "doubts": "sha256:60c6520e8b3eda5e056c74c995044605fb5da0206859c2826e504ae28dcfa486",
+ "notes": "# nyw-1916 (Minneapolis Journal, FUN and PUZZLES, Sunday Feb. 6, 1916)\n\nGRID: 23x23 (across by down), counted from the puzzle figure: a cross with a diamond at each end (UPPER, LOWER, L, R), a centre diamond, and four diagonal stepped arms A, B, C, D. Positions outside the figure are `_`; no black squares.\n\nNUMBER: none\n\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (Feb. 13, 1916 page; outline matches: same cross, diamonds and four arms with UPPER/LOWER and A-D marks.) The other grid on that page is the new puzzle, not used.\n\nClue sections as printed: UPPER CROSS, LOWER CROSS, LEFT CROSS, RIGHT CROSS, CENTER CROSS, CROSS A, CROSS B, CROSS C, CROSS D. Each section has its own printed numbers (the arms each restart at 1, the centre restarts at 1), so the ^Printed pairs repeat between sections; each clue was matched to its slot by the printed numbers within its section, and every match checked against the key.\n\nBars: the long middle row (row 11) is one unbroken run of 23 letters printed as three words (23-24 BLESSED, centre 3-4 CHRISTIAN, 35-36 CONCEAL) divided by heavy bars; the centre column (col 11) is one unbroken run of 23 letters printed as three words (upper 5-6 PORTION, centre 1-2 JERUSALEM, lower 41-42 REENTER), divided by heavy bars. xd cannot show bars. I numbered the grid treating those four bars as word ends (bars before r11c7 and r11c16 across, before r7c11 and r16c11 down); so A47 CHRISTIAN, A48 CONCEAL, D28 JERUSALEM and D65 REENTER have numbers that plain numbering (without bars) would not give. Without bars the row and column would each be a single 23-letter slot.\n\nWords with no printed clue: none.\n\nLayout: clue list in two columns under the grid; CROSS A starts at the foot of the left column and continues at the top of the right column. Some labels faint (Cross A 2-3, 4-5). Print shows \"1-11\" for Jokes (JESTS, Cross D), which runs 2-11.\n\nClue numbering checked with a script (work/check.py) using the bar rule above.\n\nSELF-CHECK: work/check.py over out.xd: grid 23x23, all rows equal length; 106 slots (53 across, 53 down), 106 clues, every answer matches its slot's letters and length, clue numbers match the (bar-aware) numbering, no slot without a clue; 106 ^Printed lines.\n",
+ "usage": {
+  "input": 46,
+  "output": 36426,
+  "cache_read": 2386244,
+  "cache_write": 106337
+ },
+ "dollars": 1.7376,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae9e85fe1862ae719.jsonl): every model call's usage, at list prices"
+}

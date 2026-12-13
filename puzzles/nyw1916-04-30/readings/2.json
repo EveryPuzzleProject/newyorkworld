@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:a8d17ca87526d7f10bdc6434984cb9c12fdedf356225644c009f2d34bc5ab203",
+  "s2-leaf0000": "sha256:c6c59ecffefc6f62d8350abcbae86ac4952783c3d8f9be6021feef8b95c13588"
+ },
+ "tokens": 5619250,
+ "seconds": 400.8,
+ "made": "2026-12-12T06:56:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4b7a4880fdf6bdb24f9d94340d9e39cbf89fd26c78b3c06da463cfdef9aac9ed",
+ "doubts": "sha256:b8a51b737f53f5a6fb6c3823e87cd3cfc02fd17cbfb824a1f8dd598826bd4d8d",
+ "notes": "# Notes\n\nGRID: 20x20 (across by down), counted from the puzzle figure on leaf0000: four 7-square bars (top, bottom) and side columns forming a square frame with a 6x6 central cross block, 120 words (56 across, 64 down).\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (its outline matches this figure square for square; the other grid on that page is the new puzzle).\n\n- The clue list is in two parts, \"OUTER SQUARE\" and \"INNER SQUARE\"; the central cross block has its own printed numbering (1-32), so printed pairs repeat between the parts (e.g. 1-2, 3-4, 19-20). Each clue was placed by locating its two printed numbers in the figure.\n- The figure prints \"65\" in the square at row 14, col 19 (start of KY / KNOT); the clue list calls it 55 (55-56, 55-167), and 65 is also used for PA (65-66). Printed pairs are written as the list prints them.\n- 73-174 (AL): the word runs 173-174 in the figure.\n- No byline or credit printed. No circled or shaded squares. No letters printed in the blank puzzle.\n- The key is small and worn; several letters were blurred and were settled using the crossing words and clues (listed in doubts.tsv as context).\n- Every grid word has a printed clue.\n- Numbering of A/D labels was computed with a script over the grid.\n\nSELF-CHECK: script over out.xd: 20 rows x 20 cols, all rows equal length; 120 clues for 120 slots (56 A, 64 D); every clue's number matches the grid numbering and every answer matches its slot's letters and length; no unclued slots.\n",
+ "usage": {
+  "input": 96,
+  "output": 42574,
+  "cache_read": 5453758,
+  "cache_write": 122822
+ },
+ "dollars": 2.5567,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2f859a1bce1484a4.jsonl): every model call's usage, at list prices"
+}

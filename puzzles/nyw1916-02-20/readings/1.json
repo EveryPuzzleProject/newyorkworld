@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:7a871fdb4640f4c584273a0acc63b147b42ee0f91a484ed8c287e7a38656455b",
+  "s2-leaf0000": "sha256:89be77bd617dace28baed2b87984f29629b766639bc8c477c5e17f9710cfce6e"
+ },
+ "tokens": 5752225,
+ "seconds": 432.4,
+ "made": "2026-12-12T06:55:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3051ba83fe3a2be159d4937f44c3bd32afcffd3ed0efc41e71b33b183571a7cc",
+ "doubts": "sha256:9e6538ddf0a1b31c2550c233a0169f8c4382a158b389adf77e3a5ff01676c8ee",
+ "notes": "# notes\n\nGRID: 21x21 (across by down), counted against the ruled lattice of the puzzle grid: four 5x5 corner blocks (rows 1-5 / 17-21) joined to a central diamond by chains of short words. 8 black squares in the corner blocks, 8 in the diamond's centre. Every other position of the rectangle that is not a square is `_`.\n\nNUMBER: none (no number printed in or over the grid).\n\nTitle is the heading over the grid, \"FUN'S CROSS-WORD PUZZLE\". The paragraph under it says \"A DOUBLE AUTHORSHIP lies behind this week's Cross-word Puzzle.\" but names no one, so I gave no Byline or Author.\n\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (Minneapolis Journal, Feb. 27, 1916, the page after this one). Its outline (corner blocks, diamond, black squares) matches this grid square for square. This is the only filled figure on that page; the empty grid on that page is the next week's puzzle.\n\nKey letters: the key is printed small. Some letters are hard to tell apart: a T whose crossbar merges with the cell's top border reads like I, an L reads like U next to a cell border, and G reads like C. Those cells are in doubts.tsv.\n\nPrinted labels: 83-97 (TIE) and 58-60 (WAS) have a blotted digit. 93-97 (MIKE) looks like 98-97. 135-136 is printed for \"Prefix meaning 'from, out of.'\" (EX), but the down word EX runs from 134 to 136. 144-145 is printed both for \"A preposition\" (ON, correct) and \"A conjunction\" (OR, which runs from 144 to 148).\n\nPrinted numbers 37 (r20c11) and 108 (not printed anywhere) are used by no clue. Every word in the grid has a printed clue. No letters are printed in the blank grid.\n\nThe clue list is printed in one run in two columns, ordered by first number. I numbered the clues from the grid in the modern way with a script (build.py in work/) and checked every printed pair against the squares its word runs between.\n\nSELF-CHECK: script over out.xd: 53 across slots / 53 across clues, 53 down slots / 53 down clues; every answer's length and letters match its slot; clue numbers match the grid's modern numbering; no slot without a clue.\n",
+ "usage": {
+  "input": 92,
+  "output": 46045,
+  "cache_read": 5562010,
+  "cache_write": 144078
+ },
+ "dollars": 2.7541,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a925fe6c9529a421a.jsonl): every model call's usage, at list prices"
+}

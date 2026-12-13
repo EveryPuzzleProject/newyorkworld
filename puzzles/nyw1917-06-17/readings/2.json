@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:2e6b34d3426e42b9cef61700c3aa0239a49c75691a5531fe34075edeb3e60fc5",
+  "s2-leaf0000": "sha256:2dabadc875cf7c6095a75b943d15c788c8b35a5ec30ca895f71947aaaf2b93ec"
+ },
+ "tokens": 2079011,
+ "seconds": 180.3,
+ "made": "2026-12-12T08:42:50Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b7efb415a9d18f6674d02c2ff95d314eeec99e0596fe49211afe65a7e21ee642",
+ "doubts": "sha256:5776b407d20769f26ab8b03a14d9af7450c26c2879ff337e98bd83a5067076e5",
+ "notes": "GRID: 13x13 (13 across by 13 down), counted on the puzzle figure on leaf0000 (printed squares numbered 1-92; black squares form a diagonal lattice; no centre panel).\nNUMBER: none\nKey used: s2-leaf0000.jpg: June 17. (one of three keys under \"Cross-Word Puzzle Solutions\"; its outline and black squares match this figure square for square, and its words fit the clues, e.g. 1-6 PASTOR, 7-12 MALLET.)\n- Page heading over the puzzle: \"FUN'S CROSS-WORD PUZZLE--CAN YOU SOLVE IT?\" ; the last character and the right ends of some clue lines are cut off at the scan's right edge (title end, \"auth[or]\", 39-50 \"wate[r.]\", 77-85 \"point of t[he]\", 79-88 \"Protesta[nt]\").\n- Clues are printed as one HORIZONTAL list and a VERTICAL list that continues into the second column.\n- Printed label oddities: \"0-28\" (word runs 10-28), \"12-14\" (word runs 12-44), \"3?-61\" (second digit blotted; 35-61), \"74 75\" printed with a space (written 74-75).\n- No circled or shaded squares; no letters printed in the blank figure; no words without a printed clue (single unchecked squares are not words).\n- Numbering of A/D labels computed by script from the grid (modern numbering) and each printed pair checked against the figure's start/end squares; only 12-14 failed (end square is 44).\nSELF-CHECK: script over out.xd: 32/32 across and 32/32 down clues match slots, all answer lengths and letters match the grid, clue numbers match modern numbering, no unclued slots.\n",
+ "usage": {
+  "input": 42,
+  "output": 19573,
+  "cache_read": 1975927,
+  "cache_write": 83469
+ },
+ "dollars": 1.2042,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a9b106c59e6abc922.jsonl): every model call's usage, at list prices"
+}

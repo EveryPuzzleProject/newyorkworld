@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:09cb0b3456a1369c1a496d2c918f8b0b1a3108bdb0dc2b943b901064b7e43020",
+  "s2-leaf0000": "sha256:377ccad13e7b034e750a76d61bcb07de5d94caed682c6e558868ddcf5823e311"
+ },
+ "tokens": 2679727,
+ "seconds": 225.7,
+ "made": "2026-12-12T08:43:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
+ "doubts": "sha256:9900093da11fc6deaa50057c90e4e3635cc025974d07d028029c062e55a2a843",
+ "notes": "GRID: 18x18 (across by down), counted on the puzzle grid on leaf0000 (Boston Sunday Globe, Oct 14 1917, \"CROSS-WORD PUZZLE\", printed numbers 1-160).\nNUMBER: none (no number printed in or over the grid; the central panel is plain black).\nKey used: s2-leaf0000.jpg: SOLUTION TO CROSS-WORD PUZZLE OF OCT 14 (outline matches: 18x18 with black central band, white frame, 4x4 inner square; not the \"ANSWER TO LAST WEEK'S\" figure below it, which is a different shape).\n\n- Central panel rows 6-13, cols 6-13: a thick black band, then a white frame, then a separate 4x4 \"INNER SQUARE\" (rows 8-11, cols 8-11, printed numbers 149-160) with its own clue list. Band and frame are written as `_`; the inner square's words are numbered with the main grid (A44, A51, A55, A59, D44-D47). Listed as a `shape` doubt (two diagrams in one).\n- Clues are in one list per direction headed HORIZONTAL / VERTICAL plus INNER SQUARE; all printed with number pairs, kept as ^Printed lines.\n- No byline printed. No circled or shaded squares. No starter letters in the blank grid.\n- Every slot has a printed clue; no unclued words.\n- Key is small and worn: r2c12, r3c11, r14c7 blotted (filled from crossings, listed as context doubts); r3c10 and r8c1 faint.\n- Printed label \"4-34\" (To eat dinner) has a broken last digit.\n- Modern numbering computed with a script (work/num.py) and each printed pair matched to the slot between those printed squares (work/build.py); all 120 printed pairs matched a slot exactly.\n\nSELF-CHECK: script over out.xd: all 120 answers match their slot letters and lengths; clue numbers match the grid's numbering; 60 across clues for 60 across slots, 60 down clues for 60 down slots.\n",
+ "usage": {
+  "input": 52,
+  "output": 24687,
+  "cache_read": 2564155,
+  "cache_write": 90833
+ },
+ "dollars": 1.4609,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aad21590e87c535f3.jsonl): every model call's usage, at list prices"
+}

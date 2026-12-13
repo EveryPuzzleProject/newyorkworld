@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:27508db9cfe7df8b35a14ef3809a162ccbbd8ccb59753e65f568a83da6f87ed1",
+  "s2-leaf0000": "sha256:09a6c63bbe063b002a09d1f2996b91ae92c4bc4cce0ae6930a58c6803f6222fc"
+ },
+ "tokens": 2719229,
+ "seconds": 161.8,
+ "made": "2026-12-12T08:42:44Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c55d3eb7564806f9e0d93a5d90fd408831d50a06ce7a04b380d76dda7981775e",
+ "doubts": "sha256:cae07c798c7dff97416bf369f44df047f519e9c8a8eb0756cd749f4e50f59483",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0000: 15 squares across, 15 down; full rectangle, black squares only, no _ positions).\nNUMBER: none\nSource page: The Boston Sunday Globe, May 6, 1917, p. 68 (reprint), headed \"CROSS-WORD PUZZLE\"; no credit line printed.\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Puzzle.\" (Boston Sunday Globe, May 13, 1917). Its black-square pattern matches this puzzle's grid square for square, and every printed number pair lands on a word of that pattern. (The \"SOLUTION OF LAST WEEK'S PUZZLE\" on leaf0000 is another puzzle's key; s2-leaf0000's new puzzle is also not this one.)\nSpecial squares: none. No letters printed in the blank grid.\nWords with no printed clue: 90-102 down (FOR, r13c3-r15c3) has no clue in the Vertical list.\nKey oddity: r12c2 prints L, giving across HL (\"A pronoun.\") and down LIL (\"To recline.\"); likely a key misprint for E (HE / LIE). Written as printed.\nPrinted label misprints: 72-78 (word runs 72-73), 19-18 (word runs 19-89). Label 2-14 is partly blotted.\nClue 92-93 prints \"grass\" (smalt is a glass): written as printed.\nModern numbering computed with a script from the grid; the printed numbers in the grid were mapped to cells and each printed pair checked against the slot's end squares.\nSELF-CHECK: script over out.xd: 40 across slots / 40 across clues, 40 down slots / 39 down clues (missing D59 FOR has no printed clue); every answer equals its slot's letters and length; clue numbers match the grid's modern numbering; all printed pairs match slot ends except the two noted misprints.\n",
+ "usage": {
+  "input": 56,
+  "output": 17296,
+  "cache_read": 2620965,
+  "cache_write": 80912
+ },
+ "dollars": 1.2749,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a411d2d958787ed24.jsonl): every model call's usage, at list prices"
+}

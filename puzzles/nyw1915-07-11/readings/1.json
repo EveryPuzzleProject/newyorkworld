@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:25b2608a17e717cb7cce542a21b326893bd62d594b3ddbaef9ae068b5bf80fab",
+  "s2-leaf0000": "sha256:96db8e27a677da6071169c12f749b48a9d149fe7444672a542c2f668af37238e"
+ },
+ "tokens": 1577019,
+ "seconds": 199.4,
+ "made": "2026-12-12T04:38:57Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:adb6959f64de1b3c3a5911efa6dc663a3a888bfe1f5c57e7fd455da9efd30e8e",
+ "doubts": "sha256:e84ceaf5c8fa255b5e9f6a1c9b92dd67c849f47f4c14232ea023c782cbc3c3b4",
+ "notes": "GRID: 23x23 (diamond; 1 square in rows 1 and 23, 23 squares in row 12; positions outside the diamond are `_`).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (the diamond at lower left; its outline and black squares match this puzzle's grid square for square, and its words fit the printed number pairs). The other figure on that page (FUN'S CROSS-WORD PUZZLE, Maltese cross) is the next week's new puzzle, not used.\nPage: Minneapolis Journal, Sunday, July 11, 1915, \"FUN and PUZZLES\" page; title hand-lettered \"CROSS-WORD PUZZLE\" beside the grid. No byline. The clue list has an unlabelled outer section and a section headed \"CENTRE.\" (clues 77-78 onward); the heading is not transcribed.\nSpecial squares: none. No letters printed in the blank puzzle. Every word has a printed clue (114 clues, 114 slots).\nPrinted-pair check: mapping each printed number to the end squares of its words gives one square per number for all 124 numbers except two clues: \"10-12\" (MEAT runs 11-12) and \"20-30\" (NERO runs 20-31); both listed as misprint? doubts.\nModern numbering checked with a script (work/grid.py, work/build.py).\nSELF-CHECK: script over out.xd: all 114 answers match their slot lengths and grid letters; A/D numbers match the modern numbering of the grid; 57 across + 57 down clues = 57 + 57 slots. OK.\n",
+ "usage": {
+  "input": 32,
+  "output": 23088,
+  "cache_read": 1467513,
+  "cache_write": 86386
+ },
+ "dollars": 1.1873,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5b82050c2c7ebff7.jsonl): every model call's usage, at list prices"
+}

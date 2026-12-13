@@ -1,0 +1,504 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-10-08",
+ "publication": "nyw",
+ "issue": "1916-10-08",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-10-08",
+   "scan": "minneapolis-journal-1916-10-08",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_10_08_30.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-10-08",
+   "page": "30",
+   "url": "https://www.newspapers.com/image/810895721/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_10_08_30.jpg is World No. 147 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in shreveport-times 1916-10-22, tacoma-daily-ledger 1916-10-22, los-angeles-tribune 1916-10-29"
+  },
+  {
+   "source": "folder:shreveport-times-1916-10-29",
+   "scan": "shreveport-times-1916-10-29",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Times_1916_10_29_Page_85.jpg",
+   "paper": "shreveport-times",
+   "date": "1916-10-29",
+   "page": "85",
+   "url": "https://www.newspapers.com/image/217736989/",
+   "how": "the printed pointer: The_Times_1916_10_29_Page_85.jpg, shreveport-times 1916-10-29, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; irregular grid about 23 wide, top-lef”), the next Sunday after The_Times_1916_10_22_Page_31.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 147,
+  "date_inferred": "1916-10-08",
+  "number_printed": "",
+  "heading": "Cross Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular large, ~22 wide, numbers to ~148, black blocks",
+  "copies": [
+   "The_Minneapolis_Journal_1916_10_08_30.jpg",
+   "The_Times_1916_10_22_Page_31.jpg",
+   "The_Tacoma_Daily_Ledger_1916_10_22_40.jpg",
+   "Morning_Tribune_1916_10_29_68.jpg"
+  ],
+  "solution": "The_Times_1916_10_29_Page_85.jpg",
+  "solution_how": "the printed pointer: The_Times_1916_10_29_Page_85.jpg, shreveport-times 1916-10-29, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; irregular grid about 23 wide, top-lef”), the next Sunday after The_Times_1916_10_22_Page_31.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 147: grid The_Minneapolis_Journal_1916_10_08_30.jpg, key The_Times_1916_10_29_Page_85.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:36Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:37Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:58:17Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "575 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:58:20Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 65, loose 35, page only 6; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:58:20Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:58:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 12 clue(s): A29, A29^Printed, A30, A30^Printed, A48, A48^Printed, A50, A50^Printed, A90, A90^Printed, D40, D40^Printed",
+   "clue:A27^Printed: reading 1 proposes '17-9' be corrected to '17-19' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A48: reading 1 proposes 'proposition.' be corrected to 'preposition.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D56^Printed: reading 2 proposes '88-100' be corrected to '88-109' (other: '0', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A11",
+   "clue:D4^Printed",
+   "clue:D78^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A27^Printed",
+    "printed": "17-9",
+    "meant": "17-19",
+    "by": "reading 1",
+    "why": "misprint? word runs between squares 17 and 19; a digit seems dropped",
+    "class": "other: '1'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A48",
+    "printed": "proposition.",
+    "meant": "preposition.",
+    "by": "reading 1",
+    "why": "misprint? answer UNTO is a preposition; letters blurred",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D56^Printed",
+    "printed": "88-100",
+    "meant": "88-109",
+    "by": "reading 2",
+    "why": "misprint? HYDRA runs from 88 to 109, not 100; last digit could be a worn 9",
+    "class": "other: '0', other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A27^Printed",
+    "reading": 1,
+    "where": "A27^Printed",
+    "wrote": "17-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "17-19",
+    "why": "misprint? word runs between squares 17 and 19; a digit seems dropped"
+   },
+   {
+    "value": "clue:D56^Printed",
+    "reading": 1,
+    "where": "D56^Printed",
+    "wrote": "88-100",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "88-109",
+    "why": "last digit blurred, 0 or 9; word runs between squares 88 and 109"
+   },
+   {
+    "value": "clue:A48",
+    "reading": 1,
+    "where": "A48",
+    "wrote": "A proposition.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A preposition.",
+    "why": "misprint? answer UNTO is a preposition; letters blurred"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "Smell.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Smel.",
+    "why": "ll partly blotted"
+   },
+   {
+    "value": "clue:D2",
+    "reading": 1,
+    "where": "D2",
+    "wrote": "A mental image.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "mental partly blotted"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 1,
+    "where": "D17",
+    "wrote": "A groove.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "g faint"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "An opening.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "reading": 2,
+    "where": "A27^Printed",
+    "wrote": "17-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "17-19",
+    "why": "misprint? word runs between squares 17 and 19; print shows only \"17 9\""
+   },
+   {
+    "value": "clue:D56^Printed",
+    "reading": 2,
+    "where": "D56^Printed",
+    "wrote": "88-100",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "88-109",
+    "why": "misprint? HYDRA runs from 88 to 109, not 100; last digit could be a worn 9"
+   },
+   {
+    "value": "clue:D78^Printed",
+    "reading": 2,
+    "where": "D78^Printed",
+    "wrote": "119-122",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "110-122",
+    "why": "worn digit: middle figure reads like 0 or 9; word starts at square 119"
+   },
+   {
+    "value": "clue:A48",
+    "reading": 2,
+    "where": "A48",
+    "wrote": "A proposition.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A preposition.",
+    "why": "misprint? answer UNTO is a preposition; letters after \"pr\" worn"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "Smell.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "worn type: \"Sme.l.\" with the second l broken"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "An opening.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "worn type: p of \"opening\" prints like o"
+   },
+   {
+    "value": "clue:D17",
+    "reading": 2,
+    "where": "D17",
+    "wrote": "A groove.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "worn type: g of \"groove\" faint"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "13-15",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "18-15",
+    "why": "3 and 8 look alike in this worn type"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A29",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A29^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A50",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A50^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A90",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A90^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D40",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D40^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27^Printed",
+    "why": "reading 1 proposes '17-9' be corrected to '17-19' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A48",
+    "why": "reading 1 proposes 'proposition.' be corrected to 'preposition.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D56^Printed",
+    "why": "reading 2 proposes '88-100' be corrected to '88-109' (other: '0', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c7": 5,
+   "r1c13": 6,
+   "r1c16": 7,
+   "r1c17": 8,
+   "r1c18": 9,
+   "r1c19": 10,
+   "r2c1": 11,
+   "r2c10": 12,
+   "r2c16": 13,
+   "r3c1": 14,
+   "r3c7": 15,
+   "r3c8": 16,
+   "r3c9": 17,
+   "r3c11": 18,
+   "r3c12": 19,
+   "r3c16": 20,
+   "r4c1": 21,
+   "r4c5": 22,
+   "r4c6": 23,
+   "r4c8": 24,
+   "r4c14": 25,
+   "r4c15": 26,
+   "r5c4": 27,
+   "r5c7": 28,
+   "r5c9": 29,
+   "r5c13": 30,
+   "r6c4": 31,
+   "r6c8": 32,
+   "r6c12": 33,
+   "r7c1": 34,
+   "r7c3": 35,
+   "r7c5": 36,
+   "r7c11": 37,
+   "r7c17": 38,
+   "r8c3": 39,
+   "r8c4": 40,
+   "r8c6": 41,
+   "r8c10": 42,
+   "r8c12": 43,
+   "r8c16": 44,
+   "r9c3": 45,
+   "r9c5": 46,
+   "r9c15": 47,
+   "r10c2": 48,
+   "r10c8": 49,
+   "r10c15": 50,
+   "r11c3": 51,
+   "r11c7": 52,
+   "r11c13": 53,
+   "r11c15": 54,
+   "r12c3": 55,
+   "r12c6": 56,
+   "r12c8": 57,
+   "r12c12": 58,
+   "r12c14": 59,
+   "r12c16": 60,
+   "r13c1": 61,
+   "r13c5": 62,
+   "r13c11": 63,
+   "r13c15": 64,
+   "r13c17": 65,
+   "r13c19": 66,
+   "r14c4": 67,
+   "r14c12": 68,
+   "r14c16": 69,
+   "r15c4": 70,
+   "r15c9": 71,
+   "r15c10": 72,
+   "r15c11": 73,
+   "r15c13": 74,
+   "r16c1": 75,
+   "r16c2": 76,
+   "r16c3": 77,
+   "r16c8": 78,
+   "r16c12": 79,
+   "r16c14": 80,
+   "r16c17": 81,
+   "r16c18": 82,
+   "r17c1": 83,
+   "r17c7": 84,
+   "r17c13": 85,
+   "r17c16": 86,
+   "r18c1": 87,
+   "r18c16": 88,
+   "r19c1": 89,
+   "r19c13": 90
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:3e41d6fd6a8e947aa36e1383a6040f458d2284a2e6c5b2165177eee0c7cf3aa6",
+  "inputs": {
+   "readings/1.xd": "sha256:b9d29beefdea963826b04a42491ca95db649c112eab94d0e6dde3884e24c662e",
+   "readings/1.doubts.tsv": "sha256:b6fc16d13b5f02d930b1f5083d810680906a8dd0f63bb69c243662673d26c2d5",
+   "readings/2.xd": "sha256:b9d29beefdea963826b04a42491ca95db649c112eab94d0e6dde3884e24c662e",
+   "readings/2.doubts.tsv": "sha256:1ffc301f7aace85e2acbecd5507f99c22303e09f2442ab1cd95ac876cc8547cb",
+   "compare.json": "sha256:426792f90458d73124ae09270e274348e8addddbadd06a5bcca23eddabacc65d",
+   "trace.json": "sha256:e63328e0508970b23c05d8fbb17f780fa710eb1ca2f724efc11a2ed8ffece022",
+   "checks.json": "sha256:98ad53acf4a60073ee58b50356fc22805af1ed9b830ad5cfd4f9764c8d4fa9b1",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

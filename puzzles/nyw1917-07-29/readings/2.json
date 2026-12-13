@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:6aba60c130547405920aad33bb491b499681fa548a9b060b8acbfe8ba30ccac1",
+  "s2-leaf0000": "sha256:d934c322b54519202fa77bfaf09886756c90efa79c599db0055c051743960b5f"
+ },
+ "tokens": 1262287,
+ "seconds": 108.7,
+ "made": "2026-12-12T08:42:56Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a168f8d9273fd686fb9d9320b3b1639d4263efebda8f8b2ea2339b7f9d716e09",
+ "doubts": "sha256:76f6f3dfc64f8e5d7a998d2dfd5ff1bc99c26f0625f1cadeb0513810a68cafb9",
+ "notes": "GRID: 15x15 (diamond outline; counted 15 columns by 15 rows on leaf0000)\nNUMBER: none\nSource: Boston Globe reprint, July 29, 1917, p. 38 (leaf0000); heading \"CROSS-WORD PUZZLE\". No credit line printed.\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST CROSS-WORD PUZZLE (Boston Globe, Aug. 5, 1917, p. 34, right column). Its outline and black squares match this puzzle's grid square for square; the other filled figure on leaf0000 belongs to an earlier puzzle, and the large figure on s2 is the next week's new puzzle.\nSpecial squares: none. No letters printed in the blank puzzle.\nUnclued words: none. Two single-letter positions (r1c8 O, r15c8 A) are in across words only.\nLayout: clues printed in one HORIZONTAL and one VERTICAL list by number pairs; the vertical list continues in the right column. \"48-72\" is printed with a dash after the pair (\"48-72--A chum.\"); the dash is dropped.\nKey: the T at r10c14 (AT / IT) is partly smudged.\nModern numbering computed by a script from the grid; each printed pair mapped to its squares and checked to run exactly between word ends.\nSELF-CHECK: all 64 answers match slot lengths (every printed pair spans a full word); clue numbers match the grid's modern numbering; 32 across + 32 down clues = 64 slots, none unclued; no ? and no [unreadable].\n",
+ "usage": {
+  "input": 28,
+  "output": 12158,
+  "cache_read": 1181805,
+  "cache_write": 68296
+ },
+ "dollars": 0.8211,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a08f448250acbf8ab.jsonl): every model call's usage, at list prices"
+}

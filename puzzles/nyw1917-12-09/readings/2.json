@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:3d77a2dd4d22e224059ab13539adf96cb211ff18f5b0c04592a022137df4b364",
+  "s2-leaf0000": "sha256:9d368a66825fc198eba1cb03c417ed0e8d1dd89607f5ca782583913694edb1e8"
+ },
+ "tokens": 3298964,
+ "seconds": 263.0,
+ "made": "2026-12-12T08:43:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
+ "doubts": "sha256:69ef7d6930c14f9c0bb6aa640bcc6b65b972997b6f7e115a9bf2348161b46652",
+ "notes": "# Notes\n\nGRID: 20x20 (across by down). Outline: rows 1-2 and 19-20 have two 7-square blocks (cols 1-7 and 14-20), cols 8-13 outside (`_`); rows 3-7 and 14-18 full width; rows 8-13 run cols 3-18 only.\nNUMBER: none\n\nSource: Boston Globe, Dec 9 1917, p. 47 (leaf0000), \"CROSS-WORD PUZZLE\"; no byline printed.\nKey used: s2-leaf0000.jpg: CROSS-WORD PUZZLE (Globe, Dec 16 1917, p. 51; the filled figure beside the new puzzle). Its outline and black squares match this grid exactly. The other small filled figure on leaf0000 (\"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\") is a different puzzle's key and was not used.\n\nLabels: printed square-pair labels in one HORIZONTAL and one VERTICAL list; written as ^Printed lines. Modern numbers computed with a script over my grid.\n\nWord with no printed clue: D14 TOP (col 2, rows 3-5; printed squares 16 and 38): the vertical list has no 16-38 clue.\n\nPrinted grid oddities (not in out.xd values): the square that should be 105 (row 12, col 16) is printed \"108\"; the clue labels 104-106 and 105-129 use 105. Row 7 col 9 seems printed \"62\" (a second 62); no clue uses that square's number.\n\nKey: very small type (about 18 px per square at full scan). N is drawn like a lower-case n, close to R (r3c4 GIN, r4c8 LIEN). r4c11 looks K-like but NH / HAM fits; listed as context. Key prints ENOS for D76 \"Comes in Winter\" (SNOW expected): written as printed. D34 KO (\"officer commanding\") written as printed.\n\nMisprints written as printed: \"compasss\" (A98), \"beastts\" (A103), \"Englishh\" (D107). A stray slash mark after \"Abbreviation\" in A101 ignored. Line-end hyphens removed in D34 (\"command-ing\") and D107 (\"leg-islator\").\n\nSELF-CHECK: script over out.xd: 20 rows of 20; every answer equals its slot's letters (lengths match); clue numbers match the grid numbering; across 70 clues / 70 slots; down 65 clues / 66 slots (the one extra slot is unclued D14 TOP).\n",
+ "usage": {
+  "input": 60,
+  "output": 28092,
+  "cache_read": 3167455,
+  "cache_write": 103357
+ },
+ "dollars": 1.7124,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2fed2323edb6ad9c.jsonl): every model call's usage, at list prices"
+}

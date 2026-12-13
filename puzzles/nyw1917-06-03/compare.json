@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:44:36Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:7d44753ca1ea649689bebcf28c09e24578071795ad8e01d6c05e71e34bd6e123",
+  "readings/2.xd": "sha256:2448a6434beb0997c5b6fba7ec4c4260aa6d4735d86ce341a8467c8adf0472a0"
+ },
+ "counts": {
+  "values": 375,
+  "agreed": 374,
+  "differ": 1,
+  "agreement": 0.9973,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 148,
+    "agreed": 147
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D59",
+   "kind": "clue",
+   "values": {
+    "1": "Snort name for mother.",
+    "2": "Short name for mother."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  }
+ ]
+}

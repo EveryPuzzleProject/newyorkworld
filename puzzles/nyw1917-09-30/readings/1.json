@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9c9e72c0b555290659ed5ee0a703e7442610f2fd2b756267e1e90e29fcade485",
+  "s2-leaf0000": "sha256:e4911850bd5fb8f0a41a58fd98e770adfed567d0c1b5b6d6695b6b389c800acb"
+ },
+ "tokens": 2930259,
+ "seconds": 201.8,
+ "made": "2026-12-12T08:43:06Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:87dd92713fe0d463c5b240544836f7f49c688457382520306236120da0688434",
+ "doubts": "sha256:9936db2f2a57bb4a8ff4a41c8b494f888e77c408876205607f19191e45bfaf55",
+ "notes": "GRID: 21x21 (21 across by 21 down), counted from the ruled lines of the puzzle grid on leaf0000; full rectangle, no `_` squares.\nNUMBER: none\nKey used: s2-leaf0000.jpg: ANSWER TO LAST CROSS-WORD PUZZLE (21x21 filled figure; its black-square pattern matches this puzzle's grid square for square, and every answer fits its clue).\n\n- Title is the heading \"CROSS-WORD PUZZLE\" over the grid (Boston Sunday Globe, Sept. 30, 1917, p. 53). No byline or credit line printed.\n- Clue list is one list of square pairs (World style); printed pairs 1-2 ... 151-152 are the across words in order, the rest are downs. Modern A/D numbers computed by script; the numbering was checked with a script.\n- Printed pair misprints: \"134-136 Otherwise.\" (ELSE is 135-136); \"12-14 On forks.\" (TINES is 12-41).\n- Clue misprints written as printed: D35 \"Entire.\" for LURE (likely \"Entice\"); A34 \"caly\" (calyx).\n- Answer key is small (about 16 px a square at full scan); two letters were faint: r12c8 (E vs F) and r21c1 (W, damaged corner).\n- D26 clue end is broken in the print (\"goo\" + trace).\n- No circled or shaded squares. No grid words without clues.\nSELF-CHECK: script over out.xd: 76 across + 76 down clues = 152 slots (76 across, 76 down); every answer equals its slot's letters and length; modern clue numbers match the grid's numbering; ok.\n",
+ "usage": {
+  "input": 58,
+  "output": 20940,
+  "cache_read": 2817612,
+  "cache_write": 91649
+ },
+ "dollars": 1.4408,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6f75590272c10709.jsonl): every model call's usage, at list prices"
+}

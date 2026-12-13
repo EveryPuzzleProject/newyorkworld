@@ -1,0 +1,96 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T17:55:30Z",
+ "inputs": {
+  "readings/3.xd": "sha256:41d5a6efb47fb02ab2df21ce35694c2468ef57908de79271e756556e64d08882",
+  "readings/4.xd": "sha256:41d5a6efb47fb02ab2df21ce35694c2468ef57908de79271e756556e64d08882",
+  "compare.json": "sha256:021c4bab30d6d4038d4fe615bd27f529b8c282f90cd07f73eabfb85ae7dcbdbd",
+  "calls.jsonl": "sha256:58240daa8bab3c5ad648fa2ab468d2ef08c04ec934946cd1b375dc26b698e871",
+  "puzzle.json#pages": "sha256:c726fd4d6e7a959a893eef2e59f763ad723d452b78ccf6cdf37fc25d70602c70",
+  "trace.json": "sha256:e54a76230949bd170d29c15be14414ee65bc49d0c93207cbd949ed21c41eb2fd"
+ },
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "14x14"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "80 clues for 80 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 80 clues for 80 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Abbreviation of a man's name.” at A41, A47"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "3": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Abbreviation of a man's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "4": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Abbreviation of a man's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

@@ -1,0 +1,440 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-05-28",
+ "publication": "nyw",
+ "issue": "1916-05-28",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-05-28",
+   "scan": "minneapolis-journal-1916-05-28",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_05_28_64.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-05-28",
+   "page": "64",
+   "url": "https://www.newspapers.com/image/810988447/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_05_28_64.jpg is World No. 128 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; same first clue as boston-globe 1918-11-10 (automatic))"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-06-04",
+   "scan": "minneapolis-journal-1916-06-04",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_06_04_42.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-06-04",
+   "page": "42",
+   "url": "https://www.newspapers.com/image/810989879/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_06_04_42.jpg, minneapolis-journal 1916-06-04, carries a solution box (printings.tsv solution_label “'SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.' filled grid: four small pinwheel-sh”), the next Sunday after The_Minneapolis_Journal_1916_05_28_64.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 128,
+  "date_inferred": "1916-05-28",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "by a wily contributor (in intro)",
+  "copyright_line": "",
+  "shape": "irregular: four separate stepped pieces (two grids across, two below), numbers ~1-107, some printed upside down; photo has a stain",
+  "copies": [
+   "The_Minneapolis_Journal_1916_05_28_64.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_06_04_42.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_06_04_42.jpg, minneapolis-journal 1916-06-04, carries a solution box (printings.tsv solution_label “'SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.' filled grid: four small pinwheel-sh”), the next Sunday after The_Minneapolis_Journal_1916_05_28_64.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 128: grid The_Minneapolis_Journal_1916_05_28_64.jpg, key The_Minneapolis_Journal_1916_06_04_42.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:16Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:16Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:29Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "369 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:31Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 57, loose 12, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:31Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is four separate 7x7 blocks with a gap of about one square between them; written with an all-_ row 8 and column 8 between blocks; grid printed upside down on the page; reading 2: figure is four separate blocks (pinwheel) with one empty row and column between them; written as one 15x15 with row 8 and column 8 as _",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: figure is four separate 7x7 blocks with a gap of about one square between them; written with an all-_ row 8 and column 8 between blocks; grid printed upside down on the page; reading 2: figure is four separate blocks (pinwheel) with one empty row and column between them; written as one 15x15 with row 8 and column 8 as _"
+  ],
+  "waits": [
+   "clue:A13: the readings differ (not adjudicated)",
+   "clue:A33: the readings differ (not adjudicated)",
+   "check no-text-twice: text twice: “A note of the musical scale.”",
+   "no box on the page for 6 clue(s): D1, D1^Printed, D20, D20^Printed, D42, D42^Printed",
+   "clue:D23^Printed: reading 1 proposes '17-21' be corrected to '17-24' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A62"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D23^Printed",
+    "printed": "17-21",
+    "meant": "17-24",
+    "by": "reading 1",
+    "why": "misprint? word ADO runs between squares 17 and 24; last digit reads as 1",
+    "class": "other: '1', other: '4'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A13",
+   "clue:A33"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "four blocks in one 15x15 rectangle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "figure is four separate 7x7 blocks with a gap of about one square between them; written with an all-_ row 8 and column 8 between blocks; grid printed upside down on the page"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "Every Texan remembers it.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Every Texan remeimbers it.",
+    "why": "broken type: the second m of remembers looks like \"im\""
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 1,
+    "where": "A31^Printed",
+    "wrote": "20-26",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "20-20",
+    "why": "second number blotted, reads like 20 or 26"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 1,
+    "where": "D23^Printed",
+    "wrote": "17-21",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "17-24",
+    "why": "misprint? word ADO runs between squares 17 and 24; last digit reads as 1"
+   },
+   {
+    "value": "clue:D23",
+    "reading": 1,
+    "where": "D23",
+    "wrote": "Fuss bustle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fuss, bustle.",
+    "why": "no comma visible but a wide space between the words"
+   },
+   {
+    "value": "clue:A33",
+    "reading": 1,
+    "where": "A33",
+    "wrote": "A vehicle,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A vehicle.",
+    "why": "final mark looks like a comma"
+   },
+   {
+    "value": "clue:A57",
+    "reading": 1,
+    "where": "A57",
+    "wrote": "A jot or particle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A lot or particle.",
+    "why": "first letter of jot faint, looks like j"
+   },
+   {
+    "value": "clue:A62",
+    "reading": 1,
+    "where": "A62",
+    "wrote": "A statement of belief.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A statem nt of belief.",
+    "why": "second e of statement not printed (gap in type)"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 1,
+    "where": "D27^Printed",
+    "wrote": "33-37",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "38-37",
+    "why": "first number smudged, 3 or 8"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 2,
+    "where": "A13",
+    "wrote": "A collection of teuts.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A collection of tents.",
+    "why": "misprint? the letter reads as u (broken n?); tents makes sense"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "17-21",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "17-24",
+    "why": "misprint? ADO runs from square 17 to square 24; last digit faint, reads 1"
+   },
+   {
+    "value": "clue:D23",
+    "reading": 2,
+    "where": "D23",
+    "wrote": "Fuss bustle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fuss, bustle.",
+    "why": "no comma visible between the words"
+   },
+   {
+    "value": "clue:D27^Printed",
+    "reading": 2,
+    "where": "D27^Printed",
+    "wrote": "33-37",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "38-37",
+    "why": "first number blotted; FEE runs 33 to 37"
+   },
+   {
+    "value": "clue:A57",
+    "reading": 2,
+    "where": "A57",
+    "wrote": "A jot or particle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A lot or particle.",
+    "why": "j/l unclear, faint type"
+   },
+   {
+    "value": "clue:A62",
+    "reading": 2,
+    "where": "A62",
+    "wrote": "A statement of belief.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A statem nt of belief.",
+    "why": "one letter of statement not printed/blotted"
+   },
+   {
+    "value": "clue:A5",
+    "reading": 2,
+    "where": "A5",
+    "wrote": "A stinging pain.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "stray quote-like mark after A, taken as a speck"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "four blocks",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "figure is four separate blocks (pinwheel) with one empty row and column between them; written as one 15x15 with row 8 and column 8 as _"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A13",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A33",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D1",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D42^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "why": "reading 1 proposes '17-21' be corrected to '17-24' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c10": 5,
+   "r1c11": 6,
+   "r1c12": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r2c1": 10,
+   "r2c11": 11,
+   "r2c15": 12,
+   "r3c1": 13,
+   "r3c7": 14,
+   "r3c9": 15,
+   "r3c12": 16,
+   "r4c1": 17,
+   "r4c6": 18,
+   "r4c9": 19,
+   "r4c10": 20,
+   "r4c13": 21,
+   "r5c1": 22,
+   "r5c4": 23,
+   "r5c5": 24,
+   "r5c9": 25,
+   "r5c11": 26,
+   "r5c12": 27,
+   "r5c14": 28,
+   "r6c4": 29,
+   "r6c9": 30,
+   "r7c3": 31,
+   "r7c10": 32,
+   "r9c3": 33,
+   "r9c4": 34,
+   "r9c5": 35,
+   "r9c6": 36,
+   "r9c10": 37,
+   "r9c11": 38,
+   "r9c12": 39,
+   "r10c1": 40,
+   "r10c4": 41,
+   "r10c7": 42,
+   "r10c9": 43,
+   "r10c15": 44,
+   "r11c1": 45,
+   "r11c2": 46,
+   "r11c4": 47,
+   "r11c9": 48,
+   "r11c14": 49,
+   "r12c1": 50,
+   "r12c3": 51,
+   "r12c6": 52,
+   "r12c9": 53,
+   "r12c13": 54,
+   "r13c1": 55,
+   "r13c4": 56,
+   "r13c12": 57,
+   "r14c1": 58,
+   "r14c5": 59,
+   "r14c11": 60,
+   "r15c2": 61,
+   "r15c10": 62
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:a703c18b933ac519e34ada1d92df6868b7de345f2ad42b10ac2334c974b91389",
+  "inputs": {
+   "readings/1.xd": "sha256:c4086c67b3c92144d68295f8eb881561d5057b12ba3da1505e8a89fce6501ca1",
+   "readings/1.doubts.tsv": "sha256:8ceb3b03733aa113b487cbcdb9ce58d863a379d6352592eda0a8cb3ef4ec4a27",
+   "readings/2.xd": "sha256:fb25a079aebebf50c99c12eeb1e06573129530fbaf4404275d6958f3447e08e4",
+   "readings/2.doubts.tsv": "sha256:f50aba48cf6edc77b9ea2b35365d7edad8c14cec9aefcdc933ce2d2612a59562",
+   "compare.json": "sha256:947ab8a4c79bafb86f2c3ea49042cccb4e83717958046970e3282a31bbfa1945",
+   "trace.json": "sha256:faae821d1d33e8689a3deb5ff312d4810f3ee5c94043ede1d69cba062eb6b9d5",
+   "checks.json": "sha256:fa4aa3f0f4aad2f7d320297f030dd3c6a3ec77df1b267f8b0b53aedc41ed5fee",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:43eb8524243a4e9559baa3df0d5bf9d622435fc851ba9c4092dd46dfd6326a05",
+  "s2-leaf0000": "sha256:6aba60c130547405920aad33bb491b499681fa548a9b060b8acbfe8ba30ccac1"
+ },
+ "tokens": 4217740,
+ "seconds": 228.8,
+ "made": "2026-12-12T08:42:55Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b5571afd1d17116db6dcffbeb4267e1af4e373c2573e0c472fb664bee0777dc8",
+ "doubts": "sha256:a323d8d85d6933056b1476912385c494344711d0aa0b594ed451bfcd5bde7588",
+ "notes": "GRID: 15x15 (counted on leaf0000: 15 squares across, 15 down; a lattice of diagonal black bands)\nNUMBER: none\nSource page: Boston Sunday Globe, July 22, 1917, p. 37 (puzzle headed \"CROSS-WORD PUZZLE\"; no byline printed).\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST CROSS-WORD PUZZLE (Boston Sunday Globe July 29, 1917, p. 38; the filled figure under that heading, right column; its outline and black squares match this grid exactly. The other grid on that page, at the top, is the new puzzle.)\nClue lists printed as HORIZONTAL / VERTICAL with square-pair labels; output in modern numbering order, printed pair on ^Printed lines.\nKey problems: r5c7 printed F (ALEF / GLEF; clues want ALEE / GLEE) - written as printed. r6c10 worn (stem + top hook) - written L from clues (LEES/KEEL), guess. r5c15 prints as \"II\" - written T (ERGOT).\nSquares with no across word (r1c8, r5c1, r5c15, r7c8, r9c8, r11c1, r11c15, r15c8) all belong to down words; every word of 2+ letters has a printed clue.\nPrinted labels are worn in places (left edge of the across list); several written from the grid's printed numbers, listed in doubts. \"21-34\" for Apt (PAT, squares 31-34) looks like a misprint.\nNumbering checked with a script (work/g.py, work/check.py) against the grid.\nSELF-CHECK: script over out.xd: all 74 answers match their slot lengths and letters; clue numbers match modern numbering; 37 across clues = 37 across slots, 37 down clues = 37 down slots. OK.\n",
+ "usage": {
+  "input": 80,
+  "output": 23336,
+  "cache_read": 4097221,
+  "cache_write": 97103
+ },
+ "dollars": 1.772,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7df4be461844c5df.jsonl): every model call's usage, at list prices"
+}

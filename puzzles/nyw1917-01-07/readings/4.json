@@ -1,0 +1,29 @@
+{
+ "reading": 4,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:39eedb04df82c5751deab802fec728f81a2d9a8dd58e8b5504def80677ba43b6",
+  "s2-leaf0000": "sha256:d4d9b1eab71e65d056e8673d80744c58e17820c39bdaf48f110d185e155d7966"
+ },
+ "tokens": 3038347,
+ "seconds": 349.1,
+ "made": "2026-12-13T18:00:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:dde00720666fcd2d673718b3b80fea7deba126fea6e9805337e0a78e496e154c",
+ "doubts": "sha256:ad0a6ca1eef7d7d54e4ff7a4ca4de29851acb96b0530797900808380605c8fde",
+ "notes": "GRID: 19x19 (19 across by 19 down), 252 letter squares and 109 black squares; a symmetric open lattice, no `_` positions, no centre panel.\nNUMBER: none (heading is \"CROSS WORD PUZZLE\", Minneapolis Journal 1917-01-07, page four; no number printed in or over the grid).\n\nKey used: s2-leaf0000: Solution to Last Week's Cross-Word Puzzle (Los Angeles Tribune 1917-03-11, bottom centre). Its outline matches this puzzle (19 wide; THIN / BACKBITER across row 1, TRAP down column 1, DONATED, DAD, WANED, BARON, MATINEE in their slots). The other figure on that page (Fun's Cross-Word Puzzle) is the new puzzle, not a key.\n\nThe key is printed almost completely black (heavy ink / dark scan): only rows 1-5 on the left, column 1 down to row 10, column 2 rows 7-8, and a few squares at the right edge of rows 2-3 show letters. All other letter squares are `?` (194 of 252). Nothing was solved into the grid; a few faint key letters are listed in doubts.tsv.\n\nClues: one list of 96 square-pair clues (left column under the grid, continued in a column under \"Solution to last week's puzzle\" on leaf0000). The bottom of the left column and the bottom of the right column are heavily over-inked or scratched, so many printed pairs were assigned to their slot by text and position in the list; those labels are listed as doubts. \"95-122 A large serpent\" names a square pair that is not a word (the word runs 75-122).\nNo byline is printed. The intro line (\"CAN you solve this one? ...\") is not a credit. Every grid word has a printed clue.\n\"Last week's solution\" on leaf0000 (a diamond figure, BAA/MINCE/TURKEYS...) belongs to another puzzle and was not used.\n\nNumbering checked with a script: modern numbers computed from the grid; each printed pair maps to exactly one slot whose end squares carry those printed numbers.\nSELF-CHECK: 19x19, all rows equal length; 96 slots (48 across, 48 down) and 96 clues (48 A, 48 D); every clue number is a slot start in the grid's numbering; every answer's length matches its slot; no slot without a clue.\n",
+ "supersedes": 2,
+ "usage": {
+  "input": 54,
+  "output": 36384,
+  "cache_read": 2889882,
+  "cache_write": 112027
+ },
+ "dollars": 1.866,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6c71ec7c7a595a6e.jsonl): every model call's usage, at list prices"
+}

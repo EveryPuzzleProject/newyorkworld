@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:0e52b167cd0b62fbd91b7b90c0a30c6e9193715227f508e159abe6afb529b728",
+  "s2-leaf0000": "sha256:dbe683b82bd3024f34f4088ab8a08f02c6d5e34880e3ecbfe28d4f8e82e4f21a"
+ },
+ "tokens": 2044751,
+ "seconds": 156.8,
+ "made": "2026-12-12T06:56:16Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:fb25a079aebebf50c99c12eeb1e06573129530fbaf4404275d6958f3447e08e4",
+ "doubts": "sha256:f50aba48cf6edc77b9ea2b35365d7edad8c14cec9aefcdc933ce2d2612a59562",
+ "notes": "GRID: 15x15 (across by down), counted from the puzzle grid on leaf0000: four 7x7 blocks (a pinwheel of four irregular shapes) separated by a gap one square wide, written as one 15x15 with row 8 and column 8 all `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (its four-block outline matches this grid square for square; letters clear throughout).\n\n- The puzzle grid on leaf0000 is printed upside down (rotated 180 degrees; the numbers read inverted). I rotated a crop to read it; the clue list below it is printed upright.\n- Heading: FUN'S CROSS-WORD PUZZLE. The intro says \"HERE'S another Cross Word Puzzle by a wily contributor.\" No person is named, so no Author; Byline left out (not a credit line naming anyone).\n- A blotch/stain over the top-right block (around squares 41-42, 45-47) obscures the outline there; the key gives the shape clearly.\n- Every word in the grid has a printed clue. Printed pair 87-86 (SEWER) and 101-92 etc. run backwards in number order but do name the right end squares; 17-21 (ADO) appears misprinted for 17-24 (in doubts).\n- No circled or shaded letter squares; no letters printed in the blank puzzle.\n- Modern clue numbers computed with a small script over the grid (work/build.py, work/check.py).\n\nSELF-CHECK: 72 slots, 72 clues (36 across, 36 down); every answer matches its slot length and letters; clue numbers match the grid's modern numbering; no unclued slots.\n",
+ "usage": {
+  "input": 44,
+  "output": 15911,
+  "cache_read": 1955001,
+  "cache_write": 73795
+ },
+ "dollars": 1.0784,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac6bd94ba572232b9.jsonl): every model call's usage, at list prices"
+}

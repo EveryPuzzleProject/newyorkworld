@@ -1,0 +1,91 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:39Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:fd4a6c7d8ee47a3e8d12c8469c1ccf369a821730fda0763f799b659100b215f6",
+  "readings/2.xd": "sha256:eda1f77181123b027bfe1516dc9ceb2360ddca4ab6b3c0d3918e3df738b591e7"
+ },
+ "counts": {
+  "values": 615,
+  "agreed": 611,
+  "differ": 4,
+  "agreement": 0.9935,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 361,
+    "agreed": 361
+   },
+   "clue": {
+    "values": 252,
+    "agreed": 248
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D15^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "7-27",
+    "2": "?-?"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D72^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "85-137",
+    "2": "?-137"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D90^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "107-140",
+    "2": "?-140"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D99^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "118-138",
+    "2": "?-138"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

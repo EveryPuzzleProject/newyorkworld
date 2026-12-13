@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:72424239bd7dd9f1f76b76594f29ebce743705d54fe16ae6251c22471c510c04",
+  "s2-leaf0000": "sha256:c3a967fec11d4ca15cee91031f39290b0b6f41aec6f6bbfabac3411142974943"
+ },
+ "tokens": 1916701,
+ "seconds": 149.3,
+ "made": "2026-12-12T08:43:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:43c2e0e113a7ec9f76a7ce7ac6b5eec0853d940bede4c3f4b6d05be1c68ac963",
+ "doubts": "sha256:6eedc9ffbc4d83d405e3269ae3b825a87333adcc2b2e158744218d3de33ee00e",
+ "notes": "GRID: 15x15 (across by down), symmetric lattice, no unused positions.\nNUMBER: none\nTitle: \"CROSS-WORD PUZZLE\" printed over the grid (leaf0000, lower left). No byline printed.\nKey used: s2-leaf0000.jpg: CROSS-WORD PUZZLE (the small filled figure, middle column below the horizontal/vertical clue lists of the new puzzle; its outline and black squares match this grid exactly, and FRANC/MAT/ARDOR fit 1-4, 5-7, 8-11).\nPrinted numbers in the blank grid read square by square; they match end-square numbering of every word, and every printed pair matches the squares its word runs between.\nWords with no printed clue: none of length 2+. Single unchecked-across letters (N r4c1, I r4c15, S r5c8, L r11c8, B r12c1, I r12c15) are parts of down words only.\nDuplicate label: the vertical list prints 15-38 twice (\"To vex.\" and, as the last line, \"To irritate.\"). Only one slot (RILE) runs 15-38; the first was kept as D14, the second omitted here.\nLine-broken clues joined: A70 \"am-munition\", D30 \"Euro-pean\".\nModern numbering checked with a script (work/num.py) and matched to printed pairs.\nSELF-CHECK: script over out.xd: 45 across + 45 down clues = 90 slots; every answer length matches its slot; modern clue numbers match grid numbering; all printed pairs match slot end squares. OK.\n",
+ "usage": {
+  "input": 40,
+  "output": 16246,
+  "cache_read": 1820376,
+  "cache_write": 80039
+ },
+ "dollars": 1.0894,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4127ef0fc1bafb48.jsonl): every model call's usage, at list prices"
+}

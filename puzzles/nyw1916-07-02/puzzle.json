@@ -1,0 +1,573 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-07-02",
+ "publication": "nyw",
+ "issue": "1916-07-02",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-07-02",
+   "scan": "minneapolis-journal-1916-07-02",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_07_02_4.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-07-02",
+   "page": "4",
+   "url": "https://www.newspapers.com/image/810947339/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_07_02_4.jpg is World No. 133 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in pittsburgh-press 1916-07-09"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-07-09",
+   "scan": "minneapolis-journal-1916-07-09",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_07_09_43.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-07-09",
+   "page": "43",
+   "url": "https://www.newspapers.com/image/810947827/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_07_09_43.jpg, minneapolis-journal 1916-07-09, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S CROSS WORD PUZZLE (cross-shaped modules, 5 per row)”), the next Sunday after The_Minneapolis_Journal_1916_07_02_4.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 133,
+  "date_inferred": "1916-07-02",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: 3 rows of small cross-shaped modules (about 5 per row), not a diamond",
+  "copies": [
+   "The_Minneapolis_Journal_1916_07_02_4.jpg",
+   "The_Pittsburgh_Press_1916_07_09_Page_67.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_07_09_43.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_07_09_43.jpg, minneapolis-journal 1916-07-09, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S CROSS WORD PUZZLE (cross-shaped modules, 5 per row)”), the next Sunday after The_Minneapolis_Journal_1916_07_02_4.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 133: grid The_Minneapolis_Journal_1916_07_02_4.jpg, key The_Minneapolis_Journal_1916_07_09_43.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:22Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:40Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "486 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:42Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 31, loose 18, page only 7; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: figure is three separate crossword sections (UPPER, MIDDLE, LOWER) in one outline, each numbered from 1 with its own clue list; printed pairs repeat across sections; lower section's down words have no printed clues",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 2: figure is three separate crossword sections (UPPER, MIDDLE, LOWER) in one outline, each numbered from 1 with its own clue list; printed pairs repeat across sections; lower section's down words have no printed clues"
+  ],
+  "waits": [
+   "cell:r1c6: the readings differ (not adjudicated)",
+   "cell:r10c4: the readings differ (not adjudicated)",
+   "check labels-match: 56 clues for 62 slots; no clue for D37, D38, D40, D41, D51, D52",
+   "check labels-match^Printed: ^Printed 56 clues for 62 slots; no ^Printed clue for D37, D38, D40, D41, D51, D52",
+   "no box on the page for 14 clue(s): A3, A3^Printed, A8, A8^Printed, A9, A9^Printed, A33, A33^Printed, A43, A43^Printed, D7, D7^Printed",
+   "clue:A58^Printed: reading 2 proposes '21-32' be corrected to '31-32' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r10c4",
+   "cell:r11c2",
+   "cell:r15c11",
+   "cell:r15c2",
+   "cell:r16c11",
+   "cell:r17c10",
+   "cell:r17c13",
+   "cell:r17c17",
+   "cell:r1c13",
+   "cell:r4c5",
+   "cell:r9c10"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A58^Printed",
+    "printed": "21-32",
+    "meant": "31-32",
+    "by": "reading 2",
+    "why": "misprint?; the word runs between lower squares 31 and 32",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r1c6",
+   "cell:r10c4"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r1c6",
+    "reading": 1,
+    "where": "cell r1c6",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "S",
+    "why": "misprint? key letter looks like B (BTEAMER); clue \"A ship.\" wants STEAMER; key is blurry"
+   },
+   {
+    "value": "cell:r4c5",
+    "reading": 1,
+    "where": "cell r4c5",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "blurry key letter, could be S; EAT fits \"To devour.\""
+   },
+   {
+    "value": "cell:r1c13",
+    "reading": 1,
+    "where": "cell r1c13",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "P",
+    "why": "blurry key letter, looks like P or F; TALE fits \"A story.\""
+   },
+   {
+    "value": "cell:r10c4",
+    "reading": 1,
+    "where": "cell r10c4",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A",
+    "why": "misprint? key prints BAR; \"Bleat.\" wants BAA"
+   },
+   {
+    "value": "cell:r11c2",
+    "reading": 1,
+    "where": "cell r11c2",
+    "wrote": "Q",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "blurry key letter, tail unclear; QUARTER"
+   },
+   {
+    "value": "cell:r16c3",
+    "reading": 1,
+    "where": "cell r16c3",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "S",
+    "why": "blurry key letter; SEE fits \"Observe.\""
+   },
+   {
+    "value": "clue:A58^Printed",
+    "reading": 1,
+    "where": "A58^Printed",
+    "wrote": "21-32",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "31-32",
+    "why": "first digit worn; the word runs between squares 31 and 32 (lower section)"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 1,
+    "where": "D28",
+    "wrote": "A pronoun",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A pronoun.",
+    "why": "no period visible after the clue"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "three sections",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "figure is three separate crossword sections (UPPER, MIDDLE, LOWER) in one outline, each numbered from 1 with its own clue list; printed pairs repeat across sections; lower section's down words have no printed clues"
+   },
+   {
+    "value": "cell:r1c6",
+    "reading": 2,
+    "where": "cell r1c6",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "B",
+    "why": "tiny blurred key letter; looks like S or B"
+   },
+   {
+    "value": "cell:r4c5",
+    "reading": 2,
+    "where": "cell r4c5",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "S",
+    "why": "blurred key letter looks more like S; EAT fits clue To devour"
+   },
+   {
+    "value": "cell:r10c4",
+    "reading": 2,
+    "where": "cell r10c4",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "R",
+    "why": "blurred key letter; BAA fits Bleat"
+   },
+   {
+    "value": "cell:r9c10",
+    "reading": 2,
+    "where": "cell r9c10",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key square under dark bar, letter barely visible"
+   },
+   {
+    "value": "cell:r9c13",
+    "reading": 2,
+    "where": "cell r9c13",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key square under dark bar"
+   },
+   {
+    "value": "cell:r11c2",
+    "reading": 2,
+    "where": "cell r11c2",
+    "wrote": "Q",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "blurred key letter, looks like D/O/Q; no clue for this down word"
+   },
+   {
+    "value": "cell:r15c2",
+    "reading": 2,
+    "where": "cell r15c2",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "blurred thin letter in key"
+   },
+   {
+    "value": "cell:r17c17",
+    "reading": 2,
+    "where": "cell r17c17",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred key letter"
+   },
+   {
+    "value": "cell:r15c11",
+    "reading": 2,
+    "where": "cell r15c11",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred key letter"
+   },
+   {
+    "value": "cell:r16c11",
+    "reading": 2,
+    "where": "cell r16c11",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred key letter"
+   },
+   {
+    "value": "cell:r17c10",
+    "reading": 2,
+    "where": "cell r17c10",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred key letter"
+   },
+   {
+    "value": "cell:r17c13",
+    "reading": 2,
+    "where": "cell r17c13",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "blurred key letter"
+   },
+   {
+    "value": "cell:r11c17",
+    "reading": 2,
+    "where": "cell r11c17",
+    "wrote": "J",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter small; JUMPING has no printed clue"
+   },
+   {
+    "value": "cell:r1c13",
+    "reading": 2,
+    "where": "cell r1c13",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter looks like F/E"
+   },
+   {
+    "value": "clue:A58^Printed",
+    "reading": 2,
+    "where": "A58^Printed",
+    "wrote": "21-32",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "31-32",
+    "why": "misprint?; the word runs between lower squares 31 and 32"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 2,
+    "where": "D28",
+    "wrote": "A pronoun",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A pronoun.",
+    "why": "no period visible at end"
+   },
+   {
+    "value": "clue:D36",
+    "reading": 2,
+    "where": "D36",
+    "wrote": "Unit of type measurement.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "end punctuation looks like comma/period under smudge"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r1c6",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r10c4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A3",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A3^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A8",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A8^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A9^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A33^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A43^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D7^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A58^Printed",
+    "why": "reading 2 proposes '21-32' be corrected to '31-32' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c6": 2,
+   "r1c10": 3,
+   "r1c11": 4,
+   "r1c12": 5,
+   "r1c17": 6,
+   "r1c21": 7,
+   "r2c1": 8,
+   "r2c5": 9,
+   "r2c11": 10,
+   "r2c16": 11,
+   "r2c20": 12,
+   "r3c11": 13,
+   "r4c1": 14,
+   "r4c5": 15,
+   "r4c10": 16,
+   "r4c16": 17,
+   "r4c20": 18,
+   "r6c1": 19,
+   "r6c5": 20,
+   "r6c9": 21,
+   "r6c10": 22,
+   "r6c13": 23,
+   "r6c16": 24,
+   "r6c20": 25,
+   "r7c10": 26,
+   "r7c11": 27,
+   "r7c12": 28,
+   "r8c4": 29,
+   "r8c9": 30,
+   "r8c19": 31,
+   "r9c1": 32,
+   "r9c16": 33,
+   "r10c9": 34,
+   "r10c11": 35,
+   "r10c12": 36,
+   "r11c2": 37,
+   "r11c6": 38,
+   "r11c10": 39,
+   "r11c17": 40,
+   "r11c21": 41,
+   "r12c1": 42,
+   "r12c5": 43,
+   "r12c9": 44,
+   "r12c13": 45,
+   "r12c16": 46,
+   "r12c20": 47,
+   "r14c1": 48,
+   "r14c5": 49,
+   "r14c10": 50,
+   "r14c11": 51,
+   "r14c12": 52,
+   "r14c16": 53,
+   "r14c20": 54,
+   "r15c11": 55,
+   "r16c1": 56,
+   "r16c5": 57,
+   "r16c11": 58,
+   "r16c16": 59,
+   "r16c20": 60,
+   "r17c10": 61
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:bef8fe8d91bd7a69f4b0213543613b3a5236b129dcdee36615fbd52dfbd89d4a",
+  "inputs": {
+   "readings/1.xd": "sha256:52ecac6a96b3958f13f45c11af9c99b77648e11ccef9c68f30f0a227998c09e3",
+   "readings/1.doubts.tsv": "sha256:8938ef41159bad71f36115a3b3f2315febd7972b213b8183da233784d517a481",
+   "readings/2.xd": "sha256:ad5aa5e933c2fa08126e791df92d2dbea99454581971351b78b2ac6715d60ebc",
+   "readings/2.doubts.tsv": "sha256:be0d72f1cbdf23bcf070134303d639db1b08c0d61e1822ed0659c14626678f04",
+   "compare.json": "sha256:42262cee7ae4145ce8b85fce216ee8be8194ecd2d82162a4bf652552eefb4283",
+   "trace.json": "sha256:50b44617c61f1eeade5ec339a0856b99880d44808945f54a49b529a3a6ce612d",
+   "checks.json": "sha256:d37a0d7cfe468255ae8f37d543841a1f1c2b77a36d99606c0c9e315aadd27f85",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

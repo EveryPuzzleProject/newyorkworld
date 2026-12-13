@@ -1,0 +1,110 @@
+{
+ "scan:milwaukee-sentinel-1915-02-21/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c45d84b07b0541ca43f216548a91d35bfd5e6e06925e262623740ca78029e96a"
+   },
+   "made": "2026-12-12T02:57:56+00:00",
+   "output": "sha256:112fe0f3726381e3f522ddde6ca4c439a382d3ea7c8446589e3803557da50897",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T02:57:55+00:00",
+   "output": "sha256:c45d84b07b0541ca43f216548a91d35bfd5e6e06925e262623740ca78029e96a",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c45d84b07b0541ca43f216548a91d35bfd5e6e06925e262623740ca78029e96a"
+   },
+   "made": "2026-12-12T02:57:55+00:00",
+   "output": "sha256:112fe0f3726381e3f522ddde6ca4c439a382d3ea7c8446589e3803557da50897",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:c45d84b07b0541ca43f216548a91d35bfd5e6e06925e262623740ca78029e96a"
+   },
+   "made": "2026-12-12T02:58:00+00:00",
+   "output": "sha256:eaeb19566ec0466e6c9f3043ec394f5a39622e459ad326ef21316d55a92fca9f",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:milwaukee-sentinel-1915-02-21/0001": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e631a798e0d9f315db088b84f9f737b6eac8215850605764c5377d2e51596f78"
+   },
+   "made": "2026-12-12T02:58:00+00:00",
+   "output": "sha256:b47f93bc46f32ba4571ce3d49256820b70d89d4dfd2da9a61052a05c18bf5fb7",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T02:58:00+00:00",
+   "output": "sha256:e631a798e0d9f315db088b84f9f737b6eac8215850605764c5377d2e51596f78",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e631a798e0d9f315db088b84f9f737b6eac8215850605764c5377d2e51596f78"
+   },
+   "made": "2026-12-12T02:58:00+00:00",
+   "output": "sha256:b47f93bc46f32ba4571ce3d49256820b70d89d4dfd2da9a61052a05c18bf5fb7",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:e631a798e0d9f315db088b84f9f737b6eac8215850605764c5377d2e51596f78"
+   },
+   "made": "2026-12-12T02:58:04+00:00",
+   "output": "sha256:5f5fe383889bdd01e210c7f401fa7f2342f2d6e7abcd691ec8fae751094fff75",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

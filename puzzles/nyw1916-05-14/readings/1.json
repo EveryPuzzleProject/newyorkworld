@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:4e89a926720699653b66f460c70c1e2934066ed113ed98a62a794eafade3a027",
+  "s2-leaf0000": "sha256:244233789c0374fbd0e85fbe527b40ee58f770bc43a5c07a9b384b78ce7cc413"
+ },
+ "tokens": 2075275,
+ "seconds": 267.6,
+ "made": "2026-12-12T06:56:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0fbd703e9ba228600a6612332240b857d6d0a833f60fdf3daeee6e72aafaf2dc",
+ "doubts": "sha256:b0b6b5f8c0b7bcba1011843cebf7aa8b000371e7ee6692a456ecc484e628153a",
+ "notes": "GRID: 21x21 (bounding rectangle of the figure, in the answer key's upright orientation). 225 squares in the figure: 141 letter squares, 84 black (the black cross/X); the rest of the rectangle is `_`.\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE.\n\n- The puzzle grid on leaf0000 is printed rotated 45 degrees (a notched square with a black X). The key on s2-leaf0000 prints the same figure upright (a stepped diamond with a black plus). The key's horizontal words match the HORIZONTAL clues and its vertical words the VERTICAL clues, so the grid is written in the key's orientation. Checked the outline: printed squares 5, 3, 1 down the puzzle's left edge and 5, 7, 9, 12 along its top edge match the key's top tip and upper edges; 22, 34, 60 sit at the puzzle's corners as the key's left, right and bottom tips.\n- Printed numbers were placed on the key by matching each clue's square pair to the word's end squares; every printed pair matched a slot except the three misprints/blurs in doubts (8-7, 15-18, 35-34).\n- Modern numbering checked with a script (work/build.py).\n- No starter letters, no circled/shaded squares, no byline. No words without a clue.\n- Key letters are small and worn in places (r7c11, r8c4, r13c11, r14c18).\n\nSELF-CHECK: script over out.xd: all 27 across and 27 down answers match their slot lengths; clue numbers equal the grid's modern numbering; 27 across slots / 27 across clues, 27 down slots / 27 down clues; no unclued slots.\n",
+ "usage": {
+  "input": 40,
+  "output": 28707,
+  "cache_read": 1950386,
+  "cache_write": 96142
+ },
+ "dollars": 1.4451,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a9a83d1c9f7bc0819.jsonl): every model call's usage, at list prices"
+}

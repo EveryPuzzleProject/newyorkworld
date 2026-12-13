@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:bb60e487a22fc1ed1366b8722ab157c575f7e411331cdd72caf94fbe45658679",
+  "s2-leaf0000": "sha256:96db8e27a677da6071169c12f749b48a9d149fe7444672a542c2f668af37238e"
+ },
+ "tokens": 729663,
+ "seconds": 161.0,
+ "made": "2026-12-12T04:38:57Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c7237db3de0f61463f48e3cfa2af122318f7fc09bde71d3dfe1536b096c9def6",
+ "doubts": "sha256:9ad8e1cf2c2b5226de9a2bdcfb55ba9a1c09b38afa52eaa9f0cdf2a594b32393",
+ "notes": "# notes\n\nGRID: 17x13 as written (six blocks of 5x6, see below); 108 letter squares counted (18 per arm x 6).\nNUMBER: none\nKey used: none: s2-leaf0000 is the page printing the Maltese-cross puzzle whose solution appears on leaf0000, i.e. it is the week BEFORE this puzzle; its \"Solution to last week's cross-word puzzle\" is a diamond of squares (MONEY, TURKISH ...), not this star. No filled star figure on either page, so every letter square is `.`.\n\nForm: a six-pointed star (\"the star cross-word\"). Each of the six arms is a separate lattice: an axis word from the arm's tip (9, 19, 29, 39, 49, 59) to its triangle at the centre (10, 20, ... 60), four cross rows (x1-x2: 3, x3-x4: 5, x5-x6: 5, x7-x8: 3) and four short words parallel to the axis (x3-x5: 2, x1-x7: 4, x2-x8: 4, x4-x6: 2). Arms are drawn at 0, 60 and 120 degrees; the outline cells and the six centre cells are triangles. Arms share no squares (each axis ends in its own centre triangle).\nLayout in out.xd: each arm turned apex-up as a 5x6 block (axis = down column 3; rows across), lower printed number at the start of each word (all arms numbered as rotated copies). Top band left to right: arms 1-10 (top), 11-20 (upper right), 21-30 (upper left); bottom band: 31-40 (bottom), 41-50 (lower right), 51-60 (lower left). `_` separates blocks.\nClue list printed in two columns (30 pairs of consecutive numbers, then 24 cross pairs), not split into across/down.\nPrinted \"23-24\" appears twice: \"A girl's name\" (the 5-square row) and \"Short for mother\" (the 2-square word, really 23-25).\nWords with no printed clue: none.\nTitle from the hand-lettered heading \"FUN's CROSS-WORD PUZZLE\"; intro calls it \"the All-star\".\n\nSELF-CHECK: script (work/build.py) numbered the grid in modern order and confirmed the 54 clue slots equal the grid's 54 slots (24 across, 30 down), each clue's number matches its slot's first square; no answers written (no key), so no length check of answers needed.\n",
+ "usage": {
+  "input": 16,
+  "output": 16292,
+  "cache_read": 636583,
+  "cache_write": 76772
+ },
+ "dollars": 0.8371,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a36d159137cb7e42c.jsonl): every model call's usage, at list prices"
+}

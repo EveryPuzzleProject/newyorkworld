@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e65df27f72a195e5e21f49b2ab378886a54f963010be340ff4a625c15a800c00",
+  "s2-leaf0000": "sha256:40c29ee40bdee23ac2e1270546ed13580d66dc1a069ca134f320d3cfe942b5fa"
+ },
+ "tokens": 2059978,
+ "seconds": 319.9,
+ "made": "2026-12-12T04:39:06Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b10ea1c65074cf5cfa1edb919ef2ace383dab376863e9b3915a98cd3791d84b9",
+ "doubts": "sha256:85d4afd83b7ddc5bcfbef56f1a0ceaad2bf3291d61ca51085caf3a04ee886051",
+ "notes": "# Notes: FUN'S CROSS-WORD PUZZLE (Milwaukee Sentinel FUN page, leaf0000)\n\nGRID: 21x23 (across by down), counted from the drawing: an upper, centre and lower section stacked on one lattice.\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (the only filled figure on that page; its outline matches this puzzle's three sections and the shaded centre cross).\n\n- Clues are printed in three lists, UPPER SECTION, CENTER SECTION, LOWER SECTION, each using its own numbers 1-54 (centre 1-24); the CENTER list continues at the top of the right column (4-13 ... 17-22) before LOWER SECTION.\n- Shape: printed words run into each other without black squares. Row 6 is one 17-letter run RUMMAGE|ASK|HARPOON (11-12, 9-10, 33-34) and row 18 is COSTUME|BAR|DRAGOON. Column 11 is continuous from row 1 to row 10 (BECAUSE + NUT) and from row 14 to row 23 (DIN + GANDERS), split by heavy bars under upper 2 and above lower 1. Columns 3 and 19 hold two words each that share the 11 or 34 square (SAILOR/ROOTER, SAMOAN/NEPHEW, COGNAC/CRANES, SIMOON/NECTAR). The strict rule numbers only 76 squares and cannot give these words, so I numbered the first square of every printed word, left to right, top to bottom (84 numbers); checked with a script.\n- Short across runs that are words: upper MON (28-30), AIM (52-50); lower BAG (27-29), OAR (51-49). All runs of two or more letters have a printed clue; no unclued words.\n- Shaded centre cross (5 squares) written `_`; the two black squares beside column 11 in rows 5 and 19 written `#`.\n- Key oddities: key prints MAD at 35-36 (clue wants MAP; 36-40 then reads DEG for \"A wooden pin\"), written as printed. Clue misprints kept: \"9 small mat\", \"On who\" (twice).\n- Lower 7-3 and 8-4 are printed in that order (end number first) and kept as printed.\n- No circled or shaded letter squares; no letters printed in the blank puzzle.\n\nSELF-CHECK: 102 clues (50 across, 52 down), all 102 answers fit their grid slots at the square with their number; numbers run 1-84 in row-major order of word starts; every run of 2+ letters in both directions is covered by exactly the printed clues (script work/build.py, work/check.py). Strict edge/#/_ numbering differs (76 squares) because of the shape above.\n",
+ "usage": {
+  "input": 38,
+  "output": 35506,
+  "cache_read": 1923996,
+  "cache_write": 100438
+ },
+ "dollars": 1.5973,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a65160be93acb0b65.jsonl): every model call's usage, at list prices"
+}

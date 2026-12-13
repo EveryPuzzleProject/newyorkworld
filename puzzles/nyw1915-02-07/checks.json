@@ -1,0 +1,105 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:18Z",
+ "inputs": {
+  "readings/1.xd": "sha256:7a63ce95867f08b18b08c72edce95884369365e3f0fe5a76f7b03e3d3291d360",
+  "readings/2.xd": "sha256:7a63ce95867f08b18b08c72edce95884369365e3f0fe5a76f7b03e3d3291d360",
+  "compare.json": "sha256:c188f915c47a7d067f9494f63139d7bf42986d42dabeff8a9642b2534911cb34",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:a4f690cdfc96c79c696e24835f016ea5752dd0323a2a59cf4a403584a112755c"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 4,
+ "failed": 3,
+ "skipped": 3,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "14x14"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": null,
+   "says": "skipped: no printed solution (every letter square is '.')"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "36 clues for 37 slots; no clue for A11"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 36 clues for 37 slots; no ^Printed clue for A11"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": null,
+   "says": "skipped: no printed solution"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "36 clues for 37 slots; no clue for A11"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 36 clues for 37 slots; no ^Printed clue for A11"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "36 clues for 37 slots; no clue for A11"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 36 clues for 37 slots; no ^Printed clue for A11"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

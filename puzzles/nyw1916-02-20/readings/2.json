@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:7a871fdb4640f4c584273a0acc63b147b42ee0f91a484ed8c287e7a38656455b",
+  "s2-leaf0000": "sha256:89be77bd617dace28baed2b87984f29629b766639bc8c477c5e17f9710cfce6e"
+ },
+ "tokens": 4642402,
+ "seconds": 352.5,
+ "made": "2026-12-12T06:55:59Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4fd3894d725a8b7bee232757b3968b04560e58a34f8b77428a6eb2b2b1d9c34b",
+ "doubts": "sha256:b76e36f3ec56d068c3584bab0f0d43b6d21b59f146f907e2dc5aee33061aedd8",
+ "notes": "GRID: 21x21 (counted on the puzzle grid; 21 columns by 21 rows, rotationally symmetric figure: a central diamond with a cross bar top and bottom, four 5x5-ish corner blocks, zigzag arms)\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (its outline -- four corner blocks, OPERATION/LOFTINESS bars, central diamond -- matches this puzzle's grid exactly)\n\n- Source: Minneapolis Journal, Feb 20 1916, \"FUN'S CROSS-WORD PUZZLE\"; intro says \"A DOUBLE AUTHORSHIP lies behind this week's Cross-word Puzzle\" but names no one, so no Byline/Author.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- The puzzle page also prints a small \"SOLUTION TO LAST WEEK'S CROSSWORD PUZZLE\" (another puzzle); not used.\n- Every slot has exactly one printed clue; no unclued words. Single unchecked letter squares (e.g. r1c3, r2c4, r3c1, r4c2) belong to one word only.\n- Printed-pair misprints: \"135-136\" for EX (really 134-136); \"144-145\" printed twice, the second (A conjunction = OR) really 144-148.\n- The answer key is very small type; corner letters r1c1 (G, looks like C), r21c5 (L, looks like U), r20c4 (T) are the least clear.\n- Clue type is worn: h and n often look like b (\"Motber\", \"kidbey\", \"buman\"); written as the standard words, kidney flagged.\n- Modern numbers were computed with a script over my grid (work/build.py, work/check.py) and each printed pair was matched to the slot whose end squares carry those printed numbers.\n\nSELF-CHECK: script over out.xd: grid 21x21, all rows same length; 53 across + 53 down clues = 106 slots; every answer matches its slot length and letters; clue numbers match the grid numbering; no missing or extra clues.\n",
+ "usage": {
+  "input": 80,
+  "output": 38252,
+  "cache_read": 4481722,
+  "cache_write": 122348
+ },
+ "dollars": 2.2734,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a444174b168cec248.jsonl): every model call's usage, at list prices"
+}

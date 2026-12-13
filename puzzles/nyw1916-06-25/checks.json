@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:57:50Z",
+ "inputs": {
+  "readings/1.xd": "sha256:44390ecf0842cee2f5d0a0fdc13a06b2caa896f5d758cf3480d1d85eef1c1175",
+  "readings/2.xd": "sha256:26c201ba8ce7b3b3ecc0ee7a6c56830dfc9519ea10c80c189b98fef6100a0cb0",
+  "compare.json": "sha256:ef06083e75847dabf6cac1575f49ba641540b38198958c1358ce3964df97881b",
+  "calls.jsonl": "sha256:6454eb23b6295f6cd6102d6631c57b0b3de08b9478594ccd2b3979e11278479b",
+  "puzzle.json#pages": "sha256:6e129fcabccdcdc603767d149673748131a6c5a7502e85ba621d8342c46e8cbf"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "24x24"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "128 clues for 128 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 128 clues for 128 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “An impersonal pronoun.” at A20, A66; “A preposition.” at A24, D98; “A personal pronoun.” at A68, D6, D101; “Denoting closeness.” at A91, D8"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “An impersonal pronoun.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “An impersonal pronoun.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

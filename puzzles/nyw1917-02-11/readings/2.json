@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:4d1e2bf31536ca9e9908bce4f827454213a0903d743c2b9cf243a06b2428f7db",
+  "s2-leaf0000": "sha256:7168ea0044ae189532d6e493938bb158dd8617591db387f19dc5f398430852e0"
+ },
+ "tokens": 3383574,
+ "seconds": 254.0,
+ "made": "2026-12-12T08:42:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:01eee7408aa7240cd4bb37ddd429b5a9d14872db796eb6cf712557a671fad42a",
+ "doubts": "sha256:20b24e5bf8e044f4d99766bc7a13b1a63f95a4bb79c98578985e7212a060be6f",
+ "notes": "# Notes\n\nGRID: 19x19 (19 across by 19 down), counted from the puzzle grid on leaf0000; a rectangular grid with black squares, no `_` positions.\nNUMBER: none (no puzzle number printed in or over the grid; the byline gives the author's street address \"No. 112\", not a puzzle number).\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (outline and black-square pattern match this grid square for square; the \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" on leaf0000 is a different puzzle's key and was not used).\n\n- The key is printed small and worn. Several E's print without their bottom bar and look like F (ROE, OBSERVE, PREEN, TEAR); written as E with doubts. The Y of DEY/ICY prints as V; written Y with a doubt. r3c11 (CAP) is smudged; r10c4 (ALABAMA's B) is broken.\n- Clue list is printed as HORIZONTAL and VERTICAL with square-pair labels. Misprinted pairs: 18-23 (LEOPARD, really 18-33), 42-45 (TANNERS, 42-55), 66-62 (FOX, 66-72), 135-186 (ACE, 135-136), and 128-129 under VERTICAL (EH, really 126-129). Each mapped to the slot by its first number (128-129 by its answer position) and listed in doubts.\n- \"All orchestra leader's wand.\" written as printed (misprint for \"An\"?).\n- No special (circled/shaded) squares; no starter letters; every grid word has a clue.\n- Modern numbering computed and checked with a script (work/b2.py).\n\nSELF-CHECK: script over out.xd: 134 slots (70 across, 64 down), 134 clues (70 A, 64 D), every answer length equals its slot, every clue number is the modern number of its slot's first square, no unclued slots, every printed pair's end number matches the slot end except the 4 printed misprints listed (plus 128-129 mapped by answer).\n",
+ "usage": {
+  "input": 68,
+  "output": 28112,
+  "cache_read": 3254176,
+  "cache_write": 101218
+ },
+ "dollars": 1.7194,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6ecc89a7ddeedd7e.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:09cb0b3456a1369c1a496d2c918f8b0b1a3108bdb0dc2b943b901064b7e43020",
+  "s2-leaf0000": "sha256:377ccad13e7b034e750a76d61bcb07de5d94caed682c6e558868ddcf5823e311"
+ },
+ "tokens": 2716132,
+ "seconds": 237.2,
+ "made": "2026-12-12T08:43:08Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
+ "doubts": "sha256:d8f91066df4962d719027344c0e53292aadff4bab2f66c84ab95093393d7e2f6",
+ "notes": "GRID: 18x18 (outer square figure, 18 across by 18 down, printed squares numbered 1-148; plus an inner 4x4 square numbered 149-160 set inside the central panel).\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO CROSS-WORD PUZZLE OF OCT 14 (the puzzle page is the Boston Sunday Globe of Oct 14, 1917; outline, black squares and inner square match this puzzle). The other filled figure on that page, \"ANSWER TO LAST WEEK'S CROSS-WORD PUZZLE\", is a different (cross-shaped) puzzle and was not used; the \"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\" on leaf0000 was not used.\n\n- Title is the heading over the grid, \"CROSS-WORD PUZZLE\". No byline or credit printed.\n- Centre: a solid black band (rows 6 and 13, columns 6 and 13, not divided into squares) framing a white ring, with a 4x4 square of letter squares (rows 8-11, columns 8-11) inside. Band and ring written as `_` (a panel, not squares); the inner square is written in place. Its clues are printed separately under \"INNER SQUARE\" (149-152, 153-154, 155-156, 157-160 across; 149-157, 150-158, 151-159, 152-160 down) and are included as A/D clues with modern numbers.\n- Clues are printed in two lists, HORIZONTAL and VERTICAL, with square-pair labels; order in the paper is not strictly numeric (e.g. 15-16 before 4-7). Every printed pair names the end squares of its word; no misprinted pairs found.\n- Several single letter squares belong to no word (e.g. r1c8, r5c6, r5c13); no unclued words.\n- Key is worn: WATT (r3c10-11), the E of ERIN, and the U of FUGITIVE are smudged; settled by crossings and listed in doubts.\n- Modern numbering checked with a script (work/build.py, work/check.py).\n\nSELF-CHECK: grid 18x18; slots A60 D60; clues A60 D60; every answer matches its slot's letters and length; clue numbers match the grid's modern numbering; no unclued slots.\n",
+ "usage": {
+  "input": 52,
+  "output": 26325,
+  "cache_read": 2598412,
+  "cache_write": 91343
+ },
+ "dollars": 1.5031,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a56ab3457523399e7.jsonl): every model call's usage, at list prices"
+}

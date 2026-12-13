@@ -1,0 +1,1172 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-03-19",
+ "publication": "nyw",
+ "issue": "1916-03-19",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-03-19",
+   "scan": "minneapolis-journal-1916-03-19",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_19_73.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-19",
+   "page": "73",
+   "url": "https://www.newspapers.com/image/810766184/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_03_19_73.jpg is World No. 118 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-03-26",
+   "scan": "minneapolis-journal-1916-03-26",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_03_26_73.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-03-26",
+   "page": "73",
+   "url": "https://www.newspapers.com/image/810768998/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_03_26_73.jpg, minneapolis-journal 1916-03-26, carries a solution box (printings.tsv solution_label “Solution of Last Week's Cross-Word Puzzle; central diamond with black cross plus”), the next Sunday after The_Minneapolis_Journal_1916_03_19_73.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 118,
+  "date_inferred": "1916-03-19",
+  "number_printed": "",
+  "heading": "Fun's Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "five small diamonds (Upper, Lower, Left, Right Square, Centre) joined by bars around a large diamond with black cross, about 35 wide, numbered to 88",
+  "copies": [
+   "The_Minneapolis_Journal_1916_03_19_73.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_03_26_73.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_03_26_73.jpg, minneapolis-journal 1916-03-26, carries a solution box (printings.tsv solution_label “Solution of Last Week's Cross-Word Puzzle; central diamond with black cross plus”), the next Sunday after The_Minneapolis_Journal_1916_03_19_73.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 118: grid The_Minneapolis_Journal_1916_03_19_73.jpg, key The_Minneapolis_Journal_1916_03_26_73.jpg"
+  },
+  {
+   "at": "2026-12-12T06:56:03Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:56:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:57:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "1310 values agreed, 5 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:57:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 22, page only 16; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:57:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:57:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (upper, lower, left, right squares and a centre diamond) joined by black squares; each has its own printed numbering from 1 and its own clue list headed UPPER/LOWER/LEFT/RIGHT SQUARE and CENTER, so printed pairs repeat between sections; reading 2: five sub-squares (UPPER, LOWER, LEFT, RIGHT, CENTER) each numbered from 1; printed pairs repeat between sections and the section headings cannot be held in the file",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: five separate diagrams (upper, lower, left, right squares and a centre diamond) joined by black squares; each has its own printed numbering from 1 and its own clue list headed UPPER/LOWER/LEFT/RIGHT SQUARE and CENTER, so printed pairs repeat between sections; reading 2: five sub-squares (UPPER, LOWER, LEFT, RIGHT, CENTER) each numbered from 1; printed pairs repeat between sections and the section headings cannot be held in the file"
+  ],
+  "waits": [
+   "cell:r8c17: the readings differ (not adjudicated)",
+   "cell:r17c8: the readings differ (not adjudicated)",
+   "cell:r17c26: the readings differ (not adjudicated)",
+   "cell:r26c17: the readings differ (not adjudicated)",
+   "clue:D45: the readings differ (not adjudicated)",
+   "clue:D60^Printed: reading 2 guessed “38-74” (faint print, first digit unclear)",
+   "clue:D11^Printed: reading 2 guessed “75-76” (faint print, first number barely visible)",
+   "no box on the page for 32 clue(s): A23, A23^Printed, A24, A24^Printed, A30, A30^Printed, A32, A32^Printed, A34, A34^Printed, A37, A37^Printed",
+   "clue:A12^Printed: reading 1 proposes '1-12' be corrected to '1-2' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D35: reading 1 proposes 'toll.' be corrected to 'toil.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D68^Printed: reading 1 proposes '65-53' be corrected to '66-53' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r16c2",
+   "cell:r16c3",
+   "cell:r31c17",
+   "clue:A91^Printed",
+   "clue:D11^Printed",
+   "clue:D13^Printed",
+   "clue:D15^Printed",
+   "clue:D18^Printed",
+   "clue:D26^Printed",
+   "clue:D36^Printed",
+   "clue:D39^Printed",
+   "clue:D4^Printed",
+   "clue:D60^Printed",
+   "clue:D61^Printed",
+   "clue:D62^Printed",
+   "clue:D70^Printed",
+   "clue:D78^Printed",
+   "clue:D81^Printed",
+   "clue:D83^Printed",
+   "clue:D88^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A12^Printed",
+    "printed": "1-12",
+    "meant": "1-2",
+    "by": "reading 1",
+    "why": "misprint? word PAY runs between squares 1 and 2",
+    "class": "other: '1'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D35",
+    "printed": "toll.",
+    "meant": "toil.",
+    "by": "reading 1",
+    "why": "misprint? answer LABOR; faint type",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D68^Printed",
+    "printed": "65-53",
+    "meant": "66-53",
+    "by": "reading 1",
+    "why": "misprint? BET runs between squares 66 and 53; 5/6 hard to tell",
+    "class": "other: '5', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "cell:r8c17",
+   "cell:r17c8",
+   "cell:r17c26",
+   "cell:r26c17",
+   "clue:D45"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "five separate diagrams (upper, lower, left, right squares and a centre diamond) joined by black squares; each has its own printed numbering from 1 and its own clue list headed UPPER/LOWER/LEFT/RIGHT SQUARE and CENTER, so printed pairs repeat between sections"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "_ for frame and connector black squares",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "#",
+    "why": "the stepped black frame round each diamond and the single black squares joining the diamonds written _; only black squares between letter squares in a row written #"
+   },
+   {
+    "value": "cell:r16c2",
+    "reading": 1,
+    "where": "cell r16c2",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "L",
+    "why": "key letter blotted (DEMON, An evil spirit)"
+   },
+   {
+    "value": "cell:r16c3",
+    "reading": 1,
+    "where": "cell r16c3",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter blotted (DEMON)"
+   },
+   {
+    "value": "cell:r16c20",
+    "reading": 1,
+    "where": "cell r16c20",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "hand-lettered A in key looks like R (ERA; LABOR down)"
+   },
+   {
+    "value": "cell:r19c29",
+    "reading": 1,
+    "where": "cell r19c29",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "J",
+    "why": "key letter T looks like J (TOY)"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "reading": 1,
+    "where": "A12^Printed",
+    "wrote": "1-12",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-2",
+    "why": "misprint? word PAY runs between squares 1 and 2"
+   },
+   {
+    "value": "clue:D68^Printed",
+    "reading": 1,
+    "where": "D68^Printed",
+    "wrote": "65-53",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "66-53",
+    "why": "misprint? BET runs between squares 66 and 53; 5/6 hard to tell"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 1,
+    "where": "D4^Printed",
+    "wrote": "3-9",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "8-9",
+    "why": "first digit looks like 8; word FEW runs 3-9"
+   },
+   {
+    "value": "clue:D88^Printed",
+    "reading": 1,
+    "where": "D88^Printed",
+    "wrote": "3-9",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "3-0",
+    "why": "second number blotted, looks like 0; word BOB runs 3-9"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 1,
+    "where": "D39^Printed",
+    "wrote": "3-9",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "3-0",
+    "why": "second number looks like 0; word DAB runs 3-9"
+   },
+   {
+    "value": "clue:A91^Printed",
+    "reading": 1,
+    "where": "A91^Printed",
+    "wrote": "7-8",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "7-S",
+    "why": "separator and 8 blurred"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 1,
+    "where": "D35",
+    "wrote": "To toll.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To toil.",
+    "why": "misprint? answer LABOR; faint type"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 1,
+    "where": "D26",
+    "wrote": "A card or die marked with a single pip.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint type, single smudged, ink mark over pip"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 1,
+    "where": "D11^Printed",
+    "wrote": "75-76",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted, faint column"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "reading": 1,
+    "where": "D60^Printed",
+    "wrote": "38-74",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "78-74",
+    "why": "first digit faint; no period visible after over"
+   },
+   {
+    "value": "clue:D83",
+    "reading": 1,
+    "where": "D83",
+    "wrote": "To contest",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To contest.",
+    "why": "faint column; rule line through end, period not seen"
+   },
+   {
+    "value": "clue:D83^Printed",
+    "reading": 1,
+    "where": "D83^Printed",
+    "wrote": "77-78",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 1,
+    "where": "D13",
+    "wrote": "The affirmative particle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The affirmative particle.",
+    "why": "faint; no period seen"
+   },
+   {
+    "value": "clue:D13^Printed",
+    "reading": 1,
+    "where": "D13^Printed",
+    "wrote": "2-7",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "reading": 1,
+    "where": "D26^Printed",
+    "wrote": "79-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 1,
+    "where": "D61^Printed",
+    "wrote": "39-80",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "59-80",
+    "why": "faint; first digit looks like 5"
+   },
+   {
+    "value": "clue:D81^Printed",
+    "reading": 1,
+    "where": "D81^Printed",
+    "wrote": "59-64",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D81",
+    "reading": 1,
+    "where": "D81",
+    "wrote": "An instrument for writing",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An instrument for writing.",
+    "why": "faint; no period seen"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "reading": 1,
+    "where": "D15^Printed",
+    "wrote": "4-81",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number faint"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 1,
+    "where": "D15",
+    "wrote": "Long broad bandage.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint type"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "reading": 1,
+    "where": "D62^Printed",
+    "wrote": "82-62",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 1,
+    "where": "D18^Printed",
+    "wrote": "8-83",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D78^Printed",
+    "reading": 1,
+    "where": "D78^Printed",
+    "wrote": "86-60",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D70^Printed",
+    "reading": 1,
+    "where": "D70^Printed",
+    "wrote": "88-56",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 1,
+    "where": "D36^Printed",
+    "wrote": "22-46",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint numbers"
+   },
+   {
+    "value": "clue:D36",
+    "reading": 1,
+    "where": "D36",
+    "wrote": "A competitor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A competitor",
+    "why": "faint; period uncertain"
+   },
+   {
+    "value": "clue:D21",
+    "reading": 1,
+    "where": "D21",
+    "wrote": "An inflammable liquid.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An inflammable liquid",
+    "why": "faint; period uncertain"
+   },
+   {
+    "value": "clue:D45",
+    "reading": 1,
+    "where": "D45",
+    "wrote": "A receptacle for holding grains",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A receptacle for holding grains.",
+    "why": "no period seen"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 1,
+    "where": "D46",
+    "wrote": "The bottom of the stream",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The bottom of the stream.",
+    "why": "no period seen"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "A horned animal inhabiting South America",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "no period seen at line end"
+   },
+   {
+    "value": "cell:r16c2",
+    "reading": 2,
+    "where": "cell r16c2",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "B",
+    "why": "key letter blotted, looks like B; DAB crossing"
+   },
+   {
+    "value": "cell:r16c3",
+    "reading": 2,
+    "where": "cell r16c3",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "key letter blotted; PECAN crossing"
+   },
+   {
+    "value": "cell:r31c17",
+    "reading": 2,
+    "where": "cell r31c17",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key letter smudged, reads like O or G; CAR crossing"
+   },
+   {
+    "value": "cell:r16c20",
+    "reading": 2,
+    "where": "cell r16c20",
+    "wrote": "A",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "hand-lettered A in key looks like R (ERR)"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "connector squares as #",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "_",
+    "why": "single black squares joining the five diamonds written #; outline blacks written _"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "one 33x33 figure",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "five sub-squares (UPPER, LOWER, LEFT, RIGHT, CENTER) each numbered from 1; printed pairs repeat between sections and the section headings cannot be held in the file"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "3-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-9",
+    "why": "first digit reads like 8 in this face; word runs 3-9"
+   },
+   {
+    "value": "clue:D88^Printed",
+    "reading": 2,
+    "where": "D88^Printed",
+    "wrote": "3-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "3-0",
+    "why": "second digit prints like 0 (faint tail)"
+   },
+   {
+    "value": "clue:D39^Printed",
+    "reading": 2,
+    "where": "D39^Printed",
+    "wrote": "3-9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "3-0",
+    "why": "second digit prints like 0 (faint tail)"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "reading": 2,
+    "where": "A12^Printed",
+    "wrote": "1-12",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-2",
+    "why": "misprint? word runs between squares 1 and 2"
+   },
+   {
+    "value": "clue:D68^Printed",
+    "reading": 2,
+    "where": "D68^Printed",
+    "wrote": "65-53",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "66-53",
+    "why": "misprint? word runs between squares 66 and 53"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "reading": 2,
+    "where": "D60^Printed",
+    "wrote": "38-74",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "78-74",
+    "why": "faint print, first digit unclear"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "reading": 2,
+    "where": "D11^Printed",
+    "wrote": "75-76",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "",
+    "why": "faint print, first number barely visible"
+   },
+   {
+    "value": "clue:D83^Printed",
+    "reading": 2,
+    "where": "D83^Printed",
+    "wrote": "77-78",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D26^Printed",
+    "reading": 2,
+    "where": "D26^Printed",
+    "wrote": "79-27",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "75-27",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D61^Printed",
+    "reading": 2,
+    "where": "D61^Printed",
+    "wrote": "39-80",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "59-80",
+    "why": "faint print, first digit 3 or 5"
+   },
+   {
+    "value": "clue:D81^Printed",
+    "reading": 2,
+    "where": "D81^Printed",
+    "wrote": "59-64",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "50-64",
+    "why": "faint print, second digit reads like 0"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "reading": 2,
+    "where": "D15^Printed",
+    "wrote": "4-81",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "reading": 2,
+    "where": "D62^Printed",
+    "wrote": "82-62",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 2,
+    "where": "D18^Printed",
+    "wrote": "8-83",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D35^Printed",
+    "reading": 2,
+    "where": "D35^Printed",
+    "wrote": "84-85",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D28^Printed",
+    "reading": 2,
+    "where": "D28^Printed",
+    "wrote": "18-29",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "18-20",
+    "why": "faint print, second number unclear"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 2,
+    "where": "D36^Printed",
+    "wrote": "22-46",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:D60",
+    "reading": 2,
+    "where": "D60",
+    "wrote": "Contracted from over",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Contracted from ever",
+    "why": "faint print; last word could be ever; no period visible"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 2,
+    "where": "D35",
+    "wrote": "To toll.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To toil.",
+    "why": "misprint? answer LABOR means toil"
+   },
+   {
+    "value": "clue:D26",
+    "reading": 2,
+    "where": "D26",
+    "wrote": "A card or die marked with a single pip.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print with a stray mark over pip"
+   },
+   {
+    "value": "clue:D83",
+    "reading": 2,
+    "where": "D83",
+    "wrote": "To contest",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To contest.",
+    "why": "faint; rule line through it, no period seen"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "The affirmative particle",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The affirmative particle.",
+    "why": "faint; no period seen"
+   },
+   {
+    "value": "clue:D81",
+    "reading": 2,
+    "where": "D81",
+    "wrote": "An instrument for writing",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An instrument for writing.",
+    "why": "faint; no period seen"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "Long broad bandage.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint print"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "A horned animal inhabiting South America",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A horned animal inhabiting South America.",
+    "why": "line runs to column rule; no period seen"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 2,
+    "where": "D46",
+    "wrote": "The bottom of the stream",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The bottom of the stream.",
+    "why": "no period seen"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 2,
+    "where": "D33",
+    "wrote": "A satellite.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key reads LUNET (r17c14 N clear); unusual word"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "cell:r8c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r17c8",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r17c26",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "cell:r26c17",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D45",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D60^Printed",
+    "why": "reading 2 guessed “38-74” (faint print, first digit unclear)"
+   },
+   {
+    "value": "clue:D11^Printed",
+    "why": "reading 2 guessed “75-76” (faint print, first number barely visible)"
+   },
+   {
+    "value": "clue:A23",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A23^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A24^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A30^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A34^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A37^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A49^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A53",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A53^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A56^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D15^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D83",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D83^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D85",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D85^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D86",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D86^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D87",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D87^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A12^Printed",
+    "why": "reading 1 proposes '1-12' be corrected to '1-2' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D35",
+    "why": "reading 1 proposes 'toll.' be corrected to 'toil.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D68^Printed",
+    "why": "reading 1 proposes '65-53' be corrected to '66-53' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c17": 1,
+   "r2c16": 2,
+   "r2c18": 3,
+   "r3c15": 4,
+   "r3c19": 5,
+   "r4c14": 6,
+   "r4c18": 7,
+   "r5c15": 8,
+   "r5c17": 9,
+   "r6c16": 10,
+   "r9c17": 11,
+   "r10c16": 12,
+   "r10c18": 13,
+   "r11c15": 14,
+   "r11c19": 15,
+   "r12c14": 16,
+   "r12c18": 17,
+   "r12c20": 18,
+   "r13c13": 19,
+   "r13c19": 20,
+   "r13c21": 21,
+   "r14c4": 22,
+   "r14c12": 23,
+   "r14c15": 24,
+   "r14c16": 25,
+   "r14c18": 26,
+   "r14c21": 27,
+   "r14c22": 28,
+   "r14c30": 29,
+   "r15c3": 30,
+   "r15c5": 31,
+   "r15c11": 32,
+   "r15c14": 33,
+   "r15c18": 34,
+   "r15c20": 35,
+   "r15c23": 36,
+   "r15c29": 37,
+   "r15c31": 38,
+   "r16c2": 39,
+   "r16c6": 40,
+   "r16c10": 41,
+   "r16c14": 42,
+   "r16c18": 43,
+   "r16c22": 44,
+   "r16c24": 45,
+   "r16c28": 46,
+   "r16c32": 47,
+   "r17c1": 48,
+   "r17c5": 49,
+   "r17c9": 50,
+   "r17c23": 51,
+   "r17c27": 52,
+   "r17c31": 53,
+   "r18c2": 54,
+   "r18c4": 55,
+   "r18c10": 56,
+   "r18c12": 57,
+   "r18c14": 58,
+   "r18c15": 59,
+   "r18c16": 60,
+   "r18c18": 61,
+   "r18c19": 62,
+   "r18c22": 63,
+   "r18c28": 64,
+   "r18c30": 65,
+   "r19c3": 66,
+   "r19c11": 67,
+   "r19c13": 68,
+   "r19c18": 69,
+   "r19c21": 70,
+   "r19c29": 71,
+   "r20c12": 72,
+   "r20c15": 73,
+   "r20c21": 74,
+   "r21c13": 75,
+   "r21c14": 76,
+   "r21c19": 77,
+   "r21c20": 78,
+   "r22c14": 79,
+   "r22c16": 80,
+   "r22c18": 81,
+   "r23c15": 82,
+   "r23c17": 83,
+   "r24c16": 84,
+   "r27c17": 85,
+   "r28c16": 86,
+   "r28c18": 87,
+   "r29c15": 88,
+   "r29c19": 89,
+   "r30c14": 90,
+   "r30c18": 91,
+   "r31c15": 92,
+   "r31c17": 93,
+   "r32c16": 94
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:0fbc6a3b10ee7effc066c652f102e833e02e1d34c06f1b7a0e6bf460c19d6f56",
+  "inputs": {
+   "readings/1.xd": "sha256:084eb18bc98da4b89421446c6b07bfa5e59b614ecf282bedebb5e5675532a362",
+   "readings/1.doubts.tsv": "sha256:09e14d9f239345f2ac924e0f6514f094cd2f88f7185820709fd02d20ccf094e2",
+   "readings/2.xd": "sha256:6c9b1bb3fabd472381f0bf32d589ffa289817d28032a52734849e0166ed3c9e5",
+   "readings/2.doubts.tsv": "sha256:46cbda5652189adc96ebd78cd292266c3cdb18839d5f02eb86e44048d7adb689",
+   "compare.json": "sha256:70e92a04f4bd7d6a61a3e2fb3e91b43d7fb6b7988264e6ab767d7f21a470f0bf",
+   "trace.json": "sha256:646ca523e199fe3fab5f3ea83e24e82fb45b3d2ca80b7bcc485e07497e939b43",
+   "checks.json": "sha256:34c5de863e81347f16e66a51b0917ba1da4b15c39ee12bf288f70f90f74d5c50",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:5c61fae9f579b1a3be2c61880673756063e10e257590311b340adf3f3c3e78b0",
+  "s2-leaf0000": "sha256:e65df27f72a195e5e21f49b2ab378886a54f963010be340ff4a625c15a800c00"
+ },
+ "tokens": 1333889,
+ "seconds": 1865.8,
+ "made": "2026-12-12T04:43:20Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:692e3393f9cd59bef8936d70a34a538d88fe6c773347c99c248eeb7cab2507ab",
+ "doubts": "sha256:deff4b9705ce2dfd4045768b0e9bf996e386b001d5a79c33cf30eadbbe0b30c3",
+ "notes": "GRID: 15x15 (across by down), counted from the puzzle figure on leaf0000: four 5-arm crosses in the corners, four 3x3 blocks (top, bottom, left, right), four small 3+3 crosses around an empty centre. All non-square positions are `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE (bottom right; its outline matches this figure exactly, and the other figure on that page is the new puzzle).\nByline/Author taken from the paragraph under the grid (\"furnished by E. H. Sheppard of Somerville, N. J.\"); the sentence is cut at the place name.\nTitle heading's last word is smeared/overprinted; read as PUZZLE.\nClue 26-27 is printed letter-spaced \"b e n t\"; written as \"bent\".\nClue misprints kept as printed: 10-14 \"mik\", 49-51 \"gorl's\".\nNo special squares. All 56 words have a printed clue (the paragraph says fifty-six words).\nModern numbering computed by script (work/build.py, work/check.py).\nSELF-CHECK: grid 15x15; 56 slots (28 A, 28 D); 56 clues; every answer matches its slot length and letters; clue numbers match the grid numbering; no mismatches.\n",
+ "usage": {
+  "input": 30,
+  "output": 11609,
+  "cache_read": 1179429,
+  "cache_write": 142821
+ },
+ "dollars": 1.1823,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a08f4a350d8e7b48f.jsonl): every model call's usage, at list prices"
+}

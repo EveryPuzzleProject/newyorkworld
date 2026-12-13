@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:43eb8524243a4e9559baa3df0d5bf9d622435fc851ba9c4092dd46dfd6326a05",
+  "s2-leaf0000": "sha256:6aba60c130547405920aad33bb491b499681fa548a9b060b8acbfe8ba30ccac1"
+ },
+ "tokens": 2626696,
+ "seconds": 179.7,
+ "made": "2026-12-12T08:42:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:4a0c7970b8ae1a774ccf56ea54d887e2f0de50c2441be3b65cd9d856029b8d6b",
+ "doubts": "sha256:49ec8a8ef4f87d38584661f787c62fe77e5d4a3a08e084ab254e20bf8983a508",
+ "notes": "GRID: 15x15 (counted on leaf0000: 15 squares across, 15 down, a symmetric lattice of black squares; no centre panel).\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST CROSS-WORD PUZZLE (the filled 15x15 figure in the right column under the week's new puzzle; its black-square pattern matches this grid exactly, row 1 RAPID##B##CHIDE).\nPage: Boston Globe reprint, 1917-07-22 p.37 (puzzle), key on 1917-07-29 p.38. Title \"CROSS-WORD PUZZLE\"; no byline printed.\n\n- Key misprint: r5c7 is printed F (ALEF / GLEF); the clues want ALEE / GLEE. Written as printed, doubted.\n- r6c10 in the key is smudged; read as L (LEES / KEEL).\n- Many printed clue labels in the Horizontal list (left edge of the column) are worn/faint; pairs given are those whose traces fit the grid's printed numbers, the unclear ones are in doubts.tsv.\n- Clue \"To warble in the Tyrolean manner.\" printed with tight spacing (\"Towarblein\"); written with normal spaces.\n- No circled/shaded squares; no unclued words; no letters printed in the blank grid.\n- Modern numbering computed with a script (work/build.py) from the grid.\n\nSELF-CHECK: script over out.xd: 74 slots (37 across, 37 down); 37 across and 37 down clues, each mapped to a slot start by the computed numbering; every answer is taken from its slot so lengths match; no unclued slots.\n",
+ "usage": {
+  "input": 52,
+  "output": 19549,
+  "cache_read": 2513443,
+  "cache_write": 93652
+ },
+ "dollars": 1.3621,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a91e55b5eeac6acfd.jsonl): every model call's usage, at list prices"
+}

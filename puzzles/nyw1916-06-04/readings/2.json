@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:dbe683b82bd3024f34f4088ab8a08f02c6d5e34880e3ecbfe28d4f8e82e4f21a",
+  "s2-leaf0000": "sha256:45735d26133e9180030097310b655a8e97b2052a0a2fee06cd65223fd5aa31cd"
+ },
+ "tokens": 3154558,
+ "seconds": 240.3,
+ "made": "2026-12-12T06:56:17Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f78635cf7c07ab9fb6e5840726e8c4f074104fd18ce3b5ae32b0665611c1ae19",
+ "doubts": "sha256:dc0f7acccba33cf1924bc7ac859acdf84efb2c40347511a1e7d84aa92dbaa33b",
+ "notes": "GRID: 17x17 (across by down), counted on leaf0000: four small diamond figures in the corners, cross-shaped arms top/bottom/left/right, and a 9x9 central block with a ring of black squares around a single black centre square (r9c9).\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (its outline matches this grid square for square; the other figure on that page is the new puzzle, a diagonal diamond).\n\n- Clues printed under ACROSS and DOWNWARD headings, each labelled by its end-square pair. 34 across, 40 down; every printed pair names the true end squares of its word. Printed numbers 101-104 sit in the squares r6c5, r6c13, r12c5, r12c13 (ends of the short words AS, GA, EM, MR).\n- Modern numbering computed with a script (work/build.py); `^Printed:` lines give the printed pairs. The down list is printed with 40-53 before 36-62; out.xd lists clues in modern number order.\n- Special squares: the squares of the central block are printed with an uneven light gray tint around the black diamond. I read this as print tone/decoration, not shaded letter squares, so no Special header (listed as a doubt).\n- Words with no printed clue: none.\n- Key letter at r11c15 (last letter of SCENT) is smudged and looks like I; written T.\n- No byline printed. Intro text under the grid is not a credit.\n\nSELF-CHECK: script (work/check.py) over out.xd: 74 slots (34 across, 40 down), 74 clues, every clue number matches the grid's modern numbering, every answer equals its slot's letters and length; no slot without a clue.\n",
+ "usage": {
+  "input": 62,
+  "output": 25276,
+  "cache_read": 3040997,
+  "cache_write": 88223
+ },
+ "dollars": 1.5551,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a147acc938c2a9f08.jsonl): every model call's usage, at list prices"
+}

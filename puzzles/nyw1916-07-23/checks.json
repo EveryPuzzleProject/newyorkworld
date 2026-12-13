@@ -1,0 +1,96 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T17:55:20Z",
+ "inputs": {
+  "readings/3.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+  "readings/4.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+  "compare.json": "sha256:840c5ebfa8a091ff1d37e3343e0bdd10ec6b68cd3d4198e23e21eb27be0e9afd",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:09e6cc3bd5b96b5c2290ab9bc264d6ea0f302d48b949f3425e4f2557b76e8eb8",
+  "trace.json": "sha256:aae2c4b7a3e29934d2fe8cdf1c421cf04555ffc2f5707970926d138402f380f8"
+ },
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "64 clues for 64 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 64 clues for 64 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A girl's name.” at A12, A19, A30, D45"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "3": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "4": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

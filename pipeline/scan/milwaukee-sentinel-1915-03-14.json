@@ -1,0 +1,97 @@
+{
+ "scan:milwaukee-sentinel-1915-03-14/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:911f032a1f496fa01235073b01211c0ddbfda03c2a6b6b1ab0d9643c4bae35b2"
+   },
+   "made": "2026-12-12T02:58:04+00:00",
+   "output": "sha256:e3e96c901fb200111215c1f9d43a1713d18aaec6a4884808032b5888cbcdd121",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T02:58:04+00:00",
+   "output": "sha256:911f032a1f496fa01235073b01211c0ddbfda03c2a6b6b1ab0d9643c4bae35b2",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:911f032a1f496fa01235073b01211c0ddbfda03c2a6b6b1ab0d9643c4bae35b2"
+   },
+   "made": "2026-12-12T02:58:04+00:00",
+   "output": "sha256:e3e96c901fb200111215c1f9d43a1713d18aaec6a4884808032b5888cbcdd121",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:911f032a1f496fa01235073b01211c0ddbfda03c2a6b6b1ab0d9643c4bae35b2"
+   },
+   "made": "2026-12-12T02:58:09+00:00",
+   "output": "sha256:c9b97972e6a5f5deb202c2d6ce075f89fc609df1f74c8002362299fae4804104",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:milwaukee-sentinel-1915-03-14/0001": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T02:58:09+00:00",
+   "output": "sha256:8ba2a9c6621add8f2073e305ae7cb0421c516127fa1cdfca8ac43cbc529eb55d",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8ba2a9c6621add8f2073e305ae7cb0421c516127fa1cdfca8ac43cbc529eb55d"
+   },
+   "made": "2026-12-12T02:58:09+00:00",
+   "output": "sha256:a2b6ca7a243210e093291ef0d78d14c160aa9e9c62980eef9165bb8c6309fd8b",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:8ba2a9c6621add8f2073e305ae7cb0421c516127fa1cdfca8ac43cbc529eb55d"
+   },
+   "made": "2026-12-12T02:58:14+00:00",
+   "output": "sha256:224f3ae78aac904a48182d81be5239457edc13d6d9c9593167397b9c5aa1b5d5",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

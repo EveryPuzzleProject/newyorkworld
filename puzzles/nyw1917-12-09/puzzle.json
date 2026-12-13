@@ -1,0 +1,574 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-12-09",
+ "publication": "nyw",
+ "issue": "1917-12-09",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-12-09",
+   "scan": "boston-globe-1917-12-09",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_12_09_47.jpg",
+   "paper": "boston-globe",
+   "date": "1917-12-09",
+   "page": "47",
+   "url": "https://www.newspapers.com/image/431228459/",
+   "how": "printings.tsv: The_Boston_Globe_1917_12_09_47.jpg is World No. 208 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); )"
+  },
+  {
+   "source": "folder:boston-globe-1917-12-16",
+   "scan": "boston-globe-1917-12-16",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_12_16_51.jpg",
+   "paper": "boston-globe",
+   "date": "1917-12-16",
+   "page": "51",
+   "url": "https://www.newspapers.com/image/430839046/",
+   "how": "the printed pointer: The_Boston_Globe_1917_12_16_51.jpg, boston-globe 1917-12-16, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE; large irregular cross shape”), the next Sunday after The_Boston_Globe_1917_12_09_47.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 208,
+  "date_inferred": "1917-12-09",
+  "number_printed": "",
+  "heading": "CROSS-WORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular cross/ornate, ~25 wide x ~21 tall",
+  "copies": [
+   "The_Boston_Globe_1917_12_09_47.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_12_16_51.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_12_16_51.jpg, boston-globe 1917-12-16, carries a solution box (printings.tsv solution_label “SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE; large irregular cross shape”), the next Sunday after The_Boston_Globe_1917_12_09_47.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:32Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 208: grid The_Boston_Globe_1917_12_09_47.jpg, key The_Boston_Globe_1917_12_16_51.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:46:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "672 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:46:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 98, loose 36, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:46:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:46:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:50Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "check labels-match: 135 clues for 136 slots; no clue for D14",
+   "check labels-match^Printed: ^Printed 135 clues for 136 slots; no ^Printed clue for D14",
+   "no box on the page for 2 clue(s): A36, A36^Printed",
+   "clue:A70^Printed: reading 1 proposes '104-106' be corrected to '104-105' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D108: reading 1 proposes 'proposition.' be corrected to 'preposition.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D8^Printed: reading 1 proposes '8-34' be corrected to '8-24' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r4c11"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A103",
+    "printed": "beastts.",
+    "meant": "beasts.",
+    "by": "reading 1",
+    "why": "misprint? beastts as printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:A98",
+    "printed": "compasss",
+    "meant": "compass",
+    "by": "reading 1",
+    "why": "misprint? three s printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:D107",
+    "printed": "Englishh",
+    "meant": "English",
+    "by": "reading 1",
+    "why": "misprint? Englishh as printed",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A70^Printed",
+    "printed": "104-106",
+    "meant": "104-105",
+    "by": "reading 1",
+    "why": "misprint? word SIT runs from square 104 to square 105 (106 is the next word's square)",
+    "class": "other: '5', other: '6'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D108",
+    "printed": "proposition.",
+    "meant": "preposition.",
+    "by": "reading 1",
+    "why": "misprint? answer TO is a preposition",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D8^Printed",
+    "printed": "8-34",
+    "meant": "8-24",
+    "by": "reading 1",
+    "why": "misprint? word RED runs from square 8 to square 24; 34 is a different square",
+    "class": "other: '2', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A70^Printed",
+    "reading": 1,
+    "where": "A70^Printed",
+    "wrote": "104-106",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "104-105",
+    "why": "misprint? word SIT runs from square 104 to square 105 (106 is the next word's square)"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 1,
+    "where": "D8^Printed",
+    "wrote": "8-34",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "8-24",
+    "why": "misprint? word RED runs from square 8 to square 24; 34 is a different square"
+   },
+   {
+    "value": "clue:D76",
+    "reading": 1,
+    "where": "D76",
+    "wrote": "Comes in Winter.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "SNOW",
+    "why": "key letters in this slot read ENOS (all crossings agree), clue wants SNOW: puzzle flaw, written as printed"
+   },
+   {
+    "value": "clue:D34",
+    "reading": 1,
+    "where": "D34",
+    "wrote": "Army slang for officer commanding.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CO",
+    "why": "key letters read KO; clue suggests CO: puzzle flaw, written as printed"
+   },
+   {
+    "value": "clue:A98",
+    "reading": 1,
+    "where": "A98",
+    "wrote": "A compasss point.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A compass point.",
+    "why": "misprint? three s printed"
+   },
+   {
+    "value": "clue:A103",
+    "reading": 1,
+    "where": "A103",
+    "wrote": "King of wild beastts.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "King of wild beasts.",
+    "why": "misprint? beastts as printed"
+   },
+   {
+    "value": "clue:D107",
+    "reading": 1,
+    "where": "D107",
+    "wrote": "Abbreviation for an Englishh legislator.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation for an English legislator.",
+    "why": "misprint? Englishh as printed"
+   },
+   {
+    "value": "clue:D108",
+    "reading": 1,
+    "where": "D108",
+    "wrote": "A proposition.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A preposition.",
+    "why": "misprint? answer TO is a preposition"
+   },
+   {
+    "value": "clue:A101",
+    "reading": 1,
+    "where": "A101",
+    "wrote": "Abbreviation of an English order.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation/of an English order.",
+    "why": "a slash-like stroke between Abbreviation and of, taken as a scratch in the print"
+   },
+   {
+    "value": "clue:D64",
+    "reading": 1,
+    "where": "D64",
+    "wrote": "A small kettle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "k of kettle broken in print"
+   },
+   {
+    "value": "cell:r18c2",
+    "reading": 1,
+    "where": "cell r18c2",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "small key letter, G vs O"
+   },
+   {
+    "value": "cell:r3c4",
+    "reading": 2,
+    "where": "cell r3c4",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "tiny key type; N drawn like n, close to R (GIN)"
+   },
+   {
+    "value": "cell:r4c8",
+    "reading": 2,
+    "where": "cell r4c8",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "tiny key type; N drawn like n, close to R (LIEN)"
+   },
+   {
+    "value": "cell:r4c11",
+    "reading": 2,
+    "where": "cell r4c11",
+    "wrote": "H",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "K",
+    "why": "key glyph looks K-like; clue NH / HAM"
+   },
+   {
+    "value": "cell:r3c14",
+    "reading": 2,
+    "where": "cell r3c14",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "G",
+    "why": "key letter has a tail, reads C or G (ONCE / DECADENCE)"
+   },
+   {
+    "value": "cell:r18c2",
+    "reading": 2,
+    "where": "cell r18c2",
+    "wrote": "G",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "C",
+    "why": "tiny key type"
+   },
+   {
+    "value": "clue:D76",
+    "reading": 2,
+    "where": "D76",
+    "wrote": "ENOS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "SNOW",
+    "why": "misprint? key prints E,N,O,S for 'Comes in Winter'"
+   },
+   {
+    "value": "clue:D34",
+    "reading": 2,
+    "where": "D34",
+    "wrote": "KO",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CO",
+    "why": "misprint? 'officer commanding' suggests CO; key and KEG give K"
+   },
+   {
+    "value": "clue:A98",
+    "reading": 2,
+    "where": "A98",
+    "wrote": "A compasss point.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A compass point.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A103",
+    "reading": 2,
+    "where": "A103",
+    "wrote": "King of wild beastts.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "King of wild beasts.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D107",
+    "reading": 2,
+    "where": "D107",
+    "wrote": "Abbreviation for an Englishh legislator.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation for an English legislator.",
+    "why": "misprint?"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A36",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A36^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A70^Printed",
+    "why": "reading 1 proposes '104-106' be corrected to '104-105' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D108",
+    "why": "reading 1 proposes 'proposition.' be corrected to 'preposition.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "why": "reading 1 proposes '8-34' be corrected to '8-24' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c7": 5,
+   "r1c14": 6,
+   "r1c16": 7,
+   "r1c17": 8,
+   "r1c18": 9,
+   "r1c20": 10,
+   "r2c3": 11,
+   "r2c16": 12,
+   "r3c1": 13,
+   "r3c2": 14,
+   "r3c6": 15,
+   "r3c8": 16,
+   "r3c12": 17,
+   "r3c13": 18,
+   "r3c15": 19,
+   "r3c19": 20,
+   "r4c1": 21,
+   "r4c5": 22,
+   "r4c10": 23,
+   "r4c11": 24,
+   "r4c13": 25,
+   "r4c18": 26,
+   "r5c1": 27,
+   "r5c4": 28,
+   "r5c6": 29,
+   "r5c9": 30,
+   "r5c14": 31,
+   "r5c17": 32,
+   "r5c19": 33,
+   "r6c3": 34,
+   "r6c5": 35,
+   "r6c7": 36,
+   "r6c8": 37,
+   "r6c10": 38,
+   "r6c13": 39,
+   "r6c16": 40,
+   "r6c18": 41,
+   "r7c1": 42,
+   "r7c6": 43,
+   "r7c12": 44,
+   "r7c15": 45,
+   "r8c4": 46,
+   "r8c10": 47,
+   "r8c11": 48,
+   "r8c13": 49,
+   "r9c3": 50,
+   "r9c5": 51,
+   "r9c9": 52,
+   "r9c12": 53,
+   "r9c14": 54,
+   "r9c18": 55,
+   "r10c3": 56,
+   "r10c4": 57,
+   "r10c8": 58,
+   "r10c12": 59,
+   "r10c13": 60,
+   "r10c17": 61,
+   "r11c3": 62,
+   "r11c8": 63,
+   "r11c11": 64,
+   "r11c17": 65,
+   "r12c5": 66,
+   "r12c7": 67,
+   "r12c9": 68,
+   "r12c10": 69,
+   "r12c14": 70,
+   "r12c16": 71,
+   "r13c4": 72,
+   "r13c8": 73,
+   "r13c10": 74,
+   "r13c13": 75,
+   "r13c17": 76,
+   "r14c1": 77,
+   "r14c3": 78,
+   "r14c12": 79,
+   "r14c18": 80,
+   "r14c20": 81,
+   "r15c3": 82,
+   "r15c7": 83,
+   "r15c10": 84,
+   "r15c11": 85,
+   "r15c13": 86,
+   "r15c16": 87,
+   "r16c1": 88,
+   "r16c2": 89,
+   "r16c6": 90,
+   "r16c9": 91,
+   "r16c14": 92,
+   "r16c15": 93,
+   "r16c19": 94,
+   "r17c1": 95,
+   "r17c5": 96,
+   "r17c8": 97,
+   "r17c10": 98,
+   "r17c13": 99,
+   "r17c18": 100,
+   "r18c1": 101,
+   "r18c4": 102,
+   "r18c6": 103,
+   "r18c12": 104,
+   "r18c17": 105,
+   "r18c19": 106,
+   "r19c3": 107,
+   "r19c5": 108,
+   "r19c16": 109,
+   "r19c18": 110,
+   "r20c1": 111,
+   "r20c14": 112
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:dfed61ddc1cb44d8abd81437d57303c889de75b02aeb778e60336932d4eda21b",
+  "inputs": {
+   "readings/1.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
+   "readings/1.doubts.tsv": "sha256:508bdc8df123c070060d23e9465de56729d60fb84b9c6f825bf432d57b09bde5",
+   "readings/2.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
+   "readings/2.doubts.tsv": "sha256:69ef7d6930c14f9c0bb6aa640bcc6b65b972997b6f7e115a9bf2348161b46652",
+   "compare.json": "sha256:6e8744f41969c9928fbcaa58e7a7189681c6c04e1a0bc6f7c84aa140d71a26d3",
+   "trace.json": "sha256:701291d9981b1523d623b70e21baba82cdd37eaa01e53ac4ccd593713f5f7e09",
+   "checks.json": "sha256:d7a7e49a45a3ddd8b814dd194ba50eed0a9aa8df59c1c87d054cd3b53763d1c9",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

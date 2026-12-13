@@ -1,0 +1,56 @@
+{
+ "scan:boston-globe-1917-05-13/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:09a6c63bbe063b002a09d1f2996b91ae92c4bc4cce0ae6930a58c6803f6222fc"
+   },
+   "made": "2026-12-12T03:06:17+00:00",
+   "output": "sha256:1660cad3fb408ed6d9cc472bf1029d11f627f0d4769bfce84764e6478b931654",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T03:06:17+00:00",
+   "output": "sha256:09a6c63bbe063b002a09d1f2996b91ae92c4bc4cce0ae6930a58c6803f6222fc",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:09a6c63bbe063b002a09d1f2996b91ae92c4bc4cce0ae6930a58c6803f6222fc"
+   },
+   "made": "2026-12-12T03:06:17+00:00",
+   "output": "sha256:1660cad3fb408ed6d9cc472bf1029d11f627f0d4769bfce84764e6478b931654",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:09a6c63bbe063b002a09d1f2996b91ae92c4bc4cce0ae6930a58c6803f6222fc"
+   },
+   "made": "2026-12-12T03:06:38+00:00",
+   "output": "sha256:89bab5952b1df097cacc07d43d543a882155e51289feb9e08b066a6fed36c586",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

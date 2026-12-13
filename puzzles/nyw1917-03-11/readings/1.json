@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:226c045cb69532490e65afa86c815918f0bf9e3f9bbbd4c19baf1cd8c420c81c",
+  "s2-leaf0000": "sha256:005f0f63b789ddfcdbf830152a45268e9eb89d32e934207ccb5ea84693ca75fc"
+ },
+ "tokens": 2536919,
+ "seconds": 199.5,
+ "made": "2026-12-12T08:42:34Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6c055a903c504957d164e9ebc6452b39d02d698fb1b44d1dd7e7cb91c40fd698",
+ "doubts": "sha256:9dc998b8a4157e104346345c754fa10a6a3f6fb78d71fa3061ac8391161fe23b",
+ "notes": "GRID: 17x17 (17 across by 17 down), counted on the puzzle grid on leaf0000; black pattern matches the key.\nNUMBER: none\nSource: The Boston Sunday Globe, March 11, 1917, p. 49, \"CROSS-WORD PUZZLE\"; no byline printed.\nKey used: s2-leaf0000.jpg: no heading printed over it (filled 17x17 figure at the foot of the column under the clues of the new puzzle, Boston Sunday Globe March 18, 1917, p. 16); identified by its outline/black pattern matching this puzzle and its words matching the clues.\nClue labels: printed as square pairs under HORIZONTAL and VERTICAL; written A/D with modern numbers computed by script, printed pair on ^Printed lines. Printed \"1·5\" (dot/faint hyphen) written 1-5.\nMisprinted pairs: 33-41 (REALIST, 39-41), 69-80 (EVER, 59-80), 63-65 (ERIN, 63-85). 101-109 middle digit blotted.\nKey worn: r1c2 (O looks like G), r5c3 (L nearly invisible), r13c16 (N blotted).\nNo special squares; no unclued words; no letters printed in the blank grid.\nSELF-CHECK: script over out.xd: 17 rows x 17 cols all equal length; 39 across + 39 down slots = 39 + 39 clues; clue numbers match computed modern numbering; every answer length matches its slot. Numbering checked with a script.\n",
+ "usage": {
+  "input": 52,
+  "output": 21615,
+  "cache_read": 2430192,
+  "cache_write": 85060
+ },
+ "dollars": 1.3438,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a3f4bdaffe9d68355.jsonl): every model call's usage, at list prices"
+}

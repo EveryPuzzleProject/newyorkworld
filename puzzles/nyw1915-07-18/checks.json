@@ -1,0 +1,125 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:52Z",
+ "inputs": {
+  "readings/1.xd": "sha256:0463617c2a7b6faec78d85bf00f652fe4624d6a8b0fd4ef08a7724654380521c",
+  "readings/2.xd": "sha256:22edbf71ea2178137162c69046c907f8dbca1ca0b10bc630b7e983cb23b2b8f3",
+  "compare.json": "sha256:36959f48a57a537977a3181932015dc5a172bf1136d4bbb983b60d1bc209e2fd",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:4bff98646e1c683968f65382c8ea443d18e25d09c4f3d620c08e34edf00a0c7e"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (90 differences unsettled: reading 1's value stands in)",
+ "passed": 4,
+ "failed": 5,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x12"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "43 clues for 44 slots; no clue for D37"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 43 clues for 44 slots; no ^Printed clue for D37"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A girl's name.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A1, A9, A38, D12, D16; reading 2: answer not the slot's: A1, A10, A23, A36, D5, D11, D15"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "43 clues for 44 slots; no clue for D37"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 43 clues for 44 slots; no ^Printed clue for D37"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A1, A9, A38, D12, D16"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "41 clues for 42 slots; no clue for D35"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 41 clues for 42 slots; no ^Printed clue for D35"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A1, A10, A23, A36, D5, D11, D15"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

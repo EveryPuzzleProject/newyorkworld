@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:72424239bd7dd9f1f76b76594f29ebce743705d54fe16ae6251c22471c510c04",
+  "s2-leaf0000": "sha256:c3a967fec11d4ca15cee91031f39290b0b6f41aec6f6bbfabac3411142974943"
+ },
+ "tokens": 2342551,
+ "seconds": 168.3,
+ "made": "2026-12-12T08:43:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:43c2e0e113a7ec9f76a7ce7ac6b5eec0853d940bede4c3f4b6d05be1c68ac963",
+ "doubts": "sha256:b56bf6d982677edb0d7ee54d505a928209ef8d087e2cd784b090d09b9f2103c4",
+ "notes": "GRID: 15x15 (counted on the puzzle grid on leaf0000: 15 squares across, 15 down; blacks checked cell by cell against the key and match exactly).\nNUMBER: none\nKey used: s2-leaf0000: CROSS-WORD PUZZLE (filled 15x15 figure, middle column below the Catholic news; same outline as this puzzle, FRANC/FLINT fit clues 1-4 and 1-35; it is headed only \"CROSS-WORD PUZZLE\", not as last week's solution).\nTitle: \"CROSS-WORD PUZZLE\" printed over the grid (Boston Sunday Globe, Dec 23 1917, p. 30). No byline or credit line printed.\nLabels: World-style pairs; every word end carries a number (1-120). Modern numbers computed with a script over the grid and checked; every printed pair matches the squares its word runs between.\nDuplicate clue: the Vertical list prints \"15-38 To vex.\" (between 65-95 and 30-46) and again \"15-38 To irritate.\" as its last entry. Only one slot (RILE) runs 15-38; \"To vex.\" is written as D14, \"To irritate.\" is not in out.xd (see doubt on D14). Every other word in the grid has exactly one clue.\nUnclued: none (single-letter runs such as S at r5c8 and L at r11c8 are not words).\nClues printed in a different order from modern numbering; written in modern order.\n\"30-22\"/\"20-22\": label blurred; written 20-22.\nKey: r12c9 L of LEDGE is smudged; the rest of the key is clear.\nSELF-CHECK: script over the grid: 45 across + 45 down = 90 slots, 90 clue lines; each answer taken from its slot (lengths match); every printed pair equals the computed end-square numbers (world numbering reaches 120 = printed 120); modern clue numbers equal the grid's numbering. All checks passed.\n",
+ "usage": {
+  "input": 48,
+  "output": 17509,
+  "cache_read": 2242958,
+  "cache_write": 82036
+ },
+ "dollars": 1.2091,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a39179b3506a93032.jsonl): every model call's usage, at list prices"
+}

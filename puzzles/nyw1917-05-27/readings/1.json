@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e6f6ea7d2109a591a8266b88fafe41c4b95b05e71be5d365a401478b5bcdfcc6",
+  "s2-leaf0000": "sha256:a95c46b22d00865952015b042c5d967395efafff72e49c58593712261dcce7bb"
+ },
+ "tokens": 3621947,
+ "seconds": 209.1,
+ "made": "2026-12-12T08:42:46Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:76ffaf780dbb6deb829965d9529a9b4ded25272c2a83f14b8824a6657f4a7b7c",
+ "doubts": "sha256:aef4b2e4a7989a377dbf3d41b8a8b94a4ddf7a2a2a7071346fdc49ecb5f109df",
+ "notes": "GRID: 15x14 (15 across by 14 down; counted from the ruled lines on leaf0000_full.jpg and confirmed against the key).\nNUMBER: none (no number printed in or over the grid; the figure has no centre panel).\nKey used: s2-leaf0000: \"Solution to Last Cross-Word Puzzle\" (its outline, 15x14 with the same black squares, matches this puzzle's grid; the other figure on that page is the new week's blank puzzle).\n\n- Title is the heading over the grid, \"CROSS-WORD PUZZLE\". No byline or credit printed.\n- The printed lists are HORIZONTAL and VERTICAL; several pairs are printed out of order (e.g. 6-8, 17-56, 20-57 among the horizontals; 31-53, 40-67 among the verticals). Every printed pair was checked against the printed numbers in the grid squares: all match the word's end squares.\n- Single letter squares that are not words (no clue): r5c5 F, r5c11 E, r6c1 V, r6c15 T, r9c1 A, r9c15 M, r10c5 S, r10c11 E (they are parts of down or across words only). No words of two or more letters lack a clue.\n- No circled or shaded letter squares; no letters printed in the blank grid.\n- \"Measures qf weight\": the o of \"of\" is broken type; written as \"of\" (doubt listed).\n- Modern numbering was computed with a small script over the grid (work/build.py, work/check.py).\n\nSELF-CHECK: script over out.xd: 83 slots (40 across, 43 down), 83 clues (40 A, 43 D), every answer matches its slot's letters and length, clue numbers match the grid's modern numbering, every ^Printed pair matches the printed numbers in the word's end squares.\n",
+ "usage": {
+  "input": 72,
+  "output": 22346,
+  "cache_read": 3508196,
+  "cache_write": 91333
+ },
+ "dollars": 1.6055,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab1bc88930f5b097a.jsonl): every model call's usage, at list prices"
+}

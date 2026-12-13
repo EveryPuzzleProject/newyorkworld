@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:65e0c59de97abebac0c1e7ee2dd5bb31f87273bc0ef2593a08169b9f945851ed",
+  "s2-leaf0000": "sha256:2dabadc875cf7c6095a75b943d15c788c8b35a5ec30ca895f71947aaaf2b93ec"
+ },
+ "tokens": 2553840,
+ "seconds": 212.9,
+ "made": "2026-12-12T08:42:51Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:88e4c98c198ef8d14e7ebccfb0fe96ef7cccb7eb88b2a827b9fdc9643ed00ce8",
+ "doubts": "sha256:7bba069e7008e28edf61a56ed4dd3b295750cba7abd8fc09119c5bb8d154a566",
+ "notes": "GRID: 17x17 (counted on the puzzle grid: 16 columns fully visible plus a 17th cut off at the page edge; the key is 17x17 and its outline matches)\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"July 1.\" (under \"Cross-Word Puzzle Solutions\"). Its first row SOFA TOY AIR ALGA matches clues 1-2, 3-4, 5-6, 7-8, and its black squares match the puzzle grid's numbered squares in the visible columns.\n\n- The puzzle page is cut off at the right edge: column 17 of the blank grid (incl. printed numbers 147, 148) and the ends of some Vertical clue lines are lost. Column 17's black squares are taken from the key only.\n- Printed numbers 115-148 (vertical-only endpoints) placed from the grid; every printed pair matched a slot except 31-29 (UP, really 31-39), see doubts.\n- In this type 3/8 and 5/6 look alike; pair labels read with the grid's numbers as a check.\n- No circled/shaded squares; no letters printed in the blank grid. Single-letter runs (L, T, O, K, M, N, A, D, F, R) have no clues, as normal.\n- Modern numbering checked with a script.\nSELF-CHECK: script over out.xd: grid 17x17, 57 across + 57 down slots, 57 + 57 clues, every answer matches its slot and numbering; no mismatches.\n",
+ "usage": {
+  "input": 50,
+  "output": 23156,
+  "cache_read": 2437632,
+  "cache_write": 93002
+ },
+ "dollars": 1.4159,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac3430b34779aff3f.jsonl): every model call's usage, at list prices"
+}

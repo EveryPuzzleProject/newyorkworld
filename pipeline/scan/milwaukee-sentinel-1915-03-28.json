@@ -1,0 +1,84 @@
+{
+ "scan:milwaukee-sentinel-1915-03-28/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T02:58:14+00:00",
+   "output": "sha256:93092f10758199e3b174b8db198d238a8ce67df55dfa0e2cc6dbab895302f9de",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:93092f10758199e3b174b8db198d238a8ce67df55dfa0e2cc6dbab895302f9de"
+   },
+   "made": "2026-12-12T02:58:14+00:00",
+   "output": "sha256:722a919cc6a7391b334121f25306638a479f1081666212cb2944f17b28d5e2ff",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:93092f10758199e3b174b8db198d238a8ce67df55dfa0e2cc6dbab895302f9de"
+   },
+   "made": "2026-12-12T02:58:18+00:00",
+   "output": "sha256:277732b2e320f8413798ce684bb7755d948cafcc8874c9a3bf086f5c6c40fe6e",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:milwaukee-sentinel-1915-03-28/0001": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T02:58:18+00:00",
+   "output": "sha256:1b2630ca5c1b294e70e009aff16fbea5f1ce5a889dc8f0376cce6a1be798fc18",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1b2630ca5c1b294e70e009aff16fbea5f1ce5a889dc8f0376cce6a1be798fc18"
+   },
+   "made": "2026-12-12T02:58:18+00:00",
+   "output": "sha256:ca2ec2c94f9511fb9528023359e63a03f90102b3bdff6632d20ce96be1725396",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:1b2630ca5c1b294e70e009aff16fbea5f1ce5a889dc8f0376cce6a1be798fc18"
+   },
+   "made": "2026-12-12T02:58:22+00:00",
+   "output": "sha256:58c62af107a5edb4bc68fdaa9dd393106283120f7814e6550b11c90ea0129155",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

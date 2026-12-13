@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:00c370d75840285872cf07462bdf14509017d98d5b30d5f393896bc6fa453695",
+  "s2-leaf0000": "sha256:0fc1346c435b008318ca471fdaab8840d1fc4007a77dbb015e77a93f8e312d37"
+ },
+ "tokens": 2323299,
+ "seconds": 179.2,
+ "made": "2026-12-12T06:56:30Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:426d1541390df48884e18adbdebe80ea19ba1328720b0455a484880041047d10",
+ "doubts": "sha256:14e98cc1038c24f350447fcea923376d763c1fc0aa68033f57d1ca0854edb18e",
+ "notes": "GRID: 13x15 (13 across by 15 down), a full rectangle with black squares; no positions outside the figure.\nNUMBER: none\nTitle: \"Fun's Cross-Word Puzzle\" (Minneapolis Journal, Sunday, August 27, 1916, page ten). No byline printed.\nKey used: s2-leaf0000.jpg: \"Solution of Last Week's Puzzle\" (Minneapolis Journal, September 3, 1916). Its 13x15 outline and black-square pattern match this puzzle's grid square for square (e.g. row 1 black, 5 white, black, 5 white, black), and its words fit every printed clue.\nThe puzzle's page also prints a small \"Solution to Last Week's Cross-Word Puzzle\" (an X shape): another puzzle's key, not used.\nClues: one HORIZONTAL list (33) and one VERTICAL list (29) with square-pair labels; the print is small and worn, many labels only partly legible (listed in doubts). The last line of each column (89-90, 78-91) is overprinted by a heavy black smear.\nNo grid words lack a printed clue (single-letter runs are not words).\nNumbering: modern numbers computed by a script over the grid (work/build.py).\nSELF-CHECK: script over out.xd: 33 across slots / 33 across clues, 29 down slots / 29 down clues; every answer equals its slot's letters (lengths match); every clue number is the modern number of its slot's first square. All OK.\n",
+ "usage": {
+  "input": 46,
+  "output": 19693,
+  "cache_read": 2210252,
+  "cache_write": 93308
+ },
+ "dollars": 1.3026,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af97f5ef627b843a3.jsonl): every model call's usage, at list prices"
+}

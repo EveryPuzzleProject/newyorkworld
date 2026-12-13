@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:9fb2c14449a1cb5e057dbb068effb2638ecf7d5c23cf2487cbcc337d4bcad86a",
+  "s2-leaf0000": "sha256:59b95c937c35d1b08668fe9cda18c818436d6fd322228e16bcb5bd7f2eb0ff68"
+ },
+ "tokens": 2377876,
+ "seconds": 175.3,
+ "made": "2026-12-12T08:43:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:799c8cc06baf6699fb1851c64dab32785f6e7cd19cc0e92c4dd0cbdb3ca3ff21",
+ "doubts": "sha256:2b2b14e768a98e662dca12fba35a305423bf46408cd97a516c1ded6520dea41f",
+ "notes": "GRID: 15x15 (across by down), counted on leaf0000: square grid with a symmetric black-square lattice, no blank outside positions.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Cross-Word Puzzle.\" (Boston Globe page of the following Sunday; outline and black squares match this grid square for square; the other puzzle on that page is the new week's blank grid).\nTitle is the heading \"CROSS-WORD PUZZLE\" printed over the grid; no byline printed.\nClues are printed in one list headed by \"VERTICAL\" for the down half; the across half has no heading. Labels are printed square pairs (written as ^Printed); printed numbers sit on start and end squares.\nWords with no printed clue: none (all 77 slots of 2+ letters are clued; single-letter runs are not words).\nSpecial squares: none.\nA31 printed \"46-47\" but ARE runs 46-48 (misprint? noted in doubts). A22 \"centimer\" as printed.\nNumbering: modern numbers computed by a script over my grid (work/build.py), which also matched each printed pair to its slot.\nSELF-CHECK: 37 across + 40 down = 77 clues = 77 slots; every answer length matches its slot; clue numbers match the grid's modern numbering; every printed pair matches its slot's end squares except A31 (46-47 vs 46-48).\n",
+ "usage": {
+  "input": 50,
+  "output": 18579,
+  "cache_read": 2277120,
+  "cache_write": 82127
+ },
+ "dollars": 1.2378,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0916ea0576869481.jsonl): every model call's usage, at list prices"
+}

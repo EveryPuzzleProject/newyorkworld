@@ -1,0 +1,105 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:14Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b9bb7ae72e5ad052bea39f48b44cf54d1def5e3f57326878313887f55d45904e",
+  "readings/2.xd": "sha256:d73c39687f23f41f47a8b35f1cb8596669f1306d143298cfae052897093f5853",
+  "compare.json": "sha256:3ba0485647693de632a1764f9791bc9444f9d8a33ac443621193b5156dfb92df",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:ed82e7a8aa7a71cd21103dc27f4a6110cafaac72d8e147e7d199afcf7a85fbaf"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (5 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "39x39"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "18 clues for 178 slots; no clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 18 clues for 178 slots; no ^Printed clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A8, A13, A16, A34, A51, A78; reading 2: answer not the slot's: A8, A13, A16, A34, A51, A78"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "18 clues for 178 slots; no clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 18 clues for 178 slots; no ^Printed clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A8, A13, A16, A34, A51, A78"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "18 clues for 178 slots; no clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 18 clues for 178 slots; no ^Printed clue for A18, A19, A20, A22, A23, A24, A26, A27, A28, A31, A46, A47"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A8, A13, A16, A34, A51, A78"
+   }
+  ]
+ }
+}

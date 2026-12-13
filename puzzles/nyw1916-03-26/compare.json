@@ -1,0 +1,75 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:57:12Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:ea1ed99f43e0d72fb1856020821e8a1b25f9c9831b6d2015fc4d0190f7a835b0",
+  "readings/2.xd": "sha256:512e6152cb58d707775bf9bf6db7322a5472f0b53dc3c201f461df55c9dd8849"
+ },
+ "counts": {
+  "values": 295,
+  "agreed": 291,
+  "differ": 4,
+  "agreement": 0.9864,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 68,
+    "agreed": 64
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D11",
+   "kind": "clue",
+   "values": {
+    "1": "The relation between two numbers.",
+    "2": null
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D11^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "13-36",
+    "2": null
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D3",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "The relation between two numbers."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D3^Printed",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "13-36"
+   },
+   "settled": null
+  }
+ ]
+}

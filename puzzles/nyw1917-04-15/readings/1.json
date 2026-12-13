@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:fede767ea32f2ace05fa5252c3be4fe30c390b842c50c5fd9ef4c9b226c3cad9",
+  "s2-leaf0000": "sha256:2f2f6d5ca04ba5d3a806c651c558c23b0e6e1b014f347792be11491f3fd3bb4d"
+ },
+ "tokens": 3043210,
+ "seconds": 178.1,
+ "made": "2026-12-12T08:42:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:db4cc438107aaeeffea96ec673aaddda74ae416f5c54398cae554dc227b634fd",
+ "doubts": "sha256:c8871aa5ebd1696ee49a23ee3aeec11fbdfdcdb680f9342484ce6e16b42d5ee3",
+ "notes": "GRID: 15x15 (across by down), counted from the blank puzzle on leaf0000 (rows 1-15, numbers 1-128).\nNUMBER: none (heading \"CROSS-WORD PUZZLE\", no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S PUZZLE. Its black-square pattern matches this puzzle's grid square for square (checked by script); the other grid on that page (\"CROSS-WORD PUZZLE\", numbers to 167) is that week's new puzzle. The small filled figure on leaf0000 is a previous puzzle's key, not used.\nNo byline or credit line printed.\nSpecial squares: none.\nModern A/D numbers computed by script from the grid; each printed pair mapped to the word running between those two printed squares.\nWords with no printed clue: the down clue list in the left column ends at 53-81 at the foot of the column and resumes at 75-93 at the top of the next column, so seven down words have no printed clue: TAR (57-68, D35), NOT (58-69, D36), NOT (60-71, D37), BOX (61-72, D38), HORSE (67-99, D41), TAXI (70-95, D43), NOTCH (73-110, D45). \nHard: last down clue (115-127, D71) is very faded; a few printed number pairs in the second column are faint.\nSELF-CHECK: script over out.xd: all 77 answers match slot lengths and grid letters; modern numbering recomputed and matches labels; 38 across clues for 38 across slots; 39 down clues for 46 down slots (7 unclued, listed above).\n",
+ "usage": {
+  "input": 62,
+  "output": 18360,
+  "cache_read": 2942064,
+  "cache_write": 82724
+ },
+ "dollars": 1.3695,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a74dcd1e18fef04af.jsonl): every model call's usage, at list prices"
+}

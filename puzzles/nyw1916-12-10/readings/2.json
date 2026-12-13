@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d15b56a6877d22a269276e145177b41d3055a07a429c4b06d797f5365c9a37b7",
+  "s2-leaf0000": "sha256:d96b415d5fd6f16be6d960fb79b104e329e35290c8f2484a87e5e81a71f884c0"
+ },
+ "tokens": 2658981,
+ "seconds": 192.2,
+ "made": "2026-12-12T06:56:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3058749cb5a5c9b40a147b659826c27579e9cdeb3a8518181c314f762b70b20b",
+ "doubts": "sha256:dec228d8fad3a072f4b3b6125de0c69c758c531b1b4978c189ca1374f4931fa0",
+ "notes": "# Notes\n\nGRID: 14x14 (across by down), counted from the puzzle grid on leaf0000. 80 words: 38 across, 42 down. Symmetric rectangular lattice, no `_` positions.\n\nNUMBER: none (no puzzle number printed in or over the grid).\n\nKey used: none: s2-leaf0000 (Minneapolis Journal, 1916-12-24) prints \"SOLUTION TO LAST WEEK'S PUZZLE\" as a filled figure about 19-20 squares wide (row 1 begins PARSNIP ... ALABAMA), which is not this 14x14 puzzle's outline (row 1 here is 6 squares, 2 black, 6 squares); it is presumably the 12-17 puzzle's key. The other figure on that page is the new (diamond) puzzle, unfilled. The filled figure on leaf0000 is last week's solution, not this puzzle. So every letter square is `.` and no answers are given.\n\nTitle is the heading over the grid, \"CROSS WORD PUZZLE\". No byline or credit printed.\n\nClues: printed in one list split \"HORIZONTAL.\" / \"VERTICLE.\" (sic). Labels are the printed square pairs; the A/D numbers are modern numbering computed by a script from my grid (checked). In this scan the digits 3 and 8 cannot be told apart; I read each pair so that it names the squares the word runs between, and listed the pairs whose look suggested 8 in doubts.tsv.\n\nClue order in print differs from modern order (e.g. 51-52 before 47-48; 81-82 before 80-83); out.xd lists clues in modern order.\n\nEvery grid word has a printed clue.\n\nSELF-CHECK: script over out.xd's grid: 80 slots (38 A, 42 D), 80 clue lines (38 A, 42 D), each clue's printed pair starts at its modern-numbered square and ends at the square bearing the second printed number, no duplicates, no unclued slots; all rows 14 wide. No answers to length-check (no key).\n",
+ "usage": {
+  "input": 56,
+  "output": 20614,
+  "cache_read": 2558251,
+  "cache_write": 80060
+ },
+ "dollars": 1.3245,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a8fbd4ddfc1a5e07f.jsonl): every model call's usage, at list prices"
+}

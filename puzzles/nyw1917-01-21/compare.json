@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:43:31Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:dcca6ca04661ce38e3cd3c64cee57f58d414a7dcf95c888eba3ad1b0051c7107",
+  "readings/2.xd": "sha256:2853c45981edcea539296bdeaf226e43cdb064eee114da0900475f46e2e8029e"
+ },
+ "counts": {
+  "values": 307,
+  "agreed": 304,
+  "differ": 3,
+  "agreement": 0.9902,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 225
+   },
+   "clue": {
+    "values": 80,
+    "agreed": 77
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A9",
+   "kind": "clue",
+   "values": {
+    "1": "A vocable.",
+    "2": "A vocable"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D13",
+   "kind": "clue",
+   "values": {
+    "1": "Fragrant oil obtained from flowers.",
+    "2": "Fragrant oil obtained from roses."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D25",
+   "kind": "clue",
+   "values": {
+    "1": "Employed",
+    "2": "Employed."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  }
+ ]
+}

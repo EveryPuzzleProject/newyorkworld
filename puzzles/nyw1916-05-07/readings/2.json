@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:c6c59ecffefc6f62d8350abcbae86ac4952783c3d8f9be6021feef8b95c13588",
+  "s2-leaf0000": "sha256:4e89a926720699653b66f460c70c1e2934066ed113ed98a62a794eafade3a027"
+ },
+ "tokens": 2800279,
+ "seconds": 190.5,
+ "made": "2026-12-12T06:56:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ff94ec2307e613fb15c5bdd57b13414d657238c046a0ab0d97fcc19bbd8a6fe7",
+ "doubts": "sha256:ec54711be657b7b44988c232a020d4b046de9b91fae426aab27fd663249d06e8",
+ "notes": "GRID: 17x17 (across by down), counted on the blank grid on leaf0000 and matched cell for cell against the key's outline. 173 letter squares.\nNUMBER: none (no puzzle number printed in or over the grid; the centre is an open lattice of letter and black squares, not a panel).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (the only filled figure on the page; its outline, a cross/X of four corner blocks, centre lattice, side arms and top/bottom T shapes, matches this puzzle exactly).\nShape: four 4x4 corner blocks, a 9x9 centre lattice, T-shaped pieces at top (VILLA/TOO/T) and bottom (Y/HAM/BAKER), side arms at left (BAYOU etc.) and right (TEXAS etc.). Non-squares written `_`.\nNo circled or shaded squares; the slightly grey tone of the centre squares is paper/ink tone only.\nNo letters printed in the blank grid.\nWord with no printed clue: D34 WASP (col 3, rows 12-15, between printed squares 25 and 35); no \"25-35\" clue is in the list.\nPrinted label 45-48 for VILLA, which runs 45-49 (doubt listed). Key square r3c9 (LOT) shows a stroke whose crossbar merges with the border; read as T.\nClue numbering: modern numbers computed by a script over my grid (work/build.py, work/check.py), as WORLD.md asks.\nSELF-CHECK: script over out.xd: every answer equals its slot's letters (0 mismatches); clue labels match the grid's modern numbering; 31 across clues for 31 across slots; 30 down clues for 31 down slots (D34 unclued, noted above).\n",
+ "usage": {
+  "input": 54,
+  "output": 19497,
+  "cache_read": 2692188,
+  "cache_write": 88540
+ },
+ "dollars": 1.3713,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af011765143a46d02.jsonl): every model call's usage, at list prices"
+}

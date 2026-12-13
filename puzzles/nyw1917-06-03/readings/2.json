@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:a95c46b22d00865952015b042c5d967395efafff72e49c58593712261dcce7bb",
+  "s2-leaf0000": "sha256:7089b9c426d576da793dbe04f8878a63d4fc0b5f8608eb1bc8490e94522da7b3"
+ },
+ "tokens": 1713306,
+ "seconds": 147.6,
+ "made": "2026-12-12T08:42:48Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2448a6434beb0997c5b6fba7ec4c4260aa6d4735d86ce341a8467c8adf0472a0",
+ "doubts": "sha256:b81a8283709cdb1616a3d7e4e2923c5bf54a8806f39d1165ea5e676f9b8bad18",
+ "notes": "GRID: 15x15 (counted on leaf0000: 15 squares across, 15 down; symmetric lattice, no `_` positions)\nNUMBER: none\nKey used: s2-leaf0000.jpg: Answer to Last Week's Puzzle (outline matches this grid square for square; Boston Globe 1917-06-10, p. 54)\nTitle \"CROSS-WORD PUZZLE\" printed over the grid; no credit line printed.\nNo circled/shaded squares; no letters printed in the blank grid.\nSingle-square cells with no word (not clues): r1c8, r5c1, r5c15, r7c8, r9c8, r11c1, r11c15, r15c8 are parts of down words only; every across and down slot of 2+ letters has a printed clue.\nClues printed in one list headed HORIZONTAL / VERTICAL with square-pair labels; all pairs match the squares the words run between.\nKey's right column is heavily inked: r2c15 and r3c15 hard to read (see doubts). \"To supress.\" (82-86) written as printed.\nSELF-CHECK: script (work/build.py) numbered the grid; 37 across clues = 37 across slots, 37 down clues = 37 down slots; every printed pair maps to a slot start/end; all answer lengths match slots; modern numbering checked by script.\n",
+ "usage": {
+  "input": 36,
+  "output": 16135,
+  "cache_read": 1618697,
+  "cache_write": 78438
+ },
+ "dollars": 1.0388,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a701d2890184a269a.jsonl): every model call's usage, at list prices"
+}

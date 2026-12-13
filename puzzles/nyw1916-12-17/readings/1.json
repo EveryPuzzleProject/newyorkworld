@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:342a7021d2697c8ba1e7bfdd89b57d5e4a067ceb93e031fe195853facbf8f295",
+  "s2-leaf0000": "sha256:d96b415d5fd6f16be6d960fb79b104e329e35290c8f2484a87e5e81a71f884c0"
+ },
+ "tokens": 4482138,
+ "seconds": 303.7,
+ "made": "2026-12-12T06:56:46Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:fd4a6c7d8ee47a3e8d12c8469c1ccf369a821730fda0763f799b659100b215f6",
+ "doubts": "sha256:217a8954f923d2f7f6d9cd0cfe7fadc4a9f6e8f15f9bfd7c046dce36ef778488",
+ "notes": "GRID: 19x19 (counted from the puzzle grid on leaf0000 and the key; 19 squares across row 1 and 19 rows).\nNUMBER: none (no number printed in or over the grid).\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S PUZZLE. (Minneapolis Journal, Dec. 24, 1916; the puzzle page is Dec. 17, 1916). The filled figure's outline and black squares match this grid, and every printed square pair in the clue list falls on the ends of the matching word.\n\n- Title is the box heading \"CROSS WORD PUZZLE\"; under it \"CAN YOU SOLVE THIS ONE?\" (not a header). No byline.\n- Clues: HORIZONTAL list 1-2 .. 125-126 (63) and VERTICAL list (63), the vertical list continuing in a second column to the right.\n- Square grid, no special squares, no letters printed in the blank grid. No unclued words.\n- The key prints EMTL at row 17 (A94, \"A man's name\") and so MTTE for D89 (\"A small insect\"); written as printed, listed as misprint?.\n- The bottom of the left clue column is heavily worn/blotted: several printed labels (and the first word of the last vertical clue, D15 \"... be it.\") are unreadable; labels written from the grid's printed square numbers are listed in doubts.\n- Key row 9 is crossed by a printed rule line (r9c2, r9c4 uncertain); r15c4 scratched.\n- Modern numbering checked with a script (work/check.py).\n\nSELF-CHECK: 19x19 grid, rows equal length; 126 slots (63 across, 63 down), 126 clues (63 A, 63 D); every clue number matches the grid's modern numbering and every answer matches its slot's letters and length: all pass.\n",
+ "usage": {
+  "input": 86,
+  "output": 31462,
+  "cache_read": 4348495,
+  "cache_write": 102095
+ },
+ "dollars": 2.0098,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-afe08f3c704b7d9fb.jsonl): every model call's usage, at list prices"
+}

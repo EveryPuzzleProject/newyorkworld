@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:25b2608a17e717cb7cce542a21b326893bd62d594b3ddbaef9ae068b5bf80fab",
+  "s2-leaf0000": "sha256:96db8e27a677da6071169c12f749b48a9d149fe7444672a542c2f668af37238e"
+ },
+ "tokens": 2357578,
+ "seconds": 178.7,
+ "made": "2026-12-12T04:38:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:272d65ee2662fd2ed2502551e9a9d63825e654eb6587021d3114ff57583070b7",
+ "doubts": "sha256:604e885648e9d02a104bb24529dfd7ac0487df6186dfc32101756165182028cf",
+ "notes": "GRID: 23x23 (diamond: rows of 1,3,5,...,23,...,3,1 squares; positions outside the diamond are `_`). Counted on leaf0000's figure and matched row by row to the key.\nNUMBER: none (no number printed in or over the grid; the centre of the figure is an ordinary letter square, printed number 117).\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (diamond, bottom left; its outline and black squares match this puzzle's; the other figure on that page, the Maltese cross \"FUN'S CROSS-WORD PUZZLE\", is the next new puzzle).\nTitle: hand-lettered \"CROSS-WORD PUZZLE\" beside the grid (page: Minneapolis Journal, Sunday July 11, 1915, FUN and PUZZLES). No byline.\nClues are printed in two lists (outer clues, then \"CENTRE\"), all labelled by end-square pairs; mixed across and down. Every word in the grid has a printed clue.\nPrinted pairs that do not match their words: 10-12 (MEAT runs 11-12), 20-30 (NERO runs 20-31). The typeface's 3 looks like 8; digits were read with that in mind.\n13-14 \"An adverb used with a\" appears to end there in print (no period).\nNo circled/shaded squares, no letters pre-printed in the blank grid.\nModern numbering checked with a small script.\nSELF-CHECK: script over out.xd: 23x23 grid, 114 slots (57 across, 57 down), 114 clues, every answer matches its slot's letters and length, every clue number matches the grid's numbering, no missing or extra clues.\n",
+ "usage": {
+  "input": 48,
+  "output": 19664,
+  "cache_read": 2250877,
+  "cache_write": 86989
+ },
+ "dollars": 1.2786,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac7d30e20dd950fb9.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:c73c1302291067ab8921f484b030f35a1e9dcfbf457fe3d1653515d8a134bcdd",
+  "s2-leaf0000": "sha256:0285b87544010f08ea2da017be2e9b732f82df991ef8b3e7ed7c19878bc215ef"
+ },
+ "tokens": 2223584,
+ "seconds": 185.7,
+ "made": "2026-12-12T08:42:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ec02a50b5b6f41e75b430f81de9dfa0a7186b5d3de9499e1f611497475dcc764",
+ "doubts": "sha256:5ace3e219dd120da02b5cb9d82bb9346f3022822bbe3e493df8477027f7058cc",
+ "notes": "GRID: 13x15 (13 across by 15 down), counted from the puzzle figure on leaf0000; a full rectangle, no `_` positions.\nNUMBER: none\nKey used: s2-leaf0000: ANSWER TO LAST WEEK'S PUZZLE (13x15 filled figure; its black squares match this puzzle's figure square for square, checked by script against the printed number grid).\nPage: Boston Sunday Globe, 1917-02-25, p. 4, heading \"CROSS-WORD PUZZLE\"; no byline or credit printed. The solution page also has a new blank puzzle, not used.\nSpecial squares: none. No letters printed in the blank puzzle.\nUnclued words: none; every across and down slot of 2+ letters has a printed clue. Single unchecked squares (e.g. row 8 col 7, L) are not words.\nPrinted pairs that do not match the grid: 40-43 (really 40-42), 15-89 (really 15-39; 3/8 ambiguous in worn type), 57-85 (really 67-85), 92-92 (really 82-92). The latter two were mapped to their slots by position in the list and the answer; listed in doubts.\nClue type is worn; e/o and i/j are hard to tell apart (\"everpower\", \"Seon\", \"noisy\").\nModern numbering computed with a script (work/build.py).\nSELF-CHECK: script over out.xd: 34 across clues = 34 across slots, 41 down clues = 41 down slots; every answer's length matches its slot; clue numbers match the grid's modern numbering; every printed pair's start/end squares checked against the printed figure (4 mismatches, all in doubts).\n",
+ "usage": {
+  "input": 44,
+  "output": 20021,
+  "cache_read": 2116091,
+  "cache_write": 87428
+ },
+ "dollars": 1.261,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a1eb510ec06a38af5.jsonl): every model call's usage, at list prices"
+}

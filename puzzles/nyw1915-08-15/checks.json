@@ -1,0 +1,115 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:55Z",
+ "inputs": {
+  "readings/1.xd": "sha256:c05efc4844d1a96074693f3af989af802f714ff9d57e4a428e84753905f77908",
+  "readings/2.xd": "sha256:834d90c080ec725e68c7e508954d2e027a2731797459cb49fd3f0f8b0cd70068",
+  "compare.json": "sha256:29e6cfb8c2fe1e58c21deef162e82b7609db7df2d856abc5a0dd11b91e6d64ae",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:a2bcc9c48fa69bed0843fbfc477ef54012a0d8de874bfeec61ee8e54e38af180"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (4 differences unsettled: reading 1's value stands in)",
+ "passed": 5,
+ "failed": 4,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "12x12"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "56 clues for 48 slots; no clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 56 clues for 48 slots; no ^Printed clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": false,
+   "says": "text twice: “A preposition of place.”"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A28, A29, A30, A31, A33, A39, A42, D3, D4, D20, D21, D22; reading 2: answer not the slot's: A28, A29, A30, A31, A33, A39, A42, D3, D4, D20, D21, D22"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "56 clues for 48 slots; no clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 56 clues for 48 slots; no ^Printed clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A28, A29, A30, A31, A33, A39, A42, D3, D4, D20, D21, D22"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition of place.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "56 clues for 48 slots; no clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 56 clues for 48 slots; no ^Printed clue for A20, A24, A27, A36, A37, A40, A41, D25, D31, D32, D34; no slot for A21, A25, A26, A32, A34, A35, A43, A45, A46, A47, A48, D19"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A28, A29, A30, A31, A33, A39, A42, D3, D4, D20, D21, D22"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A preposition of place.”"
+   }
+  ]
+ }
+}

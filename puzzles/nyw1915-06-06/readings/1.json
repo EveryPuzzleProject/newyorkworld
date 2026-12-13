@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:be66e1b96bda25ec383552af84e146f053f48aa917c959ec83947fa43ce4194b",
+  "s2-leaf0000": "sha256:fd224de318332cb4b3f58154621e398fd2d94fc7909d4bbba6150827954fdea2"
+ },
+ "tokens": 6193691,
+ "seconds": 415.1,
+ "made": "2026-12-12T04:38:52Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9ef614f1cac40d4efcf36b7b2a0f2f3f2e8afa64d13954242b89c3b767f6faa5",
+ "doubts": "sha256:521582ab2ec8d71fc9fcdb94f7957db3033aeff8a8afc0b2921b5af073cf2cc7",
+ "notes": "GRID: 27x27 (across by down), counted on the puzzle grid on leaf0000 and on the key; same black pattern in both.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE.\" (the only filled figure on that page; 27x27, its black pattern matches this puzzle's grid square for square).\n\n- Title is the decorative heading \"CROSS-WORD PUZZLE\" over the grid; the page banner \"FUN AND PUZZLES\" is not used. No byline printed.\n- Clues are printed in five groups (an unheaded first group for the lower right corner, then \"Lower Left Corner.\", \"Upper Right Corner.\", \"Upper Left Corner.\", \"In the Centre.\"), each labelled by square pairs. Each clue was matched to its slot from the key, and the printed numbers were checked with a script: every printed number lands on a single cell across all 250 labels, except 78 in \"71-78. A club.\" (BAT runs 71-72; misprint?) and the one-number label \"116.\" for SAUM (115-116).\n- In this type the digits 3 and 8 are hard to tell apart; where a label's 3/8 was ambiguous I wrote the number that matches the grid's numbering, with a doubt where the glyph looked more like the other digit.\n- Words with no printed clue: LIP (A140, printed squares 267-268) and PARE (A150, 269-270), both in the lower right corner.\n- Key vs clues: the key's ELOD/FIELD crossing (r15c8 = L) clashes with the clue \"An implacable foe\" (FIEND); written as the key prints. The key's down word 3-13 is COROT, clued \"Part of a flower.\"; DAUB is clued \"To squall.\"; ELVE is clued \"A dwarf.\" All written as printed.\n- Key r12c13 has a speck inside the C (could be read as G); r5c22 is blotted (N from KIND/KNOB).\n- Modern numbering checked with a script.\n\nSELF-CHECK: script over out.xd: grid 27x27, all rows equal length; 252 slots (126 across, 126 down); 250 clues (124 across, 126 down), every clue number is a slot start in the modern numbering and every answer matches its slot's letters and length; the 2 unclued slots are LIP and PARE; 250 ^Printed lines, one per clue.\n",
+ "usage": {
+  "input": 106,
+  "output": 45240,
+  "cache_read": 6026733,
+  "cache_write": 121612
+ },
+ "dollars": 2.7186,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aff9820e00dc212ab.jsonl): every model call's usage, at list prices"
+}

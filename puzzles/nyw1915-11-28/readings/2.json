@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:380c5f8290edbbc613f918fd577d0b4b1e869ad72d662e7a8047ad3ada8e0c92",
+  "s2-leaf0000": "sha256:8ee0febba4dcfbb60e618c77ebd2568dd3261cb5cdfb572f57e7391693c76ac4"
+ },
+ "tokens": 5910676,
+ "seconds": 493.2,
+ "made": "2026-12-12T04:39:08Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f37a11e34ae3271396bd54239cd88a20cb6c9dc0b26fed1b14400287502e472e",
+ "doubts": "sha256:4673241a982773d61b13c543356661ad84b9d2e491f42e033ff6060f1d89aad3",
+ "notes": "GRID: 23x23 (counted from the ruled lines of the blank grid on leaf0000: 24 vertical and 24 horizontal rules), 337 letter squares.\nNUMBER: none\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle (bottom right of the page; its outline matches this grid square for square; the page's other figure, \"Fun's Crossword Puzzle\", is the new week's blank puzzle).\n\n- The figure is a composite: four corner blocks, a central X-shaped block, and four small inserts (left diamond \"1\", top-middle block \"2\", right diamond \"3\", bottom-middle block \"4\"; the 1-4 are printed beside the grid). Each section has its own printed numbering, so the printed numbers repeat across sections; the clue list is printed in sections (UPPER LEFT CORNER, LOWER LEFT CORNER, CENTER, UPPER-RIGHT CORNER, LOWER RIGHT CORNER, FOUR SMALL INSERTS). The A/D labels are modern numbers over the whole 23x23 grid, checked with a script; the section a clue came from is only recoverable from its ^Printed pair.\n- No title number, no byline printed. Title is the box heading over the grid.\n- Single letters with no word of their own in one direction (e.g. r1c5 S, r5c1 S, r1c12 G) need no clue; every slot of 2+ letters has a printed clue (156 slots, 156 clues).\n- Key cell r19c23 (in TABLECLOTH) shows no letter in the key: written `?`.\n- Key cell r10c10 is smudged (L or E); r4c7 prints like \"II\" (T). Bottom key row is heavily inked.\n- Clue type is tiny and faint; final periods are hard to see on several lines (written as seen).\n- Printed pairs 17-18 (Trees), 18-19 (Meaning your), 17-18 (Plural of male sex) do not name the word's end square; listed in doubts.\n- No circled or shaded squares; no letters printed in the blank grid.\nSELF-CHECK: script over out.xd: grid 23x23 rectangular; 156 slots (77 across, 79 down) = 156 clues (77 A, 79 D); every answer matches its slot's letters and length; every clue has a ^Printed line; modern numbering recomputed and matches all labels.\n",
+ "usage": {
+  "input": 88,
+  "output": 53447,
+  "cache_read": 5710785,
+  "cache_write": 146356
+ },
+ "dollars": 2.9432,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0e97d6c952c3dc3d.jsonl): every model call's usage, at list prices"
+}

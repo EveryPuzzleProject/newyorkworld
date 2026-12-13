@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:58:46Z",
+ "inputs": {
+  "readings/1.xd": "sha256:79031f6fd9a443a56615698d43124133c89b38ff40b03d2f4044f4279822b7aa",
+  "readings/2.xd": "sha256:ec02a50b5b6f41e75b430f81de9dfa0a7186b5d3de9499e1f611497475dcc764",
+  "compare.json": "sha256:3480cbb5c17eb1d3c1506303b31c7a5dce79bc6a45191b3d182f4e49a8e6e274",
+  "calls.jsonl": "sha256:a9c521c3a201e29c3636807bc3ce01033146181f457c80248062658f0014c0e6",
+  "puzzle.json#pages": "sha256:c7c65471728412dea84550dc840716d416cf043d02ddd13b31d0589a23cf23bd"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "75 clues for 75 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 75 clues for 75 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “Part of the verb \"to be.\"” at A5, D2; “An ejaculation.” at A45, D49; “A note in the musical scale.” at D3, D54"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of the verb \"to be.\"”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of the verb \"to be.\"”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

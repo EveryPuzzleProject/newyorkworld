@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:c73c1302291067ab8921f484b030f35a1e9dcfbf457fe3d1653515d8a134bcdd",
+  "s2-leaf0000": "sha256:0285b87544010f08ea2da017be2e9b732f82df991ef8b3e7ed7c19878bc215ef"
+ },
+ "tokens": 2595274,
+ "seconds": 199.4,
+ "made": "2026-12-12T08:42:32Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:79031f6fd9a443a56615698d43124133c89b38ff40b03d2f4044f4279822b7aa",
+ "doubts": "sha256:49128a29472ab08d44a0f23f31788359471d92bb8555ce8438a6b1de5149d6f5",
+ "notes": "# Notes\n\nGRID: 13x15 (13 across by 15 down), a full rectangle with black squares; no `_` positions.\nNUMBER: none (no number printed in or over the grid; heading is \"CROSS-WORD PUZZLE\").\nPage: The Boston Sunday Globe, February 25, 1917, p. 4 (a reprint of the World's puzzle). No byline printed.\n\nKey used: s2-leaf0000.jpg: \"ANSWER TO LAST WEEK'S PUZZLE\" (Boston Sunday Globe, March 4, 1917, p. 49). Its outline and black squares match this grid square for square, and every word fits its printed clue. The other figure on that page (\"CROSS-WORD PUZZLE\", unfilled) is the new week's puzzle, not used.\n\nClues: printed as one HORIZONTAL and one VERTICAL list labelled by square pairs; 34 horizontal, 41 vertical. Every word in the grid has a clue. Under the grid: \"The solution of this cross-word puzzle will be printed next Sunday. A complete list of clews and definitions is given below:\" (not a header).\n\nPrinted labels that do not match the squares the word runs between: 40-43 (ODE, 40-42), 57-85 (EER, 67-85), 92-92 (OH, 82-92). In the tiny type 3 and 8 are hard to tell apart; 15-89 (GNAT, should be 15-39) and 87-55 (OAT, should be 37-55) look like 8s; 33-35 and 73-74 read as 3s. All in doubts.tsv.\n\nNo circled or shaded squares; no letters printed in the blank grid.\n\nModern clue numbers were computed with a small script over the grid (numbering checked by script).\n\nSELF-CHECK: script over out.xd: grid 15 rows x 13 cols, all rows equal length; every answer matches its slot's letters and length; clue numbers match the grid's numbering; 34 across clues = 34 across slots, 41 down clues = 41 down slots. OK.\n",
+ "usage": {
+  "input": 52,
+  "output": 21203,
+  "cache_read": 2486822,
+  "cache_write": 87197
+ },
+ "dollars": 1.3576,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a37c24f1c89e88f8d.jsonl): every model call's usage, at list prices"
+}

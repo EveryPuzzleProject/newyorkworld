@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:244233789c0374fbd0e85fbe527b40ee58f770bc43a5c07a9b384b78ce7cc413",
+  "s2-leaf0000": "sha256:0e52b167cd0b62fbd91b7b90c0a30c6e9193715227f508e159abe6afb529b728"
+ },
+ "tokens": 4588441,
+ "seconds": 375.7,
+ "made": "2026-12-12T06:56:15Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a9a6d1a5dad1161891cbd5e17009222a86b516a108eae6b54353caed6fa03116",
+ "doubts": "sha256:bd666382a059590ad42015b74ef468deda96f1cef6ad839a935b7ef52afcf994",
+ "notes": "GRID: 22x17 (across by down), 246 letter squares. Staircase/diagonal figure: three diagonal bands four squares wide (printed numbers 1-38, 39-69, 70-100) plus an upper-right corner triangle and a lower-left corner triangle, each with its own printed numbering (1-21) and its own clue section (\"UPPER RIGHT HAND CORNER\", \"LOWER LEFT-HAND CORNER\", \"DIAGONALS\"). Clues are listed in that printed order on the page; here they are renumbered in modern order, printed pairs kept as ^Printed. Printed numbers repeat between sections (e.g. three different \"1-2\" clues).\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (outline matches this puzzle: 22x17 staircase with the two corner triangles; EMPTINESS / SURRENDER / ENCOMPASS / LANDSCAPE frame).\nNo starter letters printed in the blank grid. No circled or shaded squares. No byline printed.\nKey misprint: column 22 rows 12-15 reads NECN for \"Part of the body\" (62-69); written as printed (see doubts).\nPrinted label 35-2 (A personal pronoun, HE) names square 2 but the word ends on square 3.\nLabels 13-14 (Chinese coin), 68-43, 40-45, 98-74 are partly blotted; resolved from the grid's printed square numbers.\nEvery grid word has a printed clue (123 words, 123 clues).\nModern numbering checked with a script over the grid.\nSELF-CHECK: script over out.xd: all 123 answers match slot lengths and grid letters; clue numbers match the grid's modern numbering; 61 across clues = 61 across slots, 62 down clues = 62 down slots; every clue's printed pair matched to its slot by the printed square numbers.\n",
+ "usage": {
+  "input": 80,
+  "output": 40072,
+  "cache_read": 4427264,
+  "cache_write": 121025
+ },
+ "dollars": 2.2923,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a65db67b394661a6a.jsonl): every model call's usage, at list prices"
+}

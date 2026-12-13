@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:1dd2357dbb63e99d8758eec7bfcf14821552702348eaab6480e4d18b6b61a084",
+  "s2-leaf0000": "sha256:6a0da1a3aae770d1b7d43764a4dad5bc41f67e90727436c991b266adbac2938f"
+ },
+ "tokens": 1498906,
+ "seconds": 200.6,
+ "made": "2026-12-12T04:38:36Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f764497d3cc7b61758dbb67100ab014f04fa252ed205950b511c4f87e5017707",
+ "doubts": "sha256:ff126f21b6ce6403788dfceccaf02fd81d20511018a5d09e9b50665765b248c6",
+ "notes": "# notes\n\nGRID: 12x10 (across by down) after turning the printed figure; 48 letter squares, counted by hand from leaf0000_full.jpg (centres mapped in work/build.py).\nNUMBER: none\nKey used: none: s2-leaf0000 (Minneapolis Journal, Jan. 31, 1915) prints only \"Solution to Last Week's Cross-...\" for a large diamond puzzle and a new, unfilled puzzle; no filled F-shaped figure. The puzzle text says the solution to Chapter I will appear in next week's FUN. All letter squares are written `.`.\n\n- The figure is a letter F drawn as a 45-degree diamond lattice (squares stand on their corners). Words run diagonally. I turned it 45 degrees clockwise: words running down-right in print are Down, words running up-right in print are Across (printed pairs then read left to right / top to bottom, e.g. 6-2 is A2, 1-12 is D1). Turning the other way would swap Across and Down (doubt `grid`).\n- Printed numbers sit in the end squares; mapping printed -> modern: see ^Printed lines. Modern numbering checked with work/build.py and work/check.py.\n- Clue \"11-12 An exclamation of surprise.\" is not in out.xd: printed squares 11 and 12 lie on the same horizontal level of the lattice, touching only at a corner, so no word runs between them (doubt `shape`).\n- Words in the grid with no printed clue: A16 (printed squares 21 to 18, 2 letters) and A18 (30 to 29, 2 letters).\n- No circled or shaded letter squares; the black triangles around the figure are border fill, not squares. The F's notches are `_`.\n- Byline is the second paragraph's first sentence under the grid (\"The idea for this puzzle was sent in by ...\"). Title is the boxed heading \"FUN'S CROSS WORD PUZZLE\"; \"Can You Solve it?\" is a slogan beside the figure. The intro says this is Chapter I of three (F, U, N).\n- A11 printed \"A con try in Asia.\" with a one-letter gap; D15 \"profession\" (misprint?).\n\nSELF-CHECK: work/check.py: rows equal length (12x10, 48 squares); 25 slots (12 A, 13 D); 23 clues (10 A, 13 D), every clue label matches a modern slot number; unclued slots A16, A18 (listed above); answer-length check not applicable (no solution, no answers written).\n",
+ "usage": {
+  "input": 30,
+  "output": 20990,
+  "cache_read": 1392447,
+  "cache_write": 85439
+ },
+ "dollars": 1.1256,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a1bf3dea9c51d7381.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:fef050e3ed8dd76a11fc9a95f0c68600762c21d4fe8af881ab3fa5596d2ddf8c",
+  "s2-leaf0000": "sha256:27508db9cfe7df8b35a14ef3809a162ccbbd8ccb59753e65f568a83da6f87ed1"
+ },
+ "tokens": 2051892,
+ "seconds": 170.4,
+ "made": "2026-12-12T08:42:42Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1f58adc7d20409cd0ab0663e1256579c36326f798658bb73c942a5e19d00eb4f",
+ "doubts": "sha256:8ab0e3d76112204ca5bfa6791c86cb585b5df74c8f04908e0f412bf610117b2b",
+ "notes": "GRID: 13x13 (counted on the puzzle grid on leaf0000: 13 squares across, 13 down; square outline, no centre panel).\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S PUZZLE (13x13, same black-square pattern as this puzzle's grid).\n\n- Printed in the Boston Sunday Globe, April 29, 1917 (p. 53), as \"CROSS-WORD PUZZLE\"; no byline.\n- No special (circled/shaded) squares; no letters printed in the blank puzzle.\n- Words with no printed clue: none of two or more letters; single unchecked squares only.\n- Key problems: r10c6 is printed empty in the key (written ?, so A40 = ?RE and D34 = D?); key prints Y at r8c7 (VIRTUE slot) and V at r12c8 (EMOLUMENT slot), written as printed and listed as misprint?.\n- Several printed clue-label numbers are blotted (bold smudged first digits); written as the pair the word runs between, doubts listed for the worst.\n- Clue numbering (A/D numbers) computed by a script over the grid and checked.\n\nSELF-CHECK: script over out.xd: 28 across slots / 28 across clues, 28 down slots / 28 down clues; every clue's start square is a numbered word start in the right direction; answers taken from the grid so lengths match slots. Printed pairs checked by eye against the numbers in the puzzle grid: all match.\n",
+ "usage": {
+  "input": 42,
+  "output": 18124,
+  "cache_read": 1949840,
+  "cache_write": 83886
+ },
+ "dollars": 1.172,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aea9bf7008f982101.jsonl): every model call's usage, at list prices"
+}

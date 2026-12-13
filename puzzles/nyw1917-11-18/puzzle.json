@@ -1,0 +1,368 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-11-18",
+ "publication": "nyw",
+ "issue": "1917-11-18",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-11-18",
+   "scan": "boston-globe-1917-11-18",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_11_18_40.jpg",
+   "paper": "boston-globe",
+   "date": "1917-11-18",
+   "page": "40",
+   "url": "https://www.newspapers.com/image/430846820/",
+   "how": "printings.tsv: The_Boston_Globe_1917_11_18_40.jpg is World No. 205 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same first clue as shreveport-times 1917-12-02 (automatic)); also printed in shreveport-times 1917-12-02"
+  },
+  {
+   "source": "folder:boston-globe-1917-11-25",
+   "scan": "boston-globe-1917-11-25",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_11_25_40.jpg",
+   "paper": "boston-globe",
+   "date": "1917-11-25",
+   "page": "40",
+   "url": "https://www.newspapers.com/image/430847718/",
+   "how": "the printed pointer: The_Boston_Globe_1917_11_25_40.jpg, boston-globe 1917-11-25, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST CROSS-WORD PUZZLE; ~14 wide x 15 tall”), the next Sunday after The_Boston_Globe_1917_11_18_40.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 205,
+  "date_inferred": "1917-11-18",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "square 15x15",
+  "copies": [
+   "The_Boston_Globe_1917_11_18_40.jpg",
+   "The_Times_1917_12_02_Page_34.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_11_25_40.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_11_25_40.jpg, boston-globe 1917-11-25, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST CROSS-WORD PUZZLE; ~14 wide x 15 tall”), the next Sunday after The_Boston_Globe_1917_11_18_40.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:31Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 205: grid The_Boston_Globe_1917_11_18_40.jpg, key The_Boston_Globe_1917_11_25_40.jpg"
+  },
+  {
+   "at": "2026-12-12T08:43:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:43:15Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:46:00Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "399 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:46:05Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 58, loose 28, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:46:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:46:05Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:59:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:59:44Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:D19^Printed: reading 1 proposes '24-27' be corrected to '24-47' (other: '2', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D67^Printed: reading 1 proposes '8-104' be corrected to '98-104' (other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D23^Printed"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D19^Printed",
+    "printed": "24-27",
+    "meant": "24-47",
+    "by": "reading 1",
+    "why": "misprint? TONY runs from square 24 to square 47; 27 is clearly printed",
+    "class": "other: '2', other: '4'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D67^Printed",
+    "printed": "8-104",
+    "meant": "98-104",
+    "by": "reading 1",
+    "why": "misprint? AS runs from square 98 to square 104; no trace of a 9 before the 8",
+    "class": "other: '9'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D19^Printed",
+    "reading": 1,
+    "where": "D19^Printed",
+    "wrote": "24-27",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "24-47",
+    "why": "misprint? TONY runs from square 24 to square 47; 27 is clearly printed"
+   },
+   {
+    "value": "clue:D67^Printed",
+    "reading": 1,
+    "where": "D67^Printed",
+    "wrote": "8-104",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "98-104",
+    "why": "misprint? AS runs from square 98 to square 104; no trace of a 9 before the 8"
+   },
+   {
+    "value": "clue:A26^Printed",
+    "reading": 1,
+    "where": "A26^Printed",
+    "wrote": "34-35",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudge over the dash and second 3"
+   },
+   {
+    "value": "clue:D24",
+    "reading": 1,
+    "where": "D24",
+    "wrote": "The objective case of we.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The objective case of. we.",
+    "why": "stray raised dot between 'of' and 'we', taken as a spacing mark"
+   },
+   {
+    "value": "clue:A69",
+    "reading": 1,
+    "where": "A69",
+    "wrote": "That by which persons are called.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "That by which persons are called",
+    "why": "final period very faint"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "reading": 2,
+    "where": "D19^Printed",
+    "wrote": "24-27",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "24-47",
+    "why": "misprint? word runs between squares 24 and 47 (27 is the TRYST start)"
+   },
+   {
+    "value": "clue:D67^Printed",
+    "reading": 2,
+    "where": "D67^Printed",
+    "wrote": "8-104",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "98-104",
+    "why": "misprint? word runs between squares 98 and 104; no 9 visible before the 8"
+   },
+   {
+    "value": "clue:D23^Printed",
+    "reading": 2,
+    "where": "D23^Printed",
+    "wrote": "29-43",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "20-43",
+    "why": "second digit of first number blurred; 29 is where the word starts"
+   },
+   {
+    "value": "cell:r10c9",
+    "reading": 2,
+    "where": "cell r10c9",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "key letter smudged, looks B with blot (CAB / BOND)"
+   },
+   {
+    "value": "clue:A69",
+    "reading": 2,
+    "where": "A69",
+    "wrote": "That by which persons are called.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "That by which persons are called",
+    "why": "final period very faint"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D19^Printed",
+    "why": "reading 1 proposes '24-27' be corrected to '24-47' (other: '2', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D67^Printed",
+    "why": "reading 1 proposes '8-104' be corrected to '98-104' (other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r2c2": 13,
+   "r2c8": 14,
+   "r2c10": 15,
+   "r3c1": 16,
+   "r3c3": 17,
+   "r3c7": 18,
+   "r3c9": 19,
+   "r3c11": 20,
+   "r3c15": 21,
+   "r4c1": 22,
+   "r4c2": 23,
+   "r4c6": 24,
+   "r4c10": 25,
+   "r4c14": 26,
+   "r5c1": 27,
+   "r5c6": 28,
+   "r5c13": 29,
+   "r6c1": 30,
+   "r6c4": 31,
+   "r6c5": 32,
+   "r6c7": 33,
+   "r6c11": 34,
+   "r6c12": 35,
+   "r6c14": 36,
+   "r7c3": 37,
+   "r7c6": 38,
+   "r7c10": 39,
+   "r7c13": 40,
+   "r8c2": 41,
+   "r9c1": 42,
+   "r9c3": 43,
+   "r9c10": 44,
+   "r9c15": 45,
+   "r10c1": 46,
+   "r10c2": 47,
+   "r10c4": 48,
+   "r10c7": 49,
+   "r10c9": 50,
+   "r10c11": 51,
+   "r10c14": 52,
+   "r11c1": 53,
+   "r11c6": 54,
+   "r11c10": 55,
+   "r11c13": 56,
+   "r12c1": 57,
+   "r12c4": 58,
+   "r12c6": 59,
+   "r12c12": 60,
+   "r12c14": 61,
+   "r13c3": 62,
+   "r13c5": 63,
+   "r13c7": 64,
+   "r13c11": 65,
+   "r13c13": 66,
+   "r14c2": 67,
+   "r14c6": 68,
+   "r14c10": 69,
+   "r14c14": 70,
+   "r15c1": 71,
+   "r15c9": 72
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:b84904f04b22ba969e4f139851156a602cc9174777544c069998fe0407ce9735",
+  "inputs": {
+   "readings/1.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
+   "readings/1.doubts.tsv": "sha256:ef27890744a030cb006cb02cb849185e766beb5b92054fcb57a84d03899e0735",
+   "readings/2.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
+   "readings/2.doubts.tsv": "sha256:b20baf305d36161dc2898fcf4ae0dc1698b199fe7faf10014a10d0fc5d992704",
+   "compare.json": "sha256:e4374b726bda15e37f6ae35667cbec6b0c0a3e330aa3de907cd4a8856e29c12d",
+   "trace.json": "sha256:4684fe5ae4c44fc59338fe9994a4a00d1a8b4e11dcb4f16e8fdeffe43975ac54",
+   "checks.json": "sha256:8965ff6af82e3db97d371462aa8f2c6c50e0efedae08bf6a0622551fcb9b3ced",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:39eedb04df82c5751deab802fec728f81a2d9a8dd58e8b5504def80677ba43b6",
+  "s2-leaf0000": "sha256:62a43a1dd42431f968fbff2548319ffc1320224e948da4b7926d254beaea8bea"
+ },
+ "tokens": 3319528,
+ "seconds": 253.1,
+ "made": "2026-12-12T08:42:23Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9665f5c86c9e1dc6dc68d7bdaca7aaee9e337e86247e4c274d29d8b0c1145258",
+ "doubts": "sha256:776e9ca6f5e1065dd401663ba29e876899409e1d86fd45df87184ab742c63a2e",
+ "notes": "GRID: 19x19 (counted from the printed figure; 128 printed numbers, matching the square pairs).\nNUMBER: none\nKey used: none: the filled figure on s2-leaf0000 (\"Solution to Last Week's Cross-Word Puzzle\") is a different puzzle (17 rows; its first row runs CHEESE, 6 letters, where this grid's first word has 4 squares), and the other figure there (\"Fun's Cross-Word Puzzle\") is a blank new puzzle. Every letter square is written as `.`.\n\n- Page: The Minneapolis Journal, Sunday, January 7, 1917, page four, \"CROSS WORD PUZZLE\". Intro: \"CAN you solve this one? The solution and another crossword puzzle will be printed next Sunday. A complete list of clues and definitions is given below:\". No byline or constructor named.\n- Grid read by sampling each cell's darkness on the full-res scan and checked by eye; symmetric figure with a solid black centre block (no number printed in it).\n- Clue list: one column under the grid (1-2 to 94-95), continued in the next column under \"Solution to last week's puzzle\" (99-100 to 74-76). The last lines of the second column and many labels are worn; labels decided by the only open slot are in doubts.tsv.\n- All 96 slots have a printed clue; no unclued words.\n- Modern A/D numbers checked with a script.\nSELF-CHECK: grid 19x19, all rows equal length; 48 across + 48 down slots, 48 + 48 clues; clue numbers match the grid's numbering; answers omitted (no key), so no length check applies.\n",
+ "usage": {
+  "input": 62,
+  "output": 25840,
+  "cache_read": 3195741,
+  "cache_write": 97885
+ },
+ "dollars": 1.6456,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7ccdeebf8e7f8fc9.jsonl): every model call's usage, at list prices"
+}

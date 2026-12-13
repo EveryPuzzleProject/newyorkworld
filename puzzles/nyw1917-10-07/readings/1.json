@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e4911850bd5fb8f0a41a58fd98e770adfed567d0c1b5b6d6695b6b389c800acb",
+  "s2-leaf0000": "sha256:09cb0b3456a1369c1a496d2c918f8b0b1a3108bdb0dc2b943b901064b7e43020"
+ },
+ "tokens": 2776527,
+ "seconds": 163.9,
+ "made": "2026-12-12T08:43:07Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a084212414cb646c65a2991807214ca130523227b520884506d40afc9f63704a",
+ "doubts": "sha256:513afa0b3156770e4d0ff0d1e5e86725828907378973c657c907b85476455e50",
+ "notes": "GRID: 17x17 (counted from the printed puzzle grid: 17 squares across, 17 rows; symmetric lattice with a horizontal bar of 7 black squares in row 9).\nNUMBER: none (no number printed in or over the grid; heading is \"CROSS-WORD PUZZLE\").\nSource: The Boston Globe reprint, Oct 7 1917 p.44 (puzzle); key in the Globe, Oct 14 1917 p.44.\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE (its outline matches this grid row for row; the cross-word puzzle printed above it on that page is a different, new puzzle).\nNo byline printed. No circled or shaded squares. No words without a printed clue; every slot has a clue.\nPrinted labels 66-22 (Perspiration, SWEAT) and 132-140 (A chart, MAP) do not name the word's end squares (should be 66-98, 132-149); written as printed and listed as doubts.\nKey: N and E of NEWTS (row 11) partly blotted; read with traces visible. A stray smudge sits in the black bar of row 9 of the key.\nClue \"95-98\" has a stray mark after the label; ignored. Clue \"30-58\" prints no final period.\nModern numbering checked with a script.\nSELF-CHECK: script over out.xd: 17x17 grid, all rows equal length; 110 slots (52 across, 58 down), 110 clues; every answer matches its slot letters and length; clue numbers match modern numbering; no mismatches.\n",
+ "usage": {
+  "input": 56,
+  "output": 18148,
+  "cache_read": 2674413,
+  "cache_write": 83910
+ },
+ "dollars": 1.3176,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-acf3895005e1495b7.jsonl): every model call's usage, at list prices"
+}

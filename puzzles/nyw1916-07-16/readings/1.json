@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:4f49f1ed8350fc130d9aae36baded6799426f89e160e06b92aaab8d6e5768023",
+  "s2-leaf0000": "sha256:cf17415f9bbfee38ac62d54dc09b9a7b53de59cc5ba9f30e16ad66372ebddd95"
+ },
+ "tokens": 2280136,
+ "seconds": 180.6,
+ "made": "2026-12-12T06:56:24Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:22c1c1aacf0ef985ecc92b5fe2c2dbb36d93040ab45a70c3dc828c5e349a06d8",
+ "doubts": "sha256:ba06ab37a2373b4bb51421f52d66da32cdb6b0e03b7f29b8baa77b34a939a272",
+ "notes": "GRID: 13x15 (13 across by 15 down), counted on the blank figure on leaf0000 (Minneapolis Journal 1916-07-16, \"Fun's Cross-Word Puzzle\", top left). Rectangular figure with a diagonal lattice of black squares; no `_` positions.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution of Last Week's Cross Word Puzzle\" (bottom right of the page). Its 13x15 outline and black-square pattern match this puzzle's blank figure square for square; the key letters are clear and all fill the slots of the clue list.\nThe other filled figure on leaf0000 (\"SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE\") is a different puzzle's key and was not used. The blank figure on s2-leaf0000 is the next week's puzzle.\nNo special squares; no letters printed in the blank grid; no byline; every word in the grid has a printed clue.\nClue list: one list, across clues first (1-2 ... 97-98), then down (1-7 ... 85-106), the last four (87-91, 95-107, 93-108, 92-98) in a second column. The printed pair labels sit in a dark, worn binding-shadow strip: second numbers are mostly legible, first numbers often blotted. Where blotted, the label was filled from the grid's printed square numbers and listed as a context doubt.\n\"10-100 Produced in mines.\" reads as 10-100, but METAL runs 10-11: listed as misprint?. \"Eucountered.\" printed with a u (turned n?): kept as printed. \"Part of verb 'to be.\"\" kept with mismatched quotes as printed. \"A white priestly vestment.\" ending faded.\nModern numbering checked with a script.\nSELF-CHECK: script over out.xd: 76 slots (39 across, 37 down), 76 clues; clue numbers match grid numbering; every answer matches its slot letters and length: all OK.\n",
+ "usage": {
+  "input": 46,
+  "output": 20088,
+  "cache_read": 2175218,
+  "cache_write": 84784
+ },
+ "dollars": 1.2609,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4583610ed06189a1.jsonl): every model call's usage, at list prices"
+}

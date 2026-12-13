@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0001": "sha256:cf8361aa5d1bcfe7244d9af8e14ec6635bd1ca711ee2d5c7fe3de3d2d842d362",
+  "s2-leaf0001": "sha256:2e4329ac7f27d3160c59c6319543a258a48d928cfe5a92b25e81f3b3d48690d4"
+ },
+ "tokens": 4480757,
+ "seconds": 405.5,
+ "made": "2026-12-12T04:38:53Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:690e6e5aaf6e261601566610aca3c93df6be69acf9987b7e27a1f2c22ca7c839",
+ "doubts": "sha256:f64b5c087782f057607bc92af16d41ef1aaf2a36d80fefb763abf43d1611c97e",
+ "notes": "GRID: 23x24 (across by down), 180 letter squares; a swastika-shaped figure over a large black disk.\nNUMBER: none\nKey used: s2-leaf0001.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (the only filled figure on the page; same swastika-over-disk outline, every word checks against this puzzle's clue list).\n\n- Black disk behind the figure: those positions are not squares and are written `_`, like the outside of the figure. No circled or shaded letter squares.\n- Title is the hand-lettered heading \"FUN's CROSS WORD PUZZLE\" beside the grid.\n- Byline paragraph: the left edge of its text column is cut off in the scan (a few letters per line lost), marked [unreadable].\n- Clue list is one list of square pairs. The first column's labels lose their first number at the page edge (e.g. \"-3 Barren.\"); the printed first number is filled from the word's start square and listed as a doubt.\n- Catch words (the paragraph says \"There are but few catch words\"): several runs carry two clued words with no black square between them: across REIN|ACE (row 11), TOO|RAIL (row 14); down CONSOLER|TOAD (col 10), TIER|ON (col 11), FA|FIAT (col 13), SACK|DIALOGUE (col 14) (rows and columns 1-based). The T at the start of row 13's TRAID and the K at the end of row 12's REEFK belong to no across word (they are in TOAD and SACK). Numbering used: squares are numbered left to right, top to bottom when they start a run (modern rule) or start a printed word inside a run; this adds 6 numbers to the 56 modern starts. Checked with a script.\n- 49-56 \"To shoo away.\" is SKAT in the key (K shared with POLKA), not SCAT; written as the key prints it.\n- Misprinted labels: \"64-66 A bag.\" (word runs 54-66); label for AY (\"An affirmative vote.\") looks like 21-22, written 31-33 as a guess.\n- 58-59 printed \"A single col. i\" (probably \"A single coil.\"), kept as printed.\n- No words without clues.\n\nSELF-CHECK: script over out.xd: every answer equals the grid letters from its numbered square in its direction (0 mismatches); all 180 squares covered by a clued word; 40 across and 43 down clues vs 38 across and 39 down runs, the difference being exactly the 2 across and 4 down split catch-word runs; numbering = modern run starts plus 6 mid-run word starts.\n",
+ "usage": {
+  "input": 78,
+  "output": 43174,
+  "cache_read": 4325835,
+  "cache_write": 111670
+ },
+ "dollars": 2.2873,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab07a392ed98bcd00.jsonl): every model call's usage, at list prices"
+}

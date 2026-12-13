@@ -1,0 +1,43 @@
+{
+ "scan:minneapolis-journal-1916-03-12/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T03:01:31+00:00",
+   "output": "sha256:f668d9d61c227ce201faeb8a3142949a68b3d88cf3c6cff053f70d77661328f7",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f668d9d61c227ce201faeb8a3142949a68b3d88cf3c6cff053f70d77661328f7"
+   },
+   "made": "2026-12-12T03:01:31+00:00",
+   "output": "sha256:8992bbde52c57514cc0d6cf1c97db5bc4d5d9e7dfdd8bfd3ec0fec929c296136",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:f668d9d61c227ce201faeb8a3142949a68b3d88cf3c6cff053f70d77661328f7"
+   },
+   "made": "2026-12-12T03:01:40+00:00",
+   "output": "sha256:47e4d6bf2bf2dddd8d2f9d3b9a0a7acc52d25794bb28951effa2727fe25284ec",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

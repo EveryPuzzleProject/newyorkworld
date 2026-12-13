@@ -1,0 +1,66 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T06:58:09Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:d7522db5528b4ee3cc29ab5c8bec431e1825e05631f61e8182a468c52baef9d2",
+  "readings/2.xd": "sha256:a2a630b9b1907031138f114c4fcf26249378f43e4ee8da7851ac22915f398513"
+ },
+ "counts": {
+  "values": 647,
+  "agreed": 644,
+  "differ": 3,
+  "agreement": 0.9954,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 483,
+    "agreed": 483
+   },
+   "clue": {
+    "values": 162,
+    "agreed": 159
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A18",
+   "kind": "clue",
+   "values": {
+    "1": "West.",
+    "2": "Wept."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D8",
+   "kind": "clue",
+   "values": {
+    "1": "Vehement, impetuous.",
+    "2": "Vehement; impetuous."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D12^Printed",
+   "kind": "clue",
+   "values": {
+    "1": "25-33",
+    "2": "25-21"
+   },
+   "settled": null
+  }
+ ]
+}

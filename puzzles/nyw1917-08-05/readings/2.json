@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d934c322b54519202fa77bfaf09886756c90efa79c599db0055c051743960b5f",
+  "s2-leaf0000": "sha256:34d97d3b759320eda10bbbc9c4e9b00f1600a7533b7709875b3102366befd2d5"
+ },
+ "tokens": 1794495,
+ "seconds": 133.0,
+ "made": "2026-12-12T08:42:57Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:a7ef364f337877284687e831d5a324d4fbe2caff2398997ef7792b0b41f95257",
+ "doubts": "sha256:30b556124fdfd496fe5d86afda79214938fae9c6cdbfb44c4ea67f1dfd11cc86",
+ "notes": "# Notes\n\n- Source: The Boston Sunday Globe, August 5, 1917, p. 34 (leaf0000), \"CROSS-WORD PUZZLE\"; no credit line printed.\n- GRID: 12x14 (12 across by 14 down), a full rectangle; no `_` positions, no centre panel.\n- NUMBER: none\n- Key used: s2-leaf0000.jpg: \"SOLUTION TO LAST CROSS-WORD PUZZLE\" (Boston Sunday Globe, August 12, 1917, p. 49). Its 12x14 outline and black squares match this puzzle's grid square for square. The solution on leaf0000 itself is another puzzle's (different outline).\n- Clue lists are headed HORIZONTAL and VERTICAL; labels are printed pairs. \"53 54\" is printed with a space; written as 53-54.\n- Every printed pair names the two end squares of its word; all 74 words have a clue, no unclued words.\n- The puzzle grid prints a stray number \"65\" in row 12, col 12 (the square below 58, inside the down word 58-76) besides the \"65\" at row 13, col 1 that starts 65-66. It labels no word; ignored.\n- Key misprint: row 1 col 12 is printed D (CLID / DAD); clues want P. Written as printed, doubted.\n- Key row 13: the L of LEER is almost blank in the key; read with help of NILE/LEER.\n- Modern numbering checked with a script (work/build.py).\n\nSELF-CHECK: 38 across + 36 down = 74 clues for 74 slots; every printed pair maps to exactly one slot; every answer's length equals its slot; modern numbers computed from the grid by script and match the labels.\n",
+ "usage": {
+  "input": 38,
+  "output": 14569,
+  "cache_read": 1698647,
+  "cache_write": 81241
+ },
+ "dollars": 1.0375,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a327eb7c089bcc0ba.jsonl): every model call's usage, at list prices"
+}

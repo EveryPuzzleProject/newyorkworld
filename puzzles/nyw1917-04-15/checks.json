@@ -1,0 +1,115 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T08:58:58Z",
+ "inputs": {
+  "readings/1.xd": "sha256:db4cc438107aaeeffea96ec673aaddda74ae416f5c54398cae554dc227b634fd",
+  "readings/2.xd": "sha256:db4cc438107aaeeffea96ec673aaddda74ae416f5c54398cae554dc227b634fd",
+  "compare.json": "sha256:f6a730fb0e131894a1efbc29cb92471aa77816589efe5cf5c5f0fd146e08b8f8",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:a1477af92203ac18b856feec8f1f8ca0ec5cfd7bfb94cb919de3716eb8974789"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 6,
+ "failed": 3,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "77 clues for 84 slots; no clue for D35, D36, D37, D38, D41, D43, D45"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": false,
+   "says": "^Printed 77 clues for 84 slots; no ^Printed clue for D35, D36, D37, D38, D41, D43, D45"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots (printed so): “Part of the verb to be.” at D2, D28"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "77 clues for 84 slots; no clue for D35, D36, D37, D38, D41, D43, D45"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 77 clues for 84 slots; no ^Printed clue for D35, D36, D37, D38, D41, D43, D45"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of the verb to be.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "77 clues for 84 slots; no clue for D35, D36, D37, D38, D41, D43, D45"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 77 clues for 84 slots; no ^Printed clue for D35, D36, D37, D38, D41, D43, D45"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of the verb to be.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

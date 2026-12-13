@@ -1,0 +1,43 @@
+{
+ "scan:shreveport-times-1917-03-04/0000": {
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-12T03:10:55+00:00",
+   "output": "sha256:ea8757eab17a6fdad45592bc698f3054d78cea51b32e205ffd58c78e5ee1fac6",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ea8757eab17a6fdad45592bc698f3054d78cea51b32e205ffd58c78e5ee1fac6"
+   },
+   "made": "2026-12-12T03:10:55+00:00",
+   "output": "sha256:2f9afeb02e48e3e7c29185dfb0c2167df2f1a191b1e3103bf52d1071cbe322d0",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:ea8757eab17a6fdad45592bc698f3054d78cea51b32e205ffd58c78e5ee1fac6"
+   },
+   "made": "2026-12-12T03:11:09+00:00",
+   "output": "sha256:7b208de87b1988c2bcf3ba261cad57bd099164e449b0d37e6109116f31228d9f",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:47e7e037c67a87671b3bc24d983b82c868e3fc655e30abd5cf5b456ca03668e2",
+  "s2-leaf0001": "sha256:2f3cd7dfb4ae16652bf1310988bce3fda8d8fe517eb5725f4b25f46a4af64e84"
+ },
+ "tokens": 2444080,
+ "seconds": 186.7,
+ "made": "2026-12-12T04:38:40Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:5277d55c84feb7ca6ec966553dc45e1c07c70b220c0b6629bd6f4076c8729924",
+ "doubts": "sha256:4d0f50bb658800c47860bde39d04a0db8ae22e4e80b12111b0a05678a6153723",
+ "notes": "GRID: 23x23 (a diamond: rows of 1,3,5,...,23,...,3,1 squares; 229 letter squares and 36 black squares, 265 squares in all). Positions outside the diamond are `_`.\nNUMBER: none (no number printed in or over the grid; the centre square of the diagonal pattern is an ordinary letter square).\nKey used: s2-leaf0001.jpg: \"The solution to last week's cross-word puzzle is shown herewith.\" (the only filled diamond on the page, under SOLUTIONS TO LAST WEEK'S PUZZLES; its outline and black squares match this puzzle's grid square for square).\nTitle is the display heading \"FUN'S CROSS-WORD PUZZLE\" printed around the grid. Credit is in the article \"CAN YOU SOLVE THIS?\" below it (J. W. Gaskill, borrowing Mr. C. H. J. Grynwald's form); no separate credit line, so Byline is the sentence naming him.\nClues are in one list of square pairs: across pairs in the left/centre columns at the bottom (2-3 ... 110-111), down pairs in the right column and the end of the third bottom column. Each mapped to its slot by its printed end squares; all agree with the grid except 61-65 (SCAN, really runs 64-65; probably a worn 4).\nSingle squares isolated between black squares in rows 6, 11, 13 and 18 (R, T, B, E) are not across words; they belong only to the down words ROBS (R), TUB (T, B) and SORE (E).\nNo words without a clue. No circled or shaded letter squares. No `?`, no `[unreadable]`.\nThe key was clear; a large blot sits beside MAIL's L (row 17) but outside the grid.\nNumbering was checked with a small script (modern numbering from my grid).\nSELF-CHECK: script over out.xd: grid 23x23, all rows same length; 53 across and 53 down slots, 53 across and 53 down clues; every clue's number is a slot start in the grid and every answer equals its slot's letters; no slot without a clue.\n",
+ "usage": {
+  "input": 48,
+  "output": 19967,
+  "cache_read": 2335196,
+  "cache_write": 88869
+ },
+ "dollars": 1.3109,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a29486de8be2916df.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:380c5f8290edbbc613f918fd577d0b4b1e869ad72d662e7a8047ad3ada8e0c92",
+  "s2-leaf0000": "sha256:8ee0febba4dcfbb60e618c77ebd2568dd3261cb5cdfb572f57e7391693c76ac4"
+ },
+ "tokens": 5553518,
+ "seconds": 416.6,
+ "made": "2026-12-12T04:39:08Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:eb44ad97bda51ff077f0a67562a50901b161f8d84a9983d3d75da5d44fd377b3",
+ "doubts": "sha256:e1f07d572adec6ebac74570e791eea8e7b58a277ca438d24b4ee69c976d0674d",
+ "notes": "GRID: 23x23 (smallest rectangle; 23 columns by 23 rows, counted from the ruled lines of the puzzle grid on leaf0000)\nNUMBER: none (the labels 1-4 printed beside the grid name the \"four small inserts\", not a puzzle number)\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle (bottom right; its outline matches this grid square for square)\n\n- The figure is one large symmetric lattice of separate blocks (four corners, an X-shaped centre, four small inserts: left and right diamonds, top and bottom centre blocks). Every position outside the squares is `_`.\n- The clue list is printed in sections (Upper Left Corner, Lower Left Corner, Center, Upper Right Corner, Lower Right Corner, Four Small Inserts 1-4), each with its own printed numbering; all 156 slots have a printed clue, no unclued words.\n- Key: square r19c23 is printed empty in the key (written `?`). Bottom key row is heavily inked (DENSIMETER, W, UNDERNEATH partly blotted). r10c10 is faint (L vs E).\n- Printed pairs that do not name the word's end squares: D4 \"17-18\" (runs 17-12), D5 \"18-19\" (runs 18-9), D14 \"17-18\" (runs 17-8).\n- Possible misprints in clue text: \"Elected.\" (DISLODGED), \"Slain.\" (DYE), \"A lamb.\" (ARM).\n- Several clues show no final period in the faint print; written without one and listed in doubts.\n- No circled/shaded squares; no letters printed in the blank grid; no byline printed.\n- Modern numbering computed with a small script over out.xd.\n\nSELF-CHECK: script over out.xd: 156 slots (77 across, 79 down), 156 clues (77 A, 79 D), every clue maps to a slot with the modern number of its first square, every answer length matches its slot, no unclued slots.\n",
+ "usage": {
+  "input": 92,
+  "output": 47289,
+  "cache_read": 5365615,
+  "cache_write": 140522
+ },
+ "dollars": 2.7219,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4100e54e0907ff38.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:54153b0d2ea0886f3b1c6c8d39e0b03e18a3f39e183a7e3602062cab10821a42",
+  "s2-leaf0000": "sha256:acc6ac6cda971c27bd8bcddb0957679912ab50cdeaccea0d89f1a976a6976466"
+ },
+ "tokens": 3723538,
+ "seconds": 371.6,
+ "made": "2026-12-12T06:56:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:26c201ba8ce7b3b3ecc0ee7a6c56830dfc9519ea10c80c189b98fef6100a0cb0",
+ "doubts": "sha256:bece8ce52a5206878f52553081be2d16e1227a89efe48ef029b0c4c14c3e9d47",
+ "notes": "GRID: 24x24 (across by down). Figure: four corner triangles (4,3,2,1 squares), four diagonal 4-square bands running from the corners toward the centre, four small inner triangles, and a 4x4 central block (rows 11-14, cols 11-14). Every other position is `_`. Squares counted on the blank grid (leaf0000) and matched square for square to the key.\nNUMBER: none (the figure carries art lettering \"FUN'S\" / \"CROSS\" / \"WORD\" / \"PUZZLE\" in its open spaces, no number).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE\" (small filled figure lower left, under the new puzzle; same outline as this puzzle).\nTitle: the box heading \"LIKE PUZZLES? TRY THIS ONE\" over the puzzle; the art lettering FUN'S CROSS WORD PUZZLE inside the figure was not used (doubt listed). No byline.\nClue list: one list of square pairs, in two columns, under \"A complete list of clues and definitions is given below\". All 128 slots have a printed clue; no unclued words.\nHard parts: the key is printed very small (about 14 px per square at full scan); E/F and C/G and N/M are not distinguishable there, so several letters were settled with the clue (listed as context doubts: REEF, FIT/LEAF, GLAD/GERM, TAGS/EGO, HIM/AM, PAIR, LAST). The key's left column and the clue list's left edge are dark/faded at the page edge; the first numbers of four printed pairs (9-4, 8-6, 17-12, 18-14) are blotted and the leading \"1\" of the 101-165 pairs in the left column is faint.\nPossible misprints in clues (written as printed): \"A weedy plant.\" (TREE), \"Denoting disease.\" (NEAR), \"Part of a circumstance.\" (ARC).\nNumbering: modern numbers computed with a small script over the grid (allowed); printed pairs kept on ^Printed lines.\nSELF-CHECK: script over out.xd: 128 slots, 128 clues (64 across, 64 down), every answer matches its slot length and letters, clue numbers match the grid numbering, no unclued slots; 0 `?`, 0 [unreadable].\n",
+ "usage": {
+  "input": 66,
+  "output": 40775,
+  "cache_read": 3563265,
+  "cache_write": 119432
+ },
+ "dollars": 2.1256,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a819c4be2868ead6d.jsonl): every model call's usage, at list prices"
+}

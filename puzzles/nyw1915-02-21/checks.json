@@ -1,0 +1,95 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-12T04:39:19Z",
+ "inputs": {
+  "readings/1.xd": "sha256:c7e157f3d3339607bb6def2caeb79f75c799b0de7fe235cd9728c0a70d1a6fb5",
+  "readings/2.xd": "sha256:dd38a801d150e0643709730bcb70d1f0495e364af56688ea5e8016ea87ee865f",
+  "compare.json": "sha256:00f82f0a867e6b5456199e1ade95e267f94c89d8c7a31ccde0d4f40ca9198a01",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:636fa41fe9eac9f431444251ed1e35b03f6941413dd49f26a34c6452b8fb4569"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (19 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "9x9"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "5 clues for 5 slots"
+  },
+  {
+   "code": "labels-match^Printed",
+   "ok": true,
+   "says": "^Printed 5 clues for 5 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Author"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "5 clues for 11 slots; no clue for A10, A11, D1, D2, D4, D5, D6, D7, D8, D9; no slot for D12, D13, D14, D15"
+   },
+   {
+    "code": "labels-match^Printed",
+    "ok": false,
+    "says": "^Printed 5 clues for 11 slots; no ^Printed clue for A10, A11, D1, D2, D4, D5, D6, D7, D8, D9; no slot for D12, D13, D14, D15"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Author"
+   }
+  ]
+ }
+}

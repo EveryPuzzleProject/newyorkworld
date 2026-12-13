@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e2e20f5ccf706ccffde852423e7e33105998f57aeb7d40b7759d7630130e7b41",
+  "s2-leaf0000": "sha256:d15b56a6877d22a269276e145177b41d3055a07a429c4b06d797f5365c9a37b7"
+ },
+ "tokens": 1864250,
+ "seconds": 140.1,
+ "made": "2026-12-12T06:56:41Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:bacd115ff7171daf9818998df8c10ca852486ac21811343a0d3adb7679f02956",
+ "doubts": "sha256:48c5bbcdf728b21d55049507f3538a0ccc4c3d9259bce6d25f904d1ab201e752",
+ "notes": "# Notes\n\nGRID: 12x14 (12 across, 14 down), a full rectangle with black squares; no centre panel.\nNUMBER: none (heading over the grid is \"Cross Word Puzzle\", Minneapolis Journal, Sunday, November 26, 1916, page seven; no byline printed).\n\nKey used: none: s2-leaf0000 (Minneapolis Journal, December 10, 1916) prints one filled figure, \"SOLUTION TO LAST WEEK'S PUZZLE\", but its outline is an irregular open figure (rows like \"T B R A B O\" / \"SOIL OAT LADY\" / \"TROUBLESOME\"), not this 12x14 rectangle. The filled figure on leaf0000 itself is the previous puzzle's key. So every letter square is written `.` and no answers are given.\n\n- Clue labels: all 74 printed pairs (38 horizontal, 36 vertical) were mapped to grid squares with a script; each names exactly the two end squares of one slot, and every slot has a clue. Modern numbers computed by script.\n- Printed square numbers 1-108 all found once in the grid.\n- Some label digits are blurred (3 vs 8, 9 vs 0); doubtful ones are in doubts.tsv.\n- No words without clues; no circled/shaded squares; no letters printed in the blank grid.\n\nSELF-CHECK: script over out.xd: 12x14 grid, 74 slots (38 across, 36 down), 74 clues, clue labels match the grid's numbering exactly; answer lengths n/a (no key, all `.`).\n",
+ "usage": {
+  "input": 40,
+  "output": 15050,
+  "cache_read": 1776059,
+  "cache_write": 73101
+ },
+ "dollars": 1.0219,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6906adc14b6b5ac2.jsonl): every model call's usage, at list prices"
+}

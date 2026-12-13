@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d8bb95018eecf9086e9642f309f4ad79c92234522d92c3bf578e19a08ba36568",
+  "s2-leaf0000": "sha256:490c26579e59312af3cb3fe18c6c21c60c7dc595ad333b4648612092a9a214ea"
+ },
+ "tokens": 5383263,
+ "seconds": 432.1,
+ "made": "2026-12-12T06:56:38Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:9621bd3dedb235d3ed74377a6b61b22a656efc1bb14971003b977a4185b192cf",
+ "doubts": "sha256:dd2f998201449e4204436b99199026c27c4ba1056921846f711390de93cc40c8",
+ "notes": "# Notes\n\nGRID: 22x22 (across by down), irregular figure: no black squares are printed; every non-square position is `_`. Counted from the puzzle grid on leaf0000 and the key; the key's outline matches the puzzle's outline square for square. The puzzle scan is slightly skewed (right side rides about a row higher in raw pixels), so rows were aligned by the grid lines.\n\nNUMBER: none (no puzzle number printed in or over the grid; no centre panel).\n\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (the small filled figure under \"Can You Read This Letter?\", The Sunday Press page). Its outline (B top, FRUGAL/EGOTISTICAL top-left arm, USHER/RISEN top-right, ROMEO/ABAFT bottom-left, OPPORTUNITY/MOLTEN bottom-right, hollow diamond centre) matches this puzzle. The other figure on that page (Elmer H. Suechele's) is the new week's puzzle, not used.\n\nTitle is the heading \"Fun's Cross Word Puzzle\". No byline/credit line is printed with the puzzle on leaf0000.\n\nClues are printed in one list under HORIZONTAL and VERTICAL with square-pair labels; the print is very worn, especially the VERTICAL list's first lines and many labels. Labels were written as best read; blurred ones are in doubts.tsv.\n\nWords with no printed clue: GO (A59, row 14; the HORIZONTAL list jumps from 85-86 to 89-90). Two VERTICAL lines are present but faded beyond reading: the one after 102-12 (TAT, D3) and the one after 4-129 (SO, D15); written as [unreadable].\n\nLabel oddities: D63 BAMBOO printed \"87-124\" although it starts in the square that starts BONE (85-86); the grid's labels at rows 14-15 left (GO / BONE) are blurred, so the grid may number them differently. Grid labels \"108\" appear to be printed at both the top square (BIGOT) and the SR square; the BIGOT clue label reads \"102-12\".\n\nModern A/D numbers were computed with a small script over the grid.\n\nSELF-CHECK: script over out.xd: grid 22x22; 50 across slots, 49 across clues (GO unclued); 50 down slots, 50 down clues; every answer matches its slot's letters and length; clue numbers match the grid's modern numbering; no `?` squares; 3 [unreadable].\n",
+ "usage": {
+  "input": 86,
+  "output": 45192,
+  "cache_read": 5208491,
+  "cache_write": 129494
+ },
+ "dollars": 2.5934,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac53f5d728a48b344.jsonl): every model call's usage, at list prices"
+}

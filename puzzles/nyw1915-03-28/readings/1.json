@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0001": "sha256:1b2630ca5c1b294e70e009aff16fbea5f1ce5a889dc8f0376cce6a1be798fc18",
+  "s2-leaf0000": "sha256:900719dbb586eee6216fa371993f39103c6a4fc4e5fad817e6f185bc44ec661f"
+ },
+ "tokens": 1059021,
+ "seconds": 113.5,
+ "made": "2026-12-12T04:38:44Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b3020e550c0cae49aaa6ce2dc257ee45d9005323be55dc429f125d3b9df2bbf0",
+ "doubts": "sha256:cd128b93cd866986bf606471c652e20e1e8907466c3502af6ce9343859f0be5b",
+ "notes": "GRID: 13x13 (across by down), a stepped diamond: rows of 1, 3, 5, 7, 9, 11, 13, 11, 9, 7, 5, 3, 1 positions.\nNUMBER: none (no puzzle number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"Solutions to Last Week's Puzzles\" (Minneapolis Journal, April 4, 1915, the small filled diamond under \"The solutions to the 'April' square-word and the cross-word puzzle are shown in the accompanying diagrams\"). Its outline and words (RAT, SALAD, FAILURE, HAIL/TALC ...) match this grid and these clues. The other crossword on that page (top right, \"CROSS-WORD PUZZLE\") is the new week's puzzle with a different clue list, not used.\nCentre: a shaded cross (r5c7; r6 c6-8; r7 c5-9; r8 c6-8; r9c7) with no number in it, written as `_` per WORLD.md.\nSingle squares r1c7 (F), r13c7 (K), r7c1 (F), r7c13 (N) are ends of down/across words only; no unclued words.\nTitle is decorative lettering \"FUN'S CROSS WORD PUZZLE\" set around the grid.\nD8 (8-25, \"Woman's crowning beauty.\") is five squares in the puzzle grid and the key prints HAIRS (S of SERE under R of DRIP); written as printed.\nPrinted pair labels 20-22, 23-31 and 27-43 do not match their words' end squares (21-22, 22-31, 27-34); written as printed, listed in doubts.\nNo letters printed in the blank grid.\nNumbering checked with a script (modern numbering from the grid).\nSELF-CHECK: 16 across + 16 down clues = 32 slots; every clue label matches a slot's modern number; every answer equals its slot's letters and length; 0 `?`, 0 [unreadable].\n",
+ "usage": {
+  "input": 24,
+  "output": 12772,
+  "cache_read": 980140,
+  "cache_write": 66085
+ },
+ "dollars": 0.782,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4bcce69d4426a2d0.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:8ee0febba4dcfbb60e618c77ebd2568dd3261cb5cdfb572f57e7391693c76ac4",
+  "s2-leaf0000": "sha256:68afaafbd3fc895e54ef980458d8c467c9a5066b8c40365668ab11175efd888b"
+ },
+ "tokens": 2037445,
+ "seconds": 211.1,
+ "made": "2026-12-12T04:39:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:e35b2f0c32912b5e689473acbef0d63edca83b67bbd4a13b096b0fcf39778578",
+ "doubts": "sha256:14f4c9efb69036e0787b1d3f367baf9424599430648640fcbab2abea1e7b6cae",
+ "notes": "GRID: 17x23 (across by down), counted on leaf0000: a diamond (rows 1-14) on a stem (rows 15-18) and stepped base (rows 19-23). Positions outside the outline are `_`.\nNUMBER: none (no puzzle number printed in or over the grid; heading is \"Fun's Crossword Puzzle\").\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (bottom centre column; its outline matches this grid square for square).\nByline from the intro: \"HERE is Noble's cross-word puzzle for this week.\" (drop-cap H).\nPrinted labels are World-style square pairs; A/D numbers are modern numbering computed by script from my grid (checked).\nEvery grid word has a printed clue; no unclued words. Single squares r23c3 and r23c15 are only in across words.\nTwo printed pairs look misprinted: \"50-52\" for GET (50-57) and \"60-78\" for BOWL (69-78).\nClue list is tiny, worn type; several clues read with odd letters (coveging, girs, iacket) and are written as seen, with doubts.\nNo circled or shaded letter squares; no letters printed in the blank grid.\nSELF-CHECK: script over out.xd: 41 across + 39 down clues = 80 slots (41 across, 39 down); every answer length matches its slot; all A/D numbers match modern grid numbering; OK.\n",
+ "usage": {
+  "input": 40,
+  "output": 23155,
+  "cache_read": 1920526,
+  "cache_write": 93724
+ },
+ "dollars": 1.316,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a5edf6c5a758419fc.jsonl): every model call's usage, at list prices"
+}

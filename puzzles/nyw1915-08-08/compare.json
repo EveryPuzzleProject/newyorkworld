@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:54Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:9ebcd67b5b2d87b76a657a63eab72a68e09b976cd5986da1df38d2eb53a4f010",
+  "readings/2.xd": "sha256:6628b27d18ca476513c1a0e9c1eb46236a43bc9e5598887335c1c8775a449963"
+ },
+ "counts": {
+  "values": 289,
+  "agreed": 288,
+  "differ": 1,
+  "agreement": 0.9965,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 225,
+    "agreed": 224
+   },
+   "clue": {
+    "values": 60,
+    "agreed": 60
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "cell:r6c2",
+   "kind": "cell",
+   "values": {
+    "1": "I",
+    "2": "J"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the solution square's box is page"
+   }
+  }
+ ]
+}

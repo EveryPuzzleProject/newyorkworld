@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:96db8e27a677da6071169c12f749b48a9d149fe7444672a542c2f668af37238e",
+  "s2-leaf0000": "sha256:fbcc054cc07d1f9706423dea95789283e9a7cc4bae66eed041a71de3264d98ff"
+ },
+ "tokens": 1520647,
+ "seconds": 266.4,
+ "made": "2026-12-12T04:38:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0463617c2a7b6faec78d85bf00f652fe4624d6a8b0fd4ef08a7724654380521c",
+ "doubts": "sha256:1e2489d101c0a0a45712a5dc257a7a732406704d4956952b2c7b1f1146574445",
+ "notes": "GRID: 13x12 (across by down), as snapped to one lattice; 101 numbered squares printed (1-101).\nNUMBER: none\nKey used: s2-leaf0000: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. (Maltese-cross outline matches this grid; FOREWOMAN ... WOOLYARNS)\n\n- Layout: a Maltese cross. Top and bottom arms (rows of 9,7,5,3,1 squares) and left and right arms (columns of 9,7,5,3,1) sit half a square off each other; the centre square 51 is a white square inside a thick black ring. I snapped all arms to one lattice: centre S at r7c7, ring drawn as # at r6c6-c8, r7c6, r7c8. The ring separates D (25) from S (51) and E (50)/T (76) from S; only the down word SUNDAY/SUN runs from 51.\n- Many printed pairs run right-to-left or bottom-to-top (10-2 BO, 17-3 BAR, 21-7 HEM, 49-47 HUT, 53-61 EP, 58-72 POT, 59-67 ET, 79-93 ORE, 80-98 LENA, 82-100 AMEN, 83-97 RED). Answers are written as the grid letters (OB, RAB, MEH, TUH, PE, TOP, TE, ERO, ANEL, NEMA, DER).\n- Sub-word clues share the containing slot's label: A1 (FORE, FOREWOMAN), A9 (BAR, BARONET, NET), D12 (NEWS, NEWSPAPER, PAPER), D16 (PAT, PATRIOT), D24 (SUNDAY, SUN), A38 (WOOL, YARNS; the whole row WOOLYARNS has no clue of its own). Slot A31 has two clues (58-72 POT, 72-58 TOP); D5 has two clues, both printed 5-25.\n- Word with no printed clue: D37 RN (squares 92 over 84).\n- Key: bottom-left letters of row 77-80 are blotted (W worn, third O smeared).\n- Headers: no person named; the credit reads \"Thanks to a reader of FUN who prefers not to give his (or perhaps it's her) name\", so no Author/Byline written.\n- Numbering checked with a script (work/build.py).\nSELF-CHECK: 44 slots (22 A, 22 D); 53 clue lines (27 A, 26 D) all fall inside a slot with matching letters and no overrun; 9 clues are sub-words of a slot (see above), 1 slot unclued (D37 RN); labels are the script's modern numbering.\n",
+ "usage": {
+  "input": 30,
+  "output": 28726,
+  "cache_read": 1403348,
+  "cache_write": 88543
+ },
+ "dollars": 1.298,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a43b7225b78dc173e.jsonl): every model call's usage, at list prices"
+}

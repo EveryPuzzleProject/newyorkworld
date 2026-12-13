@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T08:44:42Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:16cac2e98539b349d5061d8aae2d40e04973ac16abb5e7e42c84fd14bfa78af1",
+  "readings/2.xd": "sha256:b7efb415a9d18f6674d02c2ff95d314eeec99e0596fe49211afe65a7e21ee642"
+ },
+ "counts": {
+  "values": 301,
+  "agreed": 300,
+  "differ": 1,
+  "agreement": 0.9967,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 169,
+    "agreed": 169
+   },
+   "clue": {
+    "values": 128,
+    "agreed": 127
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A49",
+   "kind": "clue",
+   "values": {
+    "1": "A wooden pin,",
+    "2": "A wooden pin."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

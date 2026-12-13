@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:41130548e67b1ac7dc7021b6cce68342d88f45fe8dea4b42528befd7fdd731ac",
+  "s2-leaf0000": "sha256:89f58391a5993eab56232287376fba117e369ce593018f2715c02b0db99e1c41"
+ },
+ "tokens": 1598351,
+ "seconds": 168.2,
+ "made": "2026-12-12T06:56:39Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:061c49729f66ee569688ed5a5c556bf97ef88182ed647912f3bc4be2f5423df6",
+ "doubts": "sha256:0921e9a90992b3903dc5edf297ef46770c0c323a469887a9d26131a9d66f3112",
+ "notes": "GRID: 17x17 (across by down). A cluster of five small diamonds (upper left, upper right, lower left, lower right, and an outer/inner middle diamond) with black squares; corners outside the figure are `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"SOLUTION OF LAST WEEK'S PUZZLE\" (under CROSS WORD PUZZLE, Minneapolis Journal, Nov. 19, 1916); its outline matches this grid square for square.\nTitle is the heading \"Cross Word Puzzle\" over the grid (Minneapolis Journal, Nov. 12, 1916). No byline.\nClue list is printed in sections (UPPER LEFT SECTION, UPPER RIGHT SECTION, LOWER LEFT SECTION, LOWER RIGHT SECTION, OUTER DIAMOND, INNER DIAMOND), each with its own printed numbering; the section headings have no place in the xd. Printed pairs repeat across sections, so each clue was placed by its section's printed numbers in the grid.\nKey prints BALL in row 9 (24-25, \"The handle of a pail or kettle\") which makes the down 57-58 \"To recline\" read LLE; written as printed, doubted (likely BAIL/LIE).\nSome printed labels run backwards (11-6, 54-44, 55-45, 56-50, 24-22): written as printed.\nNo circled or shaded letter squares. No letters printed in the blank grid. Every grid word has a printed clue.\nModern numbering computed with a script (work/build.py) from the grid.\nSELF-CHECK: script over the grid: 96 slots (48 across, 48 down), 96 clues placed, every answer is taken from its slot so lengths match, modern numbers match the grid's numbering, no unclued slot, no slot clued twice.\n",
+ "usage": {
+  "input": 34,
+  "output": 18811,
+  "cache_read": 1499690,
+  "cache_write": 79816
+ },
+ "dollars": 1.0754,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ada6ad928a5800fad.jsonl): every model call's usage, at list prices"
+}

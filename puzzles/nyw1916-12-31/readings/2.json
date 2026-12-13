@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:691dd449434a82eb98011e910c53f2ccc96a87a4022a680657aa5f7ed75f5cde",
+  "s2-leaf0000": "sha256:e7aabfee5a0589ec2dbc06b6c5fb21ba93a0b2fec692939db830d76ab542ee28"
+ },
+ "tokens": 1238399,
+ "seconds": 121.5,
+ "made": "2026-12-12T08:42:23Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ffd2b5174562c5076ca0ec44583216a48336a4cfb2706b941f913667b7214463",
+ "doubts": "sha256:f5acd1099a1e60d51babd0f9cbb988e77d3e0c82f937795228cbe699cf0f0b05",
+ "notes": "GRID: 13x13 (diamond; rows of 1,3,5,7,9,11,13,11,9,7,5,3,1 squares, black cross in the centre; 36 printed numbers). Counted on leaf0000.\nNUMBER: none\nTitle: \"CROSS WORD PUZZLE\" printed over the grid (Minneapolis Journal, Dec. 31, 1916). No byline or constructor printed.\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle (same diamond outline with the central black cross; its words match the clues).\nModern numbering checked with a script (work/build.py); clue labels use modern numbers, printed pairs in ^Printed lines.\nWords in the grid with no printed clue: D20 ECHO (printed squares 26-34), D21 TIRE (27-35), D23 LONE (30-36).\nD4 \"Gentle.\" has MURE in the key (letters clear in TURKEYS/LARD crossings); written as printed.\nD17 (22-32): clue line is badly worn; only \"herrings.\" is legible; answer REES from the key.\nThe clue list sits at the bottom of a worn column; the last few lines are faint and overlaid with noise.\nSELF-CHECK: answers match slot lengths (all 29 clued answers taken from slots); clue numbers match grid numbering; 16 across clues for 16 across slots; 13 down clues for 16 down slots (3 unclued, listed above).\n",
+ "usage": {
+  "input": 28,
+  "output": 12513,
+  "cache_read": 1154420,
+  "cache_write": 71438
+ },
+ "dollars": 0.8384,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a652505f49bd93803.jsonl): every model call's usage, at list prices"
+}

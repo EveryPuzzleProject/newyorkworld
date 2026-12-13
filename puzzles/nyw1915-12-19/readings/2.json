@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:477ec2410b2f07d243f5c65d59165610f0b388eb6d62b2e58d2e9655272d37eb",
+  "s2-leaf0000": "sha256:098319d6b67f8a22852c6af2f1f2e9cdde778c1d28edbc9e0a8f23b5d44df2e6"
+ },
+ "tokens": 2741894,
+ "seconds": 250.1,
+ "made": "2026-12-12T04:39:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:36ce4775f483b33bb4c10c9d44daca1c74962daf9df6d04eb6cf0a4a2869a95f",
+ "doubts": "sha256:f330cafb10eff2ef6c637a400970b31d2cda4d34276b3d1a3b1bc6770f2bda0c",
+ "notes": "# Notes\n\nGRID: 20x20 (across by down), counted from the blank figure on leaf0000 and from the key; an X shape (four stepped arms meeting at a centre block). Every position outside the figure is `_`.\nNUMBER: none (no puzzle number printed in or over the grid).\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE\" (the X-shaped filled figure; its outline and black squares match this puzzle's blank grid square for square, checked by overlaying my grid on the blank figure). The other figure on that page is the new week's puzzle (blank, different shape).\nTitle is the heading over the grid: FUN'S CROSSWORD PUZZLE. No byline printed.\nSpecial squares: none. No letters printed in the blank grid.\nClues: one printed list in two columns; left column = across words, right column = down words, each labelled by its end-square pair. Modern numbering computed with a script (checked).\nEvery word of 2+ letters has a printed clue; no unclued words.\nPrinted labels: D55 (DOT) is printed \"97-91\" (should be 87-91, misprint?); D3 (HOP) \"3- 9\" has a worn first digit that could be read 8.\nClue print is worn: dotted i's often look like l (\"Itallans\", \"nlckname\"); written as the intended i where the letter shape fits, doubts listed for the doubtful ones.\nD7 CAG (\"Same as keg.\") is as printed in the key.\nSELF-CHECK: script over out.xd: grid 20x20, 68 slots (34 across, 34 down), 68 clues (34 A, 34 D); every answer matches its slot's letters and length; clue numbers match the grid's modern numbering; no slot without a clue.\n",
+ "usage": {
+  "input": 52,
+  "output": 25942,
+  "cache_read": 2624645,
+  "cache_write": 91255
+ },
+ "dollars": 1.5003,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a3805004951ffa4c1.jsonl): every model call's usage, at list prices"
+}

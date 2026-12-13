@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:6bd602d1ea62b8326ce64e55983fb6e33a3c5d8a9aed69e226c0adc74c2def79",
+  "s2-leaf0001": "sha256:592c48d57560dd0e78a28467417c5732c2f5c463f9c9a252d739d88b36d307e6"
+ },
+ "tokens": 3470501,
+ "seconds": 273.1,
+ "made": "2026-12-12T04:38:54Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0b3a8fee197f3fde0508aabbb1401a03c8b0a8bfb573c61b3717d2f2ba96c468",
+ "doubts": "sha256:0756e0e6778ccc04207d893d0e072f98b5facfb6c7214cebb38922ab0cd1301f",
+ "notes": "GRID: 16x20 (16 across by 20 down), counted from the grid lines of the blank puzzle on leaf0000 (17 vertical, 21 horizontal rules).\nNUMBER: none\nKey used: s2-leaf0001.jpg: SOLUTION TO LAST WEEK'S CROSS WORD PUZZLE (16x20 figure; its black-square pattern matches this puzzle's square for square).\n\n- Shape is a 16x20 rectangle with a symmetric pattern of black squares; no `_` positions, no circled or shaded squares, no letters printed in the blank grid.\n- The clue list is split under the printed headings \"Horizontal Cross Words\" (main, then Top / Left Side / Right Side / Bottom Insert) and \"Vertical Words Cross\" (main, then the same four inserts); the headings are not written in out.xd. The list runs on with \"(Continued on Next Page.)\" / \"(Continued from Preceding Page.)\" notes, which are also left out.\n- Clue labels: A/D numbers are modern numbers worked out by a script over my grid (checked); each printed pair is on the ^Printed line. Several printed pairs look misprinted or are worn (3/8 and 5/6 are hard to tell apart in this type); all are in doubts.tsv.\n- Single squares r6c1 (G), r6c16 (S), r15c1 (T), r15c16 (N) start or end down words only; no across clue, as expected.\n- Every grid word has a printed clue; none unclued.\n- Hard to read: several clue lines are crossed by horizontal rule/scratch lines or cut at the top (D3 \"126-9. Sorrow.\", D82 \"50-54. A high card.\", D50 \"104-106. Abbreviation...\", D73 \"35-129. Plants used...\"). Readable from the traces.\n- Key oddities written as printed: A64 SWAYSONG, D42 SOUDAN, D44 ROAK.\n\nSELF-CHECK: script over out.xd: grid 16x20, all rows same length; 58 across clues for 58 across slots, 54 down clues for 54 down slots; clue numbers match grid numbering; every answer matches its slot's letters and length; 0 mismatches.\n",
+ "usage": {
+  "input": 64,
+  "output": 29424,
+  "cache_read": 3332930,
+  "cache_write": 108083
+ },
+ "dollars": 1.7957,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4a2e97947d6cd9cd.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,441 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1915-12-26",
+ "publication": "nyw",
+ "issue": "1915-12-26",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1915-12-26",
+   "scan": "minneapolis-journal-1915-12-26",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1915_12_26_48.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-12-26",
+   "page": "48",
+   "url": "https://www.newspapers.com/image/810690734/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1915_12_26_48.jpg is World No. 106 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-01-02",
+   "scan": "minneapolis-journal-1916-01-02",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_01_02_52.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-01-02",
+   "page": "52",
+   "url": "https://www.newspapers.com/image/810691885/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1916_01_02_52.jpg, minneapolis-journal 1916-01-02, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (small irregular filled grid with PUBL”), the next Sunday after The_Minneapolis_Journal_1915_12_26_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 106,
+  "date_inferred": "1915-12-26",
+  "number_printed": "",
+  "heading": "FUN'S CROSSWORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: five lobed clusters (top, left, right, bottom, center), about 17 wide",
+  "copies": [
+   "The_Minneapolis_Journal_1915_12_26_48.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_01_02_52.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_01_02_52.jpg, minneapolis-journal 1916-01-02, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (small irregular filled grid with PUBL”), the next Sunday after The_Minneapolis_Journal_1915_12_26_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1915"
+ ],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:13Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 106: grid The_Minneapolis_Journal_1915_12_26_48.jpg, key The_Minneapolis_Journal_1916_01_02_52.jpg"
+  },
+  {
+   "at": "2026-12-12T04:39:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T04:39:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T04:40:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "412 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T04:40:11Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 38, loose 17, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T04:40:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T04:40:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: 14 white squares of the puzzle grid are left empty in the printed solution (belong to no clued word); written as #; also row 7 joins ALE/ORNAMENTAL/BIT through such squares; reading 2: key letters form runs with no printed clue (A8 ER, A13 UN, A46 UN, A51 IE, D7 ELM); modern numbering gives them numbers",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: 14 white squares of the puzzle grid are left empty in the printed solution (belong to no clued word); written as #; also row 7 joins ALE/ORNAMENTAL/BIT through such squares; reading 2: key letters form runs with no printed clue (A8 ER, A13 UN, A46 UN, A51 IE, D7 ELM); modern numbering gives them numbers"
+  ],
+  "waits": [
+   "clue:D4: the readings differ (not adjudicated)",
+   "clue:D18^Printed: the readings differ (not adjudicated)",
+   "clue:D4: reading 2 guessed “Used [unreadable] the navy yard.” (wide blank gap between \"Used\" and \"the\", no trace of a word)",
+   "check labels-match: 56 clues for 61 slots; no clue for A8, A13, A46, A51, D7",
+   "check labels-match^Printed: ^Printed 56 clues for 61 slots; no ^Printed clue for A8, A13, A46, A51, D7",
+   "check no-text-twice: text twice: “A boy's name.”",
+   "no box on the page for 2 clue(s): A32, A32^Printed",
+   "clue:D4: reading 1 proposes '' be corrected to 'in' (a word added): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D6: reading 1 proposes 'dog' be corrected to 'dor' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A2^Printed",
+   "clue:D10",
+   "clue:D18^Printed",
+   "clue:D1^Printed",
+   "clue:D6"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D4",
+    "printed": "",
+    "meant": "in",
+    "by": "reading 1",
+    "why": "misprint? blank gap after Used, a word seems dropped",
+    "class": "a word added",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D6",
+    "printed": "dog",
+    "meant": "dor",
+    "by": "reading 1",
+    "why": "misprint? last letter looks like r, g descender not printed; no period",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:D4",
+   "clue:D18^Printed"
+  ],
+  "doubts": [
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "_ or ?",
+    "why": "14 white squares of the puzzle grid are left empty in the printed solution (belong to no clued word); written as #; also row 7 joins ALE/ORNAMENTAL/BIT through such squares"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "_",
+    "why": "empty-in-key white squares r2c9 r2c12 r4c9 r4c12 r5c8 r5c13 r8c5 r8c16 r11c8 r11c13 r12c9 r12c12 r14c9 r14c12 written as #"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 1,
+    "where": "D1^Printed",
+    "wrote": "1-19",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "1-10",
+    "why": "second digit of 19 looks like 0, tail of 9 faint"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 1,
+    "where": "D18^Printed",
+    "wrote": "25-63",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "25-53",
+    "why": "printed 63 (or blotted 53); word runs between squares 25 and 53"
+   },
+   {
+    "value": "clue:D17^Printed",
+    "reading": 1,
+    "where": "D17^Printed",
+    "wrote": "24-64",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "square 64 is not printed in the grid; word runs from 24 to the unnumbered bottom square of the right figure"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "Used the navy yard.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Used in the navy yard.",
+    "why": "misprint? blank gap after Used, a word seems dropped"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 1,
+    "where": "D10",
+    "wrote": "A number.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A numeral.",
+    "why": "faint print, b barely visible"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "A dog",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A dor",
+    "why": "misprint? last letter looks like r, g descender not printed; no period"
+   },
+   {
+    "value": "clue:D27",
+    "reading": 1,
+    "where": "D27",
+    "wrote": "Road houses.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? plural clue but slot is INN (3 letters)"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "Used [unreadable] the navy yard.",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "Used in the navy yard.",
+    "why": "wide blank gap between \"Used\" and \"the\", no trace of a word"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 2,
+    "where": "D10",
+    "wrote": "A number.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A num er.",
+    "why": "\"b\" of number nearly gone (faint print)"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "A dog",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A dor",
+    "why": "last letter blurred, g or r; no period visible"
+   },
+   {
+    "value": "clue:D1^Printed",
+    "reading": 2,
+    "where": "D1^Printed",
+    "wrote": "1-19",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "1-10",
+    "why": "blurred last digit, 9 or 0; word runs 1 to 19"
+   },
+   {
+    "value": "clue:A2^Printed",
+    "reading": 2,
+    "where": "A2^Printed",
+    "wrote": "2-3",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "2-8",
+    "why": "rule line through label, 3 looks like 8; word runs 2 to 3"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "reading": 2,
+    "where": "D18^Printed",
+    "wrote": "25-53",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "25-63",
+    "why": "blurred digit, 5 looks like 6; word runs 25 to 53"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "letter squares left blank",
+    "why": "14 squares inside the outline are white in the puzzle grid but empty in the key; written # so words split as the key shows"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "ER, UN, UN, IE, ELM",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letters form runs with no printed clue (A8 ER, A13 UN, A46 UN, A51 IE, D7 ELM); modern numbering gives them numbers"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D4",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D18^Printed",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D4",
+    "why": "reading 2 guessed “Used [unreadable] the navy yard.” (wide blank gap between \"Used\" and \"the\", no trace of a word)"
+   },
+   {
+    "value": "clue:A32",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A32^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D4",
+    "why": "reading 1 proposes '' be corrected to 'in' (a word added): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D6",
+    "why": "reading 1 proposes 'dog' be corrected to 'dor' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c7": 1,
+   "r1c9": 2,
+   "r1c10": 3,
+   "r1c11": 4,
+   "r1c14": 5,
+   "r2c6": 6,
+   "r2c8": 7,
+   "r2c10": 8,
+   "r2c13": 9,
+   "r2c15": 10,
+   "r3c5": 11,
+   "r4c6": 12,
+   "r4c10": 13,
+   "r4c13": 14,
+   "r5c3": 15,
+   "r5c9": 16,
+   "r5c18": 17,
+   "r6c2": 18,
+   "r6c4": 19,
+   "r6c8": 20,
+   "r6c13": 21,
+   "r6c17": 22,
+   "r6c19": 23,
+   "r7c1": 24,
+   "r7c7": 25,
+   "r7c9": 26,
+   "r7c12": 27,
+   "r7c14": 28,
+   "r7c16": 29,
+   "r8c2": 30,
+   "r8c6": 31,
+   "r8c17": 32,
+   "r9c1": 33,
+   "r9c7": 34,
+   "r9c12": 35,
+   "r9c16": 36,
+   "r10c2": 37,
+   "r10c17": 38,
+   "r11c7": 39,
+   "r11c9": 40,
+   "r11c10": 41,
+   "r11c11": 42,
+   "r11c14": 43,
+   "r12c6": 44,
+   "r12c8": 45,
+   "r12c10": 46,
+   "r12c13": 47,
+   "r12c15": 48,
+   "r13c5": 49,
+   "r14c6": 50,
+   "r14c10": 51,
+   "r14c13": 52,
+   "r15c9": 53
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:a6e07c9afbd571865168a084c98cd7abaa37b5aa100e8472ee17a68db197362e",
+  "inputs": {
+   "readings/1.xd": "sha256:17beb5e80a4bb7bf05f1c56a68b7e2c8b550d7e1e934fc83c2435147e51999d9",
+   "readings/1.doubts.tsv": "sha256:8ff0c36f45c6f7cc4763d0fb3ce508b23695bf12e7124ca355e55ff070c6013f",
+   "readings/2.xd": "sha256:b27c54ade1ff8538288743e69f7f07fdd60958424d45c551ca17fe0695c96c8f",
+   "readings/2.doubts.tsv": "sha256:7d907606ef7d7f6a71d549e809c8635e6d3fe41e6f95b8dedf04209bbcebd7b6",
+   "compare.json": "sha256:147584a4a59a895a674a2eba5f5417d3589dd7c0a5e53a780a869308f73ba8cb",
+   "trace.json": "sha256:bae1d0fe64447ecd2a3a61858689dcf097521d2be9fea227a94c1b45e145fb3c",
+   "checks.json": "sha256:558b80317fda5321b1f052ca2a98a47eba302518be90a24a16c9382927c104c8",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

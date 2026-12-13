@@ -1,0 +1,4564 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-12T06:58:27Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:061c49729f66ee569688ed5a5c556bf97ef88182ed647912f3bc4be2f5423df6",
+  "readings/2.xd": "sha256:a9ab49f61b4cd69aff8536e2ea2af227796ab6272aff4475ff61ea96aa916f4c",
+  "puzzle.json#pages": "sha256:85ccf57f79e4a9a8bd22de1d8c8aadadf9f308c80360aa2ed9c396e19f912e4b"
+ },
+ "pages": {
+  "minneapolis-journal-1916-11-12/0": "ocr record ocr/4 0a1ddd8dd6db"
+ },
+ "counts": {
+  "clues": {
+   "tight": 60,
+   "loose": 28,
+   "page": 8
+  },
+  "headers": {
+   "tight": 0,
+   "loose": 1,
+   "page": 0
+  },
+  "squares": {
+   "grid": "page",
+   "solution": "page"
+  }
+ },
+ "seconds": 2.72,
+ "values": {
+  "clue:A4": {
+   "status": "none",
+   "score": 0.444,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "2. 3.",
+   "aligned_text": "2-3 Color.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A5": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.614,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1557,
+      1301,
+      1578
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-3. | cushion.",
+   "aligned_text": "2-3 A cushion.",
+   "tightness": "tight"
+  },
+  "clue:A7": {
+   "status": "high",
+   "score": 0.933,
+   "margin": 0.711,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1230,
+      1340,
+      1251
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Energetic power.",
+   "aligned_text": "2-3 Energetic power.",
+   "tightness": "tight"
+  },
+  "clue:A9": {
+   "status": "none",
+   "score": 0.364,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1251,
+      1340,
+      1597
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4- 5.",
+   "aligned_text": "4-5 A cavity.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A10": {
+   "status": "high",
+   "score": 0.857,
+   "margin": 0.571,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1597,
+      1313,
+      1615
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "rude metal.",
+   "aligned_text": "4-5 Crude metal.",
+   "tightness": "tight"
+  },
+  "clue:A11": {
+   "status": "high",
+   "score": 0.952,
+   "margin": 0.11,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1253,
+      1306,
+      1275
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4. 5. | n untruth.",
+   "aligned_text": "4-5 An untruth.",
+   "tightness": "tight"
+  },
+  "clue:A13": {
+   "status": "none",
+   "score": 0.333,
+   "margin": -0.318,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1275,
+      1362,
+      1297
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "these",
+   "aligned_text": "6-7 The handle of a sword.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A14": {
+   "status": "none",
+   "score": 0.333,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1275,
+      1362,
+      1297
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6.7.",
+   "aligned_text": "6-7 Celerity.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours"
+  },
+  "clue:A16": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.175,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1235,
+      1280,
+      1362,
+      1299
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "part of the leg.",
+   "aligned_text": "6-7 A part of the leg.",
+   "tightness": "tight"
+  },
+  "clue:A18": {
+   "status": "high",
+   "score": 0.88,
+   "margin": 0.097,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1194,
+      1335,
+      1213
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-9. | ari of a ship.",
+   "aligned_text": "8-9 Part of a ship.",
+   "tightness": "tight"
+  },
+  "clue:A19": {
+   "status": "high",
+   "score": 0.87,
+   "margin": 0.348,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1644,
+      1333,
+      1664
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "female deer.",
+   "aligned_text": "8-9 A female deer.",
+   "tightness": "tight"
+  },
+  "clue:A20": {
+   "status": "doubtful",
+   "score": 0.909,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1690,
+      1567,
+      1708
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1667,
+      1440,
+      1691
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-11. | A barrier to prevent the flow of",
+   "aligned_text": "10-11 A barrier to prevent the flow of liquid.",
+   "tightness": "loose"
+  },
+  "clue:A22": {
+   "status": "doubtful",
+   "score": 0.909,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1573,
+      1569,
+      1684,
+      1587
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A girl's name.",
+   "aligned_text": "8-9 A girl's name.",
+   "tightness": "loose"
+  },
+  "clue:A23": {
+   "status": "none",
+   "score": 0.381,
+   "margin": -0.589,
+   "boxes": [],
+   "ocr": "12-13.",
+   "aligned_text": "12-13 A negative word.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A25": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1520,
+      1715,
+      1565,
+      1733
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1716,
+      1306,
+      1738
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-15. | By or near.",
+   "aligned_text": "14-15 By or near.",
+   "tightness": "loose"
+  },
+  "clue:A27": {
+   "status": "doubtful",
+   "score": 0.952,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1523,
+      1739,
+      1564,
+      1758
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1743,
+      1285,
+      1761
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-17. | o exist.",
+   "aligned_text": "16-17 To exist.",
+   "tightness": "loose"
+  },
+  "clue:A28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1604,
+      1677,
+      1622
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-5. | A wild goose.",
+   "aligned_text": "2-5 A wild goose.",
+   "tightness": "tight"
+  },
+  "clue:A32": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1766,
+      1206,
+      1784
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1215,
+      1766,
+      1263,
+      1786
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18.19. | Upon.",
+   "aligned_text": "18-19 Upon.",
+   "tightness": "tight"
+  },
+  "clue:A34": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1789,
+      1395,
+      1812
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-21. | Having a plane surface.",
+   "aligned_text": "20-21 Having a plane surface.",
+   "tightness": "loose"
+  },
+  "clue:A36": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.038,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1664,
+      1790,
+      1684
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-7. | Abbreviation for Long Island",
+   "aligned_text": "6-7 Abbreviation for Long Island.",
+   "tightness": "loose"
+  },
+  "clue:A37": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1678,
+      1693,
+      1696
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8- 9. | An Interjection.",
+   "aligned_text": "8-9 An interjection.",
+   "tightness": "tight"
+  },
+  "clue:A38": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": 0.514,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1817,
+      1330,
+      1835
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "An avpellation.",
+   "aligned_text": "22-23 An appellation.",
+   "tightness": "loose"
+  },
+  "clue:A41": {
+   "status": "high",
+   "score": 0.964,
+   "margin": 0.08,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1838,
+      1440,
+      1861
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-25 | The händle of a pail or kettie",
+   "aligned_text": "24-25 The handle of a pail or kettle.",
+   "tightness": "tight"
+  },
+  "clue:A42": {
+   "status": "doubtful",
+   "score": 0.927,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1666,
+      1208,
+      1687
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1572,
+      1690,
+      1759,
+      1709
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-11. | A preäx meaning | two.",
+   "aligned_text": "10-11 A prefix meaning \"two.\"",
+   "tightness": "loose"
+  },
+  "clue:A43": {
+   "status": "doubtful",
+   "score": 0.846,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1691,
+      1208,
+      1710
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1573,
+      1704,
+      1682,
+      1722
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-13. | A bov's lame.",
+   "aligned_text": "12-13 A boy's name.",
+   "tightness": "loose"
+  },
+  "clue:A44": {
+   "status": "doubtful",
+   "score": 0.947,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1852,
+      1282,
+      1871
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-27. | stóry.",
+   "aligned_text": "26-27 A story.",
+   "tightness": "loose"
+  },
+  "clue:A45": {
+   "status": "doubtful",
+   "score": 0.906,
+   "margin": 0.049,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1865,
+      1440,
+      1884
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-20 | A device for winding rope.",
+   "aligned_text": "28-29 A device for winding rope, etc.",
+   "tightness": "loose"
+  },
+  "clue:A47": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.205,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1716,
+      1207,
+      1735
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1695,
+      1344,
+      1712
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-15. | negative word.",
+   "aligned_text": "14-15 A negative word.",
+   "tightness": "tight"
+  },
+  "clue:A49": {
+   "status": "doubtful",
+   "score": 0.629,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1740,
+      1207,
+      1759
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1519,
+      1154,
+      1868,
+      1194
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-17. | ORBOFAYTEE",
+   "aligned_text": "16-17 Form of the verb \"To Be.\"",
+   "tightness": "loose"
+  },
+  "clue:A50": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.684,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1159,
+      1888,
+      1353,
+      1909
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30-31. | part of a plant.",
+   "aligned_text": "30-31 A part of a plant.",
+   "tightness": "tight"
+  },
+  "clue:A51": {
+   "status": "doubtful",
+   "score": 0.96,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1913,
+      1208,
+      1932
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1916,
+      1291,
+      1934
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32-33. | herefore.",
+   "aligned_text": "32-33 Therefore.",
+   "tightness": "loose"
+  },
+  "clue:A52": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1764,
+      1680,
+      1783
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-21. | The male bee.",
+   "aligned_text": "18-21 The male bee.",
+   "tightness": "tight"
+  },
+  "clue:A54": {
+   "status": "doubtful",
+   "score": 0.727,
+   "margin": 0.182,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1666,
+      697,
+      1740,
+      725
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "34 | 35",
+   "aligned_text": "34-35 Yes.",
+   "tightness": "loose"
+  },
+  "clue:A56": {
+   "status": "none",
+   "score": 0.118,
+   "margin": -0.85,
+   "boxes": [],
+   "ocr": "3",
+   "aligned_text": "36-37 A preposition.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A58": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.087,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1621,
+      739,
+      1701,
+      768
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1215,
+      1966,
+      1399,
+      1982
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "38 | 39 | Short for advertisement.",
+   "aligned_text": "38-39 Short for advertisement.",
+   "tightness": "tight"
+  },
+  "clue:A60": {
+   "status": "high",
+   "score": 0.933,
+   "margin": 0.489,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1229,
+      1342,
+      1421,
+      1359
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "partition between rooms.",
+   "aligned_text": "2-3 A partition between rooms.",
+   "tightness": "tight"
+  },
+  "clue:A63": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.48,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      1990,
+      1262,
+      2007
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40-41. | tout.",
+   "aligned_text": "40-41 Stout.",
+   "tightness": "tight"
+  },
+  "clue:A66": {
+   "status": "doubtful",
+   "score": 0.955,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      2014,
+      1380,
+      2032
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42-43. | A recentacle for coal.",
+   "aligned_text": "42-43 A receptacle for coal.",
+   "tightness": "loose"
+  },
+  "clue:A68": {
+   "status": "none",
+   "score": 0.364,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "23",
+   "aligned_text": "2-3 A defect.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A70": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.511,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1363,
+      1291,
+      1383
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "365 days.",
+   "aligned_text": "4-5 365 days.",
+   "tightness": "tight"
+  },
+  "clue:A72": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1520,
+      1492,
+      1679,
+      1516
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "44-45. | To deal with.",
+   "aligned_text": "44-45 To deal with.",
+   "tightness": "tight"
+  },
+  "clue:A74": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.37,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1471,
+      1305,
+      1493
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4.5. | o dry up.",
+   "aligned_text": "4-5 To dry up.",
+   "tightness": "tight"
+  },
+  "clue:A75": {
+   "status": "none",
+   "score": 0.333,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "6.7.",
+   "aligned_text": "6-7 Consumed.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A76": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1467,
+      863,
+      1581,
+      894
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1573,
+      1518,
+      1646,
+      1536
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46 | 47 | Not well.",
+   "aligned_text": "46-47 Not well.",
+   "tightness": "tight"
+  },
+  "clue:A77": {
+   "status": "none",
+   "score": 0.19,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "6 | 7",
+   "aligned_text": "6-7 A sound made by crows.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:A78": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.071,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1412,
+      1344,
+      1431
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-9. | P'art of the head.",
+   "aligned_text": "8-9 Part of the head.",
+   "tightness": "tight"
+  },
+  "clue:A79": {
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1464,
+      907,
+      1581,
+      936
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1574,
+      1532,
+      1657,
+      1549
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "48 | 49 | Not vonng.",
+   "aligned_text": "48-49 Not young.",
+   "tightness": "loose"
+  },
+  "clue:A80": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.578,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1522,
+      1286,
+      1540
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-9. | sailor.",
+   "aligned_text": "8-9 A sailor.",
+   "tightness": "tight"
+  },
+  "clue:D1": {
+   "status": "high",
+   "score": 0.957,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1108,
+      1323,
+      1131
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-7. | large cask.",
+   "aligned_text": "1-7 A large cask.",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "high",
+   "score": 0.96,
+   "margin": 0.607,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1170,
+      1544,
+      1312,
+      1566
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-51. | challenge.",
+   "aligned_text": "1-51 A challenge.",
+   "tightness": "tight"
+  },
+  "clue:D3": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.341,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1219,
+      1293,
+      1238
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1- 6. | o cheat.",
+   "aligned_text": "1-6 To cheat.",
+   "tightness": "tight"
+  },
+  "clue:D4": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.803,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1232,
+      1132,
+      1440,
+      1155
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "natural elevation of ground.",
+   "aligned_text": "2-9 A natural elevation of ground.",
+   "tightness": "tight"
+  },
+  "clue:D5": {
+   "status": "doubtful",
+   "score": 0.939,
+   "margin": 0.033,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1567,
+      1512,
+      1593
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-9. | he head of the Romman Catholie church.",
+   "aligned_text": "2-9 The head of the Roman Catholic church.",
+   "tightness": "loose"
+  },
+  "clue:D6": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.589,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1584,
+      1368,
+      1604
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "hat which is done.",
+   "aligned_text": "3-10 That which is done.",
+   "tightness": "tight"
+  },
+  "clue:D8": {
+   "status": "high",
+   "score": 0.949,
+   "margin": 0.828,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1232,
+      1243,
+      1510,
+      1266
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "place from which minerals are dug.",
+   "aligned_text": "3-8 A place from which minerals are dug.",
+   "tightness": "tight"
+  },
+  "clue:D9": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1157,
+      1350,
+      1177
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-10. | A kind of pastry.",
+   "aligned_text": "4-10 A kind of pastry.",
+   "tightness": "tight"
+  },
+  "clue:D12": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1268,
+      1343,
+      1285
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-10. | species of fish.",
+   "aligned_text": "5-10 A species of fish.",
+   "tightness": "tight"
+  },
+  "clue:D13": {
+   "status": "high",
+   "score": 0.963,
+   "margin": 0.13,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1182,
+      1337,
+      1203
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-11. | female fowl.",
+   "aligned_text": "6-11 A female fowl.",
+   "tightness": "tight"
+  },
+  "clue:D14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1170,
+      1618,
+      1264,
+      1638
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-52. | Thus.",
+   "aligned_text": "6-52 Thus.",
+   "tightness": "tight"
+  },
+  "clue:D15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1629,
+      1373,
+      1654
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7-53. | What the baby says.",
+   "aligned_text": "7-53 What the baby says.",
+   "tightness": "tight"
+  },
+  "clue:D17": {
+   "status": "high",
+   "score": 0.986,
+   "margin": 0.161,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1290,
+      1508,
+      1314
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7-11. | A | suffix indicating superlativ | degree.",
+   "aligned_text": "7-11 A suffix indicating superlative degree.",
+   "tightness": "tight"
+  },
+  "clue:D19": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1655,
+      1328,
+      1678
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-13. | To accomplish.",
+   "aligned_text": "8-13 To accomplish.",
+   "tightness": "tight"
+  },
+  "clue:D21": {
+   "status": "doubtful",
+   "score": 0.97,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1678,
+      1208,
+      1699
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1682,
+      1358,
+      1702
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11-14. | hort for mamma.",
+   "aligned_text": "11-14 Short for mamma.",
+   "tightness": "loose"
+  },
+  "clue:D23": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1702,
+      1361,
+      1726
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-21. | Used by fishermen.",
+   "aligned_text": "12-21 Used by fishermen.",
+   "tightness": "tight"
+  },
+  "clue:D24": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1528,
+      1590,
+      1694,
+      1612
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-23. | An exclamation.",
+   "aligned_text": "1-23 An exclamation.",
+   "tightness": "tight"
+  },
+  "clue:D26": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1729,
+      1314,
+      1750
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-22. | 2,000 pounds,",
+   "aligned_text": "15-22 2,000 pounds.",
+   "tightness": "tight"
+  },
+  "clue:D27": {
+   "status": "high",
+   "score": 0.938,
+   "margin": 0.08,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1753,
+      1324,
+      1776
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-32. | Large bundles.",
+   "aligned_text": "16-32 Large bundles.",
+   "tightness": "tight"
+  },
+  "clue:D28": {
+   "status": "high",
+   "score": 0.929,
+   "margin": 0.129,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1614,
+      1686,
+      1635
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-18. | Unable to sce.",
+   "aligned_text": "2-18 Unable to see.",
+   "tightness": "tight"
+  },
+  "clue:D29": {
+   "status": "high",
+   "score": 0.968,
+   "margin": 0.371,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1575,
+      1630,
+      1855,
+      1647
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Abbreviation for the name of a state.",
+   "aligned_text": "3-7 Abbreviation for the name of a state.",
+   "tightness": "tight"
+  },
+  "clue:D30": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1527,
+      1641,
+      1641,
+      1660
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4.8. | Not any.",
+   "aligned_text": "4-8 Not any.",
+   "tightness": "tight"
+  },
+  "clue:D31": {
+   "status": "doubtful",
+   "score": 0.824,
+   "margin": 0.235,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1654,
+      1640,
+      1671
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-21. | A tople.",
+   "aligned_text": "5-21 A tone.",
+   "tightness": "loose"
+  },
+  "clue:D33": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1779,
+      1262,
+      1798
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-35. | Trim.",
+   "aligned_text": "19-35 Trim.",
+   "tightness": "tight"
+  },
+  "clue:D34": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      1803,
+      1205,
+      1821
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1805,
+      1289,
+      1822
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-28. | Not near.",
+   "aligned_text": "20-28 Not near.",
+   "tightness": "tight"
+  },
+  "clue:D35": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.57,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1555,
+      1662,
+      1574
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57-58. | To reeline.",
+   "aligned_text": "57-58 To recline.",
+   "tightness": "tight"
+  },
+  "clue:D39": {
+   "status": "none",
+   "score": 0.235,
+   "margin": -0.693,
+   "boxes": [],
+   "ocr": "256",
+   "aligned_text": "59-60 A girl's name.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D40": {
+   "status": "none",
+   "score": 0.462,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "28-31",
+   "aligned_text": "23-31 A tree.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ]
+  },
+  "clue:D46": {
+   "status": "high",
+   "score": 0.966,
+   "margin": 0.65,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1877,
+      1337,
+      1897
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29-36. | plot of land.",
+   "aligned_text": "29-36 A plot of land.",
+   "tightness": "tight"
+  },
+  "clue:D48": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.559,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1522,
+      1728,
+      1683,
+      1747
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-19. | A confunetion.",
+   "aligned_text": "15-19 A conjunction.",
+   "tightness": "tight"
+  },
+  "clue:D49": {
+   "status": "high",
+   "score": 0.979,
+   "margin": 0.095,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1753,
+      1736,
+      1771
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-20. | The indefnite article.",
+   "aligned_text": "16-20 The indefinite article.",
+   "tightness": "tight"
+  },
+  "clue:D50": {
+   "status": "high",
+   "score": 0.917,
+   "margin": 0.542,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      1902,
+      1290,
+      1924
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80-39. | Mournful.",
+   "aligned_text": "30-39 Mournful.",
+   "tightness": "tight"
+  },
+  "clue:D53": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.379,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1523,
+      1778,
+      1715,
+      1795
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-22. A domestic animal.",
+   "aligned_text": "24-22 A domestic animal.",
+   "tightness": "tight"
+  },
+  "clue:D55": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.05,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1325,
+      1395,
+      1349
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. 4. | From sunrise to sunset.",
+   "aligned_text": "1-4 From sunrise to sunset.",
+   "tightness": "tight"
+  },
+  "clue:D57": {
+   "status": "doubtful",
+   "score": 0.976,
+   "margin": 0.049,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1387,
+      736,
+      1425,
+      803
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1952,
+      1389,
+      1971
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37 | 40 | rom or belonging to.",
+   "aligned_text": "37-40 From or belonging to.",
+   "tightness": "loose"
+  },
+  "clue:D58": {
+   "status": "doubtful",
+   "score": 0.984,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1158,
+      1975,
+      1447,
+      1996
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "38-43. | form of the indefinite article.",
+   "aligned_text": "38-43 A form of the indefinite article.",
+   "tightness": "loose"
+  },
+  "clue:D59": {
+   "status": "doubtful",
+   "score": 0.957,
+   "margin": 0.047,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1435,
+      1426,
+      1460
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1.5 | Vhat is going on in Europe.",
+   "aligned_text": "1-5 What is going on in Europe.",
+   "tightness": "loose"
+  },
+  "clue:D61": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": 0.175,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1399,
+      1303,
+      1419
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11- 0. | A mendow.",
+   "aligned_text": "11-6 A meadow.",
+   "tightness": "loose"
+  },
+  "clue:D62": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.183,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1351,
+      1296,
+      1371
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Not early.",
+   "aligned_text": "3-8 Not early.",
+   "tightness": "tight"
+  },
+  "clue:D64": {
+   "status": "high",
+   "score": 0.938,
+   "margin": 0.622,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1518,
+      1482,
+      1678,
+      1499
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "54-44. | A prevosition.",
+   "aligned_text": "54-44 A preposition.",
+   "tightness": "tight"
+  },
+  "clue:D65": {
+   "status": "high",
+   "score": 0.966,
+   "margin": 0.65,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      2001,
+      1333,
+      2020
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "41-48. | set of three.",
+   "aligned_text": "41-48 A set of three.",
+   "tightness": "tight"
+  },
+  "clue:D66": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      2027,
+      1347,
+      2045
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42-49. | Destitute of hair.",
+   "aligned_text": "42-49 Destitute of hair.",
+   "tightness": "tight"
+  },
+  "clue:D67": {
+   "status": "doubtful",
+   "score": 0.909,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1519,
+      1505,
+      1565,
+      1525
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1574,
+      1506,
+      1752,
+      1527
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "55-45. | An lmpersal | pronoun.",
+   "aligned_text": "55-45 An impersonal pronoun.",
+   "tightness": "loose"
+  },
+  "clue:D68": {
+   "status": "doubtful",
+   "score": 0.667,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1218,
+      1462,
+      1270,
+      1479
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Drend.",
+   "aligned_text": "2-9 Dread.",
+   "tightness": "loose"
+  },
+  "clue:D69": {
+   "status": "high",
+   "score": 0.966,
+   "margin": 0.119,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1163,
+      1507,
+      1320,
+      1530
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11.7. | egal science.",
+   "aligned_text": "11-7 Legal science.",
+   "tightness": "tight"
+  },
+  "clue:D71": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.486,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1376,
+      1286,
+      1395
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-10. | o raise.",
+   "aligned_text": "5-10 To raise.",
+   "tightness": "tight"
+  },
+  "clue:D73": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1543,
+      1681,
+      1562
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "56-50. | A girl's name.",
+   "aligned_text": "56-50 A girl's name.",
+   "tightness": "tight"
+  },
+  "clue:D74": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.081,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1170,
+      1484,
+      1414,
+      1507
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-10. | A mark left by à wound.",
+   "aligned_text": "4-10 A mark left by a wound.",
+   "tightness": "tight"
+  },
+  "header:Title": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1231,
+      1028,
+      1510,
+      1053
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "and another cross word puzzle",
+   "aligned_text": "Cross Word Puzzle",
+   "tightness": "loose"
+  },
+  "clue:A4^Printed": {
+   "status": "none",
+   "score": 0.444,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "2. 3.",
+   "aligned_text": "2-3 Color.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A4",
+   "from": "the line of A4: the printed label is at its start"
+  },
+  "clue:A5^Printed": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.614,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1557,
+      1301,
+      1578
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-3. | cushion.",
+   "aligned_text": "2-3 A cushion.",
+   "tightness": "tight",
+   "within": "clue:A5",
+   "from": "the line of A5: the printed label is at its start"
+  },
+  "clue:A7^Printed": {
+   "status": "high",
+   "score": 0.933,
+   "margin": 0.711,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1230,
+      1340,
+      1251
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Energetic power.",
+   "aligned_text": "2-3 Energetic power.",
+   "tightness": "tight",
+   "within": "clue:A7",
+   "from": "the line of A7: the printed label is at its start"
+  },
+  "clue:A9^Printed": {
+   "status": "none",
+   "score": 0.364,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1251,
+      1340,
+      1597
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4- 5.",
+   "aligned_text": "4-5 A cavity.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A9",
+   "from": "the line of A9: the printed label is at its start"
+  },
+  "clue:A10^Printed": {
+   "status": "high",
+   "score": 0.857,
+   "margin": 0.571,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1597,
+      1313,
+      1615
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "rude metal.",
+   "aligned_text": "4-5 Crude metal.",
+   "tightness": "tight",
+   "within": "clue:A10",
+   "from": "the line of A10: the printed label is at its start"
+  },
+  "clue:A11^Printed": {
+   "status": "high",
+   "score": 0.952,
+   "margin": 0.11,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1253,
+      1306,
+      1275
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4. 5. | n untruth.",
+   "aligned_text": "4-5 An untruth.",
+   "tightness": "tight",
+   "within": "clue:A11",
+   "from": "the line of A11: the printed label is at its start"
+  },
+  "clue:A13^Printed": {
+   "status": "none",
+   "score": 0.333,
+   "margin": -0.318,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1275,
+      1362,
+      1297
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "these",
+   "aligned_text": "6-7 The handle of a sword.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A13",
+   "from": "the line of A13: the printed label is at its start"
+  },
+  "clue:A14^Printed": {
+   "status": "none",
+   "score": 0.333,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1275,
+      1362,
+      1297
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6.7.",
+   "aligned_text": "6-7 Celerity.",
+   "tightness": "loose",
+   "loose_from": "the span between its nearest tight neighbours",
+   "within": "clue:A14",
+   "from": "the line of A14: the printed label is at its start"
+  },
+  "clue:A16^Printed": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.175,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1235,
+      1280,
+      1362,
+      1299
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "part of the leg.",
+   "aligned_text": "6-7 A part of the leg.",
+   "tightness": "tight",
+   "within": "clue:A16",
+   "from": "the line of A16: the printed label is at its start"
+  },
+  "clue:A18^Printed": {
+   "status": "high",
+   "score": 0.88,
+   "margin": 0.097,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1194,
+      1335,
+      1213
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-9. | ari of a ship.",
+   "aligned_text": "8-9 Part of a ship.",
+   "tightness": "tight",
+   "within": "clue:A18",
+   "from": "the line of A18: the printed label is at its start"
+  },
+  "clue:A19^Printed": {
+   "status": "high",
+   "score": 0.87,
+   "margin": 0.348,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1644,
+      1333,
+      1664
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "female deer.",
+   "aligned_text": "8-9 A female deer.",
+   "tightness": "tight",
+   "within": "clue:A19",
+   "from": "the line of A19: the printed label is at its start"
+  },
+  "clue:A20^Printed": {
+   "status": "doubtful",
+   "score": 0.909,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1690,
+      1567,
+      1708
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1667,
+      1440,
+      1691
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-11. | A barrier to prevent the flow of",
+   "aligned_text": "10-11 A barrier to prevent the flow of liquid.",
+   "tightness": "loose",
+   "within": "clue:A20",
+   "from": "the line of A20: the printed label is at its start"
+  },
+  "clue:A22^Printed": {
+   "status": "doubtful",
+   "score": 0.909,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1573,
+      1569,
+      1684,
+      1587
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "A girl's name.",
+   "aligned_text": "8-9 A girl's name.",
+   "tightness": "loose",
+   "within": "clue:A22",
+   "from": "the line of A22: the printed label is at its start"
+  },
+  "clue:A23^Printed": {
+   "status": "none",
+   "score": 0.381,
+   "margin": -0.589,
+   "boxes": [],
+   "ocr": "12-13.",
+   "aligned_text": "12-13 A negative word.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A23",
+   "from": "the line of A23: the printed label is at its start"
+  },
+  "clue:A25^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1520,
+      1715,
+      1565,
+      1733
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1716,
+      1306,
+      1738
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-15. | By or near.",
+   "aligned_text": "14-15 By or near.",
+   "tightness": "loose",
+   "within": "clue:A25",
+   "from": "the line of A25: the printed label is at its start"
+  },
+  "clue:A27^Printed": {
+   "status": "doubtful",
+   "score": 0.952,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1523,
+      1739,
+      1564,
+      1758
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1743,
+      1285,
+      1761
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-17. | o exist.",
+   "aligned_text": "16-17 To exist.",
+   "tightness": "loose",
+   "within": "clue:A27",
+   "from": "the line of A27: the printed label is at its start"
+  },
+  "clue:A28^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1604,
+      1677,
+      1622
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-5. | A wild goose.",
+   "aligned_text": "2-5 A wild goose.",
+   "tightness": "tight",
+   "within": "clue:A28",
+   "from": "the line of A28: the printed label is at its start"
+  },
+  "clue:A32^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.5,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1766,
+      1206,
+      1784
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1215,
+      1766,
+      1263,
+      1786
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18.19. | Upon.",
+   "aligned_text": "18-19 Upon.",
+   "tightness": "tight",
+   "within": "clue:A32",
+   "from": "the line of A32: the printed label is at its start"
+  },
+  "clue:A34^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1789,
+      1395,
+      1812
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-21. | Having a plane surface.",
+   "aligned_text": "20-21 Having a plane surface.",
+   "tightness": "loose",
+   "within": "clue:A34",
+   "from": "the line of A34: the printed label is at its start"
+  },
+  "clue:A36^Printed": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.038,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1664,
+      1790,
+      1684
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-7. | Abbreviation for Long Island",
+   "aligned_text": "6-7 Abbreviation for Long Island.",
+   "tightness": "loose",
+   "within": "clue:A36",
+   "from": "the line of A36: the printed label is at its start"
+  },
+  "clue:A37^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1678,
+      1693,
+      1696
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8- 9. | An Interjection.",
+   "aligned_text": "8-9 An interjection.",
+   "tightness": "tight",
+   "within": "clue:A37",
+   "from": "the line of A37: the printed label is at its start"
+  },
+  "clue:A38^Printed": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": 0.514,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1817,
+      1330,
+      1835
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "An avpellation.",
+   "aligned_text": "22-23 An appellation.",
+   "tightness": "loose",
+   "within": "clue:A38",
+   "from": "the line of A38: the printed label is at its start"
+  },
+  "clue:A41^Printed": {
+   "status": "high",
+   "score": 0.964,
+   "margin": 0.08,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1838,
+      1440,
+      1861
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-25 | The händle of a pail or kettie",
+   "aligned_text": "24-25 The handle of a pail or kettle.",
+   "tightness": "tight",
+   "within": "clue:A41",
+   "from": "the line of A41: the printed label is at its start"
+  },
+  "clue:A42^Printed": {
+   "status": "doubtful",
+   "score": 0.927,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1666,
+      1208,
+      1687
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1572,
+      1690,
+      1759,
+      1709
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-11. | A preäx meaning | two.",
+   "aligned_text": "10-11 A prefix meaning \"two.\"",
+   "tightness": "loose",
+   "within": "clue:A42",
+   "from": "the line of A42: the printed label is at its start"
+  },
+  "clue:A43^Printed": {
+   "status": "doubtful",
+   "score": 0.846,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1691,
+      1208,
+      1710
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1573,
+      1704,
+      1682,
+      1722
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-13. | A bov's lame.",
+   "aligned_text": "12-13 A boy's name.",
+   "tightness": "loose",
+   "within": "clue:A43",
+   "from": "the line of A43: the printed label is at its start"
+  },
+  "clue:A44^Printed": {
+   "status": "doubtful",
+   "score": 0.947,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1852,
+      1282,
+      1871
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26-27. | stóry.",
+   "aligned_text": "26-27 A story.",
+   "tightness": "loose",
+   "within": "clue:A44",
+   "from": "the line of A44: the printed label is at its start"
+  },
+  "clue:A45^Printed": {
+   "status": "doubtful",
+   "score": 0.906,
+   "margin": 0.049,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1865,
+      1440,
+      1884
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28-20 | A device for winding rope.",
+   "aligned_text": "28-29 A device for winding rope, etc.",
+   "tightness": "loose",
+   "within": "clue:A45",
+   "from": "the line of A45: the printed label is at its start"
+  },
+  "clue:A47^Printed": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.205,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1716,
+      1207,
+      1735
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1695,
+      1344,
+      1712
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14-15. | negative word.",
+   "aligned_text": "14-15 A negative word.",
+   "tightness": "tight",
+   "within": "clue:A47",
+   "from": "the line of A47: the printed label is at its start"
+  },
+  "clue:A49^Printed": {
+   "status": "doubtful",
+   "score": 0.629,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1740,
+      1207,
+      1759
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1519,
+      1154,
+      1868,
+      1194
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-17. | ORBOFAYTEE",
+   "aligned_text": "16-17 Form of the verb \"To Be.\"",
+   "tightness": "loose",
+   "within": "clue:A49",
+   "from": "the line of A49: the printed label is at its start"
+  },
+  "clue:A50^Printed": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.684,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1159,
+      1888,
+      1353,
+      1909
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30-31. | part of a plant.",
+   "aligned_text": "30-31 A part of a plant.",
+   "tightness": "tight",
+   "within": "clue:A50",
+   "from": "the line of A50: the printed label is at its start"
+  },
+  "clue:A51^Printed": {
+   "status": "doubtful",
+   "score": 0.96,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1913,
+      1208,
+      1932
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1916,
+      1291,
+      1934
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "32-33. | herefore.",
+   "aligned_text": "32-33 Therefore.",
+   "tightness": "loose",
+   "within": "clue:A51",
+   "from": "the line of A51: the printed label is at its start"
+  },
+  "clue:A52^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1764,
+      1680,
+      1783
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18-21. | The male bee.",
+   "aligned_text": "18-21 The male bee.",
+   "tightness": "tight",
+   "within": "clue:A52",
+   "from": "the line of A52: the printed label is at its start"
+  },
+  "clue:A54^Printed": {
+   "status": "doubtful",
+   "score": 0.727,
+   "margin": 0.182,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1666,
+      697,
+      1740,
+      725
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "34 | 35",
+   "aligned_text": "34-35 Yes.",
+   "tightness": "loose",
+   "within": "clue:A54",
+   "from": "the line of A54: the printed label is at its start"
+  },
+  "clue:A56^Printed": {
+   "status": "none",
+   "score": 0.118,
+   "margin": -0.85,
+   "boxes": [],
+   "ocr": "3",
+   "aligned_text": "36-37 A preposition.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A56",
+   "from": "the line of A56: the printed label is at its start"
+  },
+  "clue:A58^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.087,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1621,
+      739,
+      1701,
+      768
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1215,
+      1966,
+      1399,
+      1982
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "38 | 39 | Short for advertisement.",
+   "aligned_text": "38-39 Short for advertisement.",
+   "tightness": "tight",
+   "within": "clue:A58",
+   "from": "the line of A58: the printed label is at its start"
+  },
+  "clue:A60^Printed": {
+   "status": "high",
+   "score": 0.933,
+   "margin": 0.489,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1229,
+      1342,
+      1421,
+      1359
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "partition between rooms.",
+   "aligned_text": "2-3 A partition between rooms.",
+   "tightness": "tight",
+   "within": "clue:A60",
+   "from": "the line of A60: the printed label is at its start"
+  },
+  "clue:A63^Printed": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.48,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      1990,
+      1262,
+      2007
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "40-41. | tout.",
+   "aligned_text": "40-41 Stout.",
+   "tightness": "tight",
+   "within": "clue:A63",
+   "from": "the line of A63: the printed label is at its start"
+  },
+  "clue:A66^Printed": {
+   "status": "doubtful",
+   "score": 0.955,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      2014,
+      1380,
+      2032
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42-43. | A recentacle for coal.",
+   "aligned_text": "42-43 A receptacle for coal.",
+   "tightness": "loose",
+   "within": "clue:A66",
+   "from": "the line of A66: the printed label is at its start"
+  },
+  "clue:A68^Printed": {
+   "status": "none",
+   "score": 0.364,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "23",
+   "aligned_text": "2-3 A defect.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A68",
+   "from": "the line of A68: the printed label is at its start"
+  },
+  "clue:A70^Printed": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.511,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1363,
+      1291,
+      1383
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "365 days.",
+   "aligned_text": "4-5 365 days.",
+   "tightness": "tight",
+   "within": "clue:A70",
+   "from": "the line of A70: the printed label is at its start"
+  },
+  "clue:A72^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1520,
+      1492,
+      1679,
+      1516
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "44-45. | To deal with.",
+   "aligned_text": "44-45 To deal with.",
+   "tightness": "tight",
+   "within": "clue:A72",
+   "from": "the line of A72: the printed label is at its start"
+  },
+  "clue:A74^Printed": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.37,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1471,
+      1305,
+      1493
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4.5. | o dry up.",
+   "aligned_text": "4-5 To dry up.",
+   "tightness": "tight",
+   "within": "clue:A74",
+   "from": "the line of A74: the printed label is at its start"
+  },
+  "clue:A75^Printed": {
+   "status": "none",
+   "score": 0.333,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "6.7.",
+   "aligned_text": "6-7 Consumed.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A75",
+   "from": "the line of A75: the printed label is at its start"
+  },
+  "clue:A76^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1467,
+      863,
+      1581,
+      894
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1573,
+      1518,
+      1646,
+      1536
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "46 | 47 | Not well.",
+   "aligned_text": "46-47 Not well.",
+   "tightness": "tight",
+   "within": "clue:A76",
+   "from": "the line of A76: the printed label is at its start"
+  },
+  "clue:A77^Printed": {
+   "status": "none",
+   "score": 0.19,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "6 | 7",
+   "aligned_text": "6-7 A sound made by crows.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:A77",
+   "from": "the line of A77: the printed label is at its start"
+  },
+  "clue:A78^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.071,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1412,
+      1344,
+      1431
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-9. | P'art of the head.",
+   "aligned_text": "8-9 Part of the head.",
+   "tightness": "tight",
+   "within": "clue:A78",
+   "from": "the line of A78: the printed label is at its start"
+  },
+  "clue:A79^Printed": {
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1464,
+      907,
+      1581,
+      936
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1574,
+      1532,
+      1657,
+      1549
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "48 | 49 | Not vonng.",
+   "aligned_text": "48-49 Not young.",
+   "tightness": "loose",
+   "within": "clue:A79",
+   "from": "the line of A79: the printed label is at its start"
+  },
+  "clue:A80^Printed": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.578,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1522,
+      1286,
+      1540
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-9. | sailor.",
+   "aligned_text": "8-9 A sailor.",
+   "tightness": "tight",
+   "within": "clue:A80",
+   "from": "the line of A80: the printed label is at its start"
+  },
+  "clue:D1^Printed": {
+   "status": "high",
+   "score": 0.957,
+   "margin": 0.099,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1108,
+      1323,
+      1131
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-7. | large cask.",
+   "aligned_text": "1-7 A large cask.",
+   "tightness": "tight",
+   "within": "clue:D1",
+   "from": "the line of D1: the printed label is at its start"
+  },
+  "clue:D2^Printed": {
+   "status": "high",
+   "score": 0.96,
+   "margin": 0.607,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1170,
+      1544,
+      1312,
+      1566
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-51. | challenge.",
+   "aligned_text": "1-51 A challenge.",
+   "tightness": "tight",
+   "within": "clue:D2",
+   "from": "the line of D2: the printed label is at its start"
+  },
+  "clue:D3^Printed": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.341,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1219,
+      1293,
+      1238
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1- 6. | o cheat.",
+   "aligned_text": "1-6 To cheat.",
+   "tightness": "tight",
+   "within": "clue:D3",
+   "from": "the line of D3: the printed label is at its start"
+  },
+  "clue:D4^Printed": {
+   "status": "high",
+   "score": 0.941,
+   "margin": 0.803,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1232,
+      1132,
+      1440,
+      1155
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "natural elevation of ground.",
+   "aligned_text": "2-9 A natural elevation of ground.",
+   "tightness": "tight",
+   "within": "clue:D4",
+   "from": "the line of D4: the printed label is at its start"
+  },
+  "clue:D5^Printed": {
+   "status": "doubtful",
+   "score": 0.939,
+   "margin": 0.033,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1567,
+      1512,
+      1593
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-9. | he head of the Romman Catholie church.",
+   "aligned_text": "2-9 The head of the Roman Catholic church.",
+   "tightness": "loose",
+   "within": "clue:D5",
+   "from": "the line of D5: the printed label is at its start"
+  },
+  "clue:D6^Printed": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.589,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1584,
+      1368,
+      1604
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "hat which is done.",
+   "aligned_text": "3-10 That which is done.",
+   "tightness": "tight",
+   "within": "clue:D6",
+   "from": "the line of D6: the printed label is at its start"
+  },
+  "clue:D8^Printed": {
+   "status": "high",
+   "score": 0.949,
+   "margin": 0.828,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1232,
+      1243,
+      1510,
+      1266
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "place from which minerals are dug.",
+   "aligned_text": "3-8 A place from which minerals are dug.",
+   "tightness": "tight",
+   "within": "clue:D8",
+   "from": "the line of D8: the printed label is at its start"
+  },
+  "clue:D9^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1168,
+      1157,
+      1350,
+      1177
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-10. | A kind of pastry.",
+   "aligned_text": "4-10 A kind of pastry.",
+   "tightness": "tight",
+   "within": "clue:D9",
+   "from": "the line of D9: the printed label is at its start"
+  },
+  "clue:D12^Printed": {
+   "status": "high",
+   "score": 0.97,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1268,
+      1343,
+      1285
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-10. | species of fish.",
+   "aligned_text": "5-10 A species of fish.",
+   "tightness": "tight",
+   "within": "clue:D12",
+   "from": "the line of D12: the printed label is at its start"
+  },
+  "clue:D13^Printed": {
+   "status": "high",
+   "score": 0.963,
+   "margin": 0.13,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1182,
+      1337,
+      1203
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-11. | female fowl.",
+   "aligned_text": "6-11 A female fowl.",
+   "tightness": "tight",
+   "within": "clue:D13",
+   "from": "the line of D13: the printed label is at its start"
+  },
+  "clue:D14^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1170,
+      1618,
+      1264,
+      1638
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6-52. | Thus.",
+   "aligned_text": "6-52 Thus.",
+   "tightness": "tight",
+   "within": "clue:D14",
+   "from": "the line of D14: the printed label is at its start"
+  },
+  "clue:D15^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1629,
+      1373,
+      1654
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7-53. | What the baby says.",
+   "aligned_text": "7-53 What the baby says.",
+   "tightness": "tight",
+   "within": "clue:D15",
+   "from": "the line of D15: the printed label is at its start"
+  },
+  "clue:D17^Printed": {
+   "status": "high",
+   "score": 0.986,
+   "margin": 0.161,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1290,
+      1508,
+      1314
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7-11. | A | suffix indicating superlativ | degree.",
+   "aligned_text": "7-11 A suffix indicating superlative degree.",
+   "tightness": "tight",
+   "within": "clue:D17",
+   "from": "the line of D17: the printed label is at its start"
+  },
+  "clue:D19^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1167,
+      1655,
+      1328,
+      1678
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8-13. | To accomplish.",
+   "aligned_text": "8-13 To accomplish.",
+   "tightness": "tight",
+   "within": "clue:D19",
+   "from": "the line of D19: the printed label is at its start"
+  },
+  "clue:D21^Printed": {
+   "status": "doubtful",
+   "score": 0.97,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1678,
+      1208,
+      1699
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1682,
+      1358,
+      1702
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11-14. | hort for mamma.",
+   "aligned_text": "11-14 Short for mamma.",
+   "tightness": "loose",
+   "within": "clue:D21",
+   "from": "the line of D21: the printed label is at its start"
+  },
+  "clue:D23^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1702,
+      1361,
+      1726
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12-21. | Used by fishermen.",
+   "aligned_text": "12-21 Used by fishermen.",
+   "tightness": "tight",
+   "within": "clue:D23",
+   "from": "the line of D23: the printed label is at its start"
+  },
+  "clue:D24^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.103,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1528,
+      1590,
+      1694,
+      1612
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1-23. | An exclamation.",
+   "aligned_text": "1-23 An exclamation.",
+   "tightness": "tight",
+   "within": "clue:D24",
+   "from": "the line of D24: the printed label is at its start"
+  },
+  "clue:D26^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1729,
+      1314,
+      1750
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-22. | 2,000 pounds,",
+   "aligned_text": "15-22 2,000 pounds.",
+   "tightness": "tight",
+   "within": "clue:D26",
+   "from": "the line of D26: the printed label is at its start"
+  },
+  "clue:D27^Printed": {
+   "status": "high",
+   "score": 0.938,
+   "margin": 0.08,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1753,
+      1324,
+      1776
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10-32. | Large bundles.",
+   "aligned_text": "16-32 Large bundles.",
+   "tightness": "tight",
+   "within": "clue:D27",
+   "from": "the line of D27: the printed label is at its start"
+  },
+  "clue:D28^Printed": {
+   "status": "high",
+   "score": 0.929,
+   "margin": 0.129,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1614,
+      1686,
+      1635
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "2-18. | Unable to sce.",
+   "aligned_text": "2-18 Unable to see.",
+   "tightness": "tight",
+   "within": "clue:D28",
+   "from": "the line of D28: the printed label is at its start"
+  },
+  "clue:D29^Printed": {
+   "status": "high",
+   "score": 0.968,
+   "margin": 0.371,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1575,
+      1630,
+      1855,
+      1647
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Abbreviation for the name of a state.",
+   "aligned_text": "3-7 Abbreviation for the name of a state.",
+   "tightness": "tight",
+   "within": "clue:D29",
+   "from": "the line of D29: the printed label is at its start"
+  },
+  "clue:D30^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1527,
+      1641,
+      1641,
+      1660
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4.8. | Not any.",
+   "aligned_text": "4-8 Not any.",
+   "tightness": "tight",
+   "within": "clue:D30",
+   "from": "the line of D30: the printed label is at its start"
+  },
+  "clue:D31^Printed": {
+   "status": "doubtful",
+   "score": 0.824,
+   "margin": 0.235,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1526,
+      1654,
+      1640,
+      1671
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-21. | A tople.",
+   "aligned_text": "5-21 A tone.",
+   "tightness": "loose",
+   "within": "clue:D31",
+   "from": "the line of D31: the printed label is at its start"
+  },
+  "clue:D33^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.538,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      1779,
+      1262,
+      1798
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19-35. | Trim.",
+   "aligned_text": "19-35 Trim.",
+   "tightness": "tight",
+   "within": "clue:D33",
+   "from": "the line of D33: the printed label is at its start"
+  },
+  "clue:D34^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.6,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      1803,
+      1205,
+      1821
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1805,
+      1289,
+      1822
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20-28. | Not near.",
+   "aligned_text": "20-28 Not near.",
+   "tightness": "tight",
+   "within": "clue:D34",
+   "from": "the line of D34: the printed label is at its start"
+  },
+  "clue:D35^Printed": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.57,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1555,
+      1662,
+      1574
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "57-58. | To reeline.",
+   "aligned_text": "57-58 To recline.",
+   "tightness": "tight",
+   "within": "clue:D35",
+   "from": "the line of D35: the printed label is at its start"
+  },
+  "clue:D39^Printed": {
+   "status": "none",
+   "score": 0.235,
+   "margin": -0.693,
+   "boxes": [],
+   "ocr": "256",
+   "aligned_text": "59-60 A girl's name.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D39",
+   "from": "the line of D39: the printed label is at its start"
+  },
+  "clue:D40^Printed": {
+   "status": "none",
+   "score": 0.462,
+   "margin": 0.0,
+   "boxes": [],
+   "ocr": "28-31",
+   "aligned_text": "23-31 A tree.",
+   "tightness": "page",
+   "pages": [
+    {
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "within": "clue:D40",
+   "from": "the line of D40: the printed label is at its start"
+  },
+  "clue:D46^Printed": {
+   "status": "high",
+   "score": 0.966,
+   "margin": 0.65,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1877,
+      1337,
+      1897
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29-36. | plot of land.",
+   "aligned_text": "29-36 A plot of land.",
+   "tightness": "tight",
+   "within": "clue:D46",
+   "from": "the line of D46: the printed label is at its start"
+  },
+  "clue:D48^Printed": {
+   "status": "high",
+   "score": 0.875,
+   "margin": 0.559,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1522,
+      1728,
+      1683,
+      1747
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15-19. | A confunetion.",
+   "aligned_text": "15-19 A conjunction.",
+   "tightness": "tight",
+   "within": "clue:D48",
+   "from": "the line of D48: the printed label is at its start"
+  },
+  "clue:D49^Printed": {
+   "status": "high",
+   "score": 0.979,
+   "margin": 0.095,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1753,
+      1736,
+      1771
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16-20. | The indefnite article.",
+   "aligned_text": "16-20 The indefinite article.",
+   "tightness": "tight",
+   "within": "clue:D49",
+   "from": "the line of D49: the printed label is at its start"
+  },
+  "clue:D50^Printed": {
+   "status": "high",
+   "score": 0.917,
+   "margin": 0.542,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      1902,
+      1290,
+      1924
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "80-39. | Mournful.",
+   "aligned_text": "30-39 Mournful.",
+   "tightness": "tight",
+   "within": "clue:D50",
+   "from": "the line of D50: the printed label is at its start"
+  },
+  "clue:D53^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.379,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1523,
+      1778,
+      1715,
+      1795
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24-22. A domestic animal.",
+   "aligned_text": "24-22 A domestic animal.",
+   "tightness": "tight",
+   "within": "clue:D53",
+   "from": "the line of D53: the printed label is at its start"
+  },
+  "clue:D55^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.05,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1325,
+      1395,
+      1349
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1. 4. | From sunrise to sunset.",
+   "aligned_text": "1-4 From sunrise to sunset.",
+   "tightness": "tight",
+   "within": "clue:D55",
+   "from": "the line of D55: the printed label is at its start"
+  },
+  "clue:D57^Printed": {
+   "status": "doubtful",
+   "score": 0.976,
+   "margin": 0.049,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1387,
+      736,
+      1425,
+      803
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1228,
+      1952,
+      1389,
+      1971
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "37 | 40 | rom or belonging to.",
+   "aligned_text": "37-40 From or belonging to.",
+   "tightness": "loose",
+   "within": "clue:D57",
+   "from": "the line of D57: the printed label is at its start"
+  },
+  "clue:D58^Printed": {
+   "status": "doubtful",
+   "score": 0.984,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1158,
+      1975,
+      1447,
+      1996
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "38-43. | form of the indefinite article.",
+   "aligned_text": "38-43 A form of the indefinite article.",
+   "tightness": "loose",
+   "within": "clue:D58",
+   "from": "the line of D58: the printed label is at its start"
+  },
+  "clue:D59^Printed": {
+   "status": "doubtful",
+   "score": 0.957,
+   "margin": 0.047,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1435,
+      1426,
+      1460
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1.5 | Vhat is going on in Europe.",
+   "aligned_text": "1-5 What is going on in Europe.",
+   "tightness": "loose",
+   "within": "clue:D59",
+   "from": "the line of D59: the printed label is at its start"
+  },
+  "clue:D61^Printed": {
+   "status": "doubtful",
+   "score": 0.8,
+   "margin": 0.175,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1162,
+      1399,
+      1303,
+      1419
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11- 0. | A mendow.",
+   "aligned_text": "11-6 A meadow.",
+   "tightness": "loose",
+   "within": "clue:D61",
+   "from": "the line of D61: the printed label is at its start"
+  },
+  "clue:D62^Printed": {
+   "status": "high",
+   "score": 0.889,
+   "margin": 0.183,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1216,
+      1351,
+      1296,
+      1371
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Not early.",
+   "aligned_text": "3-8 Not early.",
+   "tightness": "tight",
+   "within": "clue:D62",
+   "from": "the line of D62: the printed label is at its start"
+  },
+  "clue:D64^Printed": {
+   "status": "high",
+   "score": 0.938,
+   "margin": 0.622,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1518,
+      1482,
+      1678,
+      1499
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "54-44. | A prevosition.",
+   "aligned_text": "54-44 A preposition.",
+   "tightness": "tight",
+   "within": "clue:D64",
+   "from": "the line of D64: the printed label is at its start"
+  },
+  "clue:D65^Printed": {
+   "status": "high",
+   "score": 0.966,
+   "margin": 0.65,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1161,
+      2001,
+      1333,
+      2020
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "41-48. | set of three.",
+   "aligned_text": "41-48 A set of three.",
+   "tightness": "tight",
+   "within": "clue:D65",
+   "from": "the line of D65: the printed label is at its start"
+  },
+  "clue:D66^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.118,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1160,
+      2027,
+      1347,
+      2045
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "42-49. | Destitute of hair.",
+   "aligned_text": "42-49 Destitute of hair.",
+   "tightness": "tight",
+   "within": "clue:D66",
+   "from": "the line of D66: the printed label is at its start"
+  },
+  "clue:D67^Printed": {
+   "status": "doubtful",
+   "score": 0.909,
+   "margin": 0.0,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1519,
+      1505,
+      1565,
+      1525
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    },
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1574,
+      1506,
+      1752,
+      1527
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "55-45. | An lmpersal | pronoun.",
+   "aligned_text": "55-45 An impersonal pronoun.",
+   "tightness": "loose",
+   "within": "clue:D67",
+   "from": "the line of D67: the printed label is at its start"
+  },
+  "clue:D68^Printed": {
+   "status": "doubtful",
+   "score": 0.667,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1218,
+      1462,
+      1270,
+      1479
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Drend.",
+   "aligned_text": "2-9 Dread.",
+   "tightness": "loose",
+   "within": "clue:D68",
+   "from": "the line of D68: the printed label is at its start"
+  },
+  "clue:D69^Printed": {
+   "status": "high",
+   "score": 0.966,
+   "margin": 0.119,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1163,
+      1507,
+      1320,
+      1530
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11.7. | egal science.",
+   "aligned_text": "11-7 Legal science.",
+   "tightness": "tight",
+   "within": "clue:D69",
+   "from": "the line of D69: the printed label is at its start"
+  },
+  "clue:D71^Printed": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.486,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1169,
+      1376,
+      1286,
+      1395
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5-10. | o raise.",
+   "aligned_text": "5-10 To raise.",
+   "tightness": "tight",
+   "within": "clue:D71",
+   "from": "the line of D71: the printed label is at its start"
+  },
+  "clue:D73^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1521,
+      1543,
+      1681,
+      1562
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "56-50. | A girl's name.",
+   "aligned_text": "56-50 A girl's name.",
+   "tightness": "tight",
+   "within": "clue:D73",
+   "from": "the line of D73: the printed label is at its start"
+  },
+  "clue:D74^Printed": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.081,
+   "boxes": [
+    {
+     "page": "minneapolis-journal-1916-11-12/0",
+     "box": [
+      1170,
+      1484,
+      1414,
+      1507
+     ],
+     "scan": "minneapolis-journal-1916-11-12",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4-10. | A mark left by à wound.",
+   "aligned_text": "4-10 A mark left by a wound.",
+   "tightness": "tight",
+   "within": "clue:D74",
+   "from": "the line of D74: the printed label is at its start"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "page",
+   "page": {
+    "scan": "minneapolis-journal-1916-11-12",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (layout stage layout/10 e2c44d1d7ac1)"
+  },
+  "solution": {
+   "tightness": "page",
+   "page": {
+    "scan": "minneapolis-journal-1916-11-19",
+    "leaf": 0
+   },
+   "why": "no grid recorded on the page (answer-layout stage layout/10 0f6593ab93d3)"
+  }
+ }
+}

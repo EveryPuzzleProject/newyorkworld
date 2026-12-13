@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:87f7c2d9bb95593502d0b83521db5fb5317d0da9b394afc50ae9c7ab65c0dcdc",
+  "s2-leaf0000": "sha256:1d5d21c759427f14dc552198a2ce3c85107f4c91481ce913c85ff68d6b2d9e30"
+ },
+ "tokens": 1282757,
+ "seconds": 105.4,
+ "made": "2026-12-12T04:39:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b28d673724ff383bce8a809fcfaf74f8b0031fcaad266d5b7a54661c9ee97707",
+ "doubts": "sha256:902c12ff1a977d4cd51d5c21c2a5cb9cbef6effdcb306ff33f1efd55e6d540d3",
+ "notes": "GRID: 35x5 (across by down) as written; the printed figure is a circle of 6 sectors (A-F) x 5 rings x 5 squares per ring arc = 150 letter squares.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE (bottom left; same six-sector, five-ring wheel). The key's sector letters sit one sector clockwise of the puzzle's, but the words match each section's clues.\n\nLayout: each sector is a 5-letter word square. Printed labels 1-2 (outer ring) .. 9-10 (inner ring) run clockwise from one sector line to the next. Rows = rings outer to inner; each row holds sectors A,B,C,D,E,F in clockwise order, separated by a `_` column (not printed; added so each arc is its own word). Grid numbering is modern (checked with a script, work/build.py).\nWords with no printed clue: the 30 radial (down) words D1-D30; as word squares they repeat the across words of their sector (e.g. D1 HANDS, D2 AVAIL ...).\nSection A 3-4 \"ward success\" and C 3-4 \"Alive coal\" written as printed.\nTitle is the heading over the grid (\"FUN'S CROSS-WORD PUZZLE.\"), period dropped.\nSELF-CHECK: script checked every answer length = slot length (30 across slots, all 5), numbering matches modern grid numbering, 30 across clues = 30 across slots; 30 down slots unclued by design; each sector verified as a word square.\n",
+ "usage": {
+  "input": 30,
+  "output": 10239,
+  "cache_read": 1199496,
+  "cache_write": 72992
+ },
+ "dollars": 0.8098,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a6c6c1f473e8840dc.jsonl): every model call's usage, at list prices"
+}

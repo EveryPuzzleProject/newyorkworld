@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:ce033ca9392ba7a43be2553e8eb3897f602c60ff439b1fff1c166368678e2648",
+  "s2-leaf0000": "sha256:68273a9226ee4de655a3949c899d197ca94a07547aa775aea905af2fb608b023"
+ },
+ "tokens": 1684464,
+ "seconds": 151.9,
+ "made": "2026-12-12T06:56:04Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:ea1ed99f43e0d72fb1856020821e8a1b25f9c9831b6d2015fc4d0190f7a835b0",
+ "doubts": "sha256:d928dc524ec62214331e41ca11a8041a9f1f7289a65298209c348a81b01affd7",
+ "notes": "GRID: 15x15 (across by down), cross-shaped outline; corners outside the outline written `_`.\nNUMBER: none\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S CROSS-WORD PUZZLE (same outline; 1-4 INCINERATED matches \"Consumed with fire.\").\n\n- Puzzle grid vs key: the blank puzzle prints r4c4, r4c12 and r12c4 as white squares, the key prints all three black (the puzzle is also asymmetric there: r12c12 is black). No printed clue uses them; written `#` per the key, listed in doubts.\n- Word with no printed clue: D3 RATIO (column 9, rows 1-5, printed squares 3-14). The clue \"The relation between two numbers.\" is labelled 13-36, which names the column-8 word MANIPLE; placed on D11 by its label, listed in doubts.\n- D9 key answer NOMINATIONS does not match the sense of \"Designated as candidates.\"; written as the key prints it.\n- Key prints a mark over the A of RADICAL (r8c10) and a smudge in QUADRENNIAL; read as plain letters.\n- Several vertical labels have a heavily inked 3 that looks like 8 (5-39, 34-45, 35-46, 37-47, 38-48); written as 3.\n- No byline printed; no special squares; no letters printed in the blank grid.\n- Modern numbering checked with a script (work/build.py).\n\nSELF-CHECK: script over out.xd: 17 across slots / 17 across clues, 17 down slots / 16 down clues (D3 has no printed clue), all answer lengths match their slots and equal the grid letters, clue numbers match the grid numbering.\n",
+ "usage": {
+  "input": 36,
+  "output": 15930,
+  "cache_read": 1591326,
+  "cache_write": 77172
+ },
+ "dollars": 1.0229,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a7e26bdabdb76599e.jsonl): every model call's usage, at list prices"
+}

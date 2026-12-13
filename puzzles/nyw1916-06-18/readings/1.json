@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d6fe03c1196f03d46c38842dc8c8783c2c983d0a7a97719083d46f898ec4c610",
+  "s2-leaf0000": "sha256:54153b0d2ea0886f3b1c6c8d39e0b03e18a3f39e183a7e3602062cab10821a42"
+ },
+ "tokens": 6195836,
+ "seconds": 292.1,
+ "made": "2026-12-12T06:56:19Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2133ccbfb3d6f08b3bf4d4f847a7473dd29cd9457d18fbf07e93febdea1e5ad3",
+ "doubts": "sha256:ecc7de0c17d3bb5948a8742ba4d3b054f2c000613012842a61f0120c02b11b6a",
+ "notes": "GRID: 19x20 (19 across by 20 down), counted from the ruled lines of the puzzle grid on leaf0000 (Minneapolis Journal, Sunday June 18, 1916, \"Fun's Cross-Word Puzzle\"). Row 11 is entirely black. Column 10 is one 20-letter word (PHILOPROGENITIVENESS).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (June 25, 1916). Its black squares match this puzzle's grid square for square; the other figure on that page (\"LIKE PUZZLES? TRY THIS ONE\") is the new puzzle.\nByline: none printed.\nSpecial squares: none.\n\nWords with no printed clue: D15 TOR (squares 19-31) and D67 LEO (squares 104-118).\nDuplicate clue: the first clue column prints \"33-38 One of the arteries of the neck.\" out of order (between 19-20 and 23-24); the second column prints \"33-38 One of the arteries o fthe neck\" in its numeric place. out.xd uses the second (in-order) line for A22; the first may have been meant for another slot (19-31 TOR has no clue) but its text is about the carotid.\nPrinted label misprints: \"52-58 Before.\" (ERE runs 52-53); \"78-80 A child's name for mother.\" (MA runs 79-80). The grid prints \"136\" in row 20 col 18 where the sequence (and clue 124-135) calls for 135.\nKey letters hard to read: r18c14 looks like B (written D: DUO/DRY); r20c6 looks like J (written U: EMU). r8c5 of the key has a stray mark after ELI.\nClue print is faint in places (50-51, 54-55, 66-83 tops cut off).\nModern numbering computed by script (work/build.py) and every printed square number checked to sit at a word end.\n\nSELF-CHECK: all 94 clued answers match their slot length and the grid letters; numbering checked by script; across 47 slots / 47 clues; down 49 slots / 47 clues (TOR and LEO unclued).\n",
+ "usage": {
+  "input": 110,
+  "output": 29589,
+  "cache_read": 6059145,
+  "cache_write": 106992
+ },
+ "dollars": 2.339,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af6e1d1d95d5c2f01.jsonl): every model call's usage, at list prices"
+}

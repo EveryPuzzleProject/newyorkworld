@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:900719dbb586eee6216fa371993f39103c6a4fc4e5fad817e6f185bc44ec661f",
+  "s2-leaf0000": "sha256:55a63ca292781ad33c9ae85f96fe8d2d1b5c9caed1e77834d899eec4c2ae7c24"
+ },
+ "tokens": 1365700,
+ "seconds": 97.9,
+ "made": "2026-12-12T04:38:45Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:414d80cfe904fc801203728b8c3962b05ebf478dfe16436f5955f49430b4ef81",
+ "doubts": "sha256:8c63395e435f1cb94266c9f608be195b638b29771c7e6816df05733c0d21add1",
+ "notes": "GRID: 13x13 (a diamond: 1,3,5,7,9,11,13,11,9,7,5,3,1 positions per row), 108 letter squares.\nNUMBER: none\nTitle: the heading \"CROSS-WORD PUZZLE\" printed beside the grid on leaf0000 (Minneapolis Journal, April 4, 1915).\nNo byline printed.\nCentre: a shaded cross (row 5 col 7; row 6 cols 6-8; row 7 cols 5-9; row 8 cols 6-8; row 9 col 7) written as `_`; it holds no number.\nKey used: s2-leaf0000.jpg: \"Solutions to Last Week's Puzzles\" (\"The solution to last week's cross-word puzzle is shown herewith\"), the diamond with the blank cross; outline matches this puzzle.\nKey letter r5c9 is blotted (reads like F); taken as P from crossings (SPAR / RIPE), listed as a doubt.\nPrinted square-pair labels: 3 and 8 are hard to tell apart in this worn type; I wrote the pair that matches the printed grid numbers and listed the worst ones as doubts.\nAll grid words have a printed clue.\nModern numbering computed with a script (work/build.py).\nSELF-CHECK: script over out.xd: 16 across + 16 down clues = 16 + 16 slots; every clue number matches the grid's modern numbering; every answer length matches its slot (all OK).\n",
+ "usage": {
+  "input": 30,
+  "output": 10481,
+  "cache_read": 1283864,
+  "cache_write": 71325
+ },
+ "dollars": 0.8231,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a70ee602f8d7afa69.jsonl): every model call's usage, at list prices"
+}

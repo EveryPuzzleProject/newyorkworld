@@ -1,0 +1,353 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1916-01-09",
+ "publication": "nyw",
+ "issue": "1916-01-09",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:minneapolis-journal-1916-01-09",
+   "scan": "minneapolis-journal-1916-01-09",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_01_09_44.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-01-09",
+   "page": "44",
+   "url": "https://www.newspapers.com/image/810693120/",
+   "how": "printings.tsv: The_Minneapolis_Journal_1916_01_09_44.jpg is World No. 108 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; )"
+  },
+  {
+   "source": "folder:minneapolis-journal-1916-01-16",
+   "scan": "minneapolis-journal-1916-01-16",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Minneapolis_Journal_1916_01_16_42.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1916-01-16",
+   "page": "42",
+   "url": "https://www.newspapers.com/image/810694099/",
+   "how": "links.tsv: The_Minneapolis_Journal_1916_01_16_42.jpg answers The_Minneapolis_Journal_1916_01_09_44.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+  }
+ ],
+ "world": {
+  "number": 108,
+  "date_inferred": "1916-01-09",
+  "number_printed": "",
+  "heading": "FUN'S CROSSWORD PUZZLE",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: four 5x5 corner blocks joined by a cross-shaped frame, about 21 wide",
+  "copies": [
+   "The_Minneapolis_Journal_1916_01_09_44.jpg"
+  ],
+  "solution": "The_Minneapolis_Journal_1916_01_16_42.jpg",
+  "solution_how": "links.tsv: The_Minneapolis_Journal_1916_01_16_42.jpg answers The_Minneapolis_Journal_1916_01_09_44.jpg (grid, checked by Sonnet subagent, 2026-10-31 (docs/CHAIN-BRIEF.md))"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1916"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:15Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 108: grid The_Minneapolis_Journal_1916_01_09_44.jpg, key The_Minneapolis_Journal_1916_01_16_42.jpg"
+  },
+  {
+   "at": "2026-12-12T06:55:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T06:55:51Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T06:56:52Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "359 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T06:56:53Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 26, loose 7, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T06:56:53Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T06:56:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:57:28Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:57:28Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 2 clue(s): D19, D19^Printed",
+   "clue:D16^Printed: reading 1 proposes '48-44' be corrected to '43-44' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D25^Printed: reading 1 proposes '22-38' be corrected to '22-33' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r15c1"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D16^Printed",
+    "printed": "48-44",
+    "meant": "43-44",
+    "by": "reading 1",
+    "why": "blurred 3/8 in tiny type; word runs between squares 43 and 44, so 48 is a misprint? or misread",
+    "class": "other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D25^Printed",
+    "printed": "22-38",
+    "meant": "22-33",
+    "by": "reading 1",
+    "why": "blurred 3/8 in tiny type; word runs between squares 22 and 33, so 38 is a misprint? or misread",
+    "class": "other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D16^Printed",
+    "reading": 1,
+    "where": "D16^Printed",
+    "wrote": "48-44",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "43-44",
+    "why": "blurred 3/8 in tiny type; word runs between squares 43 and 44, so 48 is a misprint? or misread"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 1,
+    "where": "D25^Printed",
+    "wrote": "22-38",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-33",
+    "why": "blurred 3/8 in tiny type; word runs between squares 22 and 33, so 38 is a misprint? or misread"
+   },
+   {
+    "value": "cell:r2c17",
+    "reading": 1,
+    "where": "cell r2c17",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter smudged, extra marks make it look like F/E"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 1,
+    "where": "A13",
+    "wrote": "A vessel",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A vessel.",
+    "why": "no period visible after the clue; may be worn away"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "reading": 2,
+    "where": "D25^Printed",
+    "wrote": "22-38",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-33",
+    "why": "word runs 22-33; second number looks like 38 (blurry, 3/8 hard to tell): misprint?"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "reading": 2,
+    "where": "D16^Printed",
+    "wrote": "48-44",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "43-44",
+    "why": "word runs 43-44; first number reads 48: misprint? or 3/8 blur"
+   },
+   {
+    "value": "clue:D4^Printed",
+    "reading": 2,
+    "where": "D4^Printed",
+    "wrote": "23-14",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "28-14",
+    "why": "heavy bold print, 3 vs 8 blurred"
+   },
+   {
+    "value": "cell:r15c1",
+    "reading": 2,
+    "where": "cell r15c1",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Q",
+    "why": "key letter has a tail like Q (ink fleck?); OUTDO/BOOTY"
+   },
+   {
+    "value": "cell:r2c17",
+    "reading": 2,
+    "where": "cell r2c17",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key letter has a fleck beside the stroke; DIGIT"
+   },
+   {
+    "value": "cell:r4c17",
+    "reading": 2,
+    "where": "cell r4c17",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter smudged; DIGIT"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 2,
+    "where": "A13",
+    "wrote": "A vessel",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A vessel.",
+    "why": "no period visible at end; faint print"
+   },
+   {
+    "value": "clue:A9",
+    "reading": 2,
+    "where": "A9",
+    "wrote": "Purity.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Purity",
+    "why": "period faint"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D19",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D19^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:D16^Printed",
+    "why": "reading 1 proposes '48-44' be corrected to '43-44' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D25^Printed",
+    "why": "reading 1 proposes '22-38' be corrected to '22-33' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c5": 3,
+   "r1c13": 4,
+   "r1c15": 5,
+   "r1c17": 6,
+   "r3c1": 7,
+   "r3c13": 8,
+   "r4c5": 9,
+   "r4c9": 10,
+   "r5c1": 11,
+   "r5c4": 12,
+   "r5c14": 13,
+   "r6c6": 14,
+   "r7c4": 15,
+   "r7c12": 16,
+   "r9c4": 17,
+   "r11c9": 18,
+   "r13c1": 19,
+   "r13c3": 20,
+   "r13c14": 21,
+   "r13c15": 22,
+   "r13c17": 23,
+   "r14c5": 24,
+   "r14c13": 25,
+   "r15c1": 26,
+   "r15c13": 27,
+   "r17c1": 28,
+   "r17c13": 29
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:d098152aa4f340a7ade00c507644e2eebaabafd6ae3dbc4d858b7eb65263850f",
+  "inputs": {
+   "readings/1.xd": "sha256:a3c4623a79b97ea2a7ac6e477494c824b917528dcf0930c730642e6fe4650548",
+   "readings/1.doubts.tsv": "sha256:8ce290d9f2c4aaf4cac3466b2ccd709c4d0340b32e6afd01c676d792a3fbe0e7",
+   "readings/2.xd": "sha256:a3c4623a79b97ea2a7ac6e477494c824b917528dcf0930c730642e6fe4650548",
+   "readings/2.doubts.tsv": "sha256:79ba2095b38ad08a66ece8a12372d261d8123e2d590d31b5c052ce5f2c3afcfa",
+   "compare.json": "sha256:6c30560b30f11f248258fab7aa6dc9706653184b4534ad270ec1bf741b5036c5",
+   "trace.json": "sha256:4ae833c265052cdaf53434230caeb1502f53fbcd6deae0deb67ae3c6f706aece",
+   "checks.json": "sha256:537ccb6dfa5f954be142d8e3db20de560578987ceab1c4f2cd02a0a7fd990ad5",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

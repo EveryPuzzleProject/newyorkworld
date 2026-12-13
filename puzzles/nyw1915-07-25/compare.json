@@ -1,0 +1,48 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:52Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:c8e7156924be0f626931112b4e04b11e786370e40a3f08a50bcbf06c9af2356b",
+  "readings/2.xd": "sha256:54eb3304f7998ead222758ee5c847e3bda32aa996f00eccdcb37fd48bc7f0496"
+ },
+ "counts": {
+  "values": 433,
+  "agreed": 432,
+  "differ": 1,
+  "agreement": 0.9977,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 3
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 273,
+    "agreed": 273
+   },
+   "clue": {
+    "values": 156,
+    "agreed": 155
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:D2",
+   "kind": "clue",
+   "values": {
+    "1": "A pet animal.",
+    "2": "A pet animal,"
+   },
+   "settled": null
+  }
+ ]
+}

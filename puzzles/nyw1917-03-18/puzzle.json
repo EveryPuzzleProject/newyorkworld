@@ -1,0 +1,333 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "nyw1917-03-18",
+ "publication": "nyw",
+ "issue": "1917-03-18",
+ "kind": "crossword",
+ "grid_size": null,
+ "pages": [
+  {
+   "source": "folder:boston-globe-1917-03-18",
+   "scan": "boston-globe-1917-03-18",
+   "leaf": 0,
+   "role": "grid",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_03_18_16.jpg",
+   "paper": "boston-globe",
+   "date": "1917-03-18",
+   "page": "16",
+   "url": "https://www.newspapers.com/image/431134533/",
+   "how": "printings.tsv: The_Boston_Globe_1917_03_18_16.jpg is World No. 170 (inferred: World date = the boston-globe date (anchor: the World Magazine solutions box on Tacoma 1917-07-22 gives World dates two weeks before Tacoma's; the Globe and the Journal ran two weeks before Tacoma); same first clue as new-orleans-states 1917-04-01 (automatic)); also printed in new-orleans-states 1917-04-01"
+  },
+  {
+   "source": "folder:boston-globe-1917-03-25",
+   "scan": "boston-globe-1917-03-25",
+   "leaf": 0,
+   "role": "solution",
+   "area": null,
+   "file": "pages/The_Boston_Globe_1917_03_25_42.jpg",
+   "paper": "boston-globe",
+   "date": "1917-03-25",
+   "page": "42",
+   "url": "",
+   "how": "the printed pointer: The_Boston_Globe_1917_03_25_42.jpg, boston-globe 1917-03-25, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle (small twin-diamond grid, top-left word HEN near ”), the next Sunday after The_Boston_Globe_1917_03_18_16.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  }
+ ],
+ "world": {
+  "number": 170,
+  "date_inferred": "1917-03-18",
+  "number_printed": "",
+  "heading": "Cross-Word Puzzle",
+  "credit": "",
+  "copyright_line": "",
+  "shape": "irregular: twin diamond/stepped motifs, about 19 wide, numbers to 41",
+  "copies": [
+   "The_Boston_Globe_1917_03_18_16.jpg",
+   "New_Orleans_States_1917_04_01_38.jpg"
+  ],
+  "solution": "The_Boston_Globe_1917_03_25_42.jpg",
+  "solution_how": "the printed pointer: The_Boston_Globe_1917_03_25_42.jpg, boston-globe 1917-03-25, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle (small twin-diamond grid, top-left word HEN near ”), the next Sunday after The_Boston_Globe_1917_03_18_16.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+ },
+ "located_by": {
+  "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
+  "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
+  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+ },
+ "batches": [
+  "nyw-1917"
+ ],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-12T02:57:21Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "World No. 170: grid The_Boston_Globe_1917_03_18_16.jpg, key The_Boston_Globe_1917_03_25_42.jpg"
+  },
+  {
+   "at": "2026-12-12T08:42:35Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-12T08:42:36Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-12T08:43:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "231 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-12T08:44:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 19, loose 10, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-12T08:44:01Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:44:01Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-12T08:58:50Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-12T08:58:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 2 clue(s): A11, A11^Printed",
+   "clue:A16^Printed: reading 1 proposes '22-25' be corrected to '22-23' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A3: reading 1 proposes 'female' be corrected to 'famale' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D20^Printed: reading 1 proposes '34-39' be corrected to '35-39' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A16^Printed",
+    "printed": "22-25",
+    "meant": "22-23",
+    "by": "reading 1",
+    "why": "misprint? DAD runs between squares 22 and 23; second number looks like 25",
+    "class": "other: '3', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A3",
+    "printed": "female",
+    "meant": "famale",
+    "by": "reading 1",
+    "why": "second letter of \"female\" is a broken e that looks like an a or inverted e; misprint?",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D20^Printed",
+    "printed": "34-39",
+    "meant": "35-39",
+    "by": "reading 1",
+    "why": "misprint? RAM runs between squares 35 and 39",
+    "class": "other: '4', other: '5'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A3",
+    "reading": 1,
+    "where": "A3",
+    "wrote": "A female chicken.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A famale chicken.",
+    "why": "second letter of \"female\" is a broken e that looks like an a or inverted e; misprint?"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 1,
+    "where": "D19",
+    "wrote": "Form of the verb \"to be.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F6rm",
+    "why": "the o of \"Form\" is blotted and looks like a 6"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "reading": 1,
+    "where": "A16^Printed",
+    "wrote": "22-25",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-23",
+    "why": "misprint? DAD runs between squares 22 and 23; second number looks like 25"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "reading": 1,
+    "where": "D20^Printed",
+    "wrote": "34-39",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-39",
+    "why": "misprint? RAM runs between squares 35 and 39"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "reading": 2,
+    "where": "A16^Printed",
+    "wrote": "22-25",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "22-23",
+    "why": "misprinted pair: DAD runs between squares 22 and 23 (25 is the start of the down word below)"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "reading": 2,
+    "where": "D20^Printed",
+    "wrote": "34-39",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "35-39",
+    "why": "misprinted pair: RAM runs between squares 35 and 39 (34 starts CAPON)"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CROSS-WORD PUZZLE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "CROSS=WORD PUZZLE",
+    "why": "display type prints the hyphen as a double stroke"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 2,
+    "where": "D19",
+    "wrote": "Form of the verb \"to be.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F6rm",
+    "why": "the o of Form is damaged and looks like a 6"
+   },
+   {
+    "value": "clue:A3",
+    "reading": 2,
+    "where": "A3",
+    "wrote": "A female chicken.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A famale chicken.",
+    "why": "first e of female is worn, could be an a"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A11",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A11^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A16^Printed",
+    "why": "reading 1 proposes '22-25' be corrected to '22-23' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A3",
+    "why": "reading 1 proposes 'female' be corrected to 'famale' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D20^Printed",
+    "why": "reading 1 proposes '34-39' be corrected to '35-39' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r2c4": 1,
+   "r2c10": 2,
+   "r3c3": 3,
+   "r3c5": 4,
+   "r3c9": 5,
+   "r3c11": 6,
+   "r4c2": 7,
+   "r4c8": 8,
+   "r5c3": 9,
+   "r5c7": 10,
+   "r5c9": 11,
+   "r6c6": 12,
+   "r6c8": 13,
+   "r7c5": 14,
+   "r8c4": 15,
+   "r8c6": 16,
+   "r8c10": 17,
+   "r9c3": 18,
+   "r9c5": 19,
+   "r9c9": 20,
+   "r9c11": 21,
+   "r10c2": 22,
+   "r10c8": 23,
+   "r11c3": 24,
+   "r11c9": 25
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Author",
+    "why": "FUN printed a contributor's name only for puzzles readers sent in; most have none",
+    "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
+   }
+  ],
+  "transcription": "sha256:e94d4f6f407c7a4ff2c1372a5984af0a4fb7ed5856a11b40947111292caab706",
+  "inputs": {
+   "readings/1.xd": "sha256:2f76cb63a38eac680aa8a0045b902ea33e2b70d8a93ce5470a7feb8cfb936a73",
+   "readings/1.doubts.tsv": "sha256:ed661e3388deba6fbc71bc64080f060583e057e2a343c900626cf3771bb84a20",
+   "readings/2.xd": "sha256:2f76cb63a38eac680aa8a0045b902ea33e2b70d8a93ce5470a7feb8cfb936a73",
+   "readings/2.doubts.tsv": "sha256:3b6ea396266a75c9500bfdc85d008ee16ac5cb5be1cd899a40c4bab7326e42e4",
+   "compare.json": "sha256:3a8518b3eac922e1b827ea38058d1f9e3e4374dc4c82f2245280586d7be30610",
+   "trace.json": "sha256:6e68f970afbca9001cef289c3b6f13cc2f3e1372ef99a71da781cae2315d4274",
+   "checks.json": "sha256:f402ec4b3acd0afd7d4503d827da7d1069bc37cb954bbbb78fef6b5ab885dbba",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+  }
+ }
+}

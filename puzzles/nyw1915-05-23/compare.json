@@ -1,0 +1,48 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-12T04:39:33Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:77fa32ca62c4e7463461605960816e2aec92fbe2174e5a7432c673260355a2e0",
+  "readings/2.xd": "sha256:1e57cfe3aeabe4972454b4123553b053ce1900c1a3ea9c9749917e47a8b8e0c7"
+ },
+ "counts": {
+  "values": 619,
+  "agreed": 618,
+  "differ": 1,
+  "agreement": 0.9984,
+  "by_kind": {
+   "header": {
+    "values": 1,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 441,
+    "agreed": 441
+   },
+   "clue": {
+    "values": 176,
+    "agreed": 175
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "clue:A30",
+   "kind": "clue",
+   "values": {
+    "1": "Where to keep your money,",
+    "2": "Where to keep your money."
+   },
+   "settled": null
+  }
+ ]
+}

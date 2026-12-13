@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:2f2f6d5ca04ba5d3a806c651c558c23b0e6e1b014f347792be11491f3fd3bb4d",
+  "s2-leaf0000": "sha256:fef050e3ed8dd76a11fc9a95f0c68600762c21d4fe8af881ab3fa5596d2ddf8c"
+ },
+ "tokens": 3099593,
+ "seconds": 210.7,
+ "made": "2026-12-12T08:42:42Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d512c97dbd00ed1e98a9068373243bef678b8717fb1b3b4fcc86fee613378994",
+ "doubts": "sha256:d39a4824006f4387330f36ae4b6cca5ec045e13d647511a5510905c5f9cf9e3e",
+ "notes": "# Notes\n\nGRID: 17x17 (counted on the puzzle grid on leaf0000: 17 squares across, 17 down; a full square lattice with black squares, no centre panel).\nNUMBER: none (heading is \"CROSS-WORD PUZZLE\", no number in or over the grid).\nPage: The Boston Sunday Globe, April 22, 1917 (a reprint of the World's puzzle); no byline or credit line printed.\nKey used: s2-leaf0000.jpg: SOLUTION OF LAST WEEK'S PUZZLE (Boston Sunday Globe, April 29, 1917, lower left, beside the new CROSS-WORD PUZZLE). Its outline and black squares match this puzzle's grid square for square (17x17). The other \"SOLUTION OF LAST WEEK'S PUZZLE\" on leaf0000 belongs to an earlier puzzle.\n\n- Black squares: some are faintly printed in the puzzle grid (r12c9, r13c5, r16c4, r17c1); the key shows all four as black, and the printed numbering agrees.\n- Squares that start no word in either direction are unnumbered in print (World numbering at word ends); modern labels computed by script from my grid and checked against every printed pair.\n- Key blots: r9c1 (read as T) and r17c8 (read as L), both settled with the crossings (doubts). A white blot in r13c7 of the key sits on a black square.\n- Printed pairs that do not match the grid: 8-41 for SILL (runs 8-42) and 91-137 for ECLAT (runs 91-127); written as printed, listed as doubts.\n- Clue spelling as printed: \"membraneous\" (A57); \"Radiates\" for GLOWED (A25).\n- Words with no printed clue: none. All 49 across and 49 down slots have a clue.\n\nSELF-CHECK: script over out.xd: 98 slots, 98 clues (49 across, 49 down); every clue's label is a modern slot number in my grid and every answer equals its slot's letters (so lengths match); no slot without a clue; no clue without a slot.\n",
+ "usage": {
+  "input": 62,
+  "output": 23384,
+  "cache_read": 2987089,
+  "cache_write": 89058
+ },
+ "dollars": 1.5106,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a1f0b10e1bf2f5fd7.jsonl): every model call's usage, at list prices"
+}

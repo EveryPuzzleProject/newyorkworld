@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e9b12be5ff7ee41c7992394898656912460dee79bc50d7150df6f77b7351b223",
+  "s2-leaf0000": "sha256:3c738aac6ddc1e4aa4fb51abbf41af766899aa6576510977344473278830b7b3"
+ },
+ "tokens": 3915927,
+ "seconds": 400.1,
+ "made": "2026-12-12T04:38:33Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b9bb7ae72e5ad052bea39f48b44cf54d1def5e3f57326878313887f55d45904e",
+ "doubts": "sha256:ebc4843ac05e7320753a0fef09dcb14809bbb5d108be194169e3985dfdb0f7d8",
+ "notes": "GRID: 39x39 (diamond; rows 1..39 have 1,3,...,39,...,3,1 squares; 653 letter squares, 108 black)\nNUMBER: none (no number printed in or over the grid; the solution page heads its key \"No 53\")\nKey used: s2-leaf0000.jpg: \"SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE No 53\" (diamond outline, black pattern and the starter words MILLS, EMANATE, SEVER, RETIRED all match this grid; black squares checked cell by cell against the puzzle grid, one shaded square r23c9 agrees).\n\n- Starter letters printed in the blank puzzle: MILLS (down, col 3, rows 18-22), EMANATE (across, row 20, cols 17-23), SEVER (down, col 37, rows 18-22), RETIRED (across, row 36, cols 17-23).\n- The clue list on this page ends \"(Continued on Next Page.)\"; that page is not supplied. Only 30 clues are transcribed (all across words, rows 2-19). Every other word of the grid (all down words, the lower half, and many across words) has no clue here.\n- World layout: words in one run overlap or abut (SCENE/EELER share square r5c20; SCOOP/PANIC/CAGED share r7c18 and r7c22; THERE DRAMA HOVER CEDAR REGAL abut in row 13). The text says some words read \"up\" as well; none of the printed clues are such words. A word starting mid-run has no modern number; it is written under the number of the run it lies in, so labels repeat (see shape doubt). Printed pairs were located from the numbers printed in the grid squares.\n- 33-34 \"To refrain from talking.\" sits on SPARE (row 12, cols 9-13) by the printed square numbers; the clue does not fit (doubt). 6-7 prints \"onger\".\n- Key letters blotted or worn: r18c14, r18c21, r21c2, r21c28, r23c19, r25c27 (prints like N, VENON; M by context), r33c20.\n- Modern numbering computed with a script (work/build.py) and checked (work/check.py).\nSELF-CHECK: grid 39x39, all rows equal length; 150 numbered squares, 89 across and 89 down slots; 30 clues vs 178 slots (rest of the list not supplied); all 30 answers' letters lie in their labelled across run: 12 equal the slot exactly, 18 are parts of a longer overlapping run (World layout); no label missing from the grid numbering.\n",
+ "usage": {
+  "input": 72,
+  "output": 37987,
+  "cache_read": 3731916,
+  "cache_write": 145952
+ },
+ "dollars": 2.2362,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-acde37cbeb55d9d7b.jsonl): every model call's usage, at list prices"
+}
