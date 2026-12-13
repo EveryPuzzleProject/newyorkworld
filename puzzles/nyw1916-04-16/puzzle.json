@@ -120,10 +120,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 4 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:56:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 37, page only 7; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:13:16Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 37, page only 7; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:26:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 37, page only 7; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -171,6 +228,29 @@
     "class": "other: '2', other: '3'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r14c2",
+    "printed": "D",
+    "meant": "O",
+    "by": "reading 1",
+    "why": "key letter smudged, looks like b/D; NOW and TABOO need O"
+   },
+   {
+    "value": "cell:r3c9",
+    "printed": "F",
+    "meant": "E",
+    "by": "reading 1",
+    "why": "key letter broken, looks like F; DELUDED (97-108) and TED (Boy's name) need E"
+   },
+   {
+    "value": "cell:r4c13",
+    "printed": "H",
+    "meant": "N",
+    "by": "reading 2",
+    "why": "hand-lettered key letter looks like H; N fits CLAN"
    }
   ],
   "marked_wrong": [],
@@ -602,71 +682,88 @@
   "waits_on": [
    {
     "value": "clue:A77",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "reading 1 guessed “27-24” (blurred label; word runs 27-34)"
+    "why": "reading 1 guessed “27-24” (blurred label; word runs 27-34)",
+    "kind": "guess"
    },
    {
     "value": "clue:A41",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A41^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A44",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A44^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A63",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A63^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A88",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A88^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D64",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D64^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "reading 2 proposes '27-24' be corrected to '27-34' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '27-24' be corrected to '27-34' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -774,10 +871,10 @@
    "readings/2.xd": "sha256:225cd915d58941ddad16078a1f454c8e1a50b2e6775e66ffb6e58c15e9d64560",
    "readings/2.doubts.tsv": "sha256:8988a0c80796a2946e7f1e219909a13ec82e8980f34314cd6a857d7ac2c4206a",
    "compare.json": "sha256:83942e67046e17811e8d9c3ab55a2d7b62e61b31d1e51a7280471f05db3c3912",
-   "trace.json": "sha256:6a507b64a8c41b50a4ab01a5310485017ddbf1acacff64b38adc17c164f3dea7",
-   "checks.json": "sha256:715073935439ec7751151451c95266bb3ebd47e1cfcc0beaa26217cd5a6719c1",
+   "trace.json": "sha256:48382467e28229c7dfdaafb3952b8c8d23182d50e5fa2b33c73b0f59b593b2f6",
+   "checks.json": "sha256:d0d4882cfea78d5a089f7d9c616c3f2e0c7343b152af4bb475719e6af1f9b6ee",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

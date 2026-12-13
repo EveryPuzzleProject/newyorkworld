@@ -114,10 +114,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:55:20Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 7, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:25:40Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 7, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -146,6 +184,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -243,7 +282,8 @@
   "waits_on": [
    {
     "value": "clue:D24^Printed",
-    "why": "reading 1 proposes '43-44' be corrected to '45-44' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '43-44' be corrected to '45-44' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -295,10 +335,10 @@
    "readings/2.xd": "sha256:333282f3027dc4a035c06cb9004ab5274eaada245bd6f161604de42b16e8cca0",
    "readings/2.doubts.tsv": "sha256:67b7e78828b81bc9ec3fdfd1d32cfd58e2010729f09c67a27d200da2346e878d",
    "compare.json": "sha256:8c733f2905b8e447e9dff4ebbbb87526e98de8bdaf12d98a154c313d8d2cb407",
-   "trace.json": "sha256:f8796bbe7be9eeb38e8a491cd428e20733b5db854fed69476ccdfa30fded7a51",
-   "checks.json": "sha256:08dd281269ec66bb0be23311db78f4b4850bbbab378bddc26aad2057a93cbf6d",
+   "trace.json": "sha256:0181683461bc29ec8614180ffc1d0064fe9d7d2279c859ae16ad9f28beeca12b",
+   "checks.json": "sha256:bbc520a911cf9fd943786e6094c3918f9de4c9556e20160c598c0f604bb4348d",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

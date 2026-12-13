@@ -123,16 +123,55 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:00:26Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 28, page only 8; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:30:30Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 28, page only 8; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
    "cell:r9c3: the readings differ (the solution square's box is page)",
    "clue:D31: the readings differ (the text's box is loose)",
+   "check no-text-twice: text twice: “A girl's name.” (D39 has no box on the page)",
    "no box on the page for 16 clue(s): A4, A4^Printed, A23, A23^Printed, A56, A56^Printed, A68, A68^Printed, A75, A75^Printed, A77, A77^Printed"
   ],
   "solved_not_read": [
@@ -147,6 +186,7 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "cell:r9c3",
@@ -287,75 +327,93 @@
   "waits_on": [
    {
     "value": "cell:r9c3",
-    "why": "the readings differ (the solution square's box is page)"
+    "why": "the readings differ (the solution square's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D31",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A23",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A23^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A68",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A68^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A75",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A75^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A77",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A77^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D39",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D39^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D40",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D40^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -455,10 +513,10 @@
    "readings/2.xd": "sha256:a9ab49f61b4cd69aff8536e2ea2af227796ab6272aff4475ff61ea96aa916f4c",
    "readings/2.doubts.tsv": "sha256:feab4b3c36b2815af2c91ac7f0b2e7f486a9198f35f982808327a2facbb18a36",
    "compare.json": "sha256:bdb09e2dbe5b4bbb258fa293c944b9f30c058b1413dffd7cb145f4c2915c56d3",
-   "trace.json": "sha256:575f5abb88942f3fa5f33bef482d7310e1f8ed0a3d35b1f45caec285bd92832f",
-   "checks.json": "sha256:a38854b0b3de5a88b7c255077da376b732e83b7e83cd85bd4d89023ea22ec1d5",
+   "trace.json": "sha256:85ec1363ff5ac38367ff982eff3df3523707df773227830afcc576d82d18e372",
+   "checks.json": "sha256:336e05000549b9491abcc19efb716ea5b2c1e36c6ce0dae2817de5edebe3bf49",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

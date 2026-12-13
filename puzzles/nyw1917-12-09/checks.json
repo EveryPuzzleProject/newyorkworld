@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:49Z",
+ "made": "2026-12-13T19:44:13Z",
  "inputs": {
   "readings/1.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
   "readings/2.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
   "compare.json": "sha256:6e8744f41969c9928fbcaa58e7a7189681c6c04e1a0bc6f7c84aa140d71a26d3",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:d26d618e313e1a413375284ccddb1dbc1d35289504569ddc0d17dec11ab2afb4"
+  "puzzle.json#pages": "sha256:d26d618e313e1a413375284ccddb1dbc1d35289504569ddc0d17dec11ab2afb4",
+  "trace.json": "sha256:b8c9f26ea38f26a2928d38fadfc5ab2cf35f4dea1b1d01d75a1456179fac6da3"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 6,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A Southern State.” at A33, D18; “Part of the day.” at A38, A88; “A northern State.” at A59, A74, A94; “A Western State.” at A106, D7"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A Southern State.” at A33, D18; “Part of the day.” at A38, A88; “A northern State.” at A59, A74, A94; “A Western State.” at A106, D7"
   },
   {
    "code": "no-clue-inside-clue",

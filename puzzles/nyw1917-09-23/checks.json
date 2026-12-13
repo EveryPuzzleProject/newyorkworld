@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:32Z",
+ "made": "2026-12-13T19:44:13Z",
  "inputs": {
   "readings/1.xd": "sha256:62e6471d40d1dbdb7bf20e1b3e867cc5241be168fe3646e8139b216fa8d63673",
   "readings/2.xd": "sha256:62e6471d40d1dbdb7bf20e1b3e867cc5241be168fe3646e8139b216fa8d63673",
   "compare.json": "sha256:fa5d6a956e9e21a1ae018e50f7c67e31524c0aae8a2cd80af47de0301625b900",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:86ed8d414ae326b04314e43f24c8b47829cf2ba0440dccc371d8f8739f6c00da"
+  "puzzle.json#pages": "sha256:86ed8d414ae326b04314e43f24c8b47829cf2ba0440dccc371d8f8739f6c00da",
+  "trace.json": "sha256:59e5b21d772fb6524a2ef50dae40a5a000634521a6056d1bea8b0d968a1e2499"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A note in the diatonic scale.” at A66, D64"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A note in the diatonic scale.” at A66, D64"
   },
   {
    "code": "no-clue-inside-clue",

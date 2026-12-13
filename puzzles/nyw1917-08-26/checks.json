@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:27Z",
+ "made": "2026-12-13T19:44:13Z",
  "inputs": {
   "readings/1.xd": "sha256:091cc6e5a05c0c5233028d9f853b0dcb2db3f4b226eefdcf04018cd594fde917",
   "readings/2.xd": "sha256:091cc6e5a05c0c5233028d9f853b0dcb2db3f4b226eefdcf04018cd594fde917",
   "compare.json": "sha256:c344fb70c77a74b074128e7c199469d1e94f61df58325101cdb4f7087fdd198e",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:3c51c6e82159b30a0fea2dbb5ea9dd3b74ed4922b4a2fab0c7508d570be274e0"
+  "puzzle.json#pages": "sha256:3c51c6e82159b30a0fea2dbb5ea9dd3b74ed4922b4a2fab0c7508d570be274e0",
+  "trace.json": "sha256:9ded505167bdd5a34dde97b5637fc5ae26da06342251070d8061ceb93c4ce9f7"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “Short for Edward.” at A88, D31, D66"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Short for Edward.” at A88, D31, D66"
   },
   {
    "code": "no-clue-inside-clue",

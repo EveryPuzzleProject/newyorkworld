@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T04:39:55Z",
+ "made": "2026-12-13T19:44:09Z",
  "inputs": {
   "readings/1.xd": "sha256:c05efc4844d1a96074693f3af989af802f714ff9d57e4a428e84753905f77908",
   "readings/2.xd": "sha256:834d90c080ec725e68c7e508954d2e027a2731797459cb49fd3f0f8b0cd70068",
   "compare.json": "sha256:29e6cfb8c2fe1e58c21deef162e82b7609db7df2d856abc5a0dd11b91e6d64ae",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:a2bcc9c48fa69bed0843fbfc477ef54012a0d8de874bfeec61ee8e54e38af180"
+  "puzzle.json#pages": "sha256:a2bcc9c48fa69bed0843fbfc477ef54012a0d8de874bfeec61ee8e54e38af180",
+  "trace.json": "sha256:34c2d0229eb4d60dde34052d9aa2550a28befdaffc570a39ed8b1c0b195a916d"
  },
  "of": "the merge of readings 1 and 2 with the calls (4 differences unsettled: reading 1's value stands in)",
- "passed": 5,
- "failed": 4,
+ "passed": 6,
+ "failed": 3,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A preposition of place.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A preposition of place.” at A9, A19"
   },
   {
    "code": "no-clue-inside-clue",

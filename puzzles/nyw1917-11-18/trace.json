@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T08:46:05Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:43:39Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
   "readings/2.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
-  "puzzle.json#pages": "sha256:7566b1c7df94b3717a54de242bcc60c6e01af90f8a8386c6581c4a01d96f898b"
+  "puzzle.json#pages": "sha256:7566b1c7df94b3717a54de242bcc60c6e01af90f8a8386c6581c4a01d96f898b",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "boston-globe-1917-11-18/0": "ocr record ocr/4 7288377eedfa"
@@ -33,7 +34,7 @@
    "solution": "tight"
   }
  },
- "seconds": 4.99,
+ "seconds": 12.45,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -5423,7 +5424,14 @@
      2882,
      2723
     ]
-   }
+   },
+   "area": [
+    2159,
+    2051,
+    2894,
+    2723
+   ],
+   "area_from": "the bounds of its squares' boxes"
   },
   "solution": {
    "tightness": "tight",
@@ -6784,7 +6792,36 @@
      928,
      3243
     ]
-   }
+   },
+   "fit": {
+    "found": true,
+    "mismatches": 6,
+    "near_limit": 28,
+    "box": [
+     589,
+     2920,
+     920,
+     3251
+    ],
+    "pitch": 22.1,
+    "lettered": 0.994,
+    "record": "sha256:93e298c99ceed5fd3c761b5b3da077f15175892dffc32717802e5235b0906785",
+    "version": "keyfit/2",
+    "squares": 225,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "used": false,
+    "why": "not needed: the grid finder's lattice fits the readings exactly, and its squares' boxes are used"
+   },
+   "area": [
+    580,
+    2927,
+    928,
+    3244
+   ],
+   "area_from": "the bounds of its squares' boxes"
   }
  }
 }

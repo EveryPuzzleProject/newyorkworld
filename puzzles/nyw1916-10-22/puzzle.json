@@ -124,10 +124,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 36 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:00:07Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 12, loose 53, page only 34; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 37 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:11:40Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 12, loose 53, page only 34; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:44Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 37 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:30:11Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 12, loose 53, page only 34; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "5 passed, 4 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 37 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -164,6 +221,7 @@
    "clue:D74^Printed: reading 2 guessed “113-115” (first number blotted)",
    "check labels-match: 99 clues for 100 slots; no clue for A59",
    "check labels-match^Printed: ^Printed 99 clues for 100 slots; no ^Printed clue for A59",
+   "check no-text-twice: text twice: “A preposition.” (A80 has no box on the page)",
    "no box on the page for 68 clue(s): A8, A8^Printed, A11, A11^Printed, A13, A13^Printed, A80, A80^Printed, A81, A81^Printed, A82, A82^Printed",
    "clue:A49: reading 1 proposes 'surprise.' be corrected to 'surpass.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:A63^Printed: reading 1 proposes '85-86' be corrected to '87-88' (other: '5', other: '6', other: '7', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
@@ -229,6 +287,15 @@
     "class": "other: '5', other: '7'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r2c11",
+    "printed": "Y",
+    "meant": "E",
+    "by": "reading 2",
+    "why": "key letter broken at top, looks like Y; EOCENE/OPE"
    }
   ],
   "marked_wrong": [],
@@ -1346,407 +1413,508 @@
   "waits_on": [
    {
     "value": "cell:r7c10",
-    "why": "the readings differ (the solution square's box is page)"
+    "why": "the readings differ (the solution square's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D6^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D12",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D18^Printed",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D43^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D44^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D74^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A67",
-    "why": "reading 1 guessed “What the cow chews.” (blurred word looks like 'shows'; answer CUD)"
+    "why": "reading 1 guessed “What the cow chews.” (blurred word looks like 'shows'; answer CUD)",
+    "kind": "guess"
    },
    {
     "value": "clue:D3",
-    "why": "reading 1 guessed “[unreadable]” (line almost blank; only '2' visible)"
+    "why": "reading 1 guessed “[unreadable]” (line almost blank; only '2' visible)",
+    "kind": "guess"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "reading 1 guessed “2-130” (only '2' visible; TAT runs between squares 2 and 130)"
+    "why": "reading 1 guessed “2-130” (only '2' visible; TAT runs between squares 2 and 130)",
+    "kind": "guess"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "reading 1 guessed “5-137” (second number illegible; OTTO ends at 137)"
+    "why": "reading 1 guessed “5-137” (second number illegible; OTTO ends at 137)",
+    "kind": "guess"
    },
    {
     "value": "clue:D6^Printed",
-    "why": "reading 1 guessed “6-132” (second number illegible; EOCENE ends at 132)"
+    "why": "reading 1 guessed “6-132” (second number illegible; EOCENE ends at 132)",
+    "kind": "guess"
    },
    {
     "value": "clue:D15",
-    "why": "reading 1 guessed “[unreadable]” (line almost blank; only '10?' visible)"
+    "why": "reading 1 guessed “[unreadable]” (line almost blank; only '10?' visible)",
+    "kind": "guess"
    },
    {
     "value": "clue:D15^Printed",
-    "why": "reading 1 guessed “103-128” (only '10' visible; SO runs between squares 103 and 128)"
+    "why": "reading 1 guessed “103-128” (only '10' visible; SO runs between squares 103 and 128)",
+    "kind": "guess"
    },
    {
     "value": "clue:D43^Printed",
-    "why": "reading 1 guessed “108-46” (first number blurred; grid square label also partly hidden)"
+    "why": "reading 1 guessed “108-46” (first number blurred; grid square label also partly hidden)",
+    "kind": "guess"
    },
    {
     "value": "clue:D68^Printed",
-    "why": "reading 1 guessed “114-65” (label blotted; PLUM runs between 114 and 65)"
+    "why": "reading 1 guessed “114-65” (label blotted; PLUM runs between 114 and 65)",
+    "kind": "guess"
    },
    {
     "value": "clue:D73",
-    "why": "reading 1 guessed “A street car.” (middle word blotted)"
+    "why": "reading 1 guessed “A street car.” (middle word blotted)",
+    "kind": "guess"
    },
    {
     "value": "clue:D74^Printed",
-    "why": "reading 1 guessed “113-118” (label blotted; AT runs between 113 and 118)"
+    "why": "reading 1 guessed “113-118” (label blotted; AT runs between 113 and 118)",
+    "kind": "guess"
    },
    {
     "value": "clue:D3",
-    "why": "reading 2 guessed “[unreadable]” (clue line almost entirely faded)"
+    "why": "reading 2 guessed “[unreadable]” (clue line almost entirely faded)",
+    "kind": "guess"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "reading 2 guessed “2-130” (label faded; TAT runs 2 to 130)"
+    "why": "reading 2 guessed “2-130” (label faded; TAT runs 2 to 130)",
+    "kind": "guess"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "reading 2 guessed “5-137” (second number faded)"
+    "why": "reading 2 guessed “5-137” (second number faded)",
+    "kind": "guess"
    },
    {
     "value": "clue:D6^Printed",
-    "why": "reading 2 guessed “6-152” (second number faded)"
+    "why": "reading 2 guessed “6-152” (second number faded)",
+    "kind": "guess"
    },
    {
     "value": "clue:D12",
-    "why": "reading 2 guessed “A [unreadable] official.” (middle word blurred)"
+    "why": "reading 2 guessed “A [unreadable] official.” (middle word blurred)",
+    "kind": "guess"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "reading 2 guessed “8-19” (second number blurred)"
+    "why": "reading 2 guessed “8-19” (second number blurred)",
+    "kind": "guess"
    },
    {
     "value": "clue:D15",
-    "why": "reading 2 guessed “[unreadable]” (clue line almost entirely faded)"
+    "why": "reading 2 guessed “[unreadable]” (clue line almost entirely faded)",
+    "kind": "guess"
    },
    {
     "value": "clue:D15^Printed",
-    "why": "reading 2 guessed “103-128” (label faded; SO runs 103 to 128)"
+    "why": "reading 2 guessed “103-128” (label faded; SO runs 103 to 128)",
+    "kind": "guess"
    },
    {
     "value": "clue:D43^Printed",
-    "why": "reading 2 guessed “106-46” (label blurred)"
+    "why": "reading 2 guessed “106-46” (label blurred)",
+    "kind": "guess"
    },
    {
     "value": "clue:D44^Printed",
-    "why": "reading 2 guessed “109-111” (first number blurred)"
+    "why": "reading 2 guessed “109-111” (first number blurred)",
+    "kind": "guess"
    },
    {
     "value": "clue:D73",
-    "why": "reading 2 guessed “A street car.” (clue text badly blurred)"
+    "why": "reading 2 guessed “A street car.” (clue text badly blurred)",
+    "kind": "guess"
    },
    {
     "value": "clue:D74^Printed",
-    "why": "reading 2 guessed “113-115” (first number blotted)"
+    "why": "reading 2 guessed “113-115” (first number blotted)",
+    "kind": "guess"
    },
    {
     "value": "clue:A8",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A8^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A11",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A11^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A13",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A13^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A80",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A80^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A81",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A81^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A82",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A82^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A84",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A84^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D3",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D5",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D5^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D6",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D6^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D7",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D7^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D10",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D10^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D12",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D13",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D13^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D15",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D15^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D16",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D16^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D19",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D19^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D26",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D26^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D37",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D37^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D43",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D43^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D44",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D44^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D45",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D45^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D48",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D48^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D52",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D52^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D53",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D53^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D58",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D58^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D66",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D66^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D68",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D68^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D71",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D71^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D73",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D73^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D74",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D74^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A49",
-    "why": "reading 1 proposes 'surprise.' be corrected to 'surpass.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'surprise.' be corrected to 'surpass.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A63^Printed",
-    "why": "reading 1 proposes '85-86' be corrected to '87-88' (other: '5', other: '6', other: '7', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '85-86' be corrected to '87-88' (other: '5', other: '6', other: '7', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D63^Printed",
-    "why": "reading 2 proposes '87-124' be corrected to '85-124' (other: '5', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '87-124' be corrected to '85-124' (other: '5', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -1850,10 +2018,10 @@
    "readings/2.xd": "sha256:9621bd3dedb235d3ed74377a6b61b22a656efc1bb14971003b977a4185b192cf",
    "readings/2.doubts.tsv": "sha256:dd2f998201449e4204436b99199026c27c4ba1056921846f711390de93cc40c8",
    "compare.json": "sha256:37fe4a553a16588c36b54751ae2c1c49ff776aaed4297d08eaa7fb67b0e4fa64",
-   "trace.json": "sha256:d74990226bc486186f7edb88ef4308c9a3b69e8e0df6c0851a4e00dc8525b9e1",
-   "checks.json": "sha256:5537124355f6f71961901f3595de5619769ccb2f7d51d6e10b5e58c6d178a3c8",
+   "trace.json": "sha256:e541cf213005af9482782c39a387177d29961bcf7f1129500f95841a687e2433",
+   "checks.json": "sha256:c218d1786dc41631f63d805d9a79891e7ce251686f95bed1cdec79b69b5726d6",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

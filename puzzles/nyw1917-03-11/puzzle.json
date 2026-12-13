@@ -117,10 +117,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 4 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:03:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 61, loose 17, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:15:14Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 61, loose 17, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:33:16Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 61, loose 17, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -171,6 +228,22 @@
     "class": "other: '6', other: '8'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r13c16",
+    "printed": "I",
+    "meant": "N",
+    "by": "reading 1",
+    "why": "key square blotted, partial diagonal; BRUNT/ERIN"
+   },
+   {
+    "value": "cell:r1c2",
+    "printed": "G",
+    "meant": "O",
+    "by": "reading 1",
+    "why": "worn key letter prints like G/C; COULOMB"
    }
   ],
   "marked_wrong": [],
@@ -370,19 +443,23 @@
   "waits_on": [
    {
     "value": "cell:r1c2",
-    "why": "reading 2 guessed “O” (key letter looks like an open C (broken O or misprint?); no crossing word)"
+    "why": "reading 2 guessed “O” (key letter looks like an open C (broken O or misprint?); no crossing word)",
+    "kind": "guess"
    },
    {
     "value": "clue:A26^Printed",
-    "why": "reading 1 proposes '33-41' be corrected to '39-41' (other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '33-41' be corrected to '39-41' (other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D40^Printed",
-    "why": "reading 1 proposes '69-80' be corrected to '59-80' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '69-80' be corrected to '59-80' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D43^Printed",
-    "why": "reading 1 proposes '63-65' be corrected to '63-85' (other: '6', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '63-65' be corrected to '63-85' (other: '6', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -469,10 +546,10 @@
    "readings/2.xd": "sha256:6c055a903c504957d164e9ebc6452b39d02d698fb1b44d1dd7e7cb91c40fd698",
    "readings/2.doubts.tsv": "sha256:3a873e77197050829b246cd91d9818a527d4e8e59d692e36c19a0266fe2ad475",
    "compare.json": "sha256:16fdb8d66f4131cd4bbe9e98165faaa3f1b5dbc0b3526c7938a350020b221cd1",
-   "trace.json": "sha256:90eb588679015d17f625f7562b3694d07f6b713910ab3fa900a80badd079b18f",
-   "checks.json": "sha256:d95dfcd63ed7bea9bd55c2f170088781e0f38f2ff1191762aea10be80be6a649",
+   "trace.json": "sha256:131717790d235a12997b0dba6be8ca7bfa7eab66ecc5484fd9788a451ed97959",
+   "checks.json": "sha256:b7b75b8565fc62995a2b9a8db48b3aae26e859006b704f80ba1f88083196efdb",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

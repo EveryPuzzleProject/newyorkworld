@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T04:39:58Z",
+ "made": "2026-12-13T19:44:10Z",
  "inputs": {
   "readings/1.xd": "sha256:e21c87417e8aa28116a06127e3f52edff75a63fe26209a374d397f72d8deefd9",
   "readings/2.xd": "sha256:b10ea1c65074cf5cfa1edb919ef2ace383dab376863e9b3915a98cd3791d84b9",
   "compare.json": "sha256:893fae88cfd09938d956586941522f00684065b346dfa2f586f042ce4d1d51a9",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:becfb5797c5855fee63b59132580690d6189fd655a6d49556c3c08290f82d0a0"
+  "puzzle.json#pages": "sha256:becfb5797c5855fee63b59132580690d6189fd655a6d49556c3c08290f82d0a0",
+  "trace.json": "sha256:f5833fc75a071ebacaadd25a27d0b7de74e37e8ef2ee6a1b13debf1fa0d9b04a"
  },
  "of": "the merge of readings 1 and 2 with the calls (6 differences unsettled: reading 1's value stands in)",
- "passed": 5,
- "failed": 4,
+ "passed": 6,
+ "failed": 3,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A boy's name.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A boy's name.” at A82, D52, D56"
   },
   {
    "code": "no-clue-inside-clue",

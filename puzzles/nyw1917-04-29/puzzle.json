@@ -124,10 +124,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 7 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:04:18Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 39, loose 16, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:15:46Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 39, loose 16, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:34:32Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 39, loose 16, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -156,6 +213,7 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "cell:r13c7"
@@ -435,31 +493,38 @@
   "waits_on": [
    {
     "value": "cell:r13c7",
-    "why": "the readings differ (the solution square's box is page)"
+    "why": "the readings differ (the solution square's box is page)",
+    "kind": "differ"
    },
    {
     "value": "cell:r10c6",
-    "why": "reading 1 guessed “?” (key square printed empty, no letter visible; ORE / DO would need O)"
+    "why": "reading 1 guessed “?” (key square printed empty, no letter visible; ORE / DO would need O)",
+    "kind": "guess"
    },
    {
     "value": "cell:r8c7",
-    "why": "reading 2 guessed “Y” (key prints Y-shape; VIRTUE wants V; worn type or misprint?)"
+    "why": "reading 2 guessed “Y” (key prints Y-shape; VIRTUE wants V; worn type or misprint?)",
+    "kind": "guess"
    },
    {
     "value": "cell:r13c7",
-    "why": "reading 2 guessed “F” (key shows F-shape, no bottom bar; VIRTUE wants E; worn type or misprint?)"
+    "why": "reading 2 guessed “F” (key shows F-shape, no bottom bar; VIRTUE wants E; worn type or misprint?)",
+    "kind": "guess"
    },
    {
     "value": "cell:r10c6",
-    "why": "reading 2 guessed “?” (key square looks empty (only a small tick); DO / ORE would give O)"
+    "why": "reading 2 guessed “?” (key square looks empty (only a small tick); DO / ORE would give O)",
+    "kind": "guess"
    },
    {
     "value": "clue:A47",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A47^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -526,10 +591,10 @@
    "readings/2.xd": "sha256:6465c5e16a9d66fac4c18a52579a8f7f3e2540e5dea0f9eae985730e4afc0374",
    "readings/2.doubts.tsv": "sha256:21f68ada404abae50aa3ada79f733ea9f1b8f438823b608006599e02ef47e983",
    "compare.json": "sha256:4d618d5c05c044cd54e4f046b064df2d9eab74d7a0d8fd7148315c5f7d17a2d4",
-   "trace.json": "sha256:b7486094d930094fdb2eab685caed23df35b7d543dccc8eee12d2d687796b662",
-   "checks.json": "sha256:c03dbc0155f5491da329a83380e21d41e9543dd9c587351a4663d131ffec6882",
+   "trace.json": "sha256:65ab247e9f1d84fadae8fff4773a8885b93094518aecbd1f047fda86249dca94",
+   "checks.json": "sha256:ca25248b4ec74cd4f7a29eecbc529c21e5c6ce629c4252aef1b5b67af71c4fa9",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

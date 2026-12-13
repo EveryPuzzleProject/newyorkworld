@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:21Z",
+ "made": "2026-12-13T19:44:13Z",
  "inputs": {
   "readings/1.xd": "sha256:a4926330dc3298c38149247139510c22d7e4dcf1389cfee24d37a701bbb9c255",
   "readings/2.xd": "sha256:a7ef364f337877284687e831d5a324d4fbe2caff2398997ef7792b0b41f95257",
   "compare.json": "sha256:82754441791ebd204207e49db802276473169dab65cbffc65f705de11ed6dee0",
   "calls.jsonl": "sha256:15b23874c1802d9aa56db866b2484934c01ba5777db440d0a595d1cded2c235e",
-  "puzzle.json#pages": "sha256:73cd5123fb18bb9c6f9c6ca87ac21f2f0119ab8a2ae1a2e185c32ba6f87080d5"
+  "puzzle.json#pages": "sha256:73cd5123fb18bb9c6f9c6ca87ac21f2f0119ab8a2ae1a2e185c32ba6f87080d5",
+  "trace.json": "sha256:e13347edabeeddba2d581541488316c645dd2ca03918610a94584f250a49ecdd"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “Used in baseball.” at A32, D21; “A note of the musical scale.” at D19, D45"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Used in baseball.” at A32, D21; “A note of the musical scale.” at D19, D45"
   },
   {
    "code": "no-clue-inside-clue",

@@ -102,10 +102,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: figure is three separate crossword sections (UPPER, MIDDLE, LOWER) in one outline, each numbered from 1 with its own clue list; printed pairs repeat across sections; lower section's down words have no printed clues",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:57:26Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 31, loose 18, page only 7; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: figure is three separate crossword sections (UPPER, MIDDLE, LOWER) in one outline, each numbered from 1 with its own clue list; printed pairs repeat across sections; lower section's down words have no printed clues",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:28:06Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 31, loose 18, page only 7; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: figure is three separate crossword sections (UPPER, MIDDLE, LOWER) in one outline, each numbered from 1 with its own clue list; printed pairs repeat across sections; lower section's down words have no printed clues",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -147,6 +185,36 @@
     "class": "other: '2', other: '3'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r11c2",
+    "printed": "O",
+    "meant": "Q",
+    "by": "reading 1",
+    "why": "blurry key letter, tail unclear; QUARTER"
+   },
+   {
+    "value": "cell:r15c2",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 2",
+    "why": "blurred thin letter in key"
+   },
+   {
+    "value": "cell:r1c13",
+    "printed": "P",
+    "meant": "E",
+    "by": "reading 1",
+    "why": "blurry key letter, looks like P or F; TALE fits \"A story.\""
+   },
+   {
+    "value": "cell:r4c5",
+    "printed": "S",
+    "meant": "E",
+    "by": "reading 1",
+    "why": "blurry key letter, could be S; EAT fits \"To devour.\""
    }
   ],
   "marked_wrong": [],
@@ -419,71 +487,88 @@
   "waits_on": [
    {
     "value": "cell:r1c6",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r10c4",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A3",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A3^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A8",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A8^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A9",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A9^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A43",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A43^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D7",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D7^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D36",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D36^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A58^Printed",
-    "why": "reading 2 proposes '21-32' be corrected to '31-32' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '21-32' be corrected to '31-32' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -564,10 +649,10 @@
    "readings/2.xd": "sha256:ad5aa5e933c2fa08126e791df92d2dbea99454581971351b78b2ac6715d60ebc",
    "readings/2.doubts.tsv": "sha256:be0d72f1cbdf23bcf070134303d639db1b08c0d61e1822ed0659c14626678f04",
    "compare.json": "sha256:42262cee7ae4145ce8b85fce216ee8be8194ecd2d82162a4bf652552eefb4283",
-   "trace.json": "sha256:50b44617c61f1eeade5ec339a0856b99880d44808945f54a49b529a3a6ce612d",
-   "checks.json": "sha256:d37a0d7cfe468255ae8f37d543841a1f1c2b77a36d99606c0c9e315aadd27f85",
+   "trace.json": "sha256:853e67ea0d5065c508bf4a4630a61a8e4de1069b6dbf12b2b6e517181e68c15f",
+   "checks.json": "sha256:e2b470005f3d8719ac786f1e41f1cd4b442cbb2b7790c85730fc527c50d79bf5",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

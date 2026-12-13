@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:43Z",
+ "made": "2026-12-13T19:44:13Z",
  "inputs": {
   "readings/1.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
   "readings/2.xd": "sha256:2d6810c21e3d2503c41bda6feaec313b2415e4d9b4c0c3c3bb84b624301c6fda",
   "compare.json": "sha256:e4374b726bda15e37f6ae35667cbec6b0c0a3e330aa3de907cd4a8856e29c12d",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:7566b1c7df94b3717a54de242bcc60c6e01af90f8a8386c6581c4a01d96f898b"
+  "puzzle.json#pages": "sha256:7566b1c7df94b3717a54de242bcc60c6e01af90f8a8386c6581c4a01d96f898b",
+  "trace.json": "sha256:782ed69bd47f0df9c55efca099fe3b89a60199520c629c691fc0c3477099e9e7"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A personal pronoun.” at A34, D12; “Abbreviation for the name of a State.” at A52, D25; “A man's name.” at D19, D34"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A personal pronoun.” at A34, D12; “Abbreviation for the name of a State.” at A52, D25; “A man's name.” at D19, D34"
   },
   {
    "code": "no-clue-inside-clue",

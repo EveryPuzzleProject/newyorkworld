@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:49Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:6c055a903c504957d164e9ebc6452b39d02d698fb1b44d1dd7e7cb91c40fd698",
   "readings/2.xd": "sha256:6c055a903c504957d164e9ebc6452b39d02d698fb1b44d1dd7e7cb91c40fd698",
   "compare.json": "sha256:16fdb8d66f4131cd4bbe9e98165faaa3f1b5dbc0b3526c7938a350020b221cd1",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:9f453b10f9031b12785c147e43d55e790171badbadd81874c772b8f1f8569363"
+  "puzzle.json#pages": "sha256:9f453b10f9031b12785c147e43d55e790171badbadd81874c772b8f1f8569363",
+  "trace.json": "sha256:131717790d235a12997b0dba6be8ca7bfa7eab66ecc5484fd9788a451ed97959"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A point of the compass.” at A29, D35; “A girl's name.” at D9, D39"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A point of the compass.” at A29, D35; “A girl's name.” at D9, D39"
   },
   {
    "code": "no-clue-inside-clue",

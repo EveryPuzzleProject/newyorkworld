@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T08:43:35Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:32:15Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:9bff791fdadfb743dd00f1f820cfdf79ea9e57be4e6d795b3acfc0aa3db3e10b",
   "readings/2.xd": "sha256:745a5ebfc6a3d774124b50eea53c7d568cbc0eab36b0e6bb643efb49e675d5db",
-  "puzzle.json#pages": "sha256:6a2e4549267496b1b2ab04d6f714790fcbfccc0356138c15b3ad8135c6511d0a"
+  "puzzle.json#pages": "sha256:6a2e4549267496b1b2ab04d6f714790fcbfccc0356138c15b3ad8135c6511d0a",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "minneapolis-journal-1917-01-28/0": "ocr record ocr/4 cfc75e228600"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 2.82,
+ "seconds": 9.33,
  "values": {
   "clue:A1": {
    "status": "doubtful",
@@ -6451,7 +6452,14 @@
      2558,
      999
     ]
-   }
+   },
+   "area": [
+    1870,
+    274,
+    2558,
+    999
+   ],
+   "area_from": "the bounds of its squares' boxes"
   },
   "solution": {
    "tightness": "page",
@@ -6459,7 +6467,28 @@
     "scan": "minneapolis-journal-1917-02-04",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 4f24f4f5d59a)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 4f24f4f5d59a); the best place the fit found gets 42 of 289 squares wrong, more than the finder's limit of 36: not the key",
+   "fit": {
+    "found": true,
+    "mismatches": 42,
+    "near_limit": 36,
+    "box": [
+     679,
+     3370,
+     1012,
+     3703
+    ],
+    "pitch": 19.6,
+    "lettered": 0.886,
+    "record": "sha256:4d78d305339b9a7f1c5826595dd5ad1882b6fda169874d8f635bc13910000018",
+    "version": "keyfit/2",
+    "squares": 289,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "why": "the best place the fit found gets 42 of 289 squares wrong, more than the finder's limit of 36: not the key"
+   }
   }
  }
 }

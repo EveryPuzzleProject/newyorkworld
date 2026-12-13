@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:13Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:88e4c98c198ef8d14e7ebccfb0fe96ef7cccb7eb88b2a827b9fdc9643ed00ce8",
   "readings/2.xd": "sha256:f896fac52c8cd35d9f391e2612892b7c0781104624e5380a52b73fc13074f18f",
   "compare.json": "sha256:2a2129e0839bcbcc034bcdff6747dbdcd138f13e15467eb5c556cb8063dad53c",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:7069968795e1918aaffa12a14b01f1f1b2f1dd369c06cedd788f74fbc44613ce"
+  "puzzle.json#pages": "sha256:7069968795e1918aaffa12a14b01f1f1b2f1dd369c06cedd788f74fbc44613ce",
+  "trace.json": "sha256:f1e7cedab5f4a8b2b521d11f5d75756c8de20829ab8ed360a28dcbdfb5589123"
  },
  "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": false,
-   "says": "text twice: “A note of the musical scale.”"
+   "says": "text twice: “A note of the musical scale.” (not every reading has it in the same slots)"
   },
   {
    "code": "no-clue-inside-clue",

@@ -101,10 +101,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: figure is three sections (Upper, Middle, Lower), each numbered from 1 and clued in its own list; printed numbers repeat across sections, so the ^Printed pairs are only unique within a section",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:08:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 32, loose 28, page only 2; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:10:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is three sections (Upper, Middle, Lower), each numbered from 1 and clued in its own list; printed numbers repeat across sections, so the ^Printed pairs are only unique within a section",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:43:05Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 32, loose 28, page only 2; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is three sections (Upper, Middle, Lower), each numbered from 1 and clued in its own list; printed numbers repeat across sections, so the ^Printed pairs are only unique within a section",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -132,6 +170,15 @@
     "class": "the printed word is a real spelling",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r1c21",
+    "printed": "S",
+    "meant": "B",
+    "by": "reading 1",
+    "why": "letter blotted in key; B fits BEAMING"
    }
   ],
   "marked_wrong": [],
@@ -221,23 +268,28 @@
   "waits_on": [
    {
     "value": "clue:A34",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A34^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D22",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D22^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A15",
-    "why": "reading 1 proposes 'devoir.' be corrected to 'devour.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'devoir.' be corrected to 'devour.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -318,10 +370,10 @@
    "readings/2.xd": "sha256:9fb17590117d10144453eb91ab3b730cf1d8b687007c002ae6820f9c9b5092c7",
    "readings/2.doubts.tsv": "sha256:b09678d59d823954e17313cdba090edae01a3744a26d231b0cb35b462bdc48fa",
    "compare.json": "sha256:7c7428f4008de4bf375a9981508fd4627cf6f5014b74a739ed42d4436c655eb6",
-   "trace.json": "sha256:440de7d7f543a34d84c4035e795e426d087d0992c0e30c28ef7ae6cd26e01a77",
-   "checks.json": "sha256:85fadcb35b5dce1dd81e4a5f1a8300955bfed114512ae342a5cea7ba7ccd7435",
+   "trace.json": "sha256:1fc4522680ed55a38b9d37640775beac7f8e8810ccae818f0445a7e07829e6ce",
+   "checks.json": "sha256:a22be528c4b0b045db6f3e772f32a8d09ff83e1a8ad8e99996ce0712b45dd56a",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

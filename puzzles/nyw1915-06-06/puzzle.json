@@ -139,10 +139,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 7 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:53:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 181, loose 54, page only 15; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:12:53Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 181, loose 54, page only 15; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:45Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:23:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 181, loose 54, page only 15; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -197,6 +254,15 @@
     "class": "other: '2', other: '8'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r12c13",
+    "printed": "G",
+    "meant": "C",
+    "by": "reading 1",
+    "why": "key letter has a speck/bar inside, could be read as G; clue 3-4 'A house pet' (CAT)"
    }
   ],
   "marked_wrong": [],
@@ -569,139 +635,173 @@
   "waits_on": [
    {
     "value": "cell:r5c5",
-    "why": "the readings differ (the solution square's box is page)"
+    "why": "the readings differ (the solution square's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D91",
-    "why": "the readings differ (the adjudicator could not tell)"
+    "why": "the readings differ (the adjudicator could not tell)",
+    "kind": "differ"
    },
    {
     "value": "clue:A26",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A26^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A76",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A76^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A151",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A151^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A165",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A165^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D56",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D56^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D67",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D67^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D69",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D69^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D81",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D81^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D82",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D82^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D142",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D142^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D144",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D144^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D159",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D159^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D172",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D172^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D193",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D193^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A109^Printed",
-    "why": "reading 2 proposes '116' be corrected to '115-116' (a hyphen, other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '116' be corrected to '115-116' (a hyphen, other: '1', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A18^Printed",
-    "why": "reading 1 proposes '71-78' be corrected to '71-72' (other: '2', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '71-78' be corrected to '71-72' (other: '2', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -922,10 +1022,10 @@
    "readings/2.xd": "sha256:4ba3b9e95d0fdaab6ee4df828964dfe95fa376c8d67fb70863b340c27d909060",
    "readings/2.doubts.tsv": "sha256:8c062d3d97ad6bbe96f8527656714f712fb751e09d2f3cb3cfb4276234f84770",
    "compare.json": "sha256:6b0a125c4e6f86681cfcf1efd43523ff8fd657ceb59a4c87878e2dd980dc5bfd",
-   "trace.json": "sha256:82a9a9af06298f6bb8e5f5dd6f3104ec9b5bb2adfc450493ca00fb00a2d9f79c",
-   "checks.json": "sha256:f1dabb9e5a8d58a1ac3724e6755917edd3b5a1df61c4ef071d784ac54654b672",
+   "trace.json": "sha256:ef35e1a715762851ef4fdb521721d4ba66fcb4f6f081357362622fd7db3d0d9d",
+   "checks.json": "sha256:8b4268aa0c1a02a6cad8c54a05204e3acd72571115cab2cf3f12e387bf29227d",
    "calls.jsonl": "sha256:155a332c9e863f0e8046b644affb5bb5e7dfad2bcfac8d9b64d96715b3e367ca",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

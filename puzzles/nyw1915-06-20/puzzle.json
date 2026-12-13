@@ -140,10 +140,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 14 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:53:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 97, loose 14, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 14 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:23:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 97, loose 14, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 14 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -335,6 +373,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:D12^Printed"
@@ -824,63 +863,78 @@
   "waits_on": [
    {
     "value": "clue:D12^Printed",
-    "why": "the readings differ (the adjudicator could not tell)"
+    "why": "the readings differ (the adjudicator could not tell)",
+    "kind": "differ"
    },
    {
     "value": "clue:A5^Printed",
-    "why": "reading 2 guessed “67-62” (misprint? word runs 67-68; last digit smudged, looks like 2)"
+    "why": "reading 2 guessed “67-62” (misprint? word runs 67-68; last digit smudged, looks like 2)",
+    "kind": "guess"
    },
    {
     "value": "clue:D82",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D82^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A18^Printed",
-    "why": "reading 1 proposes '6-6' be corrected to '5-6' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '6-6' be corrected to '5-6' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A47^Printed",
-    "why": "reading 2 proposes '86-57' be corrected to '86-87' (other: '5', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '86-57' be corrected to '86-87' (other: '5', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A5^Printed",
-    "why": "reading 2 proposes '67-62' be corrected to '67-68' (other: '2', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '67-62' be corrected to '67-68' (other: '2', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A66^Printed",
-    "why": "reading 1 proposes '112-112' be corrected to '112-113' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '112-112' be corrected to '112-113' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A67^Printed",
-    "why": "reading 1 proposes '31-22' be corrected to '31-32' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '31-22' be corrected to '31-32' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A86^Printed",
-    "why": "reading 1 proposes '61-52' be corrected to '51-52' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '61-52' be corrected to '51-52' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A89^Printed",
-    "why": "reading 1 proposes '122-124' be corrected to '123-124' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '122-124' be corrected to '123-124' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "reading 1 proposes '66-60' be corrected to '56-60' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '66-60' be corrected to '56-60' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D36^Printed",
-    "why": "reading 1 proposes '14-123' be corrected to '14-133' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '14-123' be corrected to '14-133' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D54",
-    "why": "reading 1 proposes 'fighting.' be corrected to 'fishing.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'fighting.' be corrected to 'fishing.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D9^Printed",
-    "why": "reading 1 proposes '65-66' be corrected to '55-66' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '65-66' be corrected to '55-66' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -982,10 +1036,10 @@
    "readings/2.xd": "sha256:511c2c32e3690316d3e441318bf112d640bf5507b50eb294347344469722759e",
    "readings/2.doubts.tsv": "sha256:74bcd06dfd984cc8774c965dc59f2388f1ea59110e27d155fb91fcd554123635",
    "compare.json": "sha256:572624f6570daa5a86c8ee73d07e8be9fd3ad5b1542abbbeaac444e61cc0f325",
-   "trace.json": "sha256:58dc869ce096640af8dbe592a80c1675aadc7d09ee4466c39dfe3c14f8ee7bfb",
-   "checks.json": "sha256:7aa65d5b655f096d976d432ca73e439ea05ceef4063e269baa9f1d42b5a7734c",
+   "trace.json": "sha256:1251c2b397e8ba142d4e21cc8cb5159d3e865414a8230d113ac5dc85b233c86e",
+   "checks.json": "sha256:fb5ea9c015184125f5a8886dd946872160c298c5be347f64bdfa705902686fba",
    "calls.jsonl": "sha256:f8da4da97bfb20030c04d617d2b7aa46b8e8e764d7a058dc82358368b2e8da2b",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

@@ -101,10 +101,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: down word MANIPLE (col 8, rows 5-11) has printed end numbers 13-36 but no clue of its own; the 13-36 clue fits RATIO",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:56:04Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 21, loose 9, page only 4; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: down word MANIPLE (col 8, rows 5-11) has printed end numbers 13-36 but no clue of its own; the 13-36 clue fits RATIO",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:26:27Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 21, loose 9, page only 4; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: down word MANIPLE (col 8, rows 5-11) has printed end numbers 13-36 but no clue of its own; the 13-36 clue fits RATIO",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -118,7 +156,6 @@
    "clue:D11: reading 1 guessed “The relation between two numbers.” (misprint? label 13-36 names the MANIPLE column but the text fits RATIO; no clue printed for 3-14)",
    "check labels-match: 33 clues for 34 slots; no clue for D3",
    "check labels-match^Printed: ^Printed 33 clues for 34 slots; no ^Printed clue for D3",
-   "check no-text-twice: text twice: “A girl's name.”",
    "no box on the page for 8 clue(s): D1, D1^Printed, D4, D4^Printed, D9, D9^Printed, D11, D11^Printed",
    "clue:D11: reading 1 proposes 'The relation between two numbers.' be corrected to 'clue belongs to D3 RATIO (squares 3-14), MANIPLE unclued' (a comma, a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
@@ -148,6 +185,15 @@
     "class": "a comma, a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '3', other: '4'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r12c1",
+    "printed": "F",
+    "meant": "E",
+    "by": "reading 2",
+    "why": "key letter's bottom bar faint, looks like F; UNORGANIZED"
    }
   ],
   "marked_wrong": [],
@@ -372,59 +418,73 @@
   "waits_on": [
    {
     "value": "clue:D11",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D11^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D3",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D11",
-    "why": "reading 1 guessed “The relation between two numbers.” (misprint? label 13-36 names the MANIPLE column but the text fits RATIO; no clue printed for 3-14)"
+    "why": "reading 1 guessed “The relation between two numbers.” (misprint? label 13-36 names the MANIPLE column but the text fits RATIO; no clue printed for 3-14)",
+    "kind": "guess"
    },
    {
     "value": "clue:D1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D9",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D9^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D11",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D11^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D11",
-    "why": "reading 1 proposes 'The relation between two numbers.' be corrected to 'clue belongs to D3 RATIO (squares 3-14), MANIPLE unclued' (a comma, a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'The relation between two numbers.' be corrected to 'clue belongs to D3 RATIO (squares 3-14), MANIPLE unclued' (a comma, a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '3', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -473,10 +533,10 @@
    "readings/2.xd": "sha256:512e6152cb58d707775bf9bf6db7322a5472f0b53dc3c201f461df55c9dd8849",
    "readings/2.doubts.tsv": "sha256:236ef70be2dd2e2674952913004a1afa7d8d6778134b2a2c602b60861be055b6",
    "compare.json": "sha256:826c42902db21abdcc3331ca1c5876ab689037ec0e8ab76ee9ff3915d95981ac",
-   "trace.json": "sha256:7000d77b5d4f27d2615f510b6d1e719bde6c7fb40b659e2fba8a4200d2528f70",
-   "checks.json": "sha256:e8b2a57acac33f4dbd35df36989eed7b60dbb468e946dfec6cc8622e26017835",
+   "trace.json": "sha256:e720990f31349fe8bd26c64415597f53853f894fe9f9c2d3b6d49306ddd04810",
+   "checks.json": "sha256:be1e6c41612cec70866d0e082e78a1c167af13b965337a4aa0a509809c87b23d",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

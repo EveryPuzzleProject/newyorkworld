@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T08:45:47Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:42:56Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
   "readings/2.xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
-  "puzzle.json#pages": "sha256:53c364975211c95fe1f49079287b888bc6c430d1eb4c94db87d7cf5ecdab32cd"
+  "puzzle.json#pages": "sha256:53c364975211c95fe1f49079287b888bc6c430d1eb4c94db87d7cf5ecdab32cd",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "boston-globe-1917-10-14/0": "ocr record ocr/4 71697aa4cf7a"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 7.19,
+ "seconds": 14.28,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -5690,7 +5691,28 @@
     "scan": "boston-globe-1917-10-28",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (layout stage layout/10 697c4c180866)"
+   "why": "no grid recorded on the page (layout stage layout/10 697c4c180866); the best place the fit found gets 44 of 324 squares wrong, more than the finder's limit of 40: not the key",
+   "fit": {
+    "found": true,
+    "mismatches": 44,
+    "near_limit": 40,
+    "box": [
+     1479,
+     1966,
+     1824,
+     2311
+    ],
+    "pitch": 19.1,
+    "lettered": 0.493,
+    "record": "sha256:b3a40830d1e975663c24c21c64b87d218167d715a1814021630d77aa79255844",
+    "version": "keyfit/2",
+    "squares": 324,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "why": "the best place the fit found gets 44 of 324 squares wrong, more than the finder's limit of 40: not the key"
+   }
   }
  }
 }

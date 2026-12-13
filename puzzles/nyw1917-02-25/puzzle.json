@@ -141,10 +141,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 8 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:02:52Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 27, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:14:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 27, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:48Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:32:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 27, page only 1; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -208,6 +265,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:A55",
@@ -358,39 +416,48 @@
   "waits_on": [
    {
     "value": "clue:A55",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A68",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D24^Printed",
-    "why": "reading 1 guessed “87-55” (3/8 blurred in tiny type; OAT runs between 37 and 55 (misprint? if 87))"
+    "why": "reading 1 guessed “87-55” (3/8 blurred in tiny type; OAT runs between 37 and 55 (misprint? if 87))",
+    "kind": "guess"
    },
    {
     "value": "clue:A55",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A55^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A26^Printed",
-    "why": "reading 2 proposes '40-43' be corrected to '40-42' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '40-43' be corrected to '40-42' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "reading 1 proposes '15-89' be corrected to '15-39' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '15-89' be corrected to '15-39' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D40^Printed",
-    "why": "reading 1 proposes '57-85' be corrected to '67-85' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '57-85' be corrected to '67-85' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D49^Printed",
-    "why": "reading 1 proposes '92-92' be corrected to '82-92' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '92-92' be corrected to '82-92' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -478,10 +545,10 @@
    "readings/2.xd": "sha256:ec02a50b5b6f41e75b430f81de9dfa0a7186b5d3de9499e1f611497475dcc764",
    "readings/2.doubts.tsv": "sha256:5ace3e219dd120da02b5cb9d82bb9346f3022822bbe3e493df8477027f7058cc",
    "compare.json": "sha256:3480cbb5c17eb1d3c1506303b31c7a5dce79bc6a45191b3d182f4e49a8e6e274",
-   "trace.json": "sha256:70f5ab57ee4cc351d58c330d153a74ea8d3638981489d6a7726bf7795b7b28ba",
-   "checks.json": "sha256:9e63c48160a811f2409ef7571acb5402472ae6091fec45489c16c87dd97b13e0",
+   "trace.json": "sha256:3ec1829324005947cc89a4cf72e4f1aab3bee3da04759c1347c7589784fef16f",
+   "checks.json": "sha256:60d03c9a261304822b7fa19086e9b0706d00a6d6facac0edc795486718b2f2f7",
    "calls.jsonl": "sha256:a9c521c3a201e29c3636807bc3ce01033146181f457c80248062658f0014c0e6",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

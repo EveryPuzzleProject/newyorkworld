@@ -142,10 +142,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:06:17Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 66, loose 5, page only 3; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:17:17Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 66, loose 5, page only 3; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:49Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:37:20Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 66, loose 5, page only 3; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -175,6 +232,15 @@
    }
   ],
   "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r13c11",
+    "printed": "P",
+    "meant": "E",
+    "by": "reading 1",
+    "why": "key letter worn, lower bar faint; LEER fits clue"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -282,27 +348,33 @@
   "waits_on": [
    {
     "value": "clue:D50",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D50^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D57",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D57^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -385,10 +457,10 @@
    "readings/2.xd": "sha256:a7ef364f337877284687e831d5a324d4fbe2caff2398997ef7792b0b41f95257",
    "readings/2.doubts.tsv": "sha256:30b556124fdfd496fe5d86afda79214938fae9c6cdbfb44c4ea67f1dfd11cc86",
    "compare.json": "sha256:82754441791ebd204207e49db802276473169dab65cbffc65f705de11ed6dee0",
-   "trace.json": "sha256:dc1ad196f98992f4c410a408c657958fb13dc11d291b8f105295c55d8423d81b",
-   "checks.json": "sha256:1069509898a96951acd29403154e423d3d8c70287fad1bdba890981aaeccf8fc",
+   "trace.json": "sha256:e13347edabeeddba2d581541488316c645dd2ca03918610a94584f250a49ecdd",
+   "checks.json": "sha256:67c091ede3f2ff32d5cadab5aed8fae77fe0b0e7491946719a8a23d8726e3932",
    "calls.jsonl": "sha256:15b23874c1802d9aa56db866b2484934c01ba5777db440d0a595d1cded2c235e",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

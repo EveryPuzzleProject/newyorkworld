@@ -139,10 +139,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 11 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:54:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 44, loose 25, page only 11; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 11 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:24:30Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 44, loose 25, page only 11; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 11 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -233,6 +271,22 @@
     "class": "other: '0', other: '9'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r6c14",
+    "printed": "D",
+    "meant": "P",
+    "by": "reading 2",
+    "why": "last letter of SAP in the key blotted by an ink mark; P fits \"Fluid found in plants.\""
+   },
+   {
+    "value": "cell:r6c4",
+    "printed": "E",
+    "meant": "F",
+    "by": "reading 1",
+    "why": "key letter faint, reads E or F; FAR (Remote) and FUN (You read it every Sunday) need F"
    }
   ],
   "marked_wrong": [],
@@ -437,131 +491,163 @@
   "waits_on": [
    {
     "value": "header:Byline",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A16",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D51^Printed",
-    "why": "the readings differ (the adjudicator could not tell)"
+    "why": "the readings differ (the adjudicator could not tell)",
+    "kind": "differ"
    },
    {
     "value": "clue:D60",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D58",
-    "why": "reading 1 guessed “Possessive case singular of \"I.\"” (quote marks and period garbled in print; looks like \",II)"
+    "why": "reading 1 guessed “Possessive case singular of \"I.\"” (quote marks and period garbled in print; looks like \",II)",
+    "kind": "guess"
    },
    {
     "value": "clue:D58",
-    "why": "reading 2 guessed “Possessive case singular of \"I.\"” (end of clue badly printed: marks look like quote, period, then a heavy I or II)"
+    "why": "reading 2 guessed “Possessive case singular of \"I.\"” (end of clue badly printed: marks look like quote, period, then a heavy I or II)",
+    "kind": "guess"
    },
    {
     "value": "clue:A19",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A19^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A21",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A21^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A26",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A26^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A27",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A27^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A28",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A28^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A29",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A29^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A62",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A62^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D57",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D57^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56",
-    "why": "reading 1 proposes 'girs,' be corrected to 'girls.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'girs,' be corrected to 'girls.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D23",
-    "why": "reading 2 proposes 'is.\"' be corrected to '\"is.\"' (other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'is.\"' be corrected to '\"is.\"' (other: '\"'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D38^Printed",
-    "why": "reading 1 proposes '50-52' be corrected to '50-57' (other: '2', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '50-52' be corrected to '50-57' (other: '2', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D51^Printed",
-    "why": "reading 1 proposes '60-78' be corrected to '69-78' (other: '0', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '60-78' be corrected to '69-78' (other: '0', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -635,10 +721,10 @@
    "readings/2.xd": "sha256:8f06d3cd6fe23bddd361ad87292ee4e0661a2f83ba28822bcec7daad1baf3667",
    "readings/2.doubts.tsv": "sha256:23da4cdecff5f881c4693245601e5b5c44c548b8d95991f894e34ee2e59a5897",
    "compare.json": "sha256:8306d7abd11fd2b4314b2ac3fbaade72c07e9fcfee2331a70432916d2b565865",
-   "trace.json": "sha256:2fe5b00b401c4fdbc4b3121cffb1a7a5e122a52787a36eeba26fd32d9129e328",
-   "checks.json": "sha256:70427f7ff2e198e44f4a0dcbd27bb486eeb1ab02032c2a6e523d694d550b35be",
+   "trace.json": "sha256:e8e69e33546ff185ca40142de575f84de952b2235522804191bac7b03b4807e7",
+   "checks.json": "sha256:a79240f4c339c4ae4a3c2eb6ffd283c48f807e9dffa96d96123068c929b56492",
    "calls.jsonl": "sha256:8d570b9715db89d752b44a8bcb7f5731ade53345b77c70c8d4331e95fbc2afe9",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:02Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:c55d3eb7564806f9e0d93a5d90fd408831d50a06ce7a04b380d76dda7981775e",
   "readings/2.xd": "sha256:00c740288e27cb878fd7af1d464c2021320923cc9c0a862504443a5d59cd3bae",
   "compare.json": "sha256:3a4903830310ce11c3d62260b0dfa44741eae055ecfbe225c45e7f7ec32536a6",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:f78e609eca5cc70c0f8f1ce34caff51fd819fb31dce1e6f59379f0f5ad300717"
+  "puzzle.json#pages": "sha256:f78e609eca5cc70c0f8f1ce34caff51fd819fb31dce1e6f59379f0f5ad300717",
+  "trace.json": "sha256:453c1fbebdf5f9c9e062427c643a8aebbdba2523cdd3def0dc0beb3ee5d28fc1"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
- "passed": 6,
- "failed": 3,
+ "passed": 5,
+ "failed": 4,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A note of the musical scale.” at A35, D63; “Abbreviation for a point of the compass.” at A39, D13"
+   "ok": false,
+   "says": "text twice: “Abbreviation for a point of the compass.” (D13 has no box on the page)"
   },
   {
    "code": "no-clue-inside-clue",

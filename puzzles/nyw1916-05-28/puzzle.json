@@ -101,10 +101,67 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: figure is four separate 7x7 blocks with a gap of about one square between them; written with an all-_ row 8 and column 8 between blocks; grid printed upside down on the page; reading 2: figure is four separate blocks (pinwheel) with one empty row and column between them; written as one 15x15 with row 8 and column 8 as _",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:56:59Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 57, loose 12, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is four separate 7x7 blocks with a gap of about one square between them; written with an all-_ row 8 and column 8 between blocks; grid printed upside down on the page; reading 2: figure is four separate blocks (pinwheel) with one empty row and column between them; written as one 15x15 with row 8 and column 8 as _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:11:32Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 57, loose 12, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is four separate 7x7 blocks with a gap of about one square between them; written with an all-_ row 8 and column 8 between blocks; grid printed upside down on the page; reading 2: figure is four separate blocks (pinwheel) with one empty row and column between them; written as one 15x15 with row 8 and column 8 as _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:27:35Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 57, loose 12, page only 3; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: figure is four separate 7x7 blocks with a gap of about one square between them; written with an all-_ row 8 and column 8 between blocks; grid printed upside down on the page; reading 2: figure is four separate blocks (pinwheel) with one empty row and column between them; written as one 15x15 with row 8 and column 8 as _",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -113,7 +170,6 @@
   "waits": [
    "clue:A13: the readings differ (not adjudicated)",
    "clue:A33: the readings differ (not adjudicated)",
-   "check no-text-twice: text twice: “A note of the musical scale.”",
    "no box on the page for 6 clue(s): D1, D1^Printed, D20, D20^Printed, D42, D42^Printed",
    "clue:D23^Printed: reading 1 proposes '17-21' be corrected to '17-24' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
@@ -137,6 +193,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:A13",
@@ -317,39 +374,48 @@
   "waits_on": [
    {
     "value": "clue:A13",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A33",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D42",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D42^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D23^Printed",
-    "why": "reading 1 proposes '17-21' be corrected to '17-24' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '17-21' be corrected to '17-24' (other: '1', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -431,10 +497,10 @@
    "readings/2.xd": "sha256:fb25a079aebebf50c99c12eeb1e06573129530fbaf4404275d6958f3447e08e4",
    "readings/2.doubts.tsv": "sha256:f50aba48cf6edc77b9ea2b35365d7edad8c14cec9aefcdc933ce2d2612a59562",
    "compare.json": "sha256:947ab8a4c79bafb86f2c3ea49042cccb4e83717958046970e3282a31bbfa1945",
-   "trace.json": "sha256:faae821d1d33e8689a3deb5ff312d4810f3ee5c94043ede1d69cba062eb6b9d5",
-   "checks.json": "sha256:fa4aa3f0f4aad2f7d320297f030dd3c6a3ec77df1b267f8b0b53aedc41ed5fee",
+   "trace.json": "sha256:9d47cb8e1b4e71871ea2342f7b12ad7b53dfa4fa7532d36159ecb3b2cdc37a50",
+   "checks.json": "sha256:96443cdfd5d2454e6ec125ab54744c3112911effeddcdb1b24430b479932326a",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

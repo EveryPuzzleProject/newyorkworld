@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T08:46:15Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:43:59Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
   "readings/2.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
-  "puzzle.json#pages": "sha256:d26d618e313e1a413375284ccddb1dbc1d35289504569ddc0d17dec11ab2afb4"
+  "puzzle.json#pages": "sha256:d26d618e313e1a413375284ccddb1dbc1d35289504569ddc0d17dec11ab2afb4",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "boston-globe-1917-12-09/0": "ocr record ocr/4 7cb76aec9a87"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 5.09,
+ "seconds": 11.29,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -6512,7 +6513,28 @@
     "scan": "boston-globe-1917-12-16",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 030594ebfb72)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 030594ebfb72); the best place the fit found gets 67 of 400 squares wrong, more than the finder's limit of 50: not the key",
+   "fit": {
+    "found": true,
+    "mismatches": 67,
+    "near_limit": 50,
+    "box": [
+     2612,
+     2987,
+     2948,
+     3323
+    ],
+    "pitch": 16.8,
+    "lettered": 0.588,
+    "record": "sha256:4ce3a7be093a3946f61870bcde220ca6a2f7cb5df97320a94307d39520cdf010",
+    "version": "keyfit/2",
+    "squares": 400,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "why": "the best place the fit found gets 67 of 400 squares wrong, more than the finder's limit of 50: not the key"
+   }
   }
  }
 }

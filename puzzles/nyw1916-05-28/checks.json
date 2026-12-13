@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T06:57:31Z",
+ "made": "2026-12-13T19:44:11Z",
  "inputs": {
   "readings/1.xd": "sha256:c4086c67b3c92144d68295f8eb881561d5057b12ba3da1505e8a89fce6501ca1",
   "readings/2.xd": "sha256:fb25a079aebebf50c99c12eeb1e06573129530fbaf4404275d6958f3447e08e4",
   "compare.json": "sha256:947ab8a4c79bafb86f2c3ea49042cccb4e83717958046970e3282a31bbfa1945",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:aeb64dcff5abf9b4fb9ae0874c8b6ff9437ee09225243cd4edfb1adfa0b68169"
+  "puzzle.json#pages": "sha256:aeb64dcff5abf9b4fb9ae0874c8b6ff9437ee09225243cd4edfb1adfa0b68169",
+  "trace.json": "sha256:9d47cb8e1b4e71871ea2342f7b12ad7b53dfa4fa7532d36159ecb3b2cdc37a50"
  },
  "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “A note of the musical scale.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A note of the musical scale.” at A28, D6; “A form of the verb \"to be.\"” at A53, D26"
   },
   {
    "code": "no-clue-inside-clue",

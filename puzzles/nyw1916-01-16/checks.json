@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T06:56:55Z",
+ "made": "2026-12-13T19:44:10Z",
  "inputs": {
   "readings/1.xd": "sha256:6cf5574eec14a16a292ad0fe2995bfc8f6a4dbac0f4d5fdf2a781b3b17247e89",
   "readings/2.xd": "sha256:984a6b268080f5630634a83d25c8bcda20f22018c1f81b95bb1804a077adadbd",
   "compare.json": "sha256:8da7e70ab219a62ecc93f6856a6977c051be796844e083e4c826fbdd2f45c291",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:1c13159a2313784f86595e91c5b88ebc484189fc25360ffea274e35b3bd3e703"
+  "puzzle.json#pages": "sha256:1c13159a2313784f86595e91c5b88ebc484189fc25360ffea274e35b3bd3e703",
+  "trace.json": "sha256:5746e4d7ee1f144471bd0aaec957d9fa77fe59dba1b773e01fc8d81c862b20da"
  },
  "of": "the merge of readings 1 and 2 with the calls (9 differences unsettled: reading 1's value stands in)",
  "passed": 7,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": false,
-   "says": "text twice: “A preposition.”"
+   "says": "text twice: “A preposition.” (D60 has no box on the page)"
   },
   {
    "code": "no-clue-inside-clue",

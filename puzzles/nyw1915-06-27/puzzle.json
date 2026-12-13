@@ -102,10 +102,86 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: Printed words share end squares and the cross's centre has no black squares: full 14-letter rows 6-9 and columns 6-9 are not words, and words like EVADER start mid-run; numbering here counts only the first squares of the printed words; reading 2: rows 6-9 of the arms are full 14-square rows split into three overlapping printed words (e.g. 21-25, 25-26, 26-30); center columns are full 14-square runs split into printed words with the centre 4x4 unclued downwards; standard numbering cannot give the printed words, so clue numbers here count every square that starts a printed word",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:53:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 16, loose 19, page only 5; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: Printed words share end squares and the cross's centre has no black squares: full 14-letter rows 6-9 and columns 6-9 are not words, and words like EVADER start mid-run; numbering here counts only the first squares of the printed words; reading 2: rows 6-9 of the arms are full 14-square rows split into three overlapping printed words (e.g. 21-25, 25-26, 26-30); center columns are full 14-square runs split into printed words with the centre 4x4 unclued downwards; standard numbering cannot give the printed words, so clue numbers here count every square that starts a printed word",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:11:11Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 16, loose 19, page only 5; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:40Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: Printed words share end squares and the cross's centre has no black squares: full 14-letter rows 6-9 and columns 6-9 are not words, and words like EVADER start mid-run; numbering here counts only the first squares of the printed words; reading 2: rows 6-9 of the arms are full 14-square rows split into three overlapping printed words (e.g. 21-25, 25-26, 26-30); center columns are full 14-square runs split into printed words with the centre 4x4 unclued downwards; standard numbering cannot give the printed words, so clue numbers here count every square that starts a printed word",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:12:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 16, loose 19, page only 5; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: Printed words share end squares and the cross's centre has no black squares: full 14-letter rows 6-9 and columns 6-9 are not words, and words like EVADER start mid-run; numbering here counts only the first squares of the printed words; reading 2: rows 6-9 of the arms are full 14-square rows split into three overlapping printed words (e.g. 21-25, 25-26, 26-30); center columns are full 14-square runs split into printed words with the centre 4x4 unclued downwards; standard numbering cannot give the printed words, so clue numbers here count every square that starts a printed word",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:23:30Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 16, loose 19, page only 5; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: Printed words share end squares and the cross's centre has no black squares: full 14-letter rows 6-9 and columns 6-9 are not words, and words like EVADER start mid-run; numbering here counts only the first squares of the printed words; reading 2: rows 6-9 of the arms are full 14-square rows split into three overlapping printed words (e.g. 21-25, 25-26, 26-30); center columns are full 14-square runs split into printed words with the centre 4x4 unclued downwards; standard numbering cannot give the printed words, so clue numbers here count every square that starts a printed word",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -158,6 +234,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -285,51 +362,63 @@
   "waits_on": [
    {
     "value": "clue:A1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D29",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D29^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D30",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D30^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D31",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D31^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D14^Printed",
-    "why": "reading 1 proposes '25-56' be corrected to '26-56' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '25-56' be corrected to '26-56' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D15^Printed",
-    "why": "reading 1 proposes '25-57' be corrected to '27-57' (other: '5', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '25-57' be corrected to '27-57' (other: '5', other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -367,10 +456,10 @@
    "readings/2.xd": "sha256:7484a245f6e356768069399be909c434e68e68e68ff0f216106b999b50898b39",
    "readings/2.doubts.tsv": "sha256:d4c5e56a79753e7a4d41453e3815ee9c73f3561d8c139a023e6f7a731cc8ecea",
    "compare.json": "sha256:c1d8ea503e094252003da7065d0f8bc340e58886e6fa1abc62144e394d5ec3b8",
-   "trace.json": "sha256:e72f7a4d43bcaff225fdc8208d84f033295d63223979c66900844dbaadfdb480",
-   "checks.json": "sha256:ca6da956ff47a4664088f13aca508819db7b01277782655c5b0de0629cbb89d1",
+   "trace.json": "sha256:c7c3b81aee3ab9cddcac12b65c9e72a98fc36d9f1ce7e73d391a7417baa07eb6",
+   "checks.json": "sha256:36f436fdd8ff21f4cff9fd488299a36cfefc8819ca3cc71c0600de0367f63205",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

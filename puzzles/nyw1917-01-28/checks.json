@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:38Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:9bff791fdadfb743dd00f1f820cfdf79ea9e57be4e6d795b3acfc0aa3db3e10b",
   "readings/2.xd": "sha256:745a5ebfc6a3d774124b50eea53c7d568cbc0eab36b0e6bb643efb49e675d5db",
   "compare.json": "sha256:a7e78096a02a4f8dc24b37145fc0608a92cbb4bcf8abf967439a940203cb3edb",
   "calls.jsonl": "sha256:786ae4189cc02612206b5b3ee96353690c9e362a62f69172c408bd8dbb364156",
-  "puzzle.json#pages": "sha256:6a2e4549267496b1b2ab04d6f714790fcbfccc0356138c15b3ad8135c6511d0a"
+  "puzzle.json#pages": "sha256:6a2e4549267496b1b2ab04d6f714790fcbfccc0356138c15b3ad8135c6511d0a",
+  "trace.json": "sha256:fb33b4eb63cfc97716f1fbffa00b8f44d3e24a65a727117c960e9d30b2a8a319"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
- "passed": 8,
- "failed": 1,
+ "passed": 7,
+ "failed": 2,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A conjunction.” at A17, A37, A50; “A girl's name.” at A30, D12; “A note of the musical scale.” at A58, D25; “The indefinite article.” at D8, D9"
+   "ok": false,
+   "says": "text twice: “A girl's name.” (D12 has no box on the page)"
   },
   {
    "code": "no-clue-inside-clue",

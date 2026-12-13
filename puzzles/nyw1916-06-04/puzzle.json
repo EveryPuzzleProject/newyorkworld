@@ -102,10 +102,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:57:07Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 27, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:27:44Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 27, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -113,8 +151,7 @@
   ],
   "waits": [
    "clue:D57: the readings differ (not adjudicated)",
-   "shape: reading 1 guessed “(no lower case)” (central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked)",
-   "check no-text-twice: text twice: “A boy's name.”"
+   "shape: reading 1 guessed “(no lower case)” (central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked)"
   ],
   "solved_not_read": [
    "cell:r11c15",
@@ -126,6 +163,15 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r11c15",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 1",
+    "why": "key letter is worn and looks like I (no clear top bar); clue 39-65 \"Sense of smell.\" gives SCENT"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [
    "clue:D57"
@@ -275,11 +321,13 @@
   "waits_on": [
    {
     "value": "clue:D57",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "shape",
-    "why": "reading 1 guessed “(no lower case)” (central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked)"
+    "why": "reading 1 guessed “(no lower case)” (central squares of the figure print with a light gray tint (graded, densest at 34, 35, 66, 67 and squares beside the black ring); could be deliberate shading or ink/scan density; not marked)",
+    "kind": "guess"
    }
   ],
   "numbers": {
@@ -362,10 +410,10 @@
    "readings/2.xd": "sha256:f78635cf7c07ab9fb6e5840726e8c4f074104fd18ce3b5ae32b0665611c1ae19",
    "readings/2.doubts.tsv": "sha256:dc0f7acccba33cf1924bc7ac859acdf84efb2c40347511a1e7d84aa92dbaa33b",
    "compare.json": "sha256:51085fa6ae532b346876b4d173f11f7b217ce5bfe305481752359b508f996cbd",
-   "trace.json": "sha256:6be6cbee30dcc2a7b4990b8af7846d207487100750271561601bd5e55c12f887",
-   "checks.json": "sha256:df188a72740f5d3b0e49977f054170f51f0d3f7cdb4848091282a6f750d94b7e",
+   "trace.json": "sha256:43a0e46c3584473b308043011f22c9ec59937fa827644253d90b67b290eae9ed",
+   "checks.json": "sha256:17c1269299611bfc5dc5482cd89b1f893a06e04f0f06c0ea5898566fb83666df",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

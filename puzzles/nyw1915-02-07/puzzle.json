@@ -89,10 +89,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: the figure is printed as diamonds (an N); rotated so up-right words are across and down-right words are down, the only turn in which every printed pair reads first-to-second; reading 1: a two-letter run in the grid with no printed pair or clue; the printed pairs do not number it; reading 2: printed lattice is diagonal (diamond squares, N-shaped figure); up-right words written as Across, down-right words as Down after a 45-degree clockwise turn; half-diamond shaded triangles along the outline written as _",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:52:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 17, loose 6, page only 13; squares grid page, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "4 passed, 3 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:51Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the figure is printed as diamonds (an N); rotated so up-right words are across and down-right words are down, the only turn in which every printed pair reads first-to-second; reading 1: a two-letter run in the grid with no printed pair or clue; the printed pairs do not number it; reading 2: printed lattice is diagonal (diamond squares, N-shaped figure); up-right words written as Across, down-right words as Down after a 45-degree clockwise turn; half-diamond shaded triangles along the outline written as _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:21:41Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 17, loose 6, page only 13; squares grid page, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "4 passed, 3 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the figure is printed as diamonds (an N); rotated so up-right words are across and down-right words are down, the only turn in which every printed pair reads first-to-second; reading 1: a two-letter run in the grid with no printed pair or clue; the printed pairs do not number it; reading 2: printed lattice is diagonal (diamond squares, N-shaped figure); up-right words written as Across, down-right words as Down after a 45-degree clockwise turn; half-diamond shaded triangles along the outline written as _",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -110,6 +148,7 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -237,107 +276,133 @@
   "waits_on": [
    {
     "value": "clue:A18",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A18^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A24",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A24^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D5",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D5^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D6",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D6^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D10",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D10^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D12",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D16",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D16^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D17",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D17^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D23",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D23^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -381,10 +446,10 @@
    "readings/2.xd": "sha256:7a63ce95867f08b18b08c72edce95884369365e3f0fe5a76f7b03e3d3291d360",
    "readings/2.doubts.tsv": "sha256:8d4973edf67a418b1129052ce41bac6f6518291167f67ba4dd6d7d970a680b6a",
    "compare.json": "sha256:c188f915c47a7d067f9494f63139d7bf42986d42dabeff8a9642b2534911cb34",
-   "trace.json": "sha256:fb6d128039f6c30cc49204a77533f5a14ff5c579c00d1c0d98ca4d6b50ff2a12",
-   "checks.json": "sha256:1e0ee7dfa221bf5046b1970e8e8618fc7c9be6a48529bf273253565ed153de54",
+   "trace.json": "sha256:4a3e6346c660537fd453dd2d2e0ef60f4f242ec186e198114908787f306297bf",
+   "checks.json": "sha256:4cbda2efffedb049301c3bafae2b4f27e3c370e41a4853eddd8e203c89fc1442",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }
