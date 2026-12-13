@@ -2,18 +2,19 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:57:57Z",
+ "made": "2026-12-13T17:55:20Z",
  "inputs": {
-  "readings/1.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
-  "readings/2.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
-  "compare.json": "sha256:7af605392a71f7d08c5b2e8d9d018f98630caa889b4d934cc09a97d75b8c22fd",
+  "readings/3.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+  "readings/4.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+  "compare.json": "sha256:840c5ebfa8a091ff1d37e3343e0bdd10ec6b68cd3d4198e23e21eb27be0e9afd",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:8cfac256dc28e83a14e9670f2a510c80baf11d4ae61165d7eaddc412b48b254a"
+  "puzzle.json#pages": "sha256:09e6cc3bd5b96b5c2290ab9bc264d6ea0f302d48b949f3425e4f2557b76e8eb8",
+  "trace.json": "sha256:aae2c4b7a3e29934d2fe8cdf1c421cf04555ffc2f5707970926d138402f380f8"
  },
- "of": "the merge of readings 1 and 2 with the calls",
- "passed": 6,
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 8,
  "failed": 1,
- "skipped": 3,
+ "skipped": 1,
  "checks": [
   {
    "code": "grid-rectangular",
@@ -27,8 +28,8 @@
   },
   {
    "code": "squares-known",
-   "ok": null,
-   "says": "skipped: no printed solution (every letter square is '.')"
+   "ok": true,
+   "says": "every letter square read"
   },
   {
    "code": "labels-match",
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A girl's name.” at A12, A19, A30, D45"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A girl's name.” at A12, A19, A30, D45"
   },
   {
    "code": "no-clue-inside-clue",
@@ -57,8 +58,8 @@
   },
   {
    "code": "answers-fit",
-   "ok": null,
-   "says": "skipped: no printed solution"
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
   },
   {
    "code": "sets-named",
@@ -67,7 +68,7 @@
   }
  ],
  "readings_fail": {
-  "1": [
+  "3": [
    {
     "code": "no-text-twice",
     "ok": false,
@@ -79,7 +80,7 @@
     "says": "no Author"
    }
   ],
-  "2": [
+  "4": [
    {
     "code": "no-text-twice",
     "ok": false,

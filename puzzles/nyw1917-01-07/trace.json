@@ -4,15 +4,15 @@
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
  "request": "trace/3",
- "made": "2026-12-12T08:43:28Z",
+ "made": "2026-12-13T18:00:21Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
-  "readings/1.xd": "sha256:9665f5c86c9e1dc6dc68d7bdaca7aaee9e337e86247e4c274d29d8b0c1145258",
-  "readings/2.xd": "sha256:19e678e7d871d1591c490a0756acdded19789f3edf3cb0dfec4f11bfb56b7977",
-  "puzzle.json#pages": "sha256:1d9417b6a6a4a9a938365b0f00dd4cfdb829626c8761fabe34f439ca28e38909"
+  "readings/3.xd": "sha256:0f75d6e574f3255bd929247bacf5fdc741c686d19054bb9ed1eb297b84e3e60b",
+  "readings/4.xd": "sha256:dde00720666fcd2d673718b3b80fea7deba126fea6e9805337e0a78e496e154c",
+  "puzzle.json#pages": "sha256:c655578e765d42934780c3f28a4852e4b8307731a05e5ffb09dc511bc6c6c2c5"
  },
  "pages": {
   "minneapolis-journal-1917-01-07/0": "ocr record ocr/4 14b2b3de0cc3"
@@ -33,7 +33,7 @@
    "solution": "page"
   }
  },
- "seconds": 3.25,
+ "seconds": 3.85,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -847,7 +847,7 @@
   },
   "clue:A60": {
    "status": "doubtful",
-   "score": 0.833,
+   "score": 0.667,
    "margin": 0.0,
    "boxes": [
     {
@@ -864,17 +864,17 @@
     {
      "page": "minneapolis-journal-1917-01-07/0",
      "box": [
-      119,
-      3685,
-      192,
-      3707
+      181,
+      386,
+      209,
+      406
      ],
      "scan": "minneapolis-journal-1917-01-07",
      "leaf": 0
     }
    ],
-   "ocr": "89 | 90 | t'itimate,",
-   "aligned_text": "89-90 Ultimate.",
+   "ocr": "89 | 90 | a+",
+   "aligned_text": "89-90 A hobby.",
    "tightness": "loose"
   },
   "clue:A62": {
@@ -1978,11 +1978,11 @@
   },
   "clue:D60": {
    "status": "none",
-   "score": 0.429,
+   "score": 0.375,
    "margin": 0.0,
    "boxes": [],
    "ocr": "8990",
-   "aligned_text": "89-99 A hobby.",
+   "aligned_text": "89-99 Ultimate.",
    "tightness": "page",
    "pages": [
     {
@@ -3133,7 +3133,7 @@
   },
   "clue:A60^Printed": {
    "status": "doubtful",
-   "score": 0.833,
+   "score": 0.667,
    "margin": 0.0,
    "boxes": [
     {
@@ -3150,17 +3150,17 @@
     {
      "page": "minneapolis-journal-1917-01-07/0",
      "box": [
-      119,
-      3685,
-      192,
-      3707
+      181,
+      386,
+      209,
+      406
      ],
      "scan": "minneapolis-journal-1917-01-07",
      "leaf": 0
     }
    ],
-   "ocr": "89 | 90 | t'itimate,",
-   "aligned_text": "89-90 Ultimate.",
+   "ocr": "89 | 90 | a+",
+   "aligned_text": "89-90 A hobby.",
    "tightness": "loose",
    "within": "clue:A60",
    "from": "the line of A60: the printed label is at its start"
@@ -4364,11 +4364,11 @@
   },
   "clue:D60^Printed": {
    "status": "none",
-   "score": 0.429,
+   "score": 0.375,
    "margin": 0.0,
    "boxes": [],
    "ocr": "8990",
-   "aligned_text": "89-99 A hobby.",
+   "aligned_text": "89-99 Ultimate.",
    "tightness": "page",
    "pages": [
     {
@@ -4655,10 +4655,10 @@
   "solution": {
    "tightness": "page",
    "page": {
-    "scan": "los-angeles-tribune-1917-04-01",
+    "scan": "los-angeles-tribune-1917-03-11",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 f5144d673525)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 0d014daa6130)"
   }
  }
 }

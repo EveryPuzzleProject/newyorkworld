@@ -18,19 +18,6 @@
    "page": "60",
    "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CCA9A348FF349D%402420522-16CCA5830CC904FA%4059-16CCA5830CC904FA%40",
    "how": "printings.tsv: Milwaukee_Sentinel_1915_01_24_60.png is World No. 58 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-01-24"
-  },
-  {
-   "source": "folder:minneapolis-journal-1915-01-31",
-   "scan": "minneapolis-journal-1915-01-31",
-   "leaf": 0,
-   "role": "solution",
-   "area": null,
-   "file": "pages/The_Minneapolis_Journal_1915_01_31_96.jpg",
-   "paper": "minneapolis-journal",
-   "date": "1915-01-31",
-   "page": "96",
-   "url": "https://www.newspapers.com/image/810996583/",
-   "how": "the printed pointer: The_Minneapolis_Journal_1915_01_31_96.jpg, minneapolis-journal 1915-01-31, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-[Word] P[uzzle] (large diamond ~19 wide, bottom of”), the next Sunday after The_Minneapolis_Journal_1915_01_24_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
   }
  ],
  "world": {
@@ -45,13 +32,13 @@
    "Milwaukee_Sentinel_1915_01_24_60.png",
    "The_Minneapolis_Journal_1915_01_24_48.jpg"
   ],
-  "solution": "The_Minneapolis_Journal_1915_01_31_96.jpg",
-  "solution_how": "the printed pointer: The_Minneapolis_Journal_1915_01_31_96.jpg, minneapolis-journal 1915-01-31, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-[Word] P[uzzle] (large diamond ~19 wide, bottom of”), the next Sunday after The_Minneapolis_Journal_1915_01_24_48.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  "solution": null,
+  "solution_how": "no page with this puzzle's solution: no printing records it, no link, no next-Sunday solution box saved (passed over: The_Minneapolis_Journal_1915_01_31_96.jpg, which links.tsv says does not answer it)"
  },
  "located_by": {
   "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
   "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
-  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+  "links": "sha256:83488eff8e9a501801ed1a40ec6992696ab5c986dd916904eaf3ae4efa1df105"
  },
  "batches": [
   "nyw-1915"
@@ -102,6 +89,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: the printed clue 11-12 'An exclamation of surprise.' labels a 2-square word running horizontally between diamonds that touch only at a corner (b-row pair); xd cannot hold this third direction, so it has no clue line; grid is a 45-degree diamond lattice (F shape) rotated so down-right words are Across and down-left words are Down; reading 2: printed clue \"11-12 An exclamation of surprise.\" names squares 11 and 12, which sit side by side on one horizontal level of the diamond lattice touching only at a corner; no word runs between them, so the clue has no slot in out.xd (perhaps meant for one of the unclued 2-letter words 21-18 or 30-29)",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T17:43:10Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "says": "key linked anew: The_Minneapolis_Journal_1915_01_31_96.jpg → none (no page with this puzzle's solution: no printing records it, no link, no next-Sunday solution box saved (passed over: The_Minneapolis_Journal_1915_01_31_96.jpg, which links.tsv says does not answer it); held for its shape, so its readings (made with the old key) stand until that is settled"
   }
  ],
  "decision": {

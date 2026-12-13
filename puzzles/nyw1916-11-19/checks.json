@@ -2,18 +2,19 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:23Z",
+ "made": "2026-12-13T17:55:28Z",
  "inputs": {
-  "readings/1.xd": "sha256:bacd115ff7171daf9818998df8c10ca852486ac21811343a0d3adb7679f02956",
-  "readings/2.xd": "sha256:15edc8cfdeae02e5f151d1b6b7376c32537c287f2d7dd7662dd602440f0c89be",
-  "compare.json": "sha256:c08442f520089cae3b44d9f9f9ef00a0cb40cb399661ae6bf22d8bb463dc206f",
+  "readings/3.xd": "sha256:f9bfbeeeb70a7bd047fc8c849f45c67707d77945bbe6e6db5ac07e9e224e599a",
+  "readings/4.xd": "sha256:f9bfbeeeb70a7bd047fc8c849f45c67707d77945bbe6e6db5ac07e9e224e599a",
+  "compare.json": "sha256:f8a68b8d948538536e32bd704cfc2ca63689745b1b373ce16c2d2443fb36e7b3",
   "calls.jsonl": "sha256:c6e7eedf4de983320cd9053268a388b4199be6c9f3e88e5b277de0a18b623831",
-  "puzzle.json#pages": "sha256:d26bd485ae7c907281a836a0bb925c1a156c320667d6bfd02d44d5d518ffb373"
+  "puzzle.json#pages": "sha256:0a6923cb3bfe810be12f9bb0ea185ccd77c068dfabce9f8d72a8689e4aac8901",
+  "trace.json": "sha256:e0cf7a87b29fa71e80a26e399163529e677445bd786a3abea90507a27c59aef9"
  },
- "of": "the merge of readings 1 and 2 with the calls",
- "passed": 6,
+ "of": "the merge of readings 3 and 4 with the calls",
+ "passed": 8,
  "failed": 1,
- "skipped": 3,
+ "skipped": 1,
  "checks": [
   {
    "code": "grid-rectangular",
@@ -27,8 +28,8 @@
   },
   {
    "code": "squares-known",
-   "ok": null,
-   "says": "skipped: no printed solution (every letter square is '.')"
+   "ok": true,
+   "says": "every letter square read"
   },
   {
    "code": "labels-match",
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “Used in baseball.” at A32, D21; “A note of the musical scale.” at A40, D19; “Part of verb \"to be.\"” at A52, A58"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Used in baseball.” at A32, D21; “A note of the musical scale.” at A40, D19; “Part of verb \"to be.\"” at A52, A58"
   },
   {
    "code": "no-clue-inside-clue",
@@ -57,8 +58,8 @@
   },
   {
    "code": "answers-fit",
-   "ok": null,
-   "says": "skipped: no printed solution"
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
   },
   {
    "code": "sets-named",
@@ -67,7 +68,7 @@
   }
  ],
  "readings_fail": {
-  "1": [
+  "3": [
    {
     "code": "no-text-twice",
     "ok": false,
@@ -79,7 +80,7 @@
     "says": "no Author"
    }
   ],
-  "2": [
+  "4": [
    {
     "code": "no-text-twice",
     "ok": false,

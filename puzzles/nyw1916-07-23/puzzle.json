@@ -20,17 +20,17 @@
    "how": "printings.tsv: The_Minneapolis_Journal_1916_07_23_38.jpg is World No. 136 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in pittsburgh-press 1916-07-30, los-angeles-tribune 1916-08-06"
   },
   {
-   "source": "folder:minneapolis-journal-1916-08-06",
-   "scan": "minneapolis-journal-1916-08-06",
+   "source": "folder:pittsburgh-press-1916-08-06",
+   "scan": "pittsburgh-press-1916-08-06",
    "leaf": 0,
    "role": "solution",
    "area": null,
-   "file": "pages/The_Minneapolis_Journal_1916_08_06_46.jpg",
-   "paper": "minneapolis-journal",
+   "file": "pages/The_Pittsburgh_Press_1916_08_06_Page_67.jpg",
+   "paper": "pittsburgh-press",
    "date": "1916-08-06",
-   "page": "46",
-   "url": "https://www.newspapers.com/image/810949284/",
-   "how": "the printed pointer: The_Minneapolis_Journal_1916_08_06_46.jpg, minneapolis-journal 1916-08-06, carries a solution box (printings.tsv solution_label “'Solution to Last Week's Cross-Word Puzzle' filled square 15 wide (STRIPE M SUNS”), the next Sunday after The_Minneapolis_Journal_1916_07_23_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+   "page": "67",
+   "url": "https://www.newspapers.com/image/143984373/",
+   "how": "the printed pointer: The_Pittsburgh_Press_1916_08_06_Page_67.jpg, pittsburgh-press 1916-08-06, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (13 wide x 13 tall)”), the next Sunday after The_Pittsburgh_Press_1916_07_30_Page_65.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: The_Minneapolis_Journal_1916_08_06_46.jpg, which links.tsv says does not answer it)"
   }
  ],
  "world": {
@@ -46,13 +46,13 @@
    "The_Pittsburgh_Press_1916_07_30_Page_65.jpg",
    "Rural_World_1916_08_06_26.jpg"
   ],
-  "solution": "The_Minneapolis_Journal_1916_08_06_46.jpg",
-  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_08_06_46.jpg, minneapolis-journal 1916-08-06, carries a solution box (printings.tsv solution_label “'Solution to Last Week's Cross-Word Puzzle' filled square 15 wide (STRIPE M SUNS”), the next Sunday after The_Minneapolis_Journal_1916_07_23_38.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  "solution": "The_Pittsburgh_Press_1916_08_06_Page_67.jpg",
+  "solution_how": "the printed pointer: The_Pittsburgh_Press_1916_08_06_Page_67.jpg, pittsburgh-press 1916-08-06, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (13 wide x 13 tall)”), the next Sunday after The_Pittsburgh_Press_1916_07_30_Page_65.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: The_Minneapolis_Journal_1916_08_06_46.jpg, which links.tsv says does not answer it)"
  },
  "located_by": {
   "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
   "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
-  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+  "links": "sha256:83488eff8e9a501801ed1a40ec6992696ab5c986dd916904eaf3ae4efa1df105"
  },
  "batches": [
   "nyw-1916"
@@ -116,6 +116,51 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T17:43:19Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "says": "key linked anew: The_Minneapolis_Journal_1916_08_06_46.jpg → The_Pittsburgh_Press_1916_08_06_Page_67.jpg (the printed pointer: The_Pittsburgh_Press_1916_08_06_Page_67.jpg, pittsburgh-press 1916-08-06, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (13 wide ); its readings were made with the old key: read again",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-13T17:55:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T17:55:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-13T17:55:15Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "299 values agreed, 0 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-13T17:55:20Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 42, loose 17, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T17:55:20Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T17:55:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -127,15 +172,7 @@
    "no box on the page for 10 clue(s): D23, D23^Printed, D24, D24^Printed, D29, D29^Printed, D37, D37^Printed, D49, D49^Printed"
   ],
   "solved_not_read": [
-   "clue:A31^Printed",
-   "clue:A4",
-   "clue:A48",
-   "clue:A53^Printed",
-   "clue:D22^Printed",
-   "clue:D23^Printed",
-   "clue:D24^Printed",
-   "clue:D26^Printed",
-   "clue:D27^Printed"
+   "clue:A25^Printed"
   ],
   "settled_by_model": [],
   "called_by_person": [],
@@ -146,160 +183,71 @@
     "value": "clue:D2",
     "printed": "Chinest",
     "meant": "Chinese",
-    "by": "reading 1",
-    "why": "misprint?",
+    "by": "reading 3",
+    "why": "misprint? printed \"Chinest\"",
     "class": "letters",
     "applies": true,
     "unconfirmed": true
    }
   ],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
    {
     "value": "clue:A25^Printed",
-    "reading": 1,
+    "reading": 3,
     "where": "A25^Printed",
-    "wrote": "25-23",
+    "wrote": "25-26",
     "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "misprint? word runs between squares 25 and 26"
+    "how": "context",
+    "alternative": "25-21 or 25-23",
+    "why": "second number blotted; looks like 2 then a broken digit; SOIL runs 25 to 26"
    },
    {
     "value": "clue:D2",
-    "reading": 1,
+    "reading": 3,
     "where": "D2",
     "wrote": "A Chinest stringed instrument.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "A Chinese stringed instrument.",
-    "why": "misprint?"
+    "why": "misprint? printed \"Chinest\""
    },
    {
-    "value": "clue:D22^Printed",
-    "reading": 1,
-    "where": "D22^Printed",
-    "wrote": "22-42",
+    "value": "cell:r10c13",
+    "reading": 3,
+    "where": "cell r10c13",
+    "wrote": "P",
     "confidence": "likely",
-    "how": "context",
-    "alternative": "72-42",
-    "why": "first digit smudged; word runs 22-42"
-   },
-   {
-    "value": "clue:D24^Printed",
-    "reading": 1,
-    "where": "D24^Printed",
-    "wrote": "24-44",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "34-44",
-    "why": "first digit smudged/bold blot; word runs 24-44"
-   },
-   {
-    "value": "clue:D23^Printed",
-    "reading": 1,
-    "where": "D23^Printed",
-    "wrote": "23-43",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "25-43",
-    "why": "smudged digits; word runs 23-43"
-   },
-   {
-    "value": "clue:D26^Printed",
-    "reading": 1,
-    "where": "D26^Printed",
-    "wrote": "27-37",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "smudged digits"
-   },
-   {
-    "value": "clue:D27^Printed",
-    "reading": 1,
-    "where": "D27^Printed",
-    "wrote": "28-38",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "smudged digits"
+    "how": "sight",
+    "alternative": "D",
+    "why": "key hand-lettered P and D look alike; glyph matches the P at r4c3; PEEL fits \"To strip\""
    },
    {
     "value": "clue:A31^Printed",
-    "reading": 1,
+    "reading": 3,
     "where": "A31^Printed",
     "wrote": "33-34",
     "confidence": "likely",
-    "how": "context",
+    "how": "sight",
     "alternative": "",
-    "why": "second number partly blotted"
-   },
-   {
-    "value": "clue:A53^Printed",
-    "reading": 1,
-    "where": "A53^Printed",
-    "wrote": "61-62",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "81-62",
-    "why": "first digit looks like 8 or 6"
+    "why": "last digit of 34 faint/broken"
    },
    {
     "value": "clue:A4",
-    "reading": 2,
+    "reading": 4,
     "where": "A4",
     "wrote": "Abbreviation of the name of a state.",
     "confidence": "likely",
-    "how": "context",
+    "how": "sight",
     "alternative": "Aobreviation of the name of a state.",
-    "why": "first b broken: its ascender is missing, so it shows as an o"
-   },
-   {
-    "value": "clue:A25^Printed",
-    "reading": 2,
-    "where": "A25^Printed",
-    "wrote": "25-23",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "25-26",
-    "why": "second number's last digit broken (could be a damaged 6); the word runs 25-26"
-   },
-   {
-    "value": "clue:A31^Printed",
-    "reading": 2,
-    "where": "A31^Printed",
-    "wrote": "33-34",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "last digit faint"
-   },
-   {
-    "value": "clue:A48",
-    "reading": 2,
-    "where": "A48",
-    "wrote": "A distilled liquor.",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "A distilled liabor.",
-    "why": "q and u broken in the print"
-   },
-   {
-    "value": "clue:A51",
-    "reading": 2,
-    "where": "A51",
-    "wrote": "A female antelope.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "A fomale antelope.",
-    "why": "first e of female faint, looks like o"
+    "why": "second letter prints like o; likely a broken b"
    },
    {
     "value": "clue:D2",
-    "reading": 2,
+    "reading": 4,
     "where": "D2",
     "wrote": "A Chinest stringed instrument.",
     "confidence": "likely",
@@ -308,54 +256,124 @@
     "why": "misprint?"
    },
    {
-    "value": "clue:D22^Printed",
-    "reading": 2,
-    "where": "D22^Printed",
-    "wrote": "22-42",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "72-42",
-    "why": "first digit smudged"
-   },
-   {
-    "value": "clue:D23^Printed",
-    "reading": 2,
-    "where": "D23^Printed",
-    "wrote": "23-43",
+    "value": "clue:D1",
+    "reading": 4,
+    "where": "D1",
+    "wrote": "To slide.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "first digit smudged"
+    "why": "o of To damaged"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 4,
+    "where": "D3",
+    "wrote": "A pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A nronoun.",
+    "why": "p damaged, prints like n"
+   },
+   {
+    "value": "clue:D23",
+    "reading": 4,
+    "where": "D23",
+    "wrote": "A hamper.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blotted; scratches over the word"
+   },
+   {
+    "value": "clue:D29",
+    "reading": 4,
+    "where": "D29",
+    "wrote": "Prefix meaning \"three times.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "t of three damaged"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 4,
+    "where": "A31",
+    "wrote": "A prefix meaning \"before.\"",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A-prefix meaning \"before.\"",
+    "why": "dash-like mark between A and prefix, probably a smudge"
+   },
+   {
+    "value": "clue:A25^Printed",
+    "reading": 4,
+    "where": "A25^Printed",
+    "wrote": "25-26",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "25-23",
+    "why": "second number blotted; word runs between squares 25 and 26"
    },
    {
     "value": "clue:D25^Printed",
-    "reading": 2,
+    "reading": 4,
     "where": "D25^Printed",
     "wrote": "25-35",
     "confidence": "likely",
     "how": "sight",
     "alternative": "25-33",
-    "why": "last digit blurred; the word runs 25-35"
+    "why": "3/5 hard to tell in this type"
    },
    {
-    "value": "clue:D20^Printed",
-    "reading": 2,
-    "where": "D20^Printed",
-    "wrote": "77-78",
+    "value": "clue:A52^Printed",
+    "reading": 4,
+    "where": "A52^Printed",
+    "wrote": "59-60",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "digits smudged by a printing crease"
+    "why": "blotted digits"
    },
    {
     "value": "clue:D24^Printed",
-    "reading": 2,
+    "reading": 4,
     "where": "D24^Printed",
     "wrote": "24-44",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "heavy ink smear"
+    "why": "heavy ink blot"
+   },
+   {
+    "value": "cell:r10c13",
+    "reading": 4,
+    "where": "cell r10c13",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "key letter small; bowl large, looks like D at low resolution"
+   },
+   {
+    "value": "cell:r4c3",
+    "reading": 4,
+    "where": "cell r4c3",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D",
+    "why": "key letter's bowl nearly reaches the baseline"
+   },
+   {
+    "value": "grid",
+    "reading": 4,
+    "where": "grid",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "_",
+    "why": "central frame (rows 5-9, cols 5-9) printed as a solid black band around the inner ring; written as black squares"
    }
   ],
   "waits_on": [
@@ -464,17 +482,21 @@
     "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
    }
   ],
-  "transcription": "sha256:19335e51e16d3a744a09b5de13bdcccadbda50fbdc30545dfd0b5dbb08bf7aa8",
+  "transcription": "sha256:286f52b4c6bad471b2938cbb876eba6ceff511a8d1432713934177a64e1f4c46",
   "inputs": {
-   "readings/1.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
-   "readings/1.doubts.tsv": "sha256:8b8ae0869624a4e128f8e3bd2fa1813929237c7e058e14548afb4dcd7ee1ea81",
-   "readings/2.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
-   "readings/2.doubts.tsv": "sha256:25773c6556c5e79018849125fc83d84139465f75de325d0f4384c1ed85b7389e",
-   "compare.json": "sha256:7af605392a71f7d08c5b2e8d9d018f98630caa889b4d934cc09a97d75b8c22fd",
-   "trace.json": "sha256:f419120847ed5f6b0af9223fced14a58bf71470e54191c7bcd3cd524be7ae52c",
-   "checks.json": "sha256:12de4ba58d6876a01dcf9214fe513e4dec42b9181f854a990fa20b4e43e217bf",
+   "readings/3.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+   "readings/3.doubts.tsv": "sha256:f49c1c9447e648c154ac83f20012c59b2cdf8c8f6ae3ae41cb3b855f3db1775d",
+   "readings/4.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+   "readings/4.doubts.tsv": "sha256:554ae1fddda7a60028a450d2a36643df3c2dc6e42ee29bba2a5344e77d5141eb",
+   "compare.json": "sha256:840c5ebfa8a091ff1d37e3343e0bdd10ec6b68cd3d4198e23e21eb27be0e9afd",
+   "trace.json": "sha256:aae2c4b7a3e29934d2fe8cdf1c421cf04555ffc2f5707970926d138402f380f8",
+   "checks.json": "sha256:07ebe2ace29c5036e092b8359a3d6463f2d8067d735f3ada9a995ddeeffb32e1",
    "calls.jsonl": null,
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }
- }
+ },
+ "voting": [
+  3,
+  4
+ ]
 }

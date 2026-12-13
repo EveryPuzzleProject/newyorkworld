@@ -2,18 +2,19 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:01Z",
+ "made": "2026-12-13T17:55:25Z",
  "inputs": {
-  "readings/1.xd": "sha256:eb6da4c6d562903f65a4bf47dee52bf20a11da2bfcd9647178f4bef8156ace61",
-  "readings/2.xd": "sha256:afff60c12b1dfdf72bb25298cca423f38f9899a872f90c734566a4cca19ceecd",
-  "compare.json": "sha256:b41a02dcd0bee48b88b0514aa7972d6c38f968217795041061b08a7339082871",
+  "readings/3.xd": "sha256:eb62fc0ab5a25806929a43ef1729769440054e52e24f18dd6a58f0f3aac54772",
+  "readings/4.xd": "sha256:d195a800ae36d3cafce5b9018536088a6c0a42a7977a0ef1c245fa13260f7185",
+  "compare.json": "sha256:c1dbbd6719dbc1cbe86754c84ffe1bb3d79e545ef5712b33765c6647cf902dd2",
   "calls.jsonl": "sha256:e269d2be467953e6ce6d1c732d30373b707a49ca14c93f92524a8535679ac853",
-  "puzzle.json#pages": "sha256:4cb1e21663743df5b16e740dbaa531b165c4b12d8bc16bf2d61fd6fc1a48aabe"
+  "puzzle.json#pages": "sha256:482bdef603d67ae79e0118a4350da68a41040c927b1b770cbe0e956b2a58c1c4",
+  "trace.json": "sha256:e4eb21ab60fa90bcb8462438949e851e6655c692cb4390db7fd0cd21a9b625c5"
  },
- "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
- "passed": 6,
- "failed": 1,
- "skipped": 3,
+ "of": "the merge of readings 3 and 4 with the calls (2 differences unsettled: reading 3's value stands in)",
+ "passed": 7,
+ "failed": 2,
+ "skipped": 1,
  "checks": [
   {
    "code": "grid-rectangular",
@@ -27,8 +28,8 @@
   },
   {
    "code": "squares-known",
-   "ok": null,
-   "says": "skipped: no printed solution (every letter square is '.')"
+   "ok": true,
+   "says": "every letter square read"
   },
   {
    "code": "labels-match",
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A girl's name.” at A44, A48"
+   "ok": false,
+   "says": "text twice: “A girl's name.” (A44 has no box on the page)"
   },
   {
    "code": "no-clue-inside-clue",
@@ -57,8 +58,8 @@
   },
   {
    "code": "answers-fit",
-   "ok": null,
-   "says": "skipped: no printed solution"
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
   },
   {
    "code": "sets-named",
@@ -67,7 +68,7 @@
   }
  ],
  "readings_fail": {
-  "1": [
+  "3": [
    {
     "code": "no-text-twice",
     "ok": false,
@@ -79,7 +80,7 @@
     "says": "no Author"
    }
   ],
-  "2": [
+  "4": [
    {
     "code": "no-text-twice",
     "ok": false,

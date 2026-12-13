@@ -20,17 +20,17 @@
    "how": "printings.tsv: The_Minneapolis_Journal_1916_08_06_46.jpg is World No. 138 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in pittsburgh-press 1916-08-13, shreveport-times 1916-08-13"
   },
   {
-   "source": "folder:minneapolis-journal-1916-08-20",
-   "scan": "minneapolis-journal-1916-08-20",
+   "source": "folder:pittsburgh-press-1916-08-20",
+   "scan": "pittsburgh-press-1916-08-20",
    "leaf": 0,
    "role": "solution",
    "area": null,
-   "file": "pages/The_Minneapolis_Journal_1916_08_20_46.jpg",
-   "paper": "minneapolis-journal",
+   "file": "pages/The_Pittsburgh_Press_1916_08_20_Page_68.jpg",
+   "paper": "pittsburgh-press",
    "date": "1916-08-20",
-   "page": "46",
-   "url": "https://www.newspapers.com/image/810873585/",
-   "how": "the printed pointer: The_Minneapolis_Journal_1916_08_20_46.jpg, minneapolis-journal 1916-08-20, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle (cross/diamond shape, about 15 wide; words ARABIA”), the next Sunday after The_Minneapolis_Journal_1916_08_06_46.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+   "page": "68",
+   "url": "https://www.newspapers.com/image/144006058/",
+   "how": "the printed pointer: The_Pittsburgh_Press_1916_08_20_Page_68.jpg, pittsburgh-press 1916-08-20, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (about 16 x 16)”), the next Sunday after The_Pittsburgh_Press_1916_08_13_Page_62.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: The_Minneapolis_Journal_1916_08_20_46.jpg, which links.tsv says does not answer it)"
   }
  ],
  "world": {
@@ -46,13 +46,13 @@
    "The_Pittsburgh_Press_1916_08_13_Page_62.jpg",
    "The_Times_1916_08_13_Page_40.jpg"
   ],
-  "solution": "The_Minneapolis_Journal_1916_08_20_46.jpg",
-  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_08_20_46.jpg, minneapolis-journal 1916-08-20, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle (cross/diamond shape, about 15 wide; words ARABIA”), the next Sunday after The_Minneapolis_Journal_1916_08_06_46.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  "solution": "The_Pittsburgh_Press_1916_08_20_Page_68.jpg",
+  "solution_how": "the printed pointer: The_Pittsburgh_Press_1916_08_20_Page_68.jpg, pittsburgh-press 1916-08-20, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (about 16 x 16)”), the next Sunday after The_Pittsburgh_Press_1916_08_13_Page_62.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: The_Minneapolis_Journal_1916_08_20_46.jpg, which links.tsv says does not answer it)"
  },
  "located_by": {
   "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
   "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
-  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+  "links": "sha256:83488eff8e9a501801ed1a40ec6992696ab5c986dd916904eaf3ae4efa1df105"
  },
  "batches": [
   "nyw-1916"
@@ -141,6 +141,51 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 6 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T17:43:19Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "says": "key linked anew: The_Minneapolis_Journal_1916_08_20_46.jpg → The_Pittsburgh_Press_1916_08_20_Page_68.jpg (the printed pointer: The_Pittsburgh_Press_1916_08_20_Page_68.jpg, pittsburgh-press 1916-08-20, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle (about 16); its readings were made with the old key: read again",
+   "state": "located"
+  },
+  {
+   "at": "2026-12-13T17:55:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 3 by claude-opus-5-5 (reader), in place of reading 1",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T17:55:13Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 4 by claude-opus-5-5 (reader), in place of reading 2"
+  },
+  {
+   "at": "2026-12-13T17:55:21Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "448 values agreed, 2 differ (readings 3 and 4)"
+  },
+  {
+   "at": "2026-12-13T17:55:25Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 29, loose 32, page only 35; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T17:55:25Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T17:55:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 7 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -149,69 +194,45 @@
   "grade": null,
   "held": [],
   "waits": [
-   "clue:A75: the readings differ (the text's box is page)",
-   "clue:D52: the readings differ (the text's box is loose)",
-   "clue:A75: reading 1 guessed “[unreadable] use of language.” (first word worn away; letter shapes unclear)",
-   "no box on the page for 68 clue(s): A2, A2^Printed, A5, A5^Printed, A7, A7^Printed, A15, A15^Printed, A22, A22^Printed, A31, A31^Printed",
-   "clue:A72: reading 2 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
-   "clue:D58: reading 1 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+   "cell:r5c15: the readings differ (not adjudicated)",
+   "clue:D52: the readings differ (not adjudicated)",
+   "check no-text-twice: text twice: “A girl's name.” (A44 has no box on the page)",
+   "no box on the page for 70 clue(s): A2, A2^Printed, A5, A5^Printed, A7, A7^Printed, A15, A15^Printed, A22, A22^Printed, A31, A31^Printed",
+   "clue:A72: reading 4 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D28^Printed: reading 3 proposes '92-95' be corrected to '93-95' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D58: reading 3 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
   "solved_not_read": [
-   "clue:A14^Printed",
+   "cell:r12c13",
+   "cell:r5c15",
    "clue:A19^Printed",
-   "clue:A25",
-   "clue:A26^Printed",
    "clue:A31^Printed",
-   "clue:A42^Printed",
-   "clue:A48^Printed",
-   "clue:A50",
-   "clue:A50^Printed",
    "clue:A69^Printed",
    "clue:A74^Printed",
+   "clue:A75",
    "clue:A75^Printed",
+   "clue:A78^Printed",
    "clue:A79^Printed",
-   "clue:A7^Printed",
-   "clue:D10^Printed",
-   "clue:D13^Printed",
-   "clue:D35",
    "clue:D36^Printed",
-   "clue:D3^Printed",
-   "clue:D42^Printed",
    "clue:D43^Printed",
-   "clue:D56^Printed",
-   "clue:D5^Printed",
    "clue:D62^Printed",
-   "clue:D66",
+   "clue:D64^Printed",
    "clue:D66^Printed",
-   "clue:D6^Printed",
    "clue:D71^Printed",
    "clue:D76^Printed",
-   "clue:D8^Printed",
    "clue:D9^Printed"
   ],
-  "settled_by_model": [
-   "clue:A63"
-  ],
+  "settled_by_model": [],
   "called_by_person": [],
   "typed": [],
   "misprints": [],
   "misprints_proposed": [
    {
-    "value": "clue:A63",
-    "printed": "Au",
-    "meant": "An",
-    "by": "reading 1",
-    "why": "misprint? n appears as u (worn or turned type)",
-    "class": "letters",
-    "applies": true,
-    "unconfirmed": true
-   },
-   {
     "value": "clue:A67",
     "printed": "Fermened",
     "meant": "Fermented",
-    "by": "reading 1",
-    "why": "misprint? no t visible",
+    "by": "reading 3",
+    "why": "misprint?",
     "class": "letters",
     "applies": true,
     "unconfirmed": true
@@ -222,9 +243,19 @@
     "value": "clue:A72",
     "printed": "of",
     "meant": "",
-    "by": "reading 2",
-    "why": "misprint?",
+    "by": "reading 4",
+    "why": "misprint? stray \"of\"; also ink mark over A",
     "class": "a word removed",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D28^Printed",
+    "printed": "92-95",
+    "meant": "93-95",
+    "by": "reading 3",
+    "why": "misprint? word NET runs between squares 93 and 95",
+    "class": "other: '2', other: '3'",
     "applies": false,
     "unconfirmed": false
    },
@@ -232,622 +263,278 @@
     "value": "clue:D58",
     "printed": "heart.",
     "meant": "hart.",
-    "by": "reading 1",
-    "why": "misprint? heart for hart",
+    "by": "reading 3",
+    "why": "misprint?; the a of Female also smudged",
     "class": "the printed word is a real spelling",
     "applies": false,
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r12c13",
+    "printed": "O",
+    "meant": "D",
+    "by": "reading 3",
+    "why": "key letter blotted, reads like O; END fits Extreme point"
+   },
+   {
+    "value": "cell:r5c15",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 3",
+    "why": "key letter faint; crossbar barely visible (TO = Toward)"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [
-   "clue:A75",
+   "cell:r5c15",
    "clue:D52"
   ],
   "doubts": [
    {
-    "value": "clue:A22",
-    "reading": 1,
-    "where": "A22",
-    "wrote": "To employ.",
+    "value": "cell:r5c15",
+    "reading": 3,
+    "where": "cell r5c15",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter faint; crossbar barely visible (TO = Toward)"
+   },
+   {
+    "value": "cell:r12c13",
+    "reading": 3,
+    "where": "cell r12c13",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "O",
+    "why": "key letter blotted, reads like O; END fits Extreme point"
+   },
+   {
+    "value": "cell:r16c16",
+    "reading": 3,
+    "where": "cell r16c16",
+    "wrote": "E",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "",
-    "why": "first letter of employ faint/broken"
+    "alternative": "F",
+    "why": "bottom bar of key letter blotted"
    },
    {
-    "value": "clue:A75",
-    "reading": 1,
-    "where": "A75",
-    "wrote": "[unreadable] use of language.",
-    "confidence": "guess",
-    "how": "sight",
-    "alternative": "Poetic use of language.",
-    "why": "first word worn away; letter shapes unclear"
-   },
-   {
-    "value": "clue:A50",
-    "reading": 1,
-    "where": "A50",
-    "wrote": "A high card.",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "h of high blotted by ink spot"
-   },
-   {
-    "value": "clue:A67",
-    "reading": 1,
-    "where": "A67",
-    "wrote": "Fermened malt liquor.",
+    "value": "cell:r16c9",
+    "reading": 3,
+    "where": "cell r16c9",
+    "wrote": "O",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "Fermented malt liquor.",
-    "why": "misprint? no t visible"
-   },
-   {
-    "value": "clue:D52",
-    "reading": 1,
-    "where": "D52",
-    "wrote": "The 'Morning World.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "The \"Morning World.\"",
-    "why": "stray mark before Morning, possibly an opening quote; no closing quote visible"
-   },
-   {
-    "value": "clue:A25",
-    "reading": 1,
-    "where": "A25",
-    "wrote": "A shelter.",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "end of shelter faint"
-   },
-   {
-    "value": "clue:A34",
-    "reading": 1,
-    "where": "A34",
-    "wrote": "A covering.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "blot over e of covering"
-   },
-   {
-    "value": "clue:A63",
-    "reading": 1,
-    "where": "A63",
-    "wrote": "Au antiseptic.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "An antiseptic.",
-    "why": "misprint? n appears as u (worn or turned type)"
-   },
-   {
-    "value": "clue:D58",
-    "reading": 1,
-    "where": "D58",
-    "wrote": "Female of the heart.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "Female of the hart.",
-    "why": "misprint? heart for hart"
-   },
-   {
-    "value": "clue:A40",
-    "reading": 1,
-    "where": "A40",
-    "wrote": "To entangle.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "blot over n of entangle"
-   },
-   {
-    "value": "clue:D62",
-    "reading": 1,
-    "where": "D62",
-    "wrote": "Exchanged for money.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "first word faint"
-   },
-   {
-    "value": "clue:D66",
-    "reading": 1,
-    "where": "D66",
-    "wrote": "To labor.",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "labor blotted"
-   },
-   {
-    "value": "clue:D71",
-    "reading": 1,
-    "where": "D71",
-    "wrote": "Sorrow.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "faint print"
-   },
-   {
-    "value": "clue:A69",
-    "reading": 1,
-    "where": "A69",
-    "wrote": "A drinking vessel.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "rule line crosses the text"
-   },
-   {
-    "value": "clue:D55",
-    "reading": 1,
-    "where": "D55",
-    "wrote": "Extreme point.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "point looks like polut (worn type)"
-   },
-   {
-    "value": "clue:D36",
-    "reading": 1,
-    "where": "D36",
-    "wrote": "Split.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "faint print"
-   },
-   {
-    "value": "clue:A48",
-    "reading": 1,
-    "where": "A48",
-    "wrote": "A girl's name.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "faint print"
-   },
-   {
-    "value": "clue:D35",
-    "reading": 1,
-    "where": "D35",
-    "wrote": "Disgust.",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "end of word faint"
-   },
-   {
-    "value": "clue:A79",
-    "reading": 1,
-    "where": "A79",
-    "wrote": "To bend.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "faint print"
-   },
-   {
-    "value": "clue:D56^Printed",
-    "reading": 1,
-    "where": "D56^Printed",
-    "wrote": "16-21",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "first number faint: 10 or 16; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A26^Printed",
-    "reading": 1,
-    "where": "A26^Printed",
-    "wrote": "34-38",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "first number faint, looks like 24; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A31^Printed",
-    "reading": 1,
-    "where": "A31^Printed",
-    "wrote": "35-37",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "faint, looks like 31-57; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D62^Printed",
-    "reading": 1,
-    "where": "D62^Printed",
-    "wrote": "30-22",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D66^Printed",
-    "reading": 1,
-    "where": "D66^Printed",
-    "wrote": "29-23",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D71^Printed",
-    "reading": 1,
-    "where": "D71^Printed",
-    "wrote": "28-24",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A75^Printed",
-    "reading": 1,
-    "where": "A75^Printed",
-    "wrote": "20-27",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A79^Printed",
-    "reading": 1,
-    "where": "A79^Printed",
-    "wrote": "23-26",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D76^Printed",
-    "reading": 1,
-    "where": "D76^Printed",
-    "wrote": "27-25",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A7^Printed",
-    "reading": 1,
-    "where": "A7^Printed",
-    "wrote": "31-43",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "first number faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D8^Printed",
-    "reading": 1,
-    "where": "D8^Printed",
-    "wrote": "45-32",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D9^Printed",
-    "reading": 1,
-    "where": "D9^Printed",
-    "wrote": "44-33",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D10^Printed",
-    "reading": 1,
-    "where": "D10^Printed",
-    "wrote": "43-34",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A69^Printed",
-    "reading": 1,
-    "where": "A69^Printed",
-    "wrote": "48-59",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers struck by rule line; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D36^Printed",
-    "reading": 1,
-    "where": "D36^Printed",
-    "wrote": "61-64",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A42^Printed",
-    "reading": 1,
-    "where": "A42^Printed",
-    "wrote": "62-66",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A48^Printed",
-    "reading": 1,
-    "where": "A48^Printed",
-    "wrote": "63-65",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D42^Printed",
-    "reading": 1,
-    "where": "D42^Printed",
-    "wrote": "62-63",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D43^Printed",
-    "reading": 1,
-    "where": "D43^Printed",
-    "wrote": "66-65",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A19^Printed",
-    "reading": 1,
-    "where": "A19^Printed",
-    "wrote": "79-80",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A74^Printed",
-    "reading": 1,
-    "where": "A74^Printed",
-    "wrote": "49-58",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D13^Printed",
-    "reading": 1,
-    "where": "D13^Printed",
-    "wrote": "15-7",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "first number faint, 13 or 15; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D3^Printed",
-    "reading": 1,
-    "where": "D3^Printed",
-    "wrote": "13-9",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D6^Printed",
-    "reading": 1,
-    "where": "D6^Printed",
-    "wrote": "82-80",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A14^Printed",
-    "reading": 1,
-    "where": "A14^Printed",
-    "wrote": "84-81",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:D5^Printed",
-    "reading": 1,
-    "where": "D5^Printed",
-    "wrote": "83-79",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "numbers faint; pair read with help of the grid numbers"
-   },
-   {
-    "value": "clue:A79^Printed",
-    "reading": 2,
-    "where": "A79^Printed",
-    "wrote": "23-26",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "first number blurred; only 2? visible, fits the grid"
-   },
-   {
-    "value": "clue:D76^Printed",
-    "reading": 2,
-    "where": "D76^Printed",
-    "wrote": "27-25",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "label blurred, fits the grid"
-   },
-   {
-    "value": "clue:D62^Printed",
-    "reading": 2,
-    "where": "D62^Printed",
-    "wrote": "30-22",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "label badly blurred, chosen as the only slot left"
-   },
-   {
-    "value": "clue:D66^Printed",
-    "reading": 2,
-    "where": "D66^Printed",
-    "wrote": "29-23",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "blurred label"
-   },
-   {
-    "value": "clue:D71^Printed",
-    "reading": 2,
-    "where": "D71^Printed",
-    "wrote": "28-24",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "label blurred, 2?-24 visible"
-   },
-   {
-    "value": "clue:A75^Printed",
-    "reading": 2,
-    "where": "A75^Printed",
-    "wrote": "20-27",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "label blurred, 2?-27 visible"
-   },
-   {
-    "value": "clue:D10^Printed",
-    "reading": 2,
-    "where": "D10^Printed",
-    "wrote": "43-34",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "43-54",
-    "why": "blurred second number"
-   },
-   {
-    "value": "clue:A50^Printed",
-    "reading": 2,
-    "where": "A50^Printed",
-    "wrote": "75-77",
-    "confidence": "likely",
-    "how": "context",
-    "alternative": "",
-    "why": "first number blurred"
-   },
-   {
-    "value": "clue:D62",
-    "reading": 2,
-    "where": "D62",
-    "wrote": "Exchanged for money.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "first word faint and blurred"
-   },
-   {
-    "value": "clue:A75",
-    "reading": 2,
-    "where": "A75",
-    "wrote": "Peculiar use of language.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "first word faint and blurred"
-   },
-   {
-    "value": "clue:A79",
-    "reading": 2,
-    "where": "A79",
-    "wrote": "To bend.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "blurred, smudge before To"
-   },
-   {
-    "value": "clue:D66",
-    "reading": 2,
-    "where": "D66",
-    "wrote": "To labor.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "mark over last letters of labor"
-   },
-   {
-    "value": "clue:D71",
-    "reading": 2,
-    "where": "D71",
-    "wrote": "Sorrow.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "blurred"
+    "alternative": "C",
+    "why": "key letter broken on right side"
    },
    {
     "value": "clue:D13",
-    "reading": 2,
+    "reading": 3,
     "where": "D13",
     "wrote": "Crust which forms on metals.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "Crust which forms on metal.",
-    "why": "end of line faint"
+    "why": "faint end of line; s. barely visible"
    },
    {
     "value": "clue:A22",
-    "reading": 2,
+    "reading": 3,
     "where": "A22",
     "wrote": "To employ.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "first letter of employ broken"
+    "why": "first letter of employ blotted"
+   },
+   {
+    "value": "clue:A70",
+    "reading": 3,
+    "where": "A70",
+    "wrote": "To move along, as a liquid.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To move along ,as a liquid.",
+    "why": "comma printed low, attached to as"
+   },
+   {
+    "value": "clue:A79^Printed",
+    "reading": 3,
+    "where": "A79^Printed",
+    "wrote": "23-26",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "25-26",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D76^Printed",
+    "reading": 3,
+    "where": "D76^Printed",
+    "wrote": "27-25",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "27-22",
+    "why": "second number blotted"
+   },
+   {
+    "value": "clue:D62",
+    "reading": 3,
+    "where": "D62",
+    "wrote": "Exchanged for money.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first word blotted"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "reading": 3,
+    "where": "D62^Printed",
+    "wrote": "30-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:D66",
+    "reading": 3,
+    "where": "D66",
+    "wrote": "To labor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "word smudged"
+   },
+   {
+    "value": "clue:D66^Printed",
+    "reading": 3,
+    "where": "D66^Printed",
+    "wrote": "29-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:D71",
+    "reading": 3,
+    "where": "D71",
+    "wrote": "Sorrow.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "word blotted"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "reading": 3,
+    "where": "D71^Printed",
+    "wrote": "28-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:A75",
+    "reading": 3,
+    "where": "A75",
+    "wrote": "Peculiar use of language.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "first word blotted"
+   },
+   {
+    "value": "clue:A75^Printed",
+    "reading": 3,
+    "where": "A75^Printed",
+    "wrote": "20-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D8^Printed",
+    "reading": 3,
+    "where": "D8^Printed",
+    "wrote": "45-32",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "45-52",
+    "why": "second number blurred"
+   },
+   {
+    "value": "clue:D9^Printed",
+    "reading": 3,
+    "where": "D9^Printed",
+    "wrote": "44-33",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:A74^Printed",
+    "reading": 3,
+    "where": "A74^Printed",
+    "wrote": "49-58",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:A69",
+    "reading": 3,
+    "where": "A69",
+    "wrote": "A drinking vessel.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "a rule line runs through the text"
+   },
+   {
+    "value": "clue:A69^Printed",
+    "reading": 3,
+    "where": "A69^Printed",
+    "wrote": "48-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blotted"
+   },
+   {
+    "value": "clue:A78^Printed",
+    "reading": 3,
+    "where": "A78^Printed",
+    "wrote": "50-57",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first number blotted"
+   },
+   {
+    "value": "clue:D28^Printed",
+    "reading": 3,
+    "where": "D28^Printed",
+    "wrote": "92-95",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "93-95",
+    "why": "misprint? word NET runs between squares 93 and 95"
    },
    {
     "value": "clue:A67",
-    "reading": 2,
+    "reading": 3,
     "where": "A67",
     "wrote": "Fermened malt liquor.",
     "confidence": "likely",
@@ -857,87 +544,383 @@
    },
    {
     "value": "clue:D58",
-    "reading": 2,
+    "reading": 3,
     "where": "D58",
     "wrote": "Female of the heart.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "Female of the hart.",
-    "why": "misprint?"
+    "why": "misprint?; the a of Female also smudged"
    },
    {
-    "value": "clue:A72",
-    "reading": 2,
-    "where": "A72",
-    "wrote": "A neuter of pronoun.",
+    "value": "clue:D58^Printed",
+    "reading": 3,
+    "where": "D58^Printed",
+    "wrote": "131-132",
     "confidence": "likely",
     "how": "sight",
-    "alternative": "A neuter pronoun.",
-    "why": "misprint?"
+    "alternative": "131-172",
+    "why": "second number blurred"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 3,
+    "where": "D52",
+    "wrote": "The 'Morning World.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The Morning World.",
+    "why": "small raised mark before Morning, may be a stray"
+   },
+   {
+    "value": "clue:A38",
+    "reading": 3,
+    "where": "A38",
+    "wrote": "In like manner.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ir like manner.",
+    "why": "n damaged"
    },
    {
     "value": "clue:A50",
-    "reading": 2,
+    "reading": 3,
     "where": "A50",
     "wrote": "A high card.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "ink blot over high"
+    "why": "blot over h of high"
    },
    {
-    "value": "clue:A19",
-    "reading": 2,
-    "where": "A19",
-    "wrote": "Plural of I.",
+    "value": "clue:D47",
+    "reading": 3,
+    "where": "D47",
+    "wrote": "Plural of thou.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
-    "why": "stray mark before I"
-   },
-   {
-    "value": "clue:D35",
-    "reading": 2,
-    "where": "D35",
-    "wrote": "Disgust.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "end of word smudged"
-   },
-   {
-    "value": "clue:A34",
-    "reading": 2,
-    "where": "A34",
-    "wrote": "A covering.",
-    "confidence": "likely",
-    "how": "sight",
-    "alternative": "",
-    "why": "smudge in covering"
+    "why": "Plural smudged"
    },
    {
     "value": "clue:A25",
-    "reading": 2,
+    "reading": 3,
     "where": "A25",
     "wrote": "A shelter.",
     "confidence": "likely",
     "how": "sight",
     "alternative": "",
     "why": "end of word smudged"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 3,
+    "where": "D35",
+    "wrote": "Disgust.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "final t smudged"
+   },
+   {
+    "value": "clue:A34",
+    "reading": 3,
+    "where": "A34",
+    "wrote": "A covering.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "e smudged"
+   },
+   {
+    "value": "cell:r5c15",
+    "reading": 4,
+    "where": "cell r5c15",
+    "wrote": "I",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "T",
+    "why": "misprint? key prints I; SMUT (42-35) and TO (35-37) need T"
+   },
+   {
+    "value": "cell:r16c16",
+    "reading": 4,
+    "where": "cell r16c16",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter's lower bar faint, looks like F at low zoom"
+   },
+   {
+    "value": "cell:r12c13",
+    "reading": 4,
+    "where": "cell r12c13",
+    "wrote": "D",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "O",
+    "why": "key square smudged; END"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 4,
+    "where": "D13",
+    "wrote": "Crust which forms on metals.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Crust which forms on metal.",
+    "why": "final letter faint/blurred"
+   },
+   {
+    "value": "clue:A75",
+    "reading": 4,
+    "where": "A75",
+    "wrote": "Peculiar use of language.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Feeling use of language.",
+    "why": "first word badly blurred"
+   },
+   {
+    "value": "clue:A70",
+    "reading": 4,
+    "where": "A70",
+    "wrote": "To move along, as a liquid.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To move along ,as a liquid.",
+    "why": "comma printed displaced before \"as\""
+   },
+   {
+    "value": "clue:A72",
+    "reading": 4,
+    "where": "A72",
+    "wrote": "A neuter of pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A neuter pronoun.",
+    "why": "misprint? stray \"of\"; also ink mark over A"
+   },
+   {
+    "value": "clue:A67",
+    "reading": 4,
+    "where": "A67",
+    "wrote": "Fermened malt liquor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Fermented malt liquor.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D58",
+    "reading": 4,
+    "where": "D58",
+    "wrote": "Female of the heart.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Female of the hart.",
+    "why": "misprint? (ROE)"
+   },
+   {
+    "value": "clue:D52",
+    "reading": 4,
+    "where": "D52",
+    "wrote": "The Morning World.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "The \"Morning World.\"",
+    "why": "small mark before Morning may be a quote"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 4,
+    "where": "A19",
+    "wrote": "Plural of I.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Plural of ,I.",
+    "why": "stray comma-like speck before I"
+   },
+   {
+    "value": "clue:A38",
+    "reading": 4,
+    "where": "A38",
+    "wrote": "In like manner.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ir like manner.",
+    "why": "first word blurred"
+   },
+   {
+    "value": "clue:D66",
+    "reading": 4,
+    "where": "D66",
+    "wrote": "To labor.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To labor/",
+    "why": "ink stroke after word"
+   },
+   {
+    "value": "clue:D28^Printed",
+    "reading": 4,
+    "where": "D28^Printed",
+    "wrote": "92-95",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "93-95",
+    "why": "misprint? word NET runs between squares 93 and 95; digit 2/3 blurred"
+   },
+   {
+    "value": "clue:D62^Printed",
+    "reading": 4,
+    "where": "D62^Printed",
+    "wrote": "30-22",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:D66^Printed",
+    "reading": 4,
+    "where": "D66^Printed",
+    "wrote": "29-23",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:D71^Printed",
+    "reading": 4,
+    "where": "D71^Printed",
+    "wrote": "28-24",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:A75^Printed",
+    "reading": 4,
+    "where": "A75^Printed",
+    "wrote": "20-27",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:A79^Printed",
+    "reading": 4,
+    "where": "A79^Printed",
+    "wrote": "23-26",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:D76^Printed",
+    "reading": 4,
+    "where": "D76^Printed",
+    "wrote": "27-25",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "27-23",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:A31^Printed",
+    "reading": 4,
+    "where": "A31^Printed",
+    "wrote": "35-37",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:A74^Printed",
+    "reading": 4,
+    "where": "A74^Printed",
+    "wrote": "49-58",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "48-58",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:A69^Printed",
+    "reading": 4,
+    "where": "A69^Printed",
+    "wrote": "48-59",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred, struck through by a line"
+   },
+   {
+    "value": "clue:A78^Printed",
+    "reading": 4,
+    "where": "A78^Printed",
+    "wrote": "50-57",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:A19^Printed",
+    "reading": 4,
+    "where": "A19^Printed",
+    "wrote": "79-80",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:D36^Printed",
+    "reading": 4,
+    "where": "D36^Printed",
+    "wrote": "61-64",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:D43^Printed",
+    "reading": 4,
+    "where": "D43^Printed",
+    "wrote": "66-65",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "66-63",
+    "why": "label blurred"
+   },
+   {
+    "value": "clue:D64^Printed",
+    "reading": 4,
+    "where": "D64^Printed",
+    "wrote": "47-55",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "47-53",
+    "why": "label blurred"
    }
   ],
   "waits_on": [
    {
-    "value": "clue:A75",
-    "why": "the readings differ (the text's box is page)"
+    "value": "cell:r5c15",
+    "why": "the readings differ (not adjudicated)"
    },
    {
     "value": "clue:D52",
-    "why": "the readings differ (the text's box is loose)"
-   },
-   {
-    "value": "clue:A75",
-    "why": "reading 1 guessed “[unreadable] use of language.” (first word worn away; letter shapes unclear)"
+    "why": "the readings differ (not adjudicated)"
    },
    {
     "value": "clue:A2",
@@ -1009,6 +992,14 @@
    },
    {
     "value": "clue:A48^Printed",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A61",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A61^Printed",
     "why": "no box on the page"
    },
    {
@@ -1213,11 +1204,15 @@
    },
    {
     "value": "clue:A72",
-    "why": "reading 2 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 4 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D28^Printed",
+    "why": "reading 3 proposes '92-95' be corrected to '93-95' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
    },
    {
     "value": "clue:D58",
-    "why": "reading 1 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 3 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
    }
   ],
   "numbers": {
@@ -1311,17 +1306,21 @@
     "source": "newyorkworld printings.tsv credit column (empty for most 1914-17 puzzles)"
    }
   ],
-  "transcription": "sha256:b9ed06518a31226049110966a2a5136fd4b16a9ab8dcbc439b9e333bb38d8259",
+  "transcription": "sha256:701484843b96f9980d5909710e2d012a9e0637e1b60ebad49c2ba8ba876a9452",
   "inputs": {
-   "readings/1.xd": "sha256:eb6da4c6d562903f65a4bf47dee52bf20a11da2bfcd9647178f4bef8156ace61",
-   "readings/1.doubts.tsv": "sha256:c188a0c919a774aad303e265796a4b354e9715dbdb7fd596c19fa60ba2739133",
-   "readings/2.xd": "sha256:afff60c12b1dfdf72bb25298cca423f38f9899a872f90c734566a4cca19ceecd",
-   "readings/2.doubts.tsv": "sha256:2d8c63fd3329dacb0996de3cbd1dbe16639136edfa586f01311fa684e6487179",
-   "compare.json": "sha256:b41a02dcd0bee48b88b0514aa7972d6c38f968217795041061b08a7339082871",
-   "trace.json": "sha256:e637eedcef227c75c5fcf2d9ad624c7be8db519376864b5390a690f3440776e7",
-   "checks.json": "sha256:329d9e54c4c84c55db030c37433694cbbfe937011fcf9dbb5bf79af57e26f5e1",
+   "readings/3.xd": "sha256:eb62fc0ab5a25806929a43ef1729769440054e52e24f18dd6a58f0f3aac54772",
+   "readings/3.doubts.tsv": "sha256:6dbb068730f3fe0ae1f020eaadb68c8a2cd7321759a6bf6c97db90be6fbfa8cf",
+   "readings/4.xd": "sha256:d195a800ae36d3cafce5b9018536088a6c0a42a7977a0ef1c245fa13260f7185",
+   "readings/4.doubts.tsv": "sha256:74a3fa56305aa5211e93a2165a59c275caab7e8b420bf3267365f48487eb8c7f",
+   "compare.json": "sha256:c1dbbd6719dbc1cbe86754c84ffe1bb3d79e545ef5712b33765c6647cf902dd2",
+   "trace.json": "sha256:e4eb21ab60fa90bcb8462438949e851e6655c692cb4390db7fd0cd21a9b625c5",
+   "checks.json": "sha256:20699ae2e0d9a5e0b27424043b415e435123a37beb7c752e8c66bf4aaf7d7407",
    "calls.jsonl": "sha256:e269d2be467953e6ce6d1c732d30373b707a49ca14c93f92524a8535679ac853",
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }
- }
+ },
+ "voting": [
+  3,
+  4
+ ]
 }

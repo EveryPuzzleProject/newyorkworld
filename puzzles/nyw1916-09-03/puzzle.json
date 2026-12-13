@@ -20,17 +20,17 @@
    "how": "printings.tsv: The_Minneapolis_Journal_1916_09_03_58.jpg is World No. 142 (inferred: World No. = the Journal's own date. The Journal was on the World's date in January 1917 (its December 1916 puzzles match the LA Tribune eight weeks later and the Globe's World-dated chain), and every week from 1915-11-21 answers the week before, so the zero offset holds back to 1915-11-21; ); also printed in pittsburgh-press 1916-09-10, shreveport-times 1916-09-10, tacoma-daily-ledger 1916-09-10, los-angeles-tribune 1916-09-24"
   },
   {
-   "source": "folder:minneapolis-journal-1916-09-17",
-   "scan": "minneapolis-journal-1916-09-17",
+   "source": "folder:pittsburgh-press-1916-09-17",
+   "scan": "pittsburgh-press-1916-09-17",
    "leaf": 0,
    "role": "solution",
    "area": null,
-   "file": "pages/The_Minneapolis_Journal_1916_09_17_58.jpg",
-   "paper": "minneapolis-journal",
+   "file": "pages/The_Pittsburgh_Press_1916_09_17_Page_74.jpg",
+   "paper": "pittsburgh-press",
    "date": "1916-09-17",
-   "page": "58",
-   "url": "https://www.newspapers.com/image/810876347/",
-   "how": "the printed pointer: The_Minneapolis_Journal_1916_09_17_58.jpg, minneapolis-journal 1916-09-17, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle; diamond ~17 wide (words PROCRASTINATION, UNAUTHE”), the next Sunday after The_Minneapolis_Journal_1916_09_03_58.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+   "page": "74",
+   "url": "https://www.newspapers.com/image/144005998/",
+   "how": "the printed pointer: The_Pittsburgh_Press_1916_09_17_Page_74.jpg, pittsburgh-press 1916-09-17, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; X-shaped with black circle center”), the next Sunday after The_Pittsburgh_Press_1916_09_10_Page_71.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: The_Minneapolis_Journal_1916_09_17_58.jpg, which links.tsv says does not answer it)"
   }
  ],
  "world": {
@@ -48,13 +48,13 @@
    "The_Tacoma_Daily_Ledger_1916_09_10_43.jpg",
    "Morning_Tribune_1916_09_24_64.jpg"
   ],
-  "solution": "The_Minneapolis_Journal_1916_09_17_58.jpg",
-  "solution_how": "the printed pointer: The_Minneapolis_Journal_1916_09_17_58.jpg, minneapolis-journal 1916-09-17, carries a solution box (printings.tsv solution_label “Solution of Last Week's Puzzle; diamond ~17 wide (words PROCRASTINATION, UNAUTHE”), the next Sunday after The_Minneapolis_Journal_1916_09_03_58.jpg; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  "solution": "The_Pittsburgh_Press_1916_09_17_Page_74.jpg",
+  "solution_how": "the printed pointer: The_Pittsburgh_Press_1916_09_17_Page_74.jpg, pittsburgh-press 1916-09-17, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; X-shaped with black circle center”), the next Sunday after The_Pittsburgh_Press_1916_09_10_Page_71.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: The_Minneapolis_Journal_1916_09_17_58.jpg, which links.tsv says does not answer it)"
  },
  "located_by": {
   "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
   "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
-  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+  "links": "sha256:83488eff8e9a501801ed1a40ec6992696ab5c986dd916904eaf3ae4efa1df105"
  },
  "batches": [
   "nyw-1916"
@@ -105,6 +105,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: the figure is four diagonal arms plus three small diamond ornaments around a black circular panel; the printed numbers restart in each of seven sections (Upper Left Diagonal, Upper Right Diagonal, Lower Left, Lower Right, Centre, Left Inside, Right Inside Ornament), so printed pairs repeat across sections; reading 2: grid is seven separate figures (four diagonal arms, centre, left and right inside ornaments) each numbered on its own, so printed numbers repeat; clues printed under section headings (UPPER LEFT DIAGONAL etc.) the form cannot hold; centre black disc written _",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T17:43:19Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "says": "key linked anew: The_Minneapolis_Journal_1916_09_17_58.jpg → The_Pittsburgh_Press_1916_09_17_Page_74.jpg (the printed pointer: The_Pittsburgh_Press_1916_09_17_Page_74.jpg, pittsburgh-press 1916-09-17, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; X-shaped); held for its shape, so its readings (made with the old key) stand until that is settled"
   }
  ],
  "decision": {

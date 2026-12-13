@@ -1,0 +1,29 @@
+{
+ "reading": 4,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:cf17415f9bbfee38ac62d54dc09b9a7b53de59cc5ba9f30e16ad66372ebddd95",
+  "s2-leaf0000": "sha256:e3e8c2beca3b1e5b52d77059a0062042ca14ee72ecdca364835df18549043365"
+ },
+ "tokens": 2153771,
+ "seconds": 198.7,
+ "made": "2026-12-13T17:55:11Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+ "doubts": "sha256:554ae1fddda7a60028a450d2a36643df3c2dc6e42ee29bba2a5344e77d5141eb",
+ "notes": "GRID: 13x13 (counted on the puzzle grid on leaf0000; the key has the same outline).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (bottom right of the page). Its black-square pattern matches this puzzle's square for square (centre ring around a black square, black frame, end blacks); the other filled figure on the puzzle's own page (leaf0000, \"Solution of Last Week's Cross Word Puzzle\") is a different puzzle.\nTitle printed over the grid: \"Fun's Cross-Word Puzzle\". No byline.\nCentre: a black frame (rows 5-9, cols 5-9) encloses a ring of 8 letter squares (ELF / G O / ONE) around a black centre square; written as # squares.\nClue labels are printed square pairs; modern numbers computed with a script (checked).\nNo unclued words. Clue/answer oddities as printed: \"Not many.\" -> ONE; \"A girl's name.\" -> TESSE (key reads TESSE clearly); \"To strip.\" -> PEEL (key letter at r10c13 read as P).\nPrinted grid number at r13c1 shows only \"9\" (59, first digit lost at the edge).\nSELF-CHECK: script over out.xd: all 64 answers match their slot lengths and letters; modern numbering recomputed and matches labels; 32 across clues for 32 across slots, 32 down clues for 32 down slots; no ? and no [unreadable].\n",
+ "supersedes": 2,
+ "usage": {
+  "input": 44,
+  "output": 19717,
+  "cache_read": 2013201,
+  "cache_write": 120809
+ },
+ "dollars": 1.4012,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4e470d5e603cd370.jsonl): every model call's usage, at list prices"
+}

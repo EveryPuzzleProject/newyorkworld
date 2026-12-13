@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "nyw",
- "made": "2026-12-12T09:00:18Z",
+ "made": "2026-12-13T18:00:27Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -19371,19 +19371,20 @@
     "located": 0,
     "read": 0,
     "settled": 0,
-    "shipped": 2,
-    "waiting": 35,
+    "shipped": 1,
+    "waiting": 36,
     "held": 13,
     "out": 0
    },
    "shipped_by_grade": {
-    "incomplete": 1,
-    "unsolved": 1
+    "incomplete": 1
    },
    "held_by_reason": {
     "shape": 13
    },
-   "reopened": [],
+   "reopened": [
+    "nyw1916-11-19"
+   ],
    "accuracy": {
     "audited_values": 0,
     "wrong": 0,
@@ -19392,13 +19393,13 @@
    },
    "cost": {
     "model": {
-     "tokens": 320455959,
-     "seconds": 24194.8,
-     "readings": 100,
-     "adjudicator_tokens": 7634747,
-     "dollars": 163.68,
-     "measured": 117,
-     "hours": 6.72,
+     "tokens": 337791184,
+     "seconds": 25723.9,
+     "readings": 108,
+     "adjudicator_tokens": 6417059,
+     "dollars": 173.55,
+     "measured": 122,
+     "hours": 7.15,
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
     },
     "harvest_map": {
@@ -19410,7 +19411,7 @@
     },
     "operating": {
      "tokens": 0,
-     "hours": 0.05,
+     "hours": 0.06,
      "owner_messages": 0,
      "rows": [
       {
@@ -19445,6 +19446,17 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected no model tasks the session ran as subagents ($0.00 from their transcripts, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary nyw-1916-20261212T040012.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "nyw 1916-01-02 1916-01-09 1916-01-16 1916-01-23 1916-01-30 1916-02-06 1916-02-13 1916-02-20 1916-02-27 1916-03-05 1916-03-12 1916-03-19 1916-03-26 1916-04-02 1916-04-09 1916-04-16 1916-04-23 1916-04-30 1916-05-07 1916-05-14 1916-05-21 1916-05-28 1916-06-04 1916-06-11 1916-06-18 1916-06-25 1916-07-02 1916-07-09 1916-07-16 1916-07-23 1916-07-30 1916-08-06 1916-08-13 1916-08-20 1916-08-27 1916-09-03 1916-09-10 1916-09-17 1916-09-24 1916-10-08 1916-10-22 1916-10-29 1916-11-05 1916-11-12 1916-11-19 1916-11-26 1916-12-03 1916-12-10 1916-12-17 1916-12-24: blitz drive, stages read, settle",
+       "tokens": "0",
+       "hours": "0.01",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 8 read the session ran as subagents ($10.74 from their transcripts, counted in their records, not here); wall clock 0.3 min; 0 exception(s); summary nyw-1916-20261213T125530.json"
       }
      ],
      "dollars": 0.0,
@@ -19458,32 +19470,32 @@
      "rows": [],
      "from": "no development rows"
     },
-    "tokens": 320455959,
-    "hours": 6.77,
+    "tokens": 337791184,
+    "hours": 7.21,
     "owner_messages": 0,
-    "dollars": 163.68,
+    "dollars": 173.55,
     "measured": {
-     "tasks": 117,
-     "measured": 117,
+     "tasks": 122,
+     "measured": 122,
      "unmeasured_attempts": 0,
      "floor": false,
-     "says": "dollars measured for all 117 model tasks (from each task's own usage)"
+     "says": "dollars measured for all 122 model tasks (from each task's own usage)"
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 160227980.0,
-     "hours": 3.39,
+     "tokens": 337791184.0,
+     "hours": 7.21,
      "owner_messages": 0.0,
-     "dollars": 81.84
+     "dollars": 173.55
     }
    },
    "boxes": {
     "puzzles": 50,
     "values": {
      "clues": {
-      "tight": 1983,
-      "loose": 1201,
-      "page": 617
+      "tight": 1982,
+      "loose": 1200,
+      "page": 619
      },
      "headers": {
       "tight": 38,
@@ -19491,9 +19503,9 @@
       "page": 7
      }
     },
-    "tight": 2021,
+    "tight": 2020,
     "of": 3854,
-    "share": 0.5244,
+    "share": 0.5241,
     "squares": {
      "grid": {
       "page": 39,
@@ -27118,22 +27130,22 @@
     {
      "pid": "nyw1916-08-06",
      "title": "Fun's Cross-Word Puzzle",
-     "value": "clue:A75",
-     "why": "the readings differ (the text's box is page)",
+     "value": "cell:r5c15",
+     "why": "the readings differ (not adjudicated)",
      "thumb": {
       "scan": "minneapolis-journal-1916-08-06",
       "leaf": 0,
       "area": null,
       "from": "grid page, no area recorded: the whole page"
      },
-     "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:A75",
+     "link": "/review/puzzle/?p=nyw1916-08-06&v=cell:r5c15",
      "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
     },
     {
      "pid": "nyw1916-08-06",
      "title": "Fun's Cross-Word Puzzle",
      "value": "clue:D52",
-     "why": "the readings differ (the text's box is loose)",
+     "why": "the readings differ (not adjudicated)",
      "thumb": {
       "scan": "minneapolis-journal-1916-08-06",
       "leaf": 0,
@@ -27142,20 +27154,6 @@
      },
      "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:D52",
      "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
-    },
-    {
-     "pid": "nyw1916-08-06",
-     "title": "Fun's Cross-Word Puzzle",
-     "value": "clue:A75",
-     "why": "reading 1 guessed “[unreadable] use of language.” (first word worn away; letter shapes unclear)",
-     "thumb": {
-      "scan": "minneapolis-journal-1916-08-06",
-      "leaf": 0,
-      "area": null,
-      "from": "grid page, no area recorded: the whole page"
-     },
-     "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:A75",
-     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
     },
     {
      "pid": "nyw1916-08-06",
@@ -27407,6 +27405,34 @@
       "from": "grid page, no area recorded: the whole page"
      },
      "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:A48^Printed",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "nyw1916-08-06",
+     "title": "Fun's Cross-Word Puzzle",
+     "value": "clue:A61",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-08-06",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:A61",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "nyw1916-08-06",
+     "title": "Fun's Cross-Word Puzzle",
+     "value": "clue:A61^Printed",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-08-06",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:A61^Printed",
      "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
     },
     {
@@ -28113,7 +28139,7 @@
      "pid": "nyw1916-08-06",
      "title": "Fun's Cross-Word Puzzle",
      "value": "clue:A72",
-     "why": "reading 2 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "why": "reading 4 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
       "scan": "minneapolis-journal-1916-08-06",
       "leaf": 0,
@@ -28126,8 +28152,22 @@
     {
      "pid": "nyw1916-08-06",
      "title": "Fun's Cross-Word Puzzle",
+     "value": "clue:D28^Printed",
+     "why": "reading 3 proposes '92-95' be corrected to '93-95' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-08-06",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:D28^Printed",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "nyw1916-08-06",
+     "title": "Fun's Cross-Word Puzzle",
      "value": "clue:D58",
-     "why": "reading 1 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "why": "reading 3 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
       "scan": "minneapolis-journal-1916-08-06",
       "leaf": 0,
@@ -28136,6 +28176,20 @@
      },
      "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:D58",
      "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "nyw1916-08-06",
+     "title": "Fun's Cross-Word Puzzle",
+     "value": "",
+     "why": "check no-text-twice: text twice: “A girl's name.” (A44 has no box on the page)",
+     "link": "/review/puzzle/?p=nyw1916-08-06",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-08-06",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
     },
     {
      "pid": "nyw1916-08-13",
@@ -35110,6 +35164,34 @@
      "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
     },
     {
+     "pid": "nyw1916-11-19",
+     "title": "Cross Word Puzzle",
+     "value": "cell:r9c11",
+     "why": "reading 3 guessed “O” (misprint? key letter looks like a closed O (narrower than the O beside it, could be an ink-filled U); OPOS / ABOSE where OPUS / ABUSE expected)",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-11-26",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1916-11-19&v=cell:r9c11",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1916-11-19",
+     "title": "Cross Word Puzzle",
+     "value": "clue:A49",
+     "why": "reading 3 proposes 'boy.' be corrected to 'bay.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-11-26",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1916-11-19&v=clue:A49",
+     "ask": "open it and choose the value that matches the scan."
+    },
+    {
      "pid": "nyw1916-11-26",
      "title": "Fun's Cross-Word Puzzle",
      "value": "",
@@ -35546,20 +35628,6 @@
     {
      "pid": "nyw1916-12-10",
      "title": "CROSS WORD PUZZLE",
-     "value": "clue:D34^Printed",
-     "why": "the readings differ (the text's box is loose)",
-     "thumb": {
-      "scan": "minneapolis-journal-1916-12-10",
-      "leaf": 0,
-      "area": null,
-      "from": "grid page, no area recorded: the whole page"
-     },
-     "link": "/review/puzzle/?p=nyw1916-12-10&v=clue:D34^Printed",
-     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
-    },
-    {
-     "pid": "nyw1916-12-10",
-     "title": "CROSS WORD PUZZLE",
      "value": "clue:D32",
      "why": "no box on the page",
      "thumb": {
@@ -35588,8 +35656,36 @@
     {
      "pid": "nyw1916-12-10",
      "title": "CROSS WORD PUZZLE",
+     "value": "clue:D34",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-12-10",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1916-12-10&v=clue:D34",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "nyw1916-12-10",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:D34^Printed",
+     "why": "no box on the page",
+     "thumb": {
+      "scan": "minneapolis-journal-1916-12-10",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1916-12-10&v=clue:D34^Printed",
+     "ask": "the trace found no box for this clue, so nobody has checked it against the scan. Open it: the call shows the page. If the clue reads as printed, press “Both readings” (or the reading that matches); if not, press Typed… and say what the page says."
+    },
+    {
+     "pid": "nyw1916-12-10",
+     "title": "CROSS WORD PUZZLE",
      "value": "clue:D19^Printed",
-     "why": "reading 1 proposes '18-21' be corrected to '13-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "why": "reading 4 proposes '13-21' be corrected to '18-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
       "scan": "minneapolis-journal-1916-12-10",
       "leaf": 0,
@@ -35603,7 +35699,7 @@
      "pid": "nyw1916-12-10",
      "title": "CROSS WORD PUZZLE",
      "value": "clue:D23",
-     "why": "reading 1 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "why": "reading 3 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
       "scan": "minneapolis-journal-1916-12-10",
       "leaf": 0,
@@ -35611,34 +35707,6 @@
       "from": "grid page, no area recorded: the whole page"
      },
      "link": "/review/puzzle/?p=nyw1916-12-10&v=clue:D23",
-     "ask": "open it and choose the value that matches the scan."
-    },
-    {
-     "pid": "nyw1916-12-10",
-     "title": "CROSS WORD PUZZLE",
-     "value": "clue:D27^Printed",
-     "why": "reading 1 proposes '82-68' be corrected to '32-68' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
-     "thumb": {
-      "scan": "minneapolis-journal-1916-12-10",
-      "leaf": 0,
-      "area": null,
-      "from": "grid page, no area recorded: the whole page"
-     },
-     "link": "/review/puzzle/?p=nyw1916-12-10&v=clue:D27^Printed",
-     "ask": "open it and choose the value that matches the scan."
-    },
-    {
-     "pid": "nyw1916-12-10",
-     "title": "CROSS WORD PUZZLE",
-     "value": "clue:D34^Printed",
-     "why": "reading 1 proposes '84-58' be corrected to '34-58' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
-     "thumb": {
-      "scan": "minneapolis-journal-1916-12-10",
-      "leaf": 0,
-      "area": null,
-      "from": "grid page, no area recorded: the whole page"
-     },
-     "link": "/review/puzzle/?p=nyw1916-12-10&v=clue:D34^Printed",
      "ask": "open it and choose the value that matches the scan."
     },
     {
@@ -39856,18 +39924,18 @@
        "value": "clue:D2",
        "printed": "Chinest",
        "meant": "Chinese",
-       "by": "reading 1",
+       "by": "reading 3",
        "class": "letters"
       }
      ],
      "model": {
-      "readings": 2,
-      "tokens": 5023080,
-      "seconds": 312.8,
+      "readings": 4,
+      "tokens": 9108100,
+      "seconds": 686.8,
       "adjudicator_tokens": 0,
-      "dollars": 2.4065,
-      "tasks": 2,
-      "measured": 2,
+      "dollars": 5.0812,
+      "tasks": 4,
+      "measured": 4,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -40006,16 +40074,12 @@
      "out": null,
      "waits_on": [
       {
-       "value": "clue:A75",
-       "why": "the readings differ (the text's box is page)"
+       "value": "cell:r5c15",
+       "why": "the readings differ (not adjudicated)"
       },
       {
        "value": "clue:D52",
-       "why": "the readings differ (the text's box is loose)"
-      },
-      {
-       "value": "clue:A75",
-       "why": "reading 1 guessed “[unreadable] use of language.” (first word worn away; letter shapes unclear)"
+       "why": "the readings differ (not adjudicated)"
       },
       {
        "value": "clue:A2",
@@ -40087,6 +40151,14 @@
       },
       {
        "value": "clue:A48^Printed",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:A61",
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:A61^Printed",
        "why": "no box on the page"
       },
       {
@@ -40291,45 +40363,43 @@
       },
       {
        "value": "clue:A72",
-       "why": "reading 2 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "reading 4 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+      },
+      {
+       "value": "clue:D28^Printed",
+       "why": "reading 3 proposes '92-95' be corrected to '93-95' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
       },
       {
        "value": "clue:D58",
-       "why": "reading 1 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "reading 3 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
       }
      ],
      "waits": [
-      "clue:A75: the readings differ (the text's box is page)",
-      "clue:D52: the readings differ (the text's box is loose)",
-      "clue:A75: reading 1 guessed “[unreadable] use of language.” (first word worn away; letter shapes unclear)",
-      "no box on the page for 68 clue(s): A2, A2^Printed, A5, A5^Printed, A7, A7^Printed, A15, A15^Printed, A22, A22^Printed, A31, A31^Printed",
-      "clue:A72: reading 2 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
-      "clue:D58: reading 1 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+      "cell:r5c15: the readings differ (not adjudicated)",
+      "clue:D52: the readings differ (not adjudicated)",
+      "check no-text-twice: text twice: “A girl's name.” (A44 has no box on the page)",
+      "no box on the page for 70 clue(s): A2, A2^Printed, A5, A5^Printed, A7, A7^Printed, A15, A15^Printed, A22, A22^Printed, A31, A31^Printed",
+      "clue:A72: reading 4 proposes 'of' be corrected to '' (a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+      "clue:D28^Printed: reading 3 proposes '92-95' be corrected to '93-95' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+      "clue:D58: reading 3 proposes 'heart.' be corrected to 'hart.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
      ],
      "unconfirmed": [
-      {
-       "value": "clue:A63",
-       "printed": "Au",
-       "meant": "An",
-       "by": "reading 1",
-       "class": "letters"
-      },
       {
        "value": "clue:A67",
        "printed": "Fermened",
        "meant": "Fermented",
-       "by": "reading 1",
+       "by": "reading 3",
        "class": "letters"
       }
      ],
      "model": {
-      "readings": 2,
-      "tokens": 6981647,
-      "seconds": 462.9,
-      "adjudicator_tokens": 429608,
-      "dollars": 3.4672,
-      "tasks": 3,
-      "measured": 3,
+      "readings": 4,
+      "tokens": 13475202,
+      "seconds": 993.3,
+      "adjudicator_tokens": 0,
+      "dollars": 6.8095,
+      "tasks": 4,
+      "measured": 4,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -42919,24 +42989,36 @@
      "pid": "nyw1916-11-19",
      "issue": "1916-11-19",
      "title": "Cross Word Puzzle",
-     "state": "shipped",
-     "grade": "unsolved",
+     "state": "waiting",
+     "grade": null,
      "xdid": "nyw1916-11-19",
-     "shipped_before": false,
+     "shipped_before": true,
      "held": [],
      "held_why": [],
      "out": null,
-     "waits_on": [],
-     "waits": [],
+     "waits_on": [
+      {
+       "value": "cell:r9c11",
+       "why": "reading 3 guessed “O” (misprint? key letter looks like a closed O (narrower than the O beside it, could be an ink-filled U); OPOS / ABOSE where OPUS / ABUSE expected)"
+      },
+      {
+       "value": "clue:A49",
+       "why": "reading 3 proposes 'boy.' be corrected to 'bay.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+      }
+     ],
+     "waits": [
+      "cell:r9c11: reading 3 guessed “O” (misprint? key letter looks like a closed O (narrower than the O beside it, could be an ink-filled U); OPOS / ABOSE where OPUS / ABUSE expected)",
+      "clue:A49: reading 3 proposes 'boy.' be corrected to 'bay.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+     ],
      "unconfirmed": [],
      "model": {
-      "readings": 2,
-      "tokens": 4738970,
-      "seconds": 325.8,
-      "adjudicator_tokens": 428879,
-      "dollars": 2.5618,
-      "tasks": 3,
-      "measured": 3,
+      "readings": 4,
+      "tokens": 8251641,
+      "seconds": 626.9,
+      "adjudicator_tokens": 0,
+      "dollars": 4.4895,
+      "tasks": 4,
+      "measured": 4,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -43164,10 +43246,6 @@
      "out": null,
      "waits_on": [
       {
-       "value": "clue:D34^Printed",
-       "why": "the readings differ (the text's box is loose)"
-      },
-      {
        "value": "clue:D32",
        "why": "no box on the page"
       },
@@ -43176,47 +43254,44 @@
        "why": "no box on the page"
       },
       {
-       "value": "clue:D19^Printed",
-       "why": "reading 1 proposes '18-21' be corrected to '13-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
-      },
-      {
-       "value": "clue:D23",
-       "why": "reading 1 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
-      },
-      {
-       "value": "clue:D27^Printed",
-       "why": "reading 1 proposes '82-68' be corrected to '32-68' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "value": "clue:D34",
+       "why": "no box on the page"
       },
       {
        "value": "clue:D34^Printed",
-       "why": "reading 1 proposes '84-58' be corrected to '34-58' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "no box on the page"
+      },
+      {
+       "value": "clue:D19^Printed",
+       "why": "reading 4 proposes '13-21' be corrected to '18-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      },
+      {
+       "value": "clue:D23",
+       "why": "reading 3 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
       }
      ],
      "waits": [
-      "clue:D34^Printed: the readings differ (the text's box is loose)",
-      "no box on the page for 2 clue(s): D32, D32^Printed",
-      "clue:D19^Printed: reading 1 proposes '18-21' be corrected to '13-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
-      "clue:D23: reading 1 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
-      "clue:D27^Printed: reading 1 proposes '82-68' be corrected to '32-68' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
-      "clue:D34^Printed: reading 1 proposes '84-58' be corrected to '34-58' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      "no box on the page for 4 clue(s): D32, D32^Printed, D34, D34^Printed",
+      "clue:D19^Printed: reading 4 proposes '13-21' be corrected to '18-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+      "clue:D23: reading 3 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
      ],
      "unconfirmed": [
       {
        "value": "clue:A16",
        "printed": "snine",
        "meant": "shine",
-       "by": "reading 1",
+       "by": "reading 3",
        "class": "letters"
       }
      ],
      "model": {
-      "readings": 2,
-      "tokens": 5146148,
-      "seconds": 360.1,
-      "adjudicator_tokens": 359201,
-      "dollars": 2.7214,
-      "tasks": 3,
-      "measured": 3,
+      "readings": 4,
+      "tokens": 8390127,
+      "seconds": 683.7,
+      "adjudicator_tokens": 0,
+      "dollars": 4.6499,
+      "tasks": 4,
+      "measured": 4,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -43584,7 +43659,7 @@
      }
     }
    ],
-   "line": "50 puzzles: 2 shipped (1 incomplete, 1 unsolved), 35 waiting, 13 held, $81.84 and 160,227,980 tokens per shipped puzzle",
+   "line": "50 puzzles: 1 shipped (1 incomplete), 36 waiting, 13 held, $173.55 and 337,791,184 tokens per shipped puzzle",
    "repeats_out": [],
    "parts_out": [],
    "audit": null,
@@ -43605,28 +43680,28 @@
     },
     {
      "rule": "fewer than 4 in 5 counted crosswords, leaving out those held for shape, shipped or waiting on at most 3 calls",
-     "value": "18 of 37 = 49%",
+     "value": "19 of 37 = 51%",
      "threshold": "4 in 5 (80%)",
      "met": true,
-     "on": "2 shipped + 16 waiting on at most 3 calls, of 50 counted less 13 held for shape; waiting on more than 3: nyw1916-02-20, nyw1916-04-09, nyw1916-04-16, nyw1916-05-07, nyw1916-06-18, nyw1916-06-25, nyw1916-07-09, nyw1916-07-16, nyw1916-08-06, nyw1916-08-20, nyw1916-08-27, nyw1916-09-17, nyw1916-09-24, nyw1916-10-08, nyw1916-10-22, nyw1916-12-03, nyw1916-12-10, nyw1916-12-17, nyw1916-12-24"
+     "on": "1 shipped + 18 waiting on at most 3 calls, of 50 counted less 13 held for shape; waiting on more than 3: nyw1916-02-20, nyw1916-04-09, nyw1916-04-16, nyw1916-05-07, nyw1916-06-18, nyw1916-06-25, nyw1916-07-09, nyw1916-07-16, nyw1916-08-06, nyw1916-08-20, nyw1916-08-27, nyw1916-09-17, nyw1916-09-24, nyw1916-10-08, nyw1916-10-22, nyw1916-12-03, nyw1916-12-17, nyw1916-12-24"
     },
     {
      "rule": "tight boxes under 90% of the clues",
      "value": "52.4%",
      "threshold": "90%",
      "met": true,
-     "on": "2021 tight of 3854 clue lines and headers, as the traces recorded them"
+     "on": "2020 tight of 3854 clue lines and headers, as the traces recorded them"
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$81.84",
+     "value": "$173.55",
      "threshold": "$15",
      "met": true,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
     },
     {
      "rule": "more than one owner message per five shipped puzzles",
-     "value": "0 for 2 shipped: 0.00 per five",
+     "value": "0 for 1 shipped: 0.00 per five",
      "threshold": "1 per five",
      "met": false,
      "on": "the operating rows' owner_messages"
@@ -43739,7 +43814,7 @@
      "value": "clue:D2",
      "printed": "Chinest",
      "meant": "Chinese",
-     "by": "reading 1",
+     "by": "reading 3",
      "class": "letters",
      "link": "/review/puzzle/?p=nyw1916-07-23&v=clue:D2"
     },
@@ -43758,21 +43833,10 @@
      "pid": "nyw1916-08-06",
      "title": "Fun's Cross-Word Puzzle",
      "state": "waiting",
-     "value": "clue:A63",
-     "printed": "Au",
-     "meant": "An",
-     "by": "reading 1",
-     "class": "letters",
-     "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:A63"
-    },
-    {
-     "pid": "nyw1916-08-06",
-     "title": "Fun's Cross-Word Puzzle",
-     "state": "waiting",
      "value": "clue:A67",
      "printed": "Fermened",
      "meant": "Fermented",
-     "by": "reading 1",
+     "by": "reading 3",
      "class": "letters",
      "link": "/review/puzzle/?p=nyw1916-08-06&v=clue:A67"
     },
@@ -43849,7 +43913,7 @@
      "value": "clue:A16",
      "printed": "snine",
      "meant": "shine",
-     "by": "reading 1",
+     "by": "reading 3",
      "class": "letters",
      "link": "/review/puzzle/?p=nyw1916-12-10&v=clue:A16"
     }
@@ -43857,7 +43921,8 @@
    "editions": {
     "published": null,
     "rows": {
-     "held": 2
+     "held": 1,
+     "withdrawn": 1
     },
     "shipped_in": [
      "nyw-1916"
@@ -44568,13 +44633,13 @@
    },
    "cost": {
     "model": {
-     "tokens": 260698609,
-     "seconds": 18778.2,
-     "readings": 102,
+     "tokens": 269698212,
+     "seconds": 19499.0,
+     "readings": 104,
      "adjudicator_tokens": 6634778,
-     "dollars": 136.22,
-     "measured": 117,
-     "hours": 5.22,
+     "dollars": 140.59,
+     "measured": 119,
+     "hours": 5.42,
      "from": "readings/<n>.json tokens and seconds; compare.json adjudication; a task's own measured dollars where it has them, else the blend"
     },
     "harvest_map": {
@@ -44610,6 +44675,28 @@
        "dollars": "0",
        "by": "blitz drive (script, no model)",
        "note": "the driver is a script and uses no model; it collected 15 adjudicate the session ran as subagents ($4.55 from their transcripts, counted in their records, not here); wall clock 0.2 min; 0 exception(s); summary nyw-1917-20261212T034842.json"
+      },
+      {
+       "at": "2026-12-12",
+       "kind": "operating",
+       "what": "nyw 1916-12-31 1917-01-07 1917-01-14 1917-01-21 1917-01-28 1917-02-04 1917-02-11 1917-02-18 1917-02-25 1917-03-04 1917-03-11 1917-03-18 1917-03-25 1917-04-01 1917-04-08 1917-04-15 1917-04-22 1917-04-29 1917-05-06 1917-05-13 1917-05-27 1917-06-03 1917-06-10 1917-06-17 1917-07-01 1917-07-08 1917-07-15 1917-07-22 1917-07-29 1917-08-05 1917-08-12 1917-08-19 1917-08-26 1917-09-02 1917-09-09 1917-09-16 1917-09-23 1917-09-30 1917-10-07 1917-10-14 1917-10-21 1917-10-28 1917-11-04 1917-11-11 1917-11-18 1917-11-25 1917-12-02 1917-12-09 1917-12-16 1917-12-23 1917-12-30: blitz drive, stages ship, results",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected no model tasks the session ran as subagents ($0.00 from their transcripts, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary nyw-1917-20261212T040018.json"
+      },
+      {
+       "at": "2026-12-13",
+       "kind": "operating",
+       "what": "nyw 1916-12-31 1917-01-07 1917-01-14 1917-01-21 1917-01-28 1917-02-04 1917-02-11 1917-02-18 1917-02-25 1917-03-04 1917-03-11 1917-03-18 1917-03-25 1917-04-01 1917-04-08 1917-04-15 1917-04-22 1917-04-29 1917-05-06 1917-05-13 1917-05-27 1917-06-03 1917-06-10 1917-06-17 1917-07-01 1917-07-08 1917-07-15 1917-07-22 1917-07-29 1917-08-05 1917-08-12 1917-08-19 1917-08-26 1917-09-02 1917-09-09 1917-09-16 1917-09-23 1917-09-30 1917-10-07 1917-10-14 1917-10-21 1917-10-28 1917-11-04 1917-11-11 1917-11-18 1917-11-25 1917-12-02 1917-12-09 1917-12-16 1917-12-23 1917-12-30: blitz drive, stages read, settle",
+       "tokens": "0",
+       "hours": "0.00",
+       "owner_messages": "0",
+       "dollars": "0",
+       "by": "blitz drive (script, no model)",
+       "note": "the driver is a script and uses no model; it collected 2 read the session ran as subagents ($4.37 from their transcripts, counted in their records, not here); wall clock 0.1 min; 0 exception(s); summary nyw-1917-20261213T130021.json"
       }
      ],
      "dollars": 0.0,
@@ -44623,23 +44710,23 @@
      "rows": [],
      "from": "no development rows"
     },
-    "tokens": 260698609,
-    "hours": 5.29,
+    "tokens": 269698212,
+    "hours": 5.49,
     "owner_messages": 0,
-    "dollars": 136.22,
+    "dollars": 140.59,
     "measured": {
-     "tasks": 117,
-     "measured": 117,
+     "tasks": 119,
+     "measured": 119,
      "unmeasured_attempts": 0,
      "floor": false,
-     "says": "dollars measured for all 117 model tasks (from each task's own usage)"
+     "says": "dollars measured for all 119 model tasks (from each task's own usage)"
     },
     "rate": "dollars = tokens x $1.35/M, Opus 5.5 list prices blended as 85% cache read at $0.2/M, 10% cache write at $5.0/M, 2% input at $4.0/M, 3% output at $20.0/M (a token total is not split by kind: an estimate, stated here so the page computes nothing); an operating row's own dollars, where it gives them, stand",
     "per_shipped": {
-     "tokens": 65174652.0,
-     "hours": 1.32,
+     "tokens": 67424553.0,
+     "hours": 1.37,
      "owner_messages": 0.0,
-     "dollars": 34.05
+     "dollars": 35.15
     }
    },
    "boxes": {
@@ -45031,8 +45118,92 @@
     {
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
+     "value": "cell:r1c19",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=cell:r1c19",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "cell:r3c12",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=cell:r3c12",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "cell:r3c14",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=cell:r3c14",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "cell:r4c19",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=cell:r4c19",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "cell:r6c6",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=cell:r6c6",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "cell:r8c3",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=cell:r8c3",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
      "value": "clue:A50",
-     "why": "the readings differ (the text's box is loose)",
+     "why": "the readings differ (not adjudicated)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
@@ -45045,22 +45216,8 @@
     {
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
-     "value": "clue:A64",
-     "why": "the readings differ (the text's box is page)",
-     "thumb": {
-      "scan": "minneapolis-journal-1917-01-07",
-      "leaf": 0,
-      "area": null,
-      "from": "grid page, no area recorded: the whole page"
-     },
-     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A64",
-     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
-    },
-    {
-     "pid": "nyw1917-01-07",
-     "title": "CROSS WORD PUZZLE",
      "value": "clue:A80",
-     "why": "the readings differ (the text's box is loose)",
+     "why": "the readings differ (not adjudicated)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
@@ -45073,50 +45230,78 @@
     {
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
-     "value": "clue:D23^Printed",
-     "why": "reading 1 guessed “29-39” (both numbers blotted; chosen as the only open 3-letter slot)",
+     "value": "clue:D8",
+     "why": "the readings differ (not adjudicated)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
       "area": null,
       "from": "grid page, no area recorded: the whole page"
      },
-     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D23^Printed",
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D8",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:D39",
+     "why": "the readings differ (not adjudicated)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D39",
+     "ask": "the two readers wrote it differently. Open it: the call shows both beside the crop; press the reading that matches the print, or Typed… if neither does."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "grid",
+     "why": "reading 3 guessed “most squares ?” (answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=grid",
      "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
     },
     {
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
-     "value": "clue:A50",
-     "why": "reading 1 guessed “A resemblance.” (heavily worn, last lines of column; word barely visible)",
+     "value": "clue:A38^Printed",
+     "why": "reading 3 guessed “53-55” (digits blurred; Abroad placed at the only free 53-55 slot)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
       "area": null,
       "from": "grid page, no area recorded: the whole page"
      },
-     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A50",
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A38^Printed",
      "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
     },
     {
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
-     "value": "clue:A50^Printed",
-     "why": "reading 1 guessed “74-76” (label blotted; 74-76 is the only open slot)",
+     "value": "clue:D38^Printed",
+     "why": "reading 3 guessed “53-74” (first number blurred, looks like 52 or 53; 52 does not start a word ending at 74)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
       "area": null,
       "from": "grid page, no area recorded: the whole page"
      },
-     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A50^Printed",
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D38^Printed",
      "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
     },
     {
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
      "value": "clue:D39^Printed",
-     "why": "reading 1 guessed “55-76” (label blotted; only open slot)",
+     "why": "reading 3 guessed “55-76” (first number unreadable, scratched area; 76 legible)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
@@ -45130,7 +45315,203 @@
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
      "value": "clue:A50^Printed",
-     "why": "reading 2 guessed “74-76” (label blotted; assigned to the only slot with no other clue (word runs 74-76))",
+     "why": "reading 3 guessed “74-76” (first number unreadable, scratched area)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A50^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:D60^Printed",
+     "why": "reading 3 guessed “89-99” (digits blurred; placed at the only unclued slot 89-99)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D60^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:D23^Printed",
+     "why": "reading 4 guessed “29-39” (label smudged)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D23^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:D24^Printed",
+     "why": "reading 4 guessed “30-40” (label smudged)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D24^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A43^Printed",
+     "why": "reading 4 guessed “61-62” (label blotted by ink)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A43^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A45^Printed",
+     "why": "reading 4 guessed “65-66” (label blotted by ink)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A45^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A47^Printed",
+     "why": "reading 4 guessed “69-70” (label blotted by ink)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A47^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A60^Printed",
+     "why": "reading 4 guessed “89-90” (label blotted)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A60^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:D60^Printed",
+     "why": "reading 4 guessed “89-99” (label blotted)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D60^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A64^Printed",
+     "why": "reading 4 guessed “94-95” (label blotted)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A64^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A64",
+     "why": "reading 4 guessed “Worn on arms and ankles.” (heavy ink blur; last word barely legible)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A64",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A57^Printed",
+     "why": "reading 4 guessed “84-85” (label blotted)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A57^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A38^Printed",
+     "why": "reading 4 guessed “53-55” (label worn)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:A38^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:D38^Printed",
+     "why": "reading 4 guessed “53-74” (first number illegible)",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D38^Printed",
+     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "clue:A50^Printed",
+     "why": "reading 4 guessed “74-76” (label illegible; scratched paper)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
@@ -45144,7 +45525,7 @@
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
      "value": "clue:D39^Printed",
-     "why": "reading 2 guessed “55-76” (label blotted under scratches; word runs 55-76)",
+     "why": "reading 4 guessed “55-76” (label illegible; scratched paper)",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
@@ -45152,20 +45533,6 @@
       "from": "grid page, no area recorded: the whole page"
      },
      "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D39^Printed",
-     "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
-    },
-    {
-     "pid": "nyw1917-01-07",
-     "title": "CROSS WORD PUZZLE",
-     "value": "clue:D23^Printed",
-     "why": "reading 2 guessed “29-39” (label smudged by a line; word runs 29-39)",
-     "thumb": {
-      "scan": "minneapolis-journal-1917-01-07",
-      "leaf": 0,
-      "area": null,
-      "from": "grid page, no area recorded: the whole page"
-     },
-     "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D23^Printed",
      "ask": "a reader guessed this value. Open it: press the reading that matches the print, or Typed…, or Cannot tell."
     },
     {
@@ -45564,7 +45931,7 @@
      "pid": "nyw1917-01-07",
      "title": "CROSS WORD PUZZLE",
      "value": "clue:D51^Printed",
-     "why": "reading 1 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+     "why": "reading 3 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
      "thumb": {
       "scan": "minneapolis-journal-1917-01-07",
       "leaf": 0,
@@ -45573,6 +45940,20 @@
      },
      "link": "/review/puzzle/?p=nyw1917-01-07&v=clue:D51^Printed",
      "ask": "open it and choose the value that matches the scan."
+    },
+    {
+     "pid": "nyw1917-01-07",
+     "title": "CROSS WORD PUZZLE",
+     "value": "",
+     "why": "check squares-known: 190 square(s) not read ('?')",
+     "link": "/review/puzzle/?p=nyw1917-01-07",
+     "thumb": {
+      "scan": "minneapolis-journal-1917-01-07",
+      "leaf": 0,
+      "area": null,
+      "from": "grid page, no area recorded: the whole page"
+     },
+     "ask": "a check failed. Open it: the check names the values to look at, each with its call."
     },
     {
      "pid": "nyw1917-01-14",
@@ -51574,44 +51955,124 @@
      "out": null,
      "waits_on": [
       {
-       "value": "clue:A50",
-       "why": "the readings differ (the text's box is loose)"
+       "value": "cell:r1c19",
+       "why": "the readings differ (not adjudicated)"
       },
       {
-       "value": "clue:A64",
-       "why": "the readings differ (the text's box is page)"
+       "value": "cell:r3c12",
+       "why": "the readings differ (not adjudicated)"
+      },
+      {
+       "value": "cell:r3c14",
+       "why": "the readings differ (not adjudicated)"
+      },
+      {
+       "value": "cell:r4c19",
+       "why": "the readings differ (not adjudicated)"
+      },
+      {
+       "value": "cell:r6c6",
+       "why": "the readings differ (not adjudicated)"
+      },
+      {
+       "value": "cell:r8c3",
+       "why": "the readings differ (not adjudicated)"
+      },
+      {
+       "value": "clue:A50",
+       "why": "the readings differ (not adjudicated)"
       },
       {
        "value": "clue:A80",
-       "why": "the readings differ (the text's box is loose)"
+       "why": "the readings differ (not adjudicated)"
       },
       {
-       "value": "clue:D23^Printed",
-       "why": "reading 1 guessed “29-39” (both numbers blotted; chosen as the only open 3-letter slot)"
+       "value": "clue:D8",
+       "why": "the readings differ (not adjudicated)"
       },
       {
-       "value": "clue:A50",
-       "why": "reading 1 guessed “A resemblance.” (heavily worn, last lines of column; word barely visible)"
+       "value": "clue:D39",
+       "why": "the readings differ (not adjudicated)"
       },
       {
-       "value": "clue:A50^Printed",
-       "why": "reading 1 guessed “74-76” (label blotted; 74-76 is the only open slot)"
+       "value": "grid",
+       "why": "reading 3 guessed “most squares ?” (answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?)"
+      },
+      {
+       "value": "clue:A38^Printed",
+       "why": "reading 3 guessed “53-55” (digits blurred; Abroad placed at the only free 53-55 slot)"
+      },
+      {
+       "value": "clue:D38^Printed",
+       "why": "reading 3 guessed “53-74” (first number blurred, looks like 52 or 53; 52 does not start a word ending at 74)"
       },
       {
        "value": "clue:D39^Printed",
-       "why": "reading 1 guessed “55-76” (label blotted; only open slot)"
+       "why": "reading 3 guessed “55-76” (first number unreadable, scratched area; 76 legible)"
       },
       {
        "value": "clue:A50^Printed",
-       "why": "reading 2 guessed “74-76” (label blotted; assigned to the only slot with no other clue (word runs 74-76))"
+       "why": "reading 3 guessed “74-76” (first number unreadable, scratched area)"
       },
       {
-       "value": "clue:D39^Printed",
-       "why": "reading 2 guessed “55-76” (label blotted under scratches; word runs 55-76)"
+       "value": "clue:D60^Printed",
+       "why": "reading 3 guessed “89-99” (digits blurred; placed at the only unclued slot 89-99)"
       },
       {
        "value": "clue:D23^Printed",
-       "why": "reading 2 guessed “29-39” (label smudged by a line; word runs 29-39)"
+       "why": "reading 4 guessed “29-39” (label smudged)"
+      },
+      {
+       "value": "clue:D24^Printed",
+       "why": "reading 4 guessed “30-40” (label smudged)"
+      },
+      {
+       "value": "clue:A43^Printed",
+       "why": "reading 4 guessed “61-62” (label blotted by ink)"
+      },
+      {
+       "value": "clue:A45^Printed",
+       "why": "reading 4 guessed “65-66” (label blotted by ink)"
+      },
+      {
+       "value": "clue:A47^Printed",
+       "why": "reading 4 guessed “69-70” (label blotted by ink)"
+      },
+      {
+       "value": "clue:A60^Printed",
+       "why": "reading 4 guessed “89-90” (label blotted)"
+      },
+      {
+       "value": "clue:D60^Printed",
+       "why": "reading 4 guessed “89-99” (label blotted)"
+      },
+      {
+       "value": "clue:A64^Printed",
+       "why": "reading 4 guessed “94-95” (label blotted)"
+      },
+      {
+       "value": "clue:A64",
+       "why": "reading 4 guessed “Worn on arms and ankles.” (heavy ink blur; last word barely legible)"
+      },
+      {
+       "value": "clue:A57^Printed",
+       "why": "reading 4 guessed “84-85” (label blotted)"
+      },
+      {
+       "value": "clue:A38^Printed",
+       "why": "reading 4 guessed “53-55” (label worn)"
+      },
+      {
+       "value": "clue:D38^Printed",
+       "why": "reading 4 guessed “53-74” (first number illegible)"
+      },
+      {
+       "value": "clue:A50^Printed",
+       "why": "reading 4 guessed “74-76” (label illegible; scratched paper)"
+      },
+      {
+       "value": "clue:D39^Printed",
+       "why": "reading 4 guessed “55-76” (label illegible; scratched paper)"
       },
       {
        "value": "clue:A18",
@@ -51727,32 +52188,53 @@
       },
       {
        "value": "clue:D51^Printed",
-       "why": "reading 1 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+       "why": "reading 3 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
       }
      ],
      "waits": [
-      "clue:A50: the readings differ (the text's box is loose)",
-      "clue:A64: the readings differ (the text's box is page)",
-      "clue:A80: the readings differ (the text's box is loose)",
-      "clue:D23^Printed: reading 1 guessed “29-39” (both numbers blotted; chosen as the only open 3-letter slot)",
-      "clue:A50: reading 1 guessed “A resemblance.” (heavily worn, last lines of column; word barely visible)",
-      "clue:A50^Printed: reading 1 guessed “74-76” (label blotted; 74-76 is the only open slot)",
-      "clue:D39^Printed: reading 1 guessed “55-76” (label blotted; only open slot)",
-      "clue:A50^Printed: reading 2 guessed “74-76” (label blotted; assigned to the only slot with no other clue (word runs 74-76))",
-      "clue:D39^Printed: reading 2 guessed “55-76” (label blotted under scratches; word runs 55-76)",
-      "clue:D23^Printed: reading 2 guessed “29-39” (label smudged by a line; word runs 29-39)",
+      "cell:r1c19: the readings differ (not adjudicated)",
+      "cell:r3c12: the readings differ (not adjudicated)",
+      "cell:r3c14: the readings differ (not adjudicated)",
+      "cell:r4c19: the readings differ (not adjudicated)",
+      "cell:r6c6: the readings differ (not adjudicated)",
+      "cell:r8c3: the readings differ (not adjudicated)",
+      "clue:A50: the readings differ (not adjudicated)",
+      "clue:A80: the readings differ (not adjudicated)",
+      "clue:D8: the readings differ (not adjudicated)",
+      "clue:D39: the readings differ (not adjudicated)",
+      "grid: reading 3 guessed “most squares ?” (answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?)",
+      "clue:A38^Printed: reading 3 guessed “53-55” (digits blurred; Abroad placed at the only free 53-55 slot)",
+      "clue:D38^Printed: reading 3 guessed “53-74” (first number blurred, looks like 52 or 53; 52 does not start a word ending at 74)",
+      "clue:D39^Printed: reading 3 guessed “55-76” (first number unreadable, scratched area; 76 legible)",
+      "clue:A50^Printed: reading 3 guessed “74-76” (first number unreadable, scratched area)",
+      "clue:D60^Printed: reading 3 guessed “89-99” (digits blurred; placed at the only unclued slot 89-99)",
+      "clue:D23^Printed: reading 4 guessed “29-39” (label smudged)",
+      "clue:D24^Printed: reading 4 guessed “30-40” (label smudged)",
+      "clue:A43^Printed: reading 4 guessed “61-62” (label blotted by ink)",
+      "clue:A45^Printed: reading 4 guessed “65-66” (label blotted by ink)",
+      "clue:A47^Printed: reading 4 guessed “69-70” (label blotted by ink)",
+      "clue:A60^Printed: reading 4 guessed “89-90” (label blotted)",
+      "clue:D60^Printed: reading 4 guessed “89-99” (label blotted)",
+      "clue:A64^Printed: reading 4 guessed “94-95” (label blotted)",
+      "clue:A64: reading 4 guessed “Worn on arms and ankles.” (heavy ink blur; last word barely legible)",
+      "clue:A57^Printed: reading 4 guessed “84-85” (label blotted)",
+      "clue:A38^Printed: reading 4 guessed “53-55” (label worn)",
+      "clue:D38^Printed: reading 4 guessed “53-74” (first number illegible)",
+      "clue:A50^Printed: reading 4 guessed “74-76” (label illegible; scratched paper)",
+      "clue:D39^Printed: reading 4 guessed “55-76” (label illegible; scratched paper)",
+      "check squares-known: 190 square(s) not read ('?')",
       "no box on the page for 28 clue(s): A18, A18^Printed, A20, A20^Printed, A25, A25^Printed, A33, A33^Printed, A35, A35^Printed, A38, A38^Printed",
-      "clue:D51^Printed: reading 1 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+      "clue:D51^Printed: reading 3 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
      ],
      "unconfirmed": [],
      "model": {
-      "readings": 2,
-      "tokens": 6899069,
-      "seconds": 465.6,
+      "readings": 4,
+      "tokens": 15898672,
+      "seconds": 1186.4,
       "adjudicator_tokens": 0,
-      "dollars": 3.2443,
-      "tasks": 2,
-      "measured": 2,
+      "dollars": 7.6174,
+      "tasks": 4,
+      "measured": 4,
       "unmeasured_attempts": 0
      },
      "audit": {
@@ -55503,7 +55985,7 @@
      }
     }
    ],
-   "line": "51 puzzles: 4 shipped (4 clean), 44 waiting, 3 held, $34.05 and 65,174,652 tokens per shipped puzzle",
+   "line": "51 puzzles: 4 shipped (4 clean), 44 waiting, 3 held, $35.15 and 67,424,553 tokens per shipped puzzle",
    "repeats_out": [],
    "parts_out": [],
    "audit": null,
@@ -55538,7 +56020,7 @@
     },
     {
      "rule": "the run's cost over $15 per shipped puzzle (operating and fix sessions, not building)",
-     "value": "$34.05",
+     "value": "$35.15",
      "threshold": "$15",
      "met": true,
      "on": "readers, adjudicators, the harvest's map and the operating rows of the cost file; development rows left out"
@@ -55765,12 +56247,12 @@
    "batch": "nyw-1916",
    "began": "2026-12-12",
    "puzzles": 50,
-   "shipped": 2,
-   "waiting": 35,
+   "shipped": 1,
+   "waiting": 36,
    "held": 13,
-   "tokens": 320455959,
-   "dollars": 163.68,
-   "dollars_per_shipped": 81.84,
+   "tokens": 337791184,
+   "dollars": 173.55,
+   "dollars_per_shipped": 173.55,
    "dollars_floor": false,
    "owner_messages": 0,
    "accuracy": "no audit yet"
@@ -55782,9 +56264,9 @@
    "shipped": 4,
    "waiting": 44,
    "held": 3,
-   "tokens": 260698609,
-   "dollars": 136.22,
-   "dollars_per_shipped": 34.05,
+   "tokens": 269698212,
+   "dollars": 140.59,
+   "dollars_per_shipped": 35.15,
    "dollars_floor": false,
    "owner_messages": 0,
    "accuracy": "no audit yet"
@@ -55797,43 +56279,44 @@
    "located": 0,
    "read": 0,
    "settled": 0,
-   "shipped": 9,
-   "waiting": 107,
+   "shipped": 8,
+   "waiting": 108,
    "held": 41,
    "out": 0
   },
   "shipped_by_grade": {
    "clean": 7,
-   "incomplete": 1,
-   "unsolved": 1
+   "incomplete": 1
   },
   "held_by_reason": {
    "shape": 41
   },
-  "reopened": [],
+  "reopened": [
+   "nyw1916-11-19"
+  ],
   "accuracy": {
    "audited_values": 0,
    "wrong": 0,
    "puzzles": 0,
    "says": "no audit yet"
   },
-  "line": "157 puzzles: 9 shipped (7 clean, 1 incomplete, 1 unsolved), 107 waiting, 41 held, $50.60 and 94,395,284 tokens per shipped puzzle",
+  "line": "157 puzzles: 8 shipped (7 clean, 1 incomplete), 108 waiting, 41 held, $58.70 and 109,486,548 tokens per shipped puzzle",
   "cost": {
-   "tokens": 849557559,
-   "hours": 19.14,
-   "dollars": 455.38,
+   "tokens": 875892387,
+   "hours": 19.77,
+   "dollars": 469.63,
    "per_shipped": {
-    "tokens": 94395284.0,
-    "hours": 2.13,
+    "tokens": 109486548.0,
+    "hours": 2.47,
     "owner_messages": 0.0,
-    "dollars": 50.6
+    "dollars": 58.7
    },
    "measured": {
-    "tasks": 359,
-    "measured": 359,
+    "tasks": 366,
+    "measured": 366,
     "unmeasured_attempts": 0,
     "floor": false,
-    "says": "dollars measured for all 359 model tasks (from each task's own usage)"
+    "says": "dollars measured for all 366 model tasks (from each task's own usage)"
    }
   }
  }

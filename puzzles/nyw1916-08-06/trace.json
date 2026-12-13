@@ -4,24 +4,24 @@
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
  "request": "trace/3",
- "made": "2026-12-12T06:58:00Z",
+ "made": "2026-12-13T17:55:25Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
-  "readings/1.xd": "sha256:eb6da4c6d562903f65a4bf47dee52bf20a11da2bfcd9647178f4bef8156ace61",
-  "readings/2.xd": "sha256:afff60c12b1dfdf72bb25298cca423f38f9899a872f90c734566a4cca19ceecd",
-  "puzzle.json#pages": "sha256:4cb1e21663743df5b16e740dbaa531b165c4b12d8bc16bf2d61fd6fc1a48aabe"
+  "readings/3.xd": "sha256:eb62fc0ab5a25806929a43ef1729769440054e52e24f18dd6a58f0f3aac54772",
+  "readings/4.xd": "sha256:d195a800ae36d3cafce5b9018536088a6c0a42a7977a0ef1c245fa13260f7185",
+  "puzzle.json#pages": "sha256:482bdef603d67ae79e0118a4350da68a41040c927b1b770cbe0e956b2a58c1c4"
  },
  "pages": {
   "minneapolis-journal-1916-08-06/0": "ocr record ocr/4 0fed0053a3f9"
  },
  "counts": {
   "clues": {
-   "tight": 30,
+   "tight": 29,
    "loose": 32,
-   "page": 34
+   "page": 35
   },
   "headers": {
    "tight": 1,
@@ -33,7 +33,7 @@
    "solution": "page"
   }
  },
- "seconds": 3.69,
+ "seconds": 3.9,
  "values": {
   "clue:A2": {
    "status": "none",
@@ -535,11 +535,9 @@
   },
   "clue:A44": {
    "status": "none",
-   "score": 0.133,
-   "margin": -0.795,
+   "score": 0.0,
    "boxes": [],
-   "ocr": "9",
-   "aligned_text": "92-87 A girl's name.",
+   "ocr": "",
    "tightness": "page",
    "pages": [
     {
@@ -780,28 +778,21 @@
    "status": "none",
    "score": 0.588,
    "margin": 0.235,
-   "boxes": [
+   "boxes": [],
+   "ocr": "17 | 30 | Y",
+   "aligned_text": "17-30 You and me.",
+   "tightness": "page",
+   "pages": [
     {
-     "page": "minneapolis-journal-1916-08-06/0",
-     "box": [
-      1176,
-      3048,
-      1340,
-      3066
-     ],
      "scan": "minneapolis-journal-1916-08-06",
      "leaf": 0
     }
-   ],
-   "ocr": "17 | 30 | Y",
-   "aligned_text": "17-30 You and me.",
-   "tightness": "loose",
-   "loose_from": "the span between its nearest tight neighbours"
+   ]
   },
   "clue:A63": {
-   "status": "high",
-   "score": 0.889,
-   "margin": 0.525,
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.47,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-08-06/0",
@@ -816,8 +807,8 @@
     }
    ],
    "ocr": "120-127. | Au antiseptic.",
-   "aligned_text": "130-128 Au antiseptic.",
-   "tightness": "tight"
+   "aligned_text": "130-128 An antiseptic.",
+   "tightness": "loose"
   },
   "clue:A64": {
    "status": "doubtful",
@@ -856,7 +847,7 @@
    "score": 0.2,
    "margin": -0.073,
    "boxes": [],
-   "ocr": "123",
+   "ocr": "118",
    "aligned_text": "18-29 A plot of ground.",
    "tightness": "page",
    "pages": [
@@ -969,7 +960,7 @@
     }
    ],
    "ocr": "To move along as a Bquid.",
-   "aligned_text": "19-28 To move along as a liquid.",
+   "aligned_text": "19-28 To move along, as a liquid.",
    "tightness": "loose"
   },
   "clue:A72": {
@@ -1318,9 +1309,11 @@
   },
   "clue:D16": {
    "status": "none",
-   "score": 0.0,
+   "score": 0.182,
+   "margin": -0.079,
    "boxes": [],
-   "ocr": "",
+   "ocr": "123",
+   "aligned_text": "42-35 A disease of grain.",
    "tightness": "page",
    "pages": [
     {
@@ -1437,11 +1430,11 @@
   },
   "clue:D28": {
    "status": "none",
-   "score": 0.429,
-   "margin": 0.247,
+   "score": 0.182,
+   "margin": -0.247,
    "boxes": [],
-   "ocr": "93 | 96",
-   "aligned_text": "93-95 A seine.",
+   "ocr": "9",
+   "aligned_text": "92-95 A seine.",
    "tightness": "page",
    "pages": [
     {
@@ -2697,11 +2690,9 @@
   },
   "clue:A44^Printed": {
    "status": "none",
-   "score": 0.133,
-   "margin": -0.795,
+   "score": 0.0,
    "boxes": [],
-   "ocr": "9",
-   "aligned_text": "92-87 A girl's name.",
+   "ocr": "",
    "tightness": "page",
    "pages": [
     {
@@ -2962,30 +2953,23 @@
    "status": "none",
    "score": 0.588,
    "margin": 0.235,
-   "boxes": [
+   "boxes": [],
+   "ocr": "17 | 30 | Y",
+   "aligned_text": "17-30 You and me.",
+   "tightness": "page",
+   "pages": [
     {
-     "page": "minneapolis-journal-1916-08-06/0",
-     "box": [
-      1176,
-      3048,
-      1340,
-      3066
-     ],
      "scan": "minneapolis-journal-1916-08-06",
      "leaf": 0
     }
    ],
-   "ocr": "17 | 30 | Y",
-   "aligned_text": "17-30 You and me.",
-   "tightness": "loose",
-   "loose_from": "the span between its nearest tight neighbours",
    "within": "clue:A61",
    "from": "the line of A61: the printed label is at its start"
   },
   "clue:A63^Printed": {
-   "status": "high",
-   "score": 0.889,
-   "margin": 0.525,
+   "status": "doubtful",
+   "score": 0.833,
+   "margin": 0.47,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-08-06/0",
@@ -3000,8 +2984,8 @@
     }
    ],
    "ocr": "120-127. | Au antiseptic.",
-   "aligned_text": "130-128 Au antiseptic.",
-   "tightness": "tight",
+   "aligned_text": "130-128 An antiseptic.",
+   "tightness": "loose",
    "within": "clue:A63",
    "from": "the line of A63: the printed label is at its start"
   },
@@ -3044,7 +3028,7 @@
    "score": 0.2,
    "margin": -0.073,
    "boxes": [],
-   "ocr": "123",
+   "ocr": "118",
    "aligned_text": "18-29 A plot of ground.",
    "tightness": "page",
    "pages": [
@@ -3165,7 +3149,7 @@
     }
    ],
    "ocr": "To move along as a Bquid.",
-   "aligned_text": "19-28 To move along as a liquid.",
+   "aligned_text": "19-28 To move along, as a liquid.",
    "tightness": "loose",
    "within": "clue:A70",
    "from": "the line of A70: the printed label is at its start"
@@ -3554,9 +3538,11 @@
   },
   "clue:D16^Printed": {
    "status": "none",
-   "score": 0.0,
+   "score": 0.182,
+   "margin": -0.079,
    "boxes": [],
-   "ocr": "",
+   "ocr": "123",
+   "aligned_text": "42-35 A disease of grain.",
    "tightness": "page",
    "pages": [
     {
@@ -3683,11 +3669,11 @@
   },
   "clue:D28^Printed": {
    "status": "none",
-   "score": 0.429,
-   "margin": 0.247,
+   "score": 0.182,
+   "margin": -0.247,
    "boxes": [],
-   "ocr": "93 | 96",
-   "aligned_text": "93-95 A seine.",
+   "ocr": "9",
+   "aligned_text": "92-95 A seine.",
    "tightness": "page",
    "pages": [
     {
@@ -5994,10 +5980,10 @@
   "solution": {
    "tightness": "page",
    "page": {
-    "scan": "minneapolis-journal-1916-08-20",
+    "scan": "pittsburgh-press-1916-08-20",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (layout stage layout/10 a74b394d94db)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 cd9050327b95)"
   }
  }
 }

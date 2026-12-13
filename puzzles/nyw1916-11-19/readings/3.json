@@ -1,0 +1,29 @@
+{
+ "reading": 3,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:e2e20f5ccf706ccffde852423e7e33105998f57aeb7d40b7759d7630130e7b41",
+  "s2-leaf0000": "sha256:78cd648e061dcc4523e65f660b7babdb4dc996b4c039cbbcc8e23f3e8be2e68c"
+ },
+ "tokens": 2462828,
+ "seconds": 172.7,
+ "made": "2026-12-13T17:55:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:f9bfbeeeb70a7bd047fc8c849f45c67707d77945bbe6e6db5ac07e9e224e599a",
+ "doubts": "sha256:976edf8b6293ab9de16c5384a47241acc8344c2a2234ad13fbd55fa0a5c30fdf",
+ "notes": "GRID: 12x14 (12 across, 14 down), a full rectangle of squares with black squares; no `_` positions.\nNUMBER: none (no puzzle number printed in or over the grid).\nTitle: \"Cross Word Puzzle\" (heading over the grid, Minneapolis Journal, Nov. 26, 1916, page seven). No credit line or constructor named; no Byline/Author.\nKey used: s2-leaf0000.jpg: Solution to Last Week's Cross-Word Puzzle (Pittsburgh Press comic section, bottom right). Its 12x14 outline and black squares match this puzzle's grid square for square. The other filled figure on leaf0000 (\"Solution to last week's puzzle\") is a different puzzle; the grid on s2 headed \"Fun's Cross-Word Puzzle\" is that week's new puzzle.\nClues: one printed list split under HORIZONTAL (38) and VERTICAL (36), labelled by printed square pairs; converted to A/D with modern numbering, computed and checked with a script (work/build.py, work/check.py). Every printed pair names the start and end squares of a grid word.\nSpecial squares: none. No letters printed in the blank grid. No grid word lacks a clue.\nKey oddity: row 9 of the key reads OPOS (A41, \"A musical composition.\"), making D33 ABOSE (\"To use wrongly.\"); the third letter of OPOS looks like O but may be a filled-in U. Written as seen, listed as a guess.\nClue type is very small; 3 and 8 in the labels are hard to tell apart (33-93, 34-94 read as 33/34 since 83/84 name no word). \"A small boy.\" printed for INLET (bay?).\nSELF-CHECK: 74 slots, 74 clues (38 across, 36 down); every answer matches its slot length and letters; clue numbers match the grid's modern numbering; no slot without a clue.\n",
+ "supersedes": 1,
+ "usage": {
+  "input": 50,
+  "output": 17785,
+  "cache_read": 2363024,
+  "cache_write": 81969
+ },
+ "dollars": 1.2383,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-afed2876c1b4b2182.jsonl): every model call's usage, at list prices"
+}

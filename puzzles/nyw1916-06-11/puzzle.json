@@ -109,6 +109,20 @@
    "tool": "blitz 0.1.0",
    "says": "shipped: nyw1916-06-11 (its date's next free letter (pinned in fixes/xdids.tsv)), batch nyw-1916; edition made, manifest held (not-published: the edition of the batch nyw-1916 has not been published)",
    "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T17:47:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as incomplete",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T17:48:09Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: nyw1916-06-11 (the id it shipped with), batch nyw-1916; edition made, manifest held (not-published: the edition of the batch nyw-1916 has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -127,6 +141,7 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -337,16 +352,85 @@
    "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
   }
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-12T07:01:45Z",
+   "xdid": "nyw1916-06-11",
+   "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+   "batch": "nyw-1916",
+   "xd": "xd/nyw1916-06-11.xd",
+   "xd_sha256": "sha256:6d05a013b21c2b281fc5f181397e7a52d6f8d571abd21fb5457817cdcaad6d33",
+   "xd_fp": "4dafb412adab",
+   "transcription": "sha256:3fe1e323ea65e7d7eeca02058d1cb2413a884f7e557ee66a2c30cad7c736b4b1",
+   "headers": [
+    {
+     "header": "Title",
+     "value": "FUN's Cross-Word Puzzle",
+     "from": "the series title the owner chose for the World's puzzles (nyw-1914-s1, 2026-11-25); the printed heading is under ## Printed"
+    },
+    {
+     "header": "Copyright",
+     "value": "New York World",
+     "from": "the series (FUN, the New York World's Sunday supplement)"
+    },
+    {
+     "header": "Date",
+     "value": "1916-06-11",
+     "from": "status.tsv sunday_inferred (the World's date, inferred from the number: newyorkworld README, The dating rule)"
+    },
+    {
+     "header": "Number",
+     "value": "130",
+     "from": "printings.tsv world_no (the World's series number)"
+    },
+    {
+     "header": "Description",
+     "value": "Irregular: tilted 45-degree lattice with black diamonds, about 9 cells per side, numbers 1-36; the squares shown as _ are not part of the puzzle (the outside of the figure, and any open panel in it).",
+     "from": "printings.tsv shape (hand-indexed from the page), and the grid's _ squares"
+    },
+    {
+     "header": "Source",
+     "value": "Minneapolis Journal, 1916-06-11, p. 14",
+     "from": "puzzle.json pages: the grid page (pages/The_Minneapolis_Journal_1916_06_11_14.jpg)"
+    },
+    {
+     "header": "Solution-Source",
+     "value": "Minneapolis Journal, 1916-06-18, p. 42",
+     "from": "puzzle.json pages: the solution page (pages/The_Minneapolis_Journal_1916_06_18_42.jpg)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/nyw1916-06-11.xd",
+    "sha256": "6d05a013b21c2b281fc5f181397e7a52d6f8d571abd21fb5457817cdcaad6d33",
+    "held": [],
+    "kinds": []
+   },
+   "manifest": {
+    "status": "held",
+    "why": "not-published: the edition of the batch nyw-1916 has not been published",
+    "updated_at": "2026-12-12"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+g68dffe4",
+    "ship": "ship/1",
+    "decide": "decide/6",
+    "trace": "xword-ocr==1.0.1",
+    "edition": "8d820ad0b83aec4b"
+   },
+   "grade": "incomplete"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-12T07:01:45Z",
+  "at": "2026-12-13T17:48:09Z",
   "xdid": "nyw1916-06-11",
-  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "xdid_from": "the id it shipped with",
   "batch": "nyw-1916",
   "xd": "xd/nyw1916-06-11.xd",
-  "xd_sha256": "sha256:6d05a013b21c2b281fc5f181397e7a52d6f8d571abd21fb5457817cdcaad6d33",
-  "xd_fp": "4dafb412adab",
+  "xd_sha256": "sha256:271d45eea0b38dd75ed80ee3e43019f99be95a7e5a880b0b5bf7a346d3152f83",
+  "xd_fp": "5b13ed56a3b5",
   "transcription": "sha256:3fe1e323ea65e7d7eeca02058d1cb2413a884f7e557ee66a2c30cad7c736b4b1",
   "headers": [
    {
@@ -383,26 +467,31 @@
     "header": "Solution-Source",
     "value": "Minneapolis Journal, 1916-06-18, p. 42",
     "from": "puzzle.json pages: the solution page (pages/The_Minneapolis_Journal_1916_06_18_42.jpg)"
+   },
+   {
+    "header": "Incomplete",
+    "value": "part of A22 can't be read on the page (shown as [unreadable])",
+    "from": "the transcription's [unreadable] clue text (graded incomplete)"
    }
   ],
   "edition": {
    "status": "made",
    "path": "edition/nyw1916-06-11.xd",
-   "sha256": "6d05a013b21c2b281fc5f181397e7a52d6f8d571abd21fb5457817cdcaad6d33",
+   "sha256": "271d45eea0b38dd75ed80ee3e43019f99be95a7e5a880b0b5bf7a346d3152f83",
    "held": [],
    "kinds": []
   },
   "manifest": {
    "status": "held",
    "why": "not-published: the edition of the batch nyw-1916 has not been published",
-   "updated_at": "2026-12-12"
+   "updated_at": "2026-12-13"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+g68dffe4",
+   "blitz": "blitz 0.1.0+g48d47ee",
    "ship": "ship/1",
    "decide": "decide/6",
    "trace": "xword-ocr==1.0.1",
-   "edition": "8d820ad0b83aec4b"
+   "edition": "1351a82cda90856c"
   },
   "grade": "incomplete"
  }

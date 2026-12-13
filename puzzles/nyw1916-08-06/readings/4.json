@@ -1,0 +1,29 @@
+{
+ "reading": 4,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:90ad6ca9faa1488e9b145509c49c0e772fc78685f9f17d052fe6dc4572f6e1bc",
+  "s2-leaf0000": "sha256:61799c67546f41972c36d4806a7e9f6bcf37f3e2dca1a65a2a02236adf9fbff1"
+ },
+ "tokens": 3666046,
+ "seconds": 248.5,
+ "made": "2026-12-13T17:55:13Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:d195a800ae36d3cafce5b9018536088a6c0a42a7977a0ef1c245fa13260f7185",
+ "doubts": "sha256:74a3fa56305aa5211e93a2165a59c275caab7e8b420bf3267365f48487eb8c7f",
+ "notes": "GRID: 16x16 (counted on leaf0000: 16 squares across, 16 down; square outline, symmetric black-square lattice)\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle\" (bottom right of The Sunday Press comic page); its black-square pattern matches this grid row for row (e.g. last rows IDIOM#SNOW#HONOR, L#LEAN#NO#HERE#E).\n\n- Title \"Fun's Cross-Word Puzzle\" printed over the grid; no byline/credit printed.\n- No circled/shaded squares; no letters printed in the blank grid.\n- Clue list is one printed list of square pairs, split below the grid (two columns) and in the column to the right of the grid. Many pair numbers are very blurred; where unreadable they were taken from the grid's printed square numbers and listed as context doubts.\n- Key prints I at r5c15, where SMUT / TO need T; written as printed (doubt).\n- Printed label for A seine reads 92-95, but NET runs between squares 93 and 95 (doubt).\n- Clue misprints kept as printed: \"Fermened\", \"Female of the heart\", \"A neuter of pronoun\".\n- Every grid word has a printed clue.\n- Modern numbering computed with a small script (work/build.py).\n\nSELF-CHECK: script over out.xd: 96 slots (48 across, 48 down), 96 clues (48 A, 48 D), every clue label matches a numbered slot start, every answer equals its slot's letters and length; all rows 16 wide.\n",
+ "supersedes": 2,
+ "usage": {
+  "input": 68,
+  "output": 24594,
+  "cache_read": 3538422,
+  "cache_write": 102962
+ },
+ "dollars": 1.7146,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab3736af6f3fad179.jsonl): every model call's usage, at list prices"
+}

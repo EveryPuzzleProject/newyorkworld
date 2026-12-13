@@ -20,17 +20,17 @@
    "how": "printings.tsv: Milwaukee_Sentinel_1915_07_04_56.png is World No. 81 (inferred: World No. = the Sentinel's own date. The Milwaukee Sentinel carried FUN itself on the World's Sundays (its grids follow FUN's numbers week by week to No. 54 on 1915-01-10); tools/world_dates_1915.py); also printed in minneapolis-journal 1915-07-04"
   },
   {
-   "source": "folder:milwaukee-sentinel-1915-07-18",
-   "scan": "milwaukee-sentinel-1915-07-18",
+   "source": "folder:minneapolis-journal-1915-07-11",
+   "scan": "minneapolis-journal-1915-07-11",
    "leaf": 0,
    "role": "solution",
    "area": null,
-   "file": "pages/Milwaukee_Sentinel_1915_07_18_63.png",
-   "paper": "milwaukee-sentinel",
-   "date": "1915-07-18",
-   "page": "63",
-   "url": "https://www.genealogybank.com/doc/newspapers/image/v2%3A119BAA7547AD9B50%40GB3NEWS-16CDB13D63EFC8AE%402420697-16CCB9854B0F26B1%4062-16CCB9854B0F26B1%40",
-   "how": "the printed pointer: Milwaukee_Sentinel_1915_07_18_63.png, milwaukee-sentinel 1915-07-18, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. diamond with checkerboard of black sq”), the next Sunday after Milwaukee_Sentinel_1915_07_04_56.png; not yet linked in links.tsv (the readers check it is this puzzle's)"
+   "file": "pages/The_Minneapolis_Journal_1915_07_11_58.jpg",
+   "paper": "minneapolis-journal",
+   "date": "1915-07-11",
+   "page": "58",
+   "url": "https://www.newspapers.com/image/810717258/",
+   "how": "the printed pointer: The_Minneapolis_Journal_1915_07_11_58.jpg, minneapolis-journal 1915-07-11, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross Word Puzzle. six-pointed star (the July 4 puzzle)”), the next Sunday after The_Minneapolis_Journal_1915_07_04_58.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: Milwaukee_Sentinel_1915_07_18_63.png, which links.tsv says does not answer it)"
   }
  ],
  "world": {
@@ -45,13 +45,13 @@
    "Milwaukee_Sentinel_1915_07_04_56.png",
    "The_Minneapolis_Journal_1915_07_04_58.jpg"
   ],
-  "solution": "Milwaukee_Sentinel_1915_07_18_63.png",
-  "solution_how": "the printed pointer: Milwaukee_Sentinel_1915_07_18_63.png, milwaukee-sentinel 1915-07-18, carries a solution box (printings.tsv solution_label “SOLUTION TO LAST WEEK'S CROSS-WORD PUZZLE. diamond with checkerboard of black sq”), the next Sunday after Milwaukee_Sentinel_1915_07_04_56.png; not yet linked in links.tsv (the readers check it is this puzzle's)"
+  "solution": "The_Minneapolis_Journal_1915_07_11_58.jpg",
+  "solution_how": "the printed pointer: The_Minneapolis_Journal_1915_07_11_58.jpg, minneapolis-journal 1915-07-11, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross Word Puzzle. six-pointed star (the July 4 puzzle)”), the next Sunday after The_Minneapolis_Journal_1915_07_04_58.jpg; not yet linked in links.tsv (the readers check it is this puzzle's) (passed over: Milwaukee_Sentinel_1915_07_18_63.png, which links.tsv says does not answer it)"
  },
  "located_by": {
   "how": "blitz world locate (world/1): newyorkworld's printings.tsv and links.tsv, the page folder's pages.tsv (leaves by xword-ocr's folder source)",
   "printings": "sha256:545bc98be10389877a59dbc78962384fe7d46dfd88915a0fbbf45ab2bb5e493c",
-  "links": "sha256:6410a1ce2ffcc2d5ee12e183e273d313a608923646256f97c144889f224ddc42"
+  "links": "sha256:83488eff8e9a501801ed1a40ec6992696ab5c986dd916904eaf3ae4efa1df105"
  },
  "batches": [
   "nyw-1915"
@@ -102,6 +102,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: the figure is a hexagram: each of six points is the same lattice rotated by 60 degrees, with triangular end cells and a centre hexagon of six triangles (each the last letter of a point's 6-letter word); a rectangular grid cannot hold it, so each point is drawn as its own block in the top point's orientation, and A/D follow that orientation, not the page; reading 2: six-pointed star: each arm is its own small lattice drawn at 0, 60 or 120 degrees, with triangular cells at the star outline and six triangle cells at the centre; the arms share no squares. Rectangular grid cannot hold the rotation; each arm is laid out apex-up as its own block (see notes)",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T17:43:16Z",
+   "step": "locate",
+   "tool": "blitz 0.1.0",
+   "says": "key linked anew: Milwaukee_Sentinel_1915_07_18_63.png → The_Minneapolis_Journal_1915_07_11_58.jpg (the printed pointer: The_Minneapolis_Journal_1915_07_11_58.jpg, minneapolis-journal 1915-07-11, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross Word Puzzle. six-poi); held for its shape, so its readings (made with the old key) stand until that is settled"
   }
  ],
  "decision": {

@@ -2,18 +2,19 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:33Z",
+ "made": "2026-12-13T18:00:21Z",
  "inputs": {
-  "readings/1.xd": "sha256:9665f5c86c9e1dc6dc68d7bdaca7aaee9e337e86247e4c274d29d8b0c1145258",
-  "readings/2.xd": "sha256:19e678e7d871d1591c490a0756acdded19789f3edf3cb0dfec4f11bfb56b7977",
-  "compare.json": "sha256:13a0bd3f81aa31c69e5197645ea4364fcedca18ad34f13cf841417810083b03f",
+  "readings/3.xd": "sha256:0f75d6e574f3255bd929247bacf5fdc741c686d19054bb9ed1eb297b84e3e60b",
+  "readings/4.xd": "sha256:dde00720666fcd2d673718b3b80fea7deba126fea6e9805337e0a78e496e154c",
+  "compare.json": "sha256:7c38c066e1e59f39dc73e6b3700cb2d8e712e2abe5d3efdcee23ba34cc098f85",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:1d9417b6a6a4a9a938365b0f00dd4cfdb829626c8761fabe34f439ca28e38909"
+  "puzzle.json#pages": "sha256:c655578e765d42934780c3f28a4852e4b8307731a05e5ffb09dc511bc6c6c2c5",
+  "trace.json": "sha256:86392afa69749e1128effb842e722a92fb6885708677e419363b4a1dd3be196c"
  },
- "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
- "passed": 6,
- "failed": 1,
- "skipped": 3,
+ "of": "the merge of readings 3 and 4 with the calls (10 differences unsettled: reading 3's value stands in)",
+ "passed": 7,
+ "failed": 2,
+ "skipped": 1,
  "checks": [
   {
    "code": "grid-rectangular",
@@ -27,8 +28,8 @@
   },
   {
    "code": "squares-known",
-   "ok": null,
-   "says": "skipped: no printed solution (every letter square is '.')"
+   "ok": false,
+   "says": "190 square(s) not read ('?')"
   },
   {
    "code": "labels-match",
@@ -57,8 +58,8 @@
   },
   {
    "code": "answers-fit",
-   "ok": null,
-   "says": "skipped: no printed solution"
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
   },
   {
    "code": "sets-named",
@@ -67,14 +68,24 @@
   }
  ],
  "readings_fail": {
-  "1": [
+  "3": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "190 square(s) not read ('?')"
+   },
    {
     "code": "headers-present",
     "ok": false,
     "says": "no Author"
    }
   ],
-  "2": [
+  "4": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "194 square(s) not read ('?')"
+   },
    {
     "code": "headers-present",
     "ok": false,

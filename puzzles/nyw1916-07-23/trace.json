@@ -4,15 +4,15 @@
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
  "request": "trace/3",
- "made": "2026-12-12T06:57:53Z",
+ "made": "2026-12-13T17:55:20Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
-  "readings/1.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
-  "readings/2.xd": "sha256:303952afaab5a7e03bece7b429955f8d271f280f860261302290903227a0804d",
-  "puzzle.json#pages": "sha256:8cfac256dc28e83a14e9670f2a510c80baf11d4ae61165d7eaddc412b48b254a"
+  "readings/3.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+  "readings/4.xd": "sha256:3a5b889bd353bc30eb434c82739cc7d59d42c35d69d3b4fa753a83b1131943e5",
+  "puzzle.json#pages": "sha256:09e6cc3bd5b96b5c2290ab9bc264d6ea0f302d48b949f3425e4f2557b76e8eb8"
  },
  "pages": {
   "minneapolis-journal-1916-07-23/0": "ocr record ocr/4 d0cecf894728"
@@ -33,7 +33,7 @@
    "solution": "page"
   }
  },
- "seconds": 4.18,
+ "seconds": 4.91,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -311,8 +311,8 @@
   },
   "clue:A25": {
    "status": "high",
-   "score": 1.0,
-   "margin": 0.538,
+   "score": 0.889,
+   "margin": 0.556,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-07-23/0",
@@ -327,7 +327,7 @@
     }
    ],
    "ocr": "25-23. | Earth.",
-   "aligned_text": "25-23 Earth.",
+   "aligned_text": "25-26 Earth.",
    "tightness": "tight"
   },
   "clue:A26": {
@@ -1728,8 +1728,8 @@
   },
   "clue:A25^Printed": {
    "status": "high",
-   "score": 1.0,
-   "margin": 0.538,
+   "score": 0.889,
+   "margin": 0.556,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-07-23/0",
@@ -1744,7 +1744,7 @@
     }
    ],
    "ocr": "25-23. | Earth.",
-   "aligned_text": "25-23 Earth.",
+   "aligned_text": "25-26 Earth.",
    "tightness": "tight",
    "within": "clue:A25",
    "from": "the line of A25: the printed label is at its start"
@@ -2941,10 +2941,10 @@
   "solution": {
    "tightness": "page",
    "page": {
-    "scan": "minneapolis-journal-1916-08-06",
+    "scan": "pittsburgh-press-1916-08-06",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 e477a9c71770)"
+   "why": "no grid recorded on the page (layout stage layout/10 370427c590ab)"
   }
  }
 }

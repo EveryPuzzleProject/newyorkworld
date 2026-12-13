@@ -4,15 +4,15 @@
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
  "request": "trace/3",
- "made": "2026-12-12T06:58:38Z",
+ "made": "2026-12-13T17:55:30Z",
  "readings": [
-  1,
-  2
+  3,
+  4
  ],
  "inputs": {
-  "readings/1.xd": "sha256:160cc83ff4febece1c85bfec1e8ed03523c2d326652d3cf0b36bc925867ac715",
-  "readings/2.xd": "sha256:3058749cb5a5c9b40a147b659826c27579e9cdeb3a8518181c314f762b70b20b",
-  "puzzle.json#pages": "sha256:dbd02163389b32990efc62ba8279159ee90fbad3711b4583819bdb250ce92b29"
+  "readings/3.xd": "sha256:41d5a6efb47fb02ab2df21ce35694c2468ef57908de79271e756556e64d08882",
+  "readings/4.xd": "sha256:41d5a6efb47fb02ab2df21ce35694c2468ef57908de79271e756556e64d08882",
+  "puzzle.json#pages": "sha256:c726fd4d6e7a959a893eef2e59f763ad723d452b78ccf6cdf37fc25d70602c70"
  },
  "pages": {
   "minneapolis-journal-1916-12-10/0": "ocr record ocr/4 4943e1b60e00"
@@ -20,8 +20,8 @@
  "counts": {
   "clues": {
    "tight": 53,
-   "loose": 26,
-   "page": 1
+   "loose": 25,
+   "page": 2
   },
   "headers": {
    "tight": 1,
@@ -33,7 +33,7 @@
    "solution": "page"
   }
  },
- "seconds": 2.09,
+ "seconds": 1.98,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -1177,8 +1177,8 @@
   },
   "clue:D19": {
    "status": "high",
-   "score": 1.0,
-   "margin": 0.625,
+   "score": 0.917,
+   "margin": 0.542,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-12-10/0",
@@ -1193,7 +1193,7 @@
     }
    ],
    "ocr": "18-21 | To devour.",
-   "aligned_text": "18-21 To devour.",
+   "aligned_text": "13-21 To devour.",
    "tightness": "tight"
   },
   "clue:D20": {
@@ -1282,8 +1282,8 @@
   },
   "clue:D27": {
    "status": "high",
-   "score": 1.0,
-   "margin": 0.143,
+   "score": 0.938,
+   "margin": 0.08,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-12-10/0",
@@ -1298,7 +1298,7 @@
     }
    ],
    "ocr": "82-68 | Rolls, as a wave.",
-   "aligned_text": "82-68 Rolls, as a wave.",
+   "aligned_text": "32-68 Rolls, as a wave.",
    "tightness": "tight"
   },
   "clue:D29": {
@@ -1401,36 +1401,19 @@
    "tightness": "tight"
   },
   "clue:D34": {
-   "status": "doubtful",
-   "score": 1.0,
-   "margin": 0.0,
-   "boxes": [
+   "status": "none",
+   "score": 0.375,
+   "margin": -0.625,
+   "boxes": [],
+   "ocr": "3 | 45",
+   "aligned_text": "34-58 Offspring.",
+   "tightness": "page",
+   "pages": [
     {
-     "page": "minneapolis-journal-1916-12-10/0",
-     "box": [
-      1175,
-      1807,
-      1221,
-      1825
-     ],
-     "scan": "minneapolis-journal-1916-12-10",
-     "leaf": 0
-    },
-    {
-     "page": "minneapolis-journal-1916-12-10/0",
-     "box": [
-      1225,
-      1805,
-      1297,
-      1826
-     ],
      "scan": "minneapolis-journal-1916-12-10",
      "leaf": 0
     }
-   ],
-   "ocr": "84-58 | Offspring.",
-   "aligned_text": "84-58 Offspring.",
-   "tightness": "loose"
+   ]
   },
   "clue:D35": {
    "status": "doubtful",
@@ -3106,8 +3089,8 @@
   },
   "clue:D19^Printed": {
    "status": "high",
-   "score": 1.0,
-   "margin": 0.625,
+   "score": 0.917,
+   "margin": 0.542,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-12-10/0",
@@ -3122,7 +3105,7 @@
     }
    ],
    "ocr": "18-21 | To devour.",
-   "aligned_text": "18-21 To devour.",
+   "aligned_text": "13-21 To devour.",
    "tightness": "tight",
    "within": "clue:D19",
    "from": "the line of D19: the printed label is at its start"
@@ -3221,8 +3204,8 @@
   },
   "clue:D27^Printed": {
    "status": "high",
-   "score": 1.0,
-   "margin": 0.143,
+   "score": 0.938,
+   "margin": 0.08,
    "boxes": [
     {
      "page": "minneapolis-journal-1916-12-10/0",
@@ -3237,7 +3220,7 @@
     }
    ],
    "ocr": "82-68 | Rolls, as a wave.",
-   "aligned_text": "82-68 Rolls, as a wave.",
+   "aligned_text": "32-68 Rolls, as a wave.",
    "tightness": "tight",
    "within": "clue:D27",
    "from": "the line of D27: the printed label is at its start"
@@ -3352,36 +3335,19 @@
    "from": "the line of D33: the printed label is at its start"
   },
   "clue:D34^Printed": {
-   "status": "doubtful",
-   "score": 1.0,
-   "margin": 0.0,
-   "boxes": [
+   "status": "none",
+   "score": 0.375,
+   "margin": -0.625,
+   "boxes": [],
+   "ocr": "3 | 45",
+   "aligned_text": "34-58 Offspring.",
+   "tightness": "page",
+   "pages": [
     {
-     "page": "minneapolis-journal-1916-12-10/0",
-     "box": [
-      1175,
-      1807,
-      1221,
-      1825
-     ],
-     "scan": "minneapolis-journal-1916-12-10",
-     "leaf": 0
-    },
-    {
-     "page": "minneapolis-journal-1916-12-10/0",
-     "box": [
-      1225,
-      1805,
-      1297,
-      1826
-     ],
      "scan": "minneapolis-journal-1916-12-10",
      "leaf": 0
     }
    ],
-   "ocr": "84-58 | Offspring.",
-   "aligned_text": "84-58 Offspring.",
-   "tightness": "loose",
    "within": "clue:D34",
    "from": "the line of D34: the printed label is at its start"
   },
@@ -5024,10 +4990,10 @@
   "solution": {
    "tightness": "page",
    "page": {
-    "scan": "minneapolis-journal-1916-12-24",
+    "scan": "pittsburgh-press-1916-12-24",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (layout stage layout/10 1cc654228929)"
+   "why": "no grid recorded on the page (layout stage layout/10 fd4fe803140b)"
   }
  }
 }

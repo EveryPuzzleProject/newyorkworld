@@ -1,0 +1,29 @@
+{
+ "reading": 4,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4 + read-world/2 sha256:9ffe6853d1ee",
+ "pages": {
+  "leaf0000": "sha256:d15b56a6877d22a269276e145177b41d3055a07a429c4b06d797f5365c9a37b7",
+  "s2-leaf0000": "sha256:9ba465efb4a2438c0cad24147e0b94222e8881972240a3b37e04a3deaafd0f40"
+ },
+ "tokens": 1712258,
+ "seconds": 162.6,
+ "made": "2026-12-13T17:55:15Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:41d5a6efb47fb02ab2df21ce35694c2468ef57908de79271e756556e64d08882",
+ "doubts": "sha256:b851e31f56e3966ed1c4365965194f08c5b7605752694f50d60bbfb77f40ab3d",
+ "notes": "GRID: 14x14 (counted 14 squares across, 14 down; full rectangle, no `_` positions).\nNUMBER: none\nKey used: s2-leaf0000.jpg: \"Solution to Last Week's Cross-Word Puzzle.\" (the small filled figure under the rebus letter, left of Fun's Cross-Word Puzzle). Its outline and black squares match this puzzle's grid square for square; the other filled figure on leaf0000 (\"SOLUTION TO LAST WEEK'S PUZZLE\") is a different puzzle's key and was not used.\nTitle is the heading over the grid, \"CROSS WORD PUZZLE\". No credit line is printed (only \"Can you solve this one? ...\"), so no Byline/Author.\nSpecial squares: none. No letters printed in the blank grid.\nEvery grid word has a printed clue (38 across, 42 down); single-letter runs (S at r1c1, N at r1c14, T/N at r6, H/B at r9) have no clues, as expected.\nThe key is worn away in a patch at the bottom: r13c7-8 (A, T) and r14c6 (Y) show only their tops; r14c7-8 are black in the puzzle grid.\nThe printed labels' digits are worn: 3/8, 5/6 and 9/0 are hard to tell apart. Where a label's glyphs fit the squares the word runs between I wrote that pair and listed the ones that looked more like the other digit as doubts. \"18-21\" (To devour, EAT) is listed: it may be a real misprint for 13-21.\nModern clue numbers were computed with a script over the grid (work/build.py), which also mapped each printed pair to the slot running between those printed squares.\nSELF-CHECK: script over out.xd: 38 across + 42 down = 80 clues = 80 slots; every answer's length matches its slot; modern numbers match the grid numbering; every printed pair names the end squares of its slot (with the label readings above).\n",
+ "supersedes": 2,
+ "usage": {
+  "input": 36,
+  "output": 17662,
+  "cache_read": 1614967,
+  "cache_write": 79593
+ },
+ "dollars": 1.0743,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac400ce3652a74fe8.jsonl): every model call's usage, at list prices"
+}
