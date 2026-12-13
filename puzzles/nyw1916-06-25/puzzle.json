@@ -140,15 +140,73 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 5 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:57:18Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 22, page only 46; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:11:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 22, page only 46; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:27:57Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 22, page only 46; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
    "cell:r8c17: reading 2 guessed “M” (key letter looks like N; clues 48-49 Objective of He, 54-49 Form of the verb be)",
+   "check no-text-twice: text twice: “A personal pronoun.” (D101 has no box on the page)",
    "no box on the page for 92 clue(s): A1, A1^Printed, A4, A4^Printed, A7, A7^Printed, A21, A21^Printed, A26, A26^Printed, A28, A28^Printed",
    "clue:A32: reading 2 proposes 'weedy' be corrected to 'woody' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:A85: reading 1 proposes 'disease.' be corrected to 'nearness.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
@@ -220,6 +278,57 @@
     "class": "more than two letters of a word, the printed word is a real spelling",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r10c10",
+    "printed": "E",
+    "meant": "F",
+    "by": "reading 1",
+    "why": "blurred key square, bottom stroke unclear; REEF"
+   },
+   {
+    "value": "cell:r19c20",
+    "printed": "C",
+    "meant": "G",
+    "by": "reading 1",
+    "why": "key letter looks like C at this resolution; GLAD (Joyful) / GERM"
+   },
+   {
+    "value": "cell:r21c1",
+    "printed": "I",
+    "meant": "L",
+    "by": "reading 2",
+    "why": "key square faint at page edge, only a vertical stroke visible; clue 19-20 Final"
+   },
+   {
+    "value": "cell:r23c8",
+    "printed": "C",
+    "meant": "G",
+    "by": "reading 2",
+    "why": "tiny key type, C/G not distinguishable; clues Labels, Self"
+   },
+   {
+    "value": "cell:r3c5",
+    "printed": "O",
+    "meant": "D",
+    "by": "reading 1",
+    "why": "blurred key square; DISC / DINE"
+   },
+   {
+    "value": "cell:r4c1",
+    "printed": "B",
+    "meant": "R",
+    "by": "reading 1",
+    "why": "blurred key square; PAIR (Two of a kind)"
+   },
+   {
+    "value": "cell:r8c22",
+    "printed": "E",
+    "meant": "F",
+    "by": "reading 1",
+    "why": "blurred key square; FIT (Adapt)"
    }
   ],
   "marked_wrong": [],
@@ -739,387 +848,483 @@
   "waits_on": [
    {
     "value": "cell:r8c17",
-    "why": "reading 2 guessed “M” (key letter looks like N; clues 48-49 Objective of He, 54-49 Form of the verb be)"
+    "why": "reading 2 guessed “M” (key letter looks like N; clues 48-49 Objective of He, 54-49 Form of the verb be)",
+    "kind": "guess"
    },
    {
     "value": "clue:A1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A7",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A7^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A21",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A21^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A26",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A26^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A28",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A28^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A29",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A29^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A31",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A31^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A32",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A32^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A34",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A34^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A35",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A35^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A39",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A39^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A44",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A44^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A45",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A45^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A48",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A48^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A49",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A49^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A50",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A50^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A52",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A52^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A57",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A57^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A96",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A96^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A102",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A102^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D37",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D37^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D59",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D59^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D62",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D62^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D64",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D64^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D65",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D65^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D67",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D67^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D68",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D68^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D70",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D70^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D71",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D71^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D73",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D73^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D74",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D74^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D76",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D76^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D79",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D79^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D81",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D81^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D84",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D84^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D85",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D85^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D86",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D86^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D88",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D88^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D89",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D89^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D92",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D92^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D94",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D94^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D101",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D101^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A32",
-    "why": "reading 2 proposes 'weedy' be corrected to 'woody' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'weedy' be corrected to 'woody' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A85",
-    "why": "reading 1 proposes 'disease.' be corrected to 'nearness.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'disease.' be corrected to 'nearness.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D5",
-    "why": "reading 1 proposes 'circumstance.' be corrected to 'circumference.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'circumstance.' be corrected to 'circumference.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -1245,10 +1450,10 @@
    "readings/2.xd": "sha256:26c201ba8ce7b3b3ecc0ee7a6c56830dfc9519ea10c80c189b98fef6100a0cb0",
    "readings/2.doubts.tsv": "sha256:bece8ce52a5206878f52553081be2d16e1227a89efe48ef029b0c4c14c3e9d47",
    "compare.json": "sha256:ef06083e75847dabf6cac1575f49ba641540b38198958c1358ce3964df97881b",
-   "trace.json": "sha256:160629e7819866d340d03abfdca3ccf22f61381358b711bb59b5b8c4b94c3d4e",
-   "checks.json": "sha256:b81b6c11310d0b46b648a87513fa7644d87b4e96919d9460319ee184a57c979b",
+   "trace.json": "sha256:b6bb38c91c078bcdfa4c0ac81f063cba2f3f5dce0bae2b996a2e876186789050",
+   "checks.json": "sha256:2985472b5175e5b65817bbb9e8412870fa7456973e3506719c02046dfa5b5dd9",
    "calls.jsonl": "sha256:6454eb23b6295f6cd6102d6631c57b0b3de08b9478594ccd2b3979e11278479b",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

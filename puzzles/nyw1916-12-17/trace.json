@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T06:58:43Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:31:24Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:fd4a6c7d8ee47a3e8d12c8469c1ccf369a821730fda0763f799b659100b215f6",
   "readings/2.xd": "sha256:eda1f77181123b027bfe1516dc9ceb2360ddca4ab6b3c0d3918e3df738b591e7",
-  "puzzle.json#pages": "sha256:29e17a0a14a7598dee83c5491c31468a834437e542b2bc11e32efa7bb9940546"
+  "puzzle.json#pages": "sha256:29e17a0a14a7598dee83c5491c31468a834437e542b2bc11e32efa7bb9940546",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "minneapolis-journal-1916-12-17/0": "ocr record ocr/4 bca83bc71ad7"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 4.23,
+ "seconds": 10.64,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -6012,7 +6013,28 @@
     "scan": "minneapolis-journal-1916-12-24",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (layout stage layout/10 1cc654228929)"
+   "why": "no grid recorded on the page (layout stage layout/10 1cc654228929); the best place the fit found gets 68 of 361 squares wrong, more than the finder's limit of 45: not the key",
+   "fit": {
+    "found": true,
+    "mismatches": 68,
+    "near_limit": 45,
+    "box": [
+     650,
+     3453,
+     1001,
+     3804
+    ],
+    "pitch": 18.5,
+    "lettered": 0.39,
+    "record": "sha256:a2783bac9933b1779e6628e0d408f5b767a2076d20795841a0369cf01327157e",
+    "version": "keyfit/2",
+    "squares": 361,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "why": "the best place the fit found gets 68 of 361 squares wrong, more than the finder's limit of 45: not the key"
+   }
   }
  }
 }

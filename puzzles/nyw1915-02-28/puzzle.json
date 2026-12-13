@@ -139,10 +139,61 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:51:37Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 86, loose 9, page only 11; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T18:51:45Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T18:51:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:51Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:22:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 86, loose 9, page only 11; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -176,6 +227,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:A50^Printed"
@@ -315,99 +367,123 @@
   "waits_on": [
    {
     "value": "clue:A50^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A6",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A6^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A50",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A50^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A73",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A73^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A75",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A75^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A79",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A79^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A81",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A81^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A82",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A82^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D30",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D30^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D49",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D49^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D61",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D61^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D51",
-    "why": "reading 2 proposes 'France,' be corrected to 'France.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'France,' be corrected to 'France.' (a comma, a period): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -501,10 +577,10 @@
    "readings/2.xd": "sha256:5277d55c84feb7ca6ec966553dc45e1c07c70b220c0b6629bd6f4076c8729924",
    "readings/2.doubts.tsv": "sha256:4d0f50bb658800c47860bde39d04a0db8ae22e4e80b12111b0a05678a6153723",
    "compare.json": "sha256:9fc2307bc82525e30489126c2cb5ded6e379140eb4cacf7619564db2eb4182fa",
-   "trace.json": "sha256:24a7078075bd5adf54dc51d4042a9be7f439b505e6859004b145217804a25149",
-   "checks.json": "sha256:cdf954348558e70003e6611ee3c41f108538bfe6811bc323c7441df4cde24620",
+   "trace.json": "sha256:fde68873fc1288d96bfa126a583278af7b675dc87fbe3d9e2f51cc919c88a020",
+   "checks.json": "sha256:5e809b56f9187de0bfc63cdca66f6db3f656a41fc9d3365a3eb490c8d3d9210c",
    "calls.jsonl": "sha256:d6912aee66724a6de6beabc558d1e3c4a3e485eb538c9e01787e73ade0f85f73",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

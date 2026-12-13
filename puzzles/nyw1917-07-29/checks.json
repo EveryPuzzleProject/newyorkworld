@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:20Z",
+ "made": "2026-12-13T19:44:13Z",
  "inputs": {
   "readings/1.xd": "sha256:a168f8d9273fd686fb9d9320b3b1639d4263efebda8f8b2ea2339b7f9d716e09",
   "readings/2.xd": "sha256:a168f8d9273fd686fb9d9320b3b1639d4263efebda8f8b2ea2339b7f9d716e09",
   "compare.json": "sha256:f10f19f720ba46307ce83c70ddb92e20009cc524b4d487c37562c5fd77da41e2",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:da15b43cef382f87b98c5f2669907c50938d4607f53bfc27ecffdaa06e8985f4"
+  "puzzle.json#pages": "sha256:da15b43cef382f87b98c5f2669907c50938d4607f53bfc27ecffdaa06e8985f4",
+  "trace.json": "sha256:407d64d8726ace46d792a1f2bd6596db871927852b643cc98358b649950435a9"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A boy's name.” at A3, A54, D26"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A boy's name.” at A3, A54, D26"
   },
   {
    "code": "no-clue-inside-clue",

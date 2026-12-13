@@ -140,10 +140,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 8 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:57:16Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 70, loose 24, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:13:28Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 70, loose 24, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:27:54Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 70, loose 24, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -234,6 +291,22 @@
     "class": "other: '8', other: '9'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r18c14",
+    "printed": "B",
+    "meant": "D",
+    "by": "reading 1",
+    "why": "key letter looks like B (blotted); DUO / DRY need D"
+   },
+   {
+    "value": "cell:r20c6",
+    "printed": "J",
+    "meant": "U",
+    "by": "reading 1",
+    "why": "key letter's left stroke missing, looks like J; EMU needs U"
    }
   ],
   "marked_wrong": [],
@@ -647,27 +720,33 @@
   "waits_on": [
    {
     "value": "cell:r18c14",
-    "why": "the readings differ (the solution square's box is page)"
+    "why": "the readings differ (the solution square's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A22",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A36",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A12",
-    "why": "reading 2 proposes 'appetite.' be corrected to 'apatite.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'appetite.' be corrected to 'apatite.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A35^Printed",
-    "why": "reading 2 proposes '52-58' be corrected to '52-53' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '52-58' be corrected to '52-53' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A50^Printed",
-    "why": "reading 2 proposes '78-80' be corrected to '79-80' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '78-80' be corrected to '79-80' (other: '8', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -770,10 +849,10 @@
    "readings/2.xd": "sha256:08d5c6e6f9d154837a97259cb903e5a444c7bc3e88ec8c3093834dcf33f8cbc0",
    "readings/2.doubts.tsv": "sha256:4e46bee2a73636f2e6dca5b56350db9322b622bdc64bc68d123fd32c04b09e96",
    "compare.json": "sha256:6aba7542d9856e5c4e7ae0f74761b2b4d1fefc820f3d98123034fcb83af5a227",
-   "trace.json": "sha256:f1d42bbf37fdf7b79ad2e362dd8fae4c09b43bc21b841b9756db61718f5c66c1",
-   "checks.json": "sha256:f5c1e47fbde6e4c9f19585a73c86f506780e9aa48f99c79002d7d9f78877f3b9",
+   "trace.json": "sha256:b42b3b8c32dc6932d4fd5f2dba2ae0939d45fad5b5586deda11fae601e0347f1",
+   "checks.json": "sha256:dfc59c1b4db582dfca1880d32661fbcc3108d5522ef4aad23545a9b6a4252e36",
    "calls.jsonl": "sha256:bb7cbadde896a497c20e0523f05441e8133a0b57cd3b286c1e570b0b2b7a97bf",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

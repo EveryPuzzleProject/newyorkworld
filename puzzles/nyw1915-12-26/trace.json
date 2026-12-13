@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T04:40:11Z",
+ "request": "trace/4",
+ "made": "2026-12-13T20:29:20Z",
  "readings": [
   1,
   2
@@ -12,7 +12,9 @@
  "inputs": {
   "readings/1.xd": "sha256:17beb5e80a4bb7bf05f1c56a68b7e2c8b550d7e1e934fc83c2435147e51999d9",
   "readings/2.xd": "sha256:b27c54ade1ff8538288743e69f7f07fdd60958424d45c551ca17fe0695c96c8f",
-  "puzzle.json#pages": "sha256:efaf957fa9206ca7c2e82b09c8c076fa7a66bb134af961742a1355b704888d16"
+  "puzzle.json#pages": "sha256:efaf957fa9206ca7c2e82b09c8c076fa7a66bb134af961742a1355b704888d16",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f",
+  "key_fit.json": "sha256:99a0c4ce0c76b7c1b0880cc7f935ff44166d8915c2e14921d51b55f38c431789"
  },
  "pages": {
   "minneapolis-journal-1915-12-26/0": "ocr record ocr/4 d6bc211f6845"
@@ -33,7 +35,7 @@
    "solution": "page"
   }
  },
- "seconds": 1.58,
+ "seconds": 7.89,
  "values": {
   "clue:A2": {
    "status": "high",
@@ -2768,7 +2770,41 @@
     "scan": "minneapolis-journal-1916-01-02",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 b4a27f1e33dc)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 b4a27f1e33dc); the fit was rejected by eye by a Claude session (claude-opus-5-5, blitz claude/puzzle-page-usable), 2026-12-13: the box is on the next week's blank puzzle, not the solution",
+   "fit": {
+    "found": true,
+    "mismatches": 11,
+    "near_limit": 37,
+    "box": [
+     686,
+     1396,
+     1479,
+     1991
+    ],
+    "pitch": 39.6,
+    "lettered": 0.503,
+    "record": "sha256:0ac4717dec7f03055aa87d7c919e223351380bb9c7a6164cefdfd796413fc3d3",
+    "version": "keyfit/2",
+    "squares": 300,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "rejected": {
+     "record": "sha256:0ac4717dec7f03055aa87d7c919e223351380bb9c7a6164cefdfd796413fc3d3",
+     "box": [
+      686,
+      1396,
+      1479,
+      1991
+     ],
+     "by": "a Claude session (claude-opus-5-5, blitz claude/puzzle-page-usable)",
+     "when": "2026-12-13",
+     "how": "checked by eye: a contact sheet of the 75 key fits of World 1915-17, the fit's box drawn on its solution page",
+     "why": "the box is on the next week's blank puzzle, not the solution"
+    },
+    "why": "the fit was rejected by eye by a Claude session (claude-opus-5-5, blitz claude/puzzle-page-usable), 2026-12-13: the box is on the next week's blank puzzle, not the solution"
+   }
   }
  }
 }

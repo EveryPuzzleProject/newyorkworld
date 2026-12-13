@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T08:45:26Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:42:07Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:41795e7c3b65da4129ab330e8807ba5768b6a0cad300fd3c5e2692604c705084",
   "readings/2.xd": "sha256:41795e7c3b65da4129ab330e8807ba5768b6a0cad300fd3c5e2692604c705084",
-  "puzzle.json#pages": "sha256:3886b5785ea60870569725ed2d8b34d505045cf4c26e87ccfeafae984a1f9302"
+  "puzzle.json#pages": "sha256:3886b5785ea60870569725ed2d8b34d505045cf4c26e87ccfeafae984a1f9302",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "boston-globe-1917-09-16/0": "ocr record ocr/4 11aabb17dd38"
@@ -33,7 +34,7 @@
    "solution": "tight"
   }
  },
- "seconds": 2.13,
+ "seconds": 9.12,
  "values": {
   "clue:A2": {
    "status": "high",
@@ -2629,7 +2630,36 @@
      2101,
      2113
     ]
-   }
+   },
+   "fit": {
+    "found": true,
+    "mismatches": 0,
+    "near_limit": 28,
+    "box": [
+     1737,
+     1771,
+     2085,
+     2119
+    ],
+    "pitch": 23.2,
+    "lettered": 0.508,
+    "record": "sha256:312e86acc09722759d79e2c1eae8e0df65197668bf7c9ed94cca6a8a78292c5d",
+    "version": "keyfit/2",
+    "squares": 225,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "used": false,
+    "why": "not needed: the grid finder's lattice fits the readings exactly, and its squares' boxes are used"
+   },
+   "area": [
+    1726,
+    1776,
+    2101,
+    2113
+   ],
+   "area_from": "the bounds of its squares' boxes"
   }
  }
 }

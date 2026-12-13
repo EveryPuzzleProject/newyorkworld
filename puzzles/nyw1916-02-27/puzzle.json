@@ -114,14 +114,53 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:55:38Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 20, page only 3; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:25:57Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 20, page only 3; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
+   "check no-text-twice: text twice: “A boy's name.” (A48 has no box on the page)",
    "no box on the page for 6 clue(s): A45, A45^Printed, A48, A48^Printed, A49, A49^Printed"
   ],
   "solved_not_read": [],
@@ -131,6 +170,7 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -158,27 +198,33 @@
   "waits_on": [
    {
     "value": "clue:A45",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A45^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A48",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A48^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A49",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A49^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -247,10 +293,10 @@
    "readings/2.xd": "sha256:af56550c8516794bc0656f9e15ecf7d0056f0e903c1232716f27a5ab190ae654",
    "readings/2.doubts.tsv": "sha256:3226927b7da0a7b9b097822ef295593b5460b384a9d516fe3873d75c0806bdb6",
    "compare.json": "sha256:54ec207db6b4a880c67b2c0e3b42c61ea0d4d55445c1492141b03704fb315331",
-   "trace.json": "sha256:36c6f4c64321a22593897d0f3f4b5f8e72f0ecded8437dbdd616312669a08c96",
-   "checks.json": "sha256:78ad1214d25379c6bfbe32d7be15573308e77d0156a3ccfc24c331b3c7578fcb",
+   "trace.json": "sha256:13c47c476e4cebb41412c1db3df563bbdd66d2beb6af6059aab4e1a2d47be4f9",
+   "checks.json": "sha256:61a195399f162ab7672b43259182dd9d6035563b9cea8961d301cb15aa93bbaa",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

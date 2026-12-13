@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:45:47Z",
+ "made": "2026-12-13T19:44:13Z",
  "inputs": {
   "readings/1.xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
   "readings/2.xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
   "compare.json": "sha256:b9c657ed8912d0712e51ca7e6ae620c60445ad4edb964ae7c71db196154cb464",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:53c364975211c95fe1f49079287b888bc6c430d1eb4c94db87d7cf5ecdab32cd"
+  "puzzle.json#pages": "sha256:53c364975211c95fe1f49079287b888bc6c430d1eb4c94db87d7cf5ecdab32cd",
+  "trace.json": "sha256:75ed48ed76bfb6fe3834511f4a53690d4f48b0f7e451b95bddf74c543dd120bc"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 7,
- "failed": 2,
+ "passed": 8,
+ "failed": 1,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": false,
-   "says": "text twice: “Abbreviation of a State.”"
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Abbreviation of a State.” at D5, D27, D78; “A note of the musical scale.” at D26, D93"
   },
   {
    "code": "no-clue-inside-clue",

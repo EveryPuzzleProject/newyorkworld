@@ -102,10 +102,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: World words overlap and abut in one run (SCENE+EELER share a square, THERE/DRAMA/HOVER/CEDAR/REGAL run together); words starting mid-run have no modern number, written under the run's number, so labels repeat (A8, A13, A16, A34, A51, A78) and answers are shorter than the slot; clue list continues on a page not supplied, so only 30 clues; reading 2: overlapping across words: several printed words start or end inside a longer run (SCENE/EELER, SCOOP/PANIC/CAGED, THERE/DRAMA/HOVER/REGAL, ...), so modern numbering cannot label them; each is labelled with its run's number and answered with its own letters",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:52:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 12, loose 4, page only 2; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:51Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: World words overlap and abut in one run (SCENE+EELER share a square, THERE/DRAMA/HOVER/CEDAR/REGAL run together); words starting mid-run have no modern number, written under the run's number, so labels repeat (A8, A13, A16, A34, A51, A78) and answers are shorter than the slot; clue list continues on a page not supplied, so only 30 clues; reading 2: overlapping across words: several printed words start or end inside a longer run (SCENE/EELER, SCOOP/PANIC/CAGED, THERE/DRAMA/HOVER/REGAL, ...), so modern numbering cannot label them; each is labelled with its run's number and answered with its own letters",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:21:37Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 12, loose 4, page only 2; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: World words overlap and abut in one run (SCENE+EELER share a square, THERE/DRAMA/HOVER/CEDAR/REGAL run together); words starting mid-run have no modern number, written under the run's number, so labels repeat (A8, A13, A16, A34, A51, A78) and answers are shorter than the slot; clue list continues on a page not supplied, so only 30 clues; reading 2: overlapping across words: several printed words start or end inside a longer run (SCENE/EELER, SCOOP/PANIC/CAGED, THERE/DRAMA/HOVER/REGAL, ...), so modern numbering cannot label them; each is labelled with its run's number and answered with its own letters",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -148,6 +186,36 @@
    }
   ],
   "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r18c14",
+    "printed": "C",
+    "meant": "O",
+    "by": "reading 1",
+    "why": "key letter blotted, looks like C (LOT)"
+   },
+   {
+    "value": "cell:r21c2",
+    "printed": "F",
+    "meant": "P",
+    "by": "reading 1",
+    "why": "key letter broken, bowl not closed (PLIES)"
+   },
+   {
+    "value": "cell:r21c28",
+    "printed": "R",
+    "meant": "E",
+    "by": "reading 1",
+    "why": "key letter blotted, could be R (ENURE)"
+   },
+   {
+    "value": "cell:r33c20",
+    "printed": "F",
+    "meant": "E",
+    "by": "reading 2",
+    "why": "bottom bar of the key letter merged with the black square below; MEETS/DREAM"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [
    "header:Byline",
@@ -431,47 +499,58 @@
   "waits_on": [
    {
     "value": "header:Byline",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r21c2",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r21c28",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r23c19",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A52",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r25c27",
-    "why": "reading 1 guessed “M” (key letter at edge of black area prints like N (VENOM; crossing down reads RENAMED))"
+    "why": "reading 1 guessed “M” (key letter at edge of black area prints like N (VENOM; crossing down reads RENAMED))",
+    "kind": "guess"
    },
    {
     "value": "cell:r21c28",
-    "why": "reading 2 guessed “R” (key letter partly merged with the black square below; looks R-like; ATE down and ATONE across suggest E (misprint?))"
+    "why": "reading 2 guessed “R” (key letter partly merged with the black square below; looks R-like; ATE down and ATONE across suggest E (misprint?))",
+    "kind": "guess"
    },
    {
     "value": "clue:A2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A2^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -633,10 +712,10 @@
    "readings/2.xd": "sha256:d73c39687f23f41f47a8b35f1cb8596669f1306d143298cfae052897093f5853",
    "readings/2.doubts.tsv": "sha256:f3906a933d933ffd74ed5cc7a2558e95034d99d98544fd9f41fab10ba2c016b1",
    "compare.json": "sha256:3ba0485647693de632a1764f9791bc9444f9d8a33ac443621193b5156dfb92df",
-   "trace.json": "sha256:ed3e34ef59a3b3b38f20a45ee3eb95efdd21b3404d519409813df9a697f5d4ea",
-   "checks.json": "sha256:9ef97c2e7daa3f2b24a1a6cc9d0e483fc75c6b738c6bcbee31d9ef5e31c56416",
+   "trace.json": "sha256:f5425eb3030a38b8151e79460da7563fe59717f3d3d9e44ed545c1b7e8f556b7",
+   "checks.json": "sha256:32a13d322f8ca1ccd3861ce906d126bce912ae6d51c9c3c66ce7e3b2a3cfa619",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

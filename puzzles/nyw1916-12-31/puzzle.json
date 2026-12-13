@@ -142,10 +142,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 10 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:01:41Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 10, loose 14, page only 8; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 10 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:31:40Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 10, loose 14, page only 8; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 10 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -172,6 +210,7 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:A2^Printed",
@@ -327,103 +366,128 @@
   "waits_on": [
    {
     "value": "clue:A2^Printed",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D20",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D20^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D21",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D21^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D23",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D23^Printed",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D17",
-    "why": "reading 1 guessed “[unreadable] herrings.” (first word (about 3 letters) blotted by bleed-through and smear)"
+    "why": "reading 1 guessed “[unreadable] herrings.” (first word (about 3 letters) blotted by bleed-through and smear)",
+    "kind": "guess"
    },
    {
     "value": "clue:A2^Printed",
-    "why": "reading 2 guessed “2-3” (label blurred; first digit looks like 3 and second like 8; BAA runs between squares 2 and 3)"
+    "why": "reading 2 guessed “2-3” (label blurred; first digit looks like 3 and second like 8; BAA runs between squares 2 and 3)",
+    "kind": "guess"
    },
    {
     "value": "clue:A11",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A11^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A22",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A22^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D11",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D11^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D17",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D17^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D18",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D18^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D21",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D21^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D23",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D23^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -468,10 +532,10 @@
    "readings/2.xd": "sha256:ffd2b5174562c5076ca0ec44583216a48336a4cfb2706b941f913667b7214463",
    "readings/2.doubts.tsv": "sha256:f5acd1099a1e60d51babd0f9cbb988e77d3e0c82f937795228cbe699cf0f0b05",
    "compare.json": "sha256:68082f5c383d9ba3227b85965d18bd72fbd072aa3088e10a7183a8087e99a3bf",
-   "trace.json": "sha256:832830050edcef816926e4f7b7157edc49a3c36d0b4549c6186649db8a83ee40",
-   "checks.json": "sha256:db401ba6955ce1a9c8ef08eac9872bfc8b84d3715067102f4407bd63dde130a2",
+   "trace.json": "sha256:920717090b3dc4093ad32cf7c3c53a4f1459b93b31aa03711801082ac291e73a",
+   "checks.json": "sha256:d0eb4417a8c393b816c9be53d417f5c969bc0a2afa2140959ffbbcf225b3e2d4",
    "calls.jsonl": "sha256:73b361ffd5e3872420fea71cafb8cb54c5460a78f500460c51152be0ec2ce599",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

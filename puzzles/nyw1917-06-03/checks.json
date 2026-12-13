@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:08Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:7d44753ca1ea649689bebcf28c09e24578071795ad8e01d6c05e71e34bd6e123",
   "readings/2.xd": "sha256:2448a6434beb0997c5b6fba7ec4c4260aa6d4735d86ce341a8467c8adf0472a0",
   "compare.json": "sha256:8358ac109d3ae3afac664833eb4137308c4a338c23da7b6d2b32252751039fd2",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:827b2c98f56beec9104e61ea6e3880ad1fbbdbbbb246633d182cee2ca01dfc59"
+  "puzzle.json#pages": "sha256:827b2c98f56beec9104e61ea6e3880ad1fbbdbbbb246633d182cee2ca01dfc59",
+  "trace.json": "sha256:449a885b0b5ab3aacd3338951c229dcd5cec1b4888395a10ec7595c56a76b9dc"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “An exclamation.” at A22, D7"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “An exclamation.” at A22, D7"
   },
   {
    "code": "no-clue-inside-clue",

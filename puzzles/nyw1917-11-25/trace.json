@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T08:46:07Z",
+ "request": "trace/4",
+ "made": "2026-12-13T20:30:43Z",
  "readings": [
   1,
   2
@@ -12,7 +12,9 @@
  "inputs": {
   "readings/1.xd": "sha256:cdcf8692442e90f713a53d74738acfbde2289b3e77ff82466e0800dd6601a3cf",
   "readings/2.xd": "sha256:cdcf8692442e90f713a53d74738acfbde2289b3e77ff82466e0800dd6601a3cf",
-  "puzzle.json#pages": "sha256:9f47fbc67859391b971431150a3129de2e8646d304d8df4561a7ec1601f62bc6"
+  "puzzle.json#pages": "sha256:9f47fbc67859391b971431150a3129de2e8646d304d8df4561a7ec1601f62bc6",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f",
+  "key_fit.json": "sha256:dcf6fc173c65fa6d0dfef5ebaf1fa7146e7a23cc61fa4ba9dbe121a7af4d5c05"
  },
  "pages": {
   "boston-globe-1917-11-25/0": "ocr record ocr/4 7891dfedd3a4"
@@ -33,7 +35,7 @@
    "solution": "page"
   }
  },
- "seconds": 1.82,
+ "seconds": 7.45,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -4113,7 +4115,14 @@
      905,
      2750
     ]
-   }
+   },
+   "area": [
+    202,
+    2103,
+    905,
+    2751
+   ],
+   "area_from": "the bounds of its squares' boxes"
   },
   "solution": {
    "tightness": "page",
@@ -4121,7 +4130,41 @@
     "scan": "boston-globe-1917-12-02",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 792e5480b8b7)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 792e5480b8b7); the fit was rejected by eye by a Claude session (claude-opus-5-5, blitz claude/puzzle-page-usable), 2026-12-13: the box is several squares right of and above the key",
+   "fit": {
+    "found": true,
+    "mismatches": 15,
+    "near_limit": 21,
+    "box": [
+     1346,
+     3107,
+     1681,
+     3442
+    ],
+    "pitch": 25.8,
+    "lettered": 0.919,
+    "record": "sha256:d483895bbc9a3e43dfa27f915fb14a6bfd8f6d85a2b840c54c769981a92312f0",
+    "version": "keyfit/2",
+    "squares": 169,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "rejected": {
+     "record": "sha256:d483895bbc9a3e43dfa27f915fb14a6bfd8f6d85a2b840c54c769981a92312f0",
+     "box": [
+      1346,
+      3107,
+      1681,
+      3442
+     ],
+     "by": "a Claude session (claude-opus-5-5, blitz claude/puzzle-page-usable)",
+     "when": "2026-12-13",
+     "how": "checked by eye: a contact sheet of the 75 key fits of World 1915-17, the fit's box drawn on its solution page",
+     "why": "the box is several squares right of and above the key"
+    },
+    "why": "the fit was rejected by eye by a Claude session (claude-opus-5-5, blitz claude/puzzle-page-usable), 2026-12-13: the box is several squares right of and above the key"
+   }
   }
  }
 }

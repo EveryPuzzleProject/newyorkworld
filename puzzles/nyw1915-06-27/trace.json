@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T04:39:47Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:23:30Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:7484a245f6e356768069399be909c434e68e68e68ff0f216106b999b50898b39",
   "readings/2.xd": "sha256:7484a245f6e356768069399be909c434e68e68e68ff0f216106b999b50898b39",
-  "puzzle.json#pages": "sha256:3fa3bcc9d5979293d1c91eaa86d19ba4313541ee4d2a2de154f349f8561c7703"
+  "puzzle.json#pages": "sha256:3fa3bcc9d5979293d1c91eaa86d19ba4313541ee4d2a2de154f349f8561c7703",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "milwaukee-sentinel-1915-06-27/0": "ocr record ocr/4 7cdad309e9ff"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 0.85,
+ "seconds": 0.99,
  "values": {
   "clue:A1": {
    "status": "none",
@@ -3084,7 +3085,14 @@
      1108,
      796
     ]
-   }
+   },
+   "area": [
+    492,
+    168,
+    1108,
+    804
+   ],
+   "area_from": "the bounds of its squares' boxes"
   },
   "solution": {
    "tightness": "page",
@@ -3092,7 +3100,12 @@
     "scan": "milwaukee-sentinel-1915-07-04",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 77487cb71b52)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 77487cb71b52); the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted",
+   "fit": {
+    "found": false,
+    "squares": 196,
+    "why": "the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted"
+   }
   }
  }
 }

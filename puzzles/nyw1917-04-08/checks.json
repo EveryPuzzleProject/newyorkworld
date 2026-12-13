@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:56Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:c0d89615218b6fe1dcbd44e3fe0fa243532f8d75627e7549bd3803bdbf098625",
   "readings/2.xd": "sha256:d5801c8ec0fc8a87eff1896fa78a80ab04d046792bdbb1728d9c748573c749ff",
   "compare.json": "sha256:4626d75e47151b5e8fe9798a317830d13d0a80f803f13751d2c775194e788a6d",
   "calls.jsonl": "sha256:34e2196be36e311de5bca67b5839c67de037aa3a0f274d68346e4b53d6712eb5",
-  "puzzle.json#pages": "sha256:3a2b91f574d8bedb97f17ea85cd9cdcb63f2603f170fd7455302a10c0372c29d"
+  "puzzle.json#pages": "sha256:3a2b91f574d8bedb97f17ea85cd9cdcb63f2603f170fd7455302a10c0372c29d",
+  "trace.json": "sha256:48e8b9f54e289ca3c1dc1014c2fdd2484da8528f6e14f5c2982f2131c3863394"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “Abbreviation for a Southern State.” at D29, D73"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Abbreviation for a Southern State.” at D29, D73"
   },
   {
    "code": "no-clue-inside-clue",

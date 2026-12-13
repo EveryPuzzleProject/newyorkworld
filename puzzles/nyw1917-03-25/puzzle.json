@@ -141,10 +141,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:03:30Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 42, loose 11, page only 1; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:33:35Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 42, loose 11, page only 1; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:23Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -174,6 +212,7 @@
    }
   ],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -231,11 +270,13 @@
   "waits_on": [
    {
     "value": "clue:D43",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D43^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -302,10 +343,10 @@
    "readings/2.xd": "sha256:3e2f898986aaeb5888958bb1ad0da1d6ec8c2c5ab7b4936a064021bcb37a8e82",
    "readings/2.doubts.tsv": "sha256:2b02077daf0c16af031ef3e859de2166a455dddb0168337b61e52e42d36d7a12",
    "compare.json": "sha256:e1ac510572972fea0fa9995872dcd75caab446c10a18ec813365a37ee24f09df",
-   "trace.json": "sha256:cae8f8640f5f81750e61041e7c62a7e9a21c4ebbccc9351a77e5f9a38e7cb32d",
-   "checks.json": "sha256:f852d9f448b0ef34801204b720ae6dde8b30bd4f4b9e863f8064a0ad730cd44d",
+   "trace.json": "sha256:4fc8290c1670a0c62e35ee9b5da58e8aa7db7ed9ca5f99c0879a2b3c39c1e3c5",
+   "checks.json": "sha256:06ee4a21071549f1e7c7f0434e6d91840a59a5baaae195b343a1c5fe8a7103f7",
    "calls.jsonl": "sha256:b0070df820fd014003c342e3d0b92b2e06c80c76fc138efebedb4ff4364fe9b8",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

@@ -101,10 +101,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: puzzle grid is printed rotated 45 degrees (squares as diamonds); transcribed in the orientation of the printed solution and its upright numbers; VERTICAL list = down",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:56:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 15, page only 6; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:55Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: puzzle grid is printed rotated 45 degrees (squares as diamonds); transcribed in the orientation of the printed solution and its upright numbers; VERTICAL list = down",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:27:31Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 33, loose 15, page only 6; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: puzzle grid is printed rotated 45 degrees (squares as diamonds); transcribed in the orientation of the printed solution and its upright numbers; VERTICAL list = down",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -169,6 +207,22 @@
     "class": "the printed word is a real spelling",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r13c11",
+    "printed": "I",
+    "meant": "L",
+    "by": "reading 1",
+    "why": "key letter faint, foot of L not clear; LEVEL"
+   },
+   {
+    "value": "cell:r8c4",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 1",
+    "why": "key letter faint, crossbar barely visible; UTILITIES"
    }
   ],
   "marked_wrong": [],
@@ -511,75 +565,93 @@
   "waits_on": [
    {
     "value": "cell:r16c10",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D38",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A29",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A29^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D3",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D22",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D22^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D36",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D36^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A10^Printed",
-    "why": "reading 1 proposes '15-18' be corrected to '15-13' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '15-18' be corrected to '15-13' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A26^Printed",
-    "why": "reading 1 proposes '35-34' be corrected to '33-34' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '35-34' be corrected to '33-34' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A2^Printed",
-    "why": "reading 1 proposes '8-7' be corrected to '3-7' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '8-7' be corrected to '3-7' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D38",
-    "why": "reading 1 proposes 'Shin.\"' be corrected to 'Ship.\"' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Shin.\"' be corrected to 'Ship.\"' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -641,10 +713,10 @@
    "readings/2.xd": "sha256:af2131fb55dee08b68b4af3614b648fd762bea7fde04b16af5e67a3a28642cbe",
    "readings/2.doubts.tsv": "sha256:0a8c868ca493b2809bb7a0e5bcc63d1ae738525a6b031a327992401975e733d4",
    "compare.json": "sha256:e7e72f592360101cb52724d8de58840a75b39cc35af210ef288e9ada0d3936bb",
-   "trace.json": "sha256:b7f61ed2d75e20d6cb4e5cb8451763d8298b04795402f35a99a6012167473968",
-   "checks.json": "sha256:d00295d8f3c9a981025da3bb228f0c3aaf863b15efd5bda5f378f240b49bf272",
+   "trace.json": "sha256:a047be749d44ecfb9865d396a0ce6a26e98b0a64d49574973ce58afe45c4f2b6",
+   "checks.json": "sha256:db2fbb371c39a6c5c0ceb06f32344a1b42c4f4fe8412be33d4d855f867308631",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

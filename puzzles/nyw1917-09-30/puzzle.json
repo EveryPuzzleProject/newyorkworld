@@ -139,10 +139,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 5 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:07:53Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 123, loose 28, page only 1; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:18:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 123, loose 28, page only 1; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:49Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:42:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 123, loose 28, page only 1; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -206,6 +263,22 @@
     "class": "the printed word is a real spelling",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r12c8",
+    "printed": "F",
+    "meant": "E",
+    "by": "reading 2",
+    "why": "key letter looks like F with only a faint trace of a bottom bar; E fits SOMNIFEROUS"
+   },
+   {
+    "value": "cell:r21c1",
+    "printed": "J",
+    "meant": "W",
+    "by": "reading 1",
+    "why": "key letter at bottom-left corner damaged, looks partly like J; WET/SEW decided it"
    }
   ],
   "marked_wrong": [],
@@ -397,27 +470,33 @@
   "waits_on": [
    {
     "value": "clue:D26",
-    "why": "the readings differ (the adjudicator could not tell)"
+    "why": "the readings differ (the adjudicator could not tell)",
+    "kind": "differ"
    },
    {
     "value": "clue:D27",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D27^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A112^Printed",
-    "why": "reading 1 proposes '134-136' be corrected to '135-136' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '134-136' be corrected to '135-136' (other: '4', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D17^Printed",
-    "why": "reading 1 proposes '12-14' be corrected to '12-41' (other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '12-14' be corrected to '12-41' (other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D35",
-    "why": "reading 1 proposes 'Entire.' be corrected to 'Entice.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Entire.' be corrected to 'Entice.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -559,10 +638,10 @@
    "readings/2.xd": "sha256:2c71e1a63d685319dec5bae1bfdeb31d63e3f87764f144f7a992a631e52d75bb",
    "readings/2.doubts.tsv": "sha256:ac35b8a1e1793d2a27f579eaa249017ea41564a16b888d9512681e02ea4b0eca",
    "compare.json": "sha256:5db818f53f0b1ae26ee173342870d27e160f7eee8ab792e813277ebddff2e86a",
-   "trace.json": "sha256:3d1901781612afce3720b3acfc3acd210682ab3096a623dc6d838059f98d7262",
-   "checks.json": "sha256:84692e3dc6467ad695774cce9ac8fa88ae11b50e93c7be47c09f00f304cc6af1",
+   "trace.json": "sha256:bedf2e069ca2dac8523c8faab418ecc190f9193b438b2d7508ad22af3ed15ea0",
+   "checks.json": "sha256:c57396b6a5f52b02e61a82f7bff89d9e5e1ddaa9d7936b57c29bd3d91d0945d8",
    "calls.jsonl": "sha256:4a4c4a2691f72cc2a514c13b457135bbcc009b044e55f91be4a100290b7941cc",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

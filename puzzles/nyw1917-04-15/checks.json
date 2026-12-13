@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:58Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:db4cc438107aaeeffea96ec673aaddda74ae416f5c54398cae554dc227b634fd",
   "readings/2.xd": "sha256:db4cc438107aaeeffea96ec673aaddda74ae416f5c54398cae554dc227b634fd",
   "compare.json": "sha256:f6a730fb0e131894a1efbc29cb92471aa77816589efe5cf5c5f0fd146e08b8f8",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:a1477af92203ac18b856feec8f1f8ca0ec5cfd7bfb94cb919de3716eb8974789"
+  "puzzle.json#pages": "sha256:a1477af92203ac18b856feec8f1f8ca0ec5cfd7bfb94cb919de3716eb8974789",
+  "trace.json": "sha256:283f01e2f32b20d4f03428c4482260afe4f53e6488890da3908df20725c313ba"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 6,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “Part of the verb to be.” at D2, D28"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Part of the verb to be.” at D2, D28"
   },
   {
    "code": "no-clue-inside-clue",

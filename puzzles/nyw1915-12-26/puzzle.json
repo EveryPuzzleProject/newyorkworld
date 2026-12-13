@@ -101,10 +101,67 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: 14 white squares of the puzzle grid are left empty in the printed solution (belong to no clued word); written as #; also row 7 joins ALE/ORNAMENTAL/BIT through such squares; reading 2: key letters form runs with no printed clue (A8 ER, A13 UN, A46 UN, A51 IE, D7 ELM); modern numbering gives them numbers",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:54:42Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 38, loose 17, page only 1; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: 14 white squares of the puzzle grid are left empty in the printed solution (belong to no clued word); written as #; also row 7 joins ALE/ORNAMENTAL/BIT through such squares; reading 2: key letters form runs with no printed clue (A8 ER, A13 UN, A46 UN, A51 IE, D7 ELM); modern numbering gives them numbers",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:24:55Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 38, loose 17, page only 1; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: 14 white squares of the puzzle grid are left empty in the printed solution (belong to no clued word); written as #; also row 7 joins ALE/ORNAMENTAL/BIT through such squares; reading 2: key letters form runs with no printed clue (A8 ER, A13 UN, A46 UN, A51 IE, D7 ELM); modern numbering gives them numbers",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:29:20Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 38, loose 17, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:30:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:30:46Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: 14 white squares of the puzzle grid are left empty in the printed solution (belong to no clued word); written as #; also row 7 joins ALE/ORNAMENTAL/BIT through such squares; reading 2: key letters form runs with no printed clue (A8 ER, A13 UN, A46 UN, A51 IE, D7 ELM); modern numbering gives them numbers",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -116,7 +173,6 @@
    "clue:D4: reading 2 guessed “Used [unreadable] the navy yard.” (wide blank gap between \"Used\" and \"the\", no trace of a word)",
    "check labels-match: 56 clues for 61 slots; no clue for A8, A13, A46, A51, D7",
    "check labels-match^Printed: ^Printed 56 clues for 61 slots; no ^Printed clue for A8, A13, A46, A51, D7",
-   "check no-text-twice: text twice: “A boy's name.”",
    "no box on the page for 2 clue(s): A32, A32^Printed",
    "clue:D4: reading 1 proposes '' be corrected to 'in' (a word added): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:D6: reading 1 proposes 'dog' be corrected to 'dor' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
@@ -155,6 +211,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:D4",
@@ -335,31 +392,38 @@
   "waits_on": [
    {
     "value": "clue:D4",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D18^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D4",
-    "why": "reading 2 guessed “Used [unreadable] the navy yard.” (wide blank gap between \"Used\" and \"the\", no trace of a word)"
+    "why": "reading 2 guessed “Used [unreadable] the navy yard.” (wide blank gap between \"Used\" and \"the\", no trace of a word)",
+    "kind": "guess"
    },
    {
     "value": "clue:A32",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A32^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "reading 1 proposes '' be corrected to 'in' (a word added): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '' be corrected to 'in' (a word added): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D6",
-    "why": "reading 1 proposes 'dog' be corrected to 'dor' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'dog' be corrected to 'dor' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -432,10 +496,10 @@
    "readings/2.xd": "sha256:b27c54ade1ff8538288743e69f7f07fdd60958424d45c551ca17fe0695c96c8f",
    "readings/2.doubts.tsv": "sha256:7d907606ef7d7f6a71d549e809c8635e6d3fe41e6f95b8dedf04209bbcebd7b6",
    "compare.json": "sha256:147584a4a59a895a674a2eba5f5417d3589dd7c0a5e53a780a869308f73ba8cb",
-   "trace.json": "sha256:bae1d0fe64447ecd2a3a61858689dcf097521d2be9fea227a94c1b45e145fb3c",
-   "checks.json": "sha256:558b80317fda5321b1f052ca2a98a47eba302518be90a24a16c9382927c104c8",
+   "trace.json": "sha256:6b6f681c699a40d5515d15d2483f7096003c239bce06999bfe1d56a91918e740",
+   "checks.json": "sha256:b7106afff3e21809d4919749e0c88915434ecec52f63d79e3942743e123db8cd",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

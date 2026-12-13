@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:59Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:d512c97dbd00ed1e98a9068373243bef678b8717fb1b3b4fcc86fee613378994",
   "readings/2.xd": "sha256:d512c97dbd00ed1e98a9068373243bef678b8717fb1b3b4fcc86fee613378994",
   "compare.json": "sha256:d4ed70550bfe99fa1b3ca4ca442fa1bd8e9b309068cc85f2b83403729401a02e",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:0f8a83fb8083e484fd599dee3e8d889747f5d5e5d21d54650740771b7c92bc9f"
+  "puzzle.json#pages": "sha256:0f8a83fb8083e484fd599dee3e8d889747f5d5e5d21d54650740771b7c92bc9f",
+  "trace.json": "sha256:59695277b168055f7e847a7035c4f22b2e0c3c5cca2f413f1474dd9cfaf7a12f"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 8,
- "failed": 1,
+ "passed": 7,
+ "failed": 2,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A girl's name.” at A28, A32, A56, D81; “An exclamation.” at A34, D3; “A point of the compass.” at A87, D12, D17, D86"
+   "ok": false,
+   "says": "text twice: “A point of the compass.” (D12 has no box on the page)"
   },
   {
    "code": "no-clue-inside-clue",

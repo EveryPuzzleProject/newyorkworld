@@ -101,10 +101,67 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: five separate diagrams (upper, lower, left, right squares and a centre diamond) joined by black squares; each has its own printed numbering from 1 and its own clue list headed UPPER/LOWER/LEFT/RIGHT SQUARE and CENTER, so printed pairs repeat between sections; reading 2: five sub-squares (UPPER, LOWER, LEFT, RIGHT, CENTER) each numbered from 1; printed pairs repeat between sections and the section headings cannot be held in the file",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:55:56Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 22, page only 16; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (upper, lower, left, right squares and a centre diamond) joined by black squares; each has its own printed numbering from 1 and its own clue list headed UPPER/LOWER/LEFT/RIGHT SQUARE and CENTER, so printed pairs repeat between sections; reading 2: five sub-squares (UPPER, LOWER, LEFT, RIGHT, CENTER) each numbered from 1; printed pairs repeat between sections and the section headings cannot be held in the file",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:26:17Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 22, page only 16; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:19Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (upper, lower, left, right squares and a centre diamond) joined by black squares; each has its own printed numbering from 1 and its own clue list headed UPPER/LOWER/LEFT/RIGHT SQUARE and CENTER, so printed pairs repeat between sections; reading 2: five sub-squares (UPPER, LOWER, LEFT, RIGHT, CENTER) each numbered from 1; printed pairs repeat between sections and the section headings cannot be held in the file",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T20:29:44Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 22, page only 16; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:30:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:30:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (upper, lower, left, right squares and a centre diamond) joined by black squares; each has its own printed numbering from 1 and its own clue list headed UPPER/LOWER/LEFT/RIGHT SQUARE and CENTER, so printed pairs repeat between sections; reading 2: five sub-squares (UPPER, LOWER, LEFT, RIGHT, CENTER) each numbered from 1; printed pairs repeat between sections and the section headings cannot be held in the file",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -180,6 +237,22 @@
     "class": "other: '5', other: '6'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r16c2",
+    "printed": "L",
+    "meant": "D",
+    "by": "reading 1",
+    "why": "key letter blotted (DEMON, An evil spirit)"
+   },
+   {
+    "value": "cell:r31c17",
+    "printed": "O",
+    "meant": "C",
+    "by": "reading 2",
+    "why": "key letter smudged, reads like O or G; CAR crossing"
    }
   ],
   "marked_wrong": [],
@@ -885,171 +958,213 @@
   "waits_on": [
    {
     "value": "cell:r8c17",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r17c8",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r17c26",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r26c17",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D45",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D60^Printed",
-    "why": "reading 2 guessed “38-74” (faint print, first digit unclear)"
+    "why": "reading 2 guessed “38-74” (faint print, first digit unclear)",
+    "kind": "guess"
    },
    {
     "value": "clue:D11^Printed",
-    "why": "reading 2 guessed “75-76” (faint print, first number barely visible)"
+    "why": "reading 2 guessed “75-76” (faint print, first number barely visible)",
+    "kind": "guess"
    },
    {
     "value": "clue:A23",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A23^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A24",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A24^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A30^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A32",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A32^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A34",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A34^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A37",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A37^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A48",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A48^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A49",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A49^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A53",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A53^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D15",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D15^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D83",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D83^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D85",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D85^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D86",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D86^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D87",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D87^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A12^Printed",
-    "why": "reading 1 proposes '1-12' be corrected to '1-2' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '1-12' be corrected to '1-2' (other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D35",
-    "why": "reading 1 proposes 'toll.' be corrected to 'toil.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'toll.' be corrected to 'toil.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D68^Printed",
-    "why": "reading 1 proposes '65-53' be corrected to '66-53' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '65-53' be corrected to '66-53' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -1163,10 +1278,10 @@
    "readings/2.xd": "sha256:6c9b1bb3fabd472381f0bf32d589ffa289817d28032a52734849e0166ed3c9e5",
    "readings/2.doubts.tsv": "sha256:46cbda5652189adc96ebd78cd292266c3cdb18839d5f02eb86e44048d7adb689",
    "compare.json": "sha256:70e92a04f4bd7d6a61a3e2fb3e91b43d7fb6b7988264e6ab767d7f21a470f0bf",
-   "trace.json": "sha256:646ca523e199fe3fab5f3ea83e24e82fb45b3d2ca80b7bcc485e07497e939b43",
-   "checks.json": "sha256:34c5de863e81347f16e66a51b0917ba1da4b15c39ee12bf288f70f90f74d5c50",
+   "trace.json": "sha256:2bc8605c5a49b4506edaa14030f4c05c2676deabb100dfcd7dac7f061e0f2cdb",
+   "checks.json": "sha256:5798990c6e8a33020ba1a8222673b5d01af881387555e0cc0c405961731cc9dd",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

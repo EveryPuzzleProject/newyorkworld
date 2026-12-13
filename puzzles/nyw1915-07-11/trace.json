@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T04:39:51Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:23:41Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:adb6959f64de1b3c3a5911efa6dc663a3a888bfe1f5c57e7fd455da9efd30e8e",
   "readings/2.xd": "sha256:272d65ee2662fd2ed2502551e9a9d63825e654eb6587021d3114ff57583070b7",
-  "puzzle.json#pages": "sha256:fc84498cc2362d5af897ab8cbef47a75c80e802ebac5b0a088835fca51d5fe6a"
+  "puzzle.json#pages": "sha256:fc84498cc2362d5af897ab8cbef47a75c80e802ebac5b0a088835fca51d5fe6a",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "minneapolis-journal-1915-07-11/0": "ocr record ocr/4 3aa0074b1e5b"
@@ -33,7 +34,7 @@
    "solution": "tight"
   }
  },
- "seconds": 2.73,
+ "seconds": 8.97,
  "values": {
   "clue:A2": {
    "status": "high",
@@ -8638,7 +8639,36 @@
      809,
      1982
     ]
-   }
+   },
+   "fit": {
+    "found": true,
+    "mismatches": 2,
+    "near_limit": 66,
+    "box": [
+     177,
+     1342,
+     822,
+     1987
+    ],
+    "pitch": 28.0,
+    "lettered": 0.489,
+    "record": "sha256:fb8e5479073492ed6a444d13baa6650c4172f545d2064500a5c55b9e36fa2992",
+    "version": "keyfit/2",
+    "squares": 529,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "used": false,
+    "why": "not needed: the grid finder's lattice fits the readings exactly, and its squares' boxes are used"
+   },
+   "area": [
+    185,
+    1331,
+    815,
+    1983
+   ],
+   "area_from": "the bounds of its squares' boxes"
   }
  }
 }

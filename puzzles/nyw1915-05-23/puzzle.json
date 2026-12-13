@@ -88,10 +88,48 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: grid carries two independent sets of printed numbers (INNER PART 1-28 and OUTER PART 1-68), so printed numbers repeat; the clues' printed pairs refer to one set or the other",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:52:45Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 10, page only 4; squares grid page, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: grid carries two independent sets of printed numbers (INNER PART 1-28 and OUTER PART 1-68), so printed numbers repeat; the clues' printed pairs refer to one set or the other",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:23:10Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 74, loose 10, page only 4; squares grid page, solution none (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 1 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: grid carries two independent sets of printed numbers (INNER PART 1-28 and OUTER PART 1-68), so printed numbers repeat; the clues' printed pairs refer to one set or the other",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -131,6 +169,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:A30"
@@ -440,43 +479,53 @@
   "waits_on": [
    {
     "value": "clue:A30",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D14",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D14^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D29",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D29^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D45",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D45^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D24^Printed",
-    "why": "reading 1 proposes '22-40' be corrected to '22-46' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '22-40' be corrected to '22-46' (other: '0', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -564,10 +613,10 @@
    "readings/2.xd": "sha256:1e57cfe3aeabe4972454b4123553b053ce1900c1a3ea9c9749917e47a8b8e0c7",
    "readings/2.doubts.tsv": "sha256:becaee004a1c3f10736905c31d740854017658d9195ab9615e00bbb60494b9aa",
    "compare.json": "sha256:a897f33ff5cdb597cf89065bbe4e1d96610971f3d9cf2705e72faa86a2a0fe38",
-   "trace.json": "sha256:357317b6fa9cbf7a28fab17a8e8dba9d8fb4fdcfbc36e6dc8f5272d73065844a",
-   "checks.json": "sha256:29068c8dfa4c47acd6fff847c959c4be0f98ed41f31ffd1336e9d8e3ff047239",
+   "trace.json": "sha256:3fc37bd515aeea90a56c25f9f95d2eea450ba6b20e9828bf046563eb3893cbce",
+   "checks.json": "sha256:3381cc3a9b586bc18f4312cf27048a2c84f3fa60f95388d934c7cd98dcd9e2b3",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

@@ -116,10 +116,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:06:48Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 86, loose 22, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:40:53Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 86, loose 22, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:24Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -160,6 +198,43 @@
     "class": "the printed word is a real spelling",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r11c18",
+    "printed": "S",
+    "meant": "G",
+    "by": "reading 2",
+    "why": "key square blotted; G fits 90-93 TANG and 76-93 NOG"
+   },
+   {
+    "value": "cell:r12c16",
+    "printed": "E",
+    "meant": "L",
+    "by": "reading 1",
+    "why": "key square partly blotted; LO (98-99) and ALUM (91-112)"
+   },
+   {
+    "value": "cell:r17c19",
+    "printed": "E",
+    "meant": "B",
+    "by": "reading 1",
+    "why": "key letter blurred between E and B; SUB (139-140) and BED (140-160)"
+   },
+   {
+    "value": "cell:r1c18",
+    "printed": "O",
+    "meant": "S",
+    "by": "reading 1",
+    "why": "key letter smudged; SSW (7-9 compass point) and SIRE (8-38)"
+   },
+   {
+    "value": "cell:r6c12",
+    "printed": "B",
+    "meant": "R",
+    "by": "reading 2",
+    "why": "key letter smeared, shape between B and R; R fits 52-110 Residue (REMAINDER)"
    }
   ],
   "marked_wrong": [],
@@ -309,11 +384,13 @@
   "waits_on": [
    {
     "value": "clue:A62",
-    "why": "reading 1 proposes 'sea.' be corrected to 'see.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'sea.' be corrected to 'see.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A70",
-    "why": "reading 2 proposes 'wood.' be corrected to 'wool.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'wood.' be corrected to 'wool.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -427,10 +504,10 @@
    "readings/2.xd": "sha256:091cc6e5a05c0c5233028d9f853b0dcb2db3f4b226eefdcf04018cd594fde917",
    "readings/2.doubts.tsv": "sha256:8a8643c76cc4d23056a285f24156bbec75a61347cdd6a6f34d1b77657780dd91",
    "compare.json": "sha256:c344fb70c77a74b074128e7c199469d1e94f61df58325101cdb4f7087fdd198e",
-   "trace.json": "sha256:22357701e27aa837cafc58fbd4d88af9c0df2f90ff12f153f2d0c73d0fa2de8e",
-   "checks.json": "sha256:052445d94466c8cc68c0ed0bd965c43736d58a90f58932433f14f25669c94ab3",
+   "trace.json": "sha256:9ded505167bdd5a34dde97b5637fc5ae26da06342251070d8061ceb93c4ce9f7",
+   "checks.json": "sha256:48e97404b6ca88a5f98d0c10bb9c2869cfcc5e517d06a3132d13f2ba68ebcb0d",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

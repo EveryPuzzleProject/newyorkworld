@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T04:39:30Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:22:55Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:db12235a1cd1b1a3097a9ef8a95ee3b86ac2322ef510b1585dde26d811e44920",
   "readings/2.xd": "sha256:db12235a1cd1b1a3097a9ef8a95ee3b86ac2322ef510b1585dde26d811e44920",
-  "puzzle.json#pages": "sha256:f9329edb1318117f1a0f75abfaf3bd7baf29d74fc2a277ee1e513448028432f5"
+  "puzzle.json#pages": "sha256:f9329edb1318117f1a0f75abfaf3bd7baf29d74fc2a277ee1e513448028432f5",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "milwaukee-sentinel-1915-04-25/1": "ocr record ocr/4 83e4d9463cf4"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 0.77,
+ "seconds": 0.97,
  "values": {
   "clue:A2": {
    "status": "none",
@@ -1344,7 +1345,12 @@
     "scan": "milwaukee-sentinel-1915-05-02",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 ac3b2a92fff7)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 ac3b2a92fff7); the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted",
+   "fit": {
+    "found": false,
+    "squares": 169,
+    "why": "the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted"
+   }
   }
  }
 }

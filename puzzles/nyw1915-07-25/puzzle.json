@@ -102,10 +102,67 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: slot D22 (TACT) has two printed clues labelled 21-22; one center-vertical clue has no other slot",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:53:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 4, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:53Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: slot D22 (TACT) has two printed clues labelled 21-22; one center-vertical clue has no other slot",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:11:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 4, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: slot D22 (TACT) has two printed clues labelled 21-22; one center-vertical clue has no other slot",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:23:49Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 73, loose 4, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:17Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: slot D22 (TACT) has two printed clues labelled 21-22; one center-vertical clue has no other slot",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -113,7 +170,6 @@
   ],
   "waits": [
    "clue:D2: the readings differ (not adjudicated)",
-   "check no-text-twice: text twice: “To clip off suddenly.”",
    "no box on the page for 2 clue(s): A36, A36^Printed"
   ],
   "solved_not_read": [
@@ -128,6 +184,7 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:D2"
@@ -297,15 +354,18 @@
   "waits_on": [
    {
     "value": "clue:D2",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A36",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A36^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -382,10 +442,10 @@
    "readings/2.xd": "sha256:54eb3304f7998ead222758ee5c847e3bda32aa996f00eccdcb37fd48bc7f0496",
    "readings/2.doubts.tsv": "sha256:66cda4787e35ffed45e4c1586ffce6690874d04d301df476377595dd725ea116",
    "compare.json": "sha256:6de032d9ca307089b32cde2f9602242b35aa718cf6ae78a00efe9346023cc36e",
-   "trace.json": "sha256:a02e49b4ccda8cd7bcdc5c98a90b71e39d186a731d0829b34d5b5b75625039b1",
-   "checks.json": "sha256:1c2d15df1904bcfd2ac84b284b9c010f6e90c8451a0e06cfdfdf6b4623576091",
+   "trace.json": "sha256:b55593bfabd86de62233c25e71cafe0a62bb0060baf4984f45888409e994b6d4",
+   "checks.json": "sha256:3eeeae3cc80240595ca18c3c1796ac0d9524875ad5cd6effad337f6d3ed39a64",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

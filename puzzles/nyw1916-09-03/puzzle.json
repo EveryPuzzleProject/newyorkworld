@@ -111,10 +111,67 @@
    "step": "locate",
    "tool": "blitz 0.1.0",
    "says": "key linked anew: The_Minneapolis_Journal_1916_09_17_58.jpg → The_Pittsburgh_Press_1916_09_17_Page_74.jpg (the printed pointer: The_Pittsburgh_Press_1916_09_17_Page_74.jpg, pittsburgh-press 1916-09-17, carries a solution box (printings.tsv solution_label “Solution to Last Week's Cross-Word Puzzle; X-shaped); held for its shape, so its readings (made with the old key) stand until that is settled"
+  },
+  {
+   "at": "2026-12-13T18:59:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 50, loose 26, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "4 passed, 3 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the figure is four diagonal arms plus three small diamond ornaments around a black circular panel; the printed numbers restart in each of seven sections (Upper Left Diagonal, Upper Right Diagonal, Lower Left, Lower Right, Centre, Left Inside, Right Inside Ornament), so printed pairs repeat across sections; reading 2: grid is seven separate figures (four diagonal arms, centre, left and right inside ornaments) each numbered on its own, so printed numbers repeat; clues printed under section headings (UPPER LEFT DIAGONAL etc.) the form cannot hold; centre black disc written _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:11:37Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 50, loose 26, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "4 passed, 3 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the figure is four diagonal arms plus three small diamond ornaments around a black circular panel; the printed numbers restart in each of seven sections (Upper Left Diagonal, Upper Right Diagonal, Lower Left, Lower Right, Centre, Left Inside, Right Inside Ornament), so printed pairs repeat across sections; reading 2: grid is seven separate figures (four diagonal arms, centre, left and right inside ornaments) each numbered on its own, so printed numbers repeat; clues printed under section headings (UPPER LEFT DIAGONAL etc.) the form cannot hold; centre black disc written _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:29:33Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 50, loose 26, page only 5; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "4 passed, 3 failed, 3 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: the figure is four diagonal arms plus three small diamond ornaments around a black circular panel; the printed numbers restart in each of seven sections (Upper Left Diagonal, Upper Right Diagonal, Lower Left, Lower Right, Centre, Left Inside, Right Inside Ornament), so printed pairs repeat across sections; reading 2: grid is seven separate figures (four diagonal arms, centre, left and right inside ornaments) each numbered on its own, so printed numbers repeat; clues printed under section headings (UPPER LEFT DIAGONAL etc.) the form cannot hold; centre black disc written _",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -130,7 +187,6 @@
    "clue:D12^Printed: reading 2 guessed “25-21” (second number worn; word runs between squares 25 and 33; misprint?)",
    "check labels-match: 81 clues for 82 slots; no clue for A29",
    "check labels-match^Printed: ^Printed 81 clues for 82 slots; no ^Printed clue for A29",
-   "check no-text-twice: text twice: “A girl's name.”",
    "no box on the page for 10 clue(s): D2, D2^Printed, D3, D3^Printed, D9, D9^Printed, D14, D14^Printed, D31, D31^Printed",
    "clue:A18^Printed: reading 2 proposes '28-30' be corrected to '28-29' (other: '0', other: '2', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:A38: reading 1 proposes 'war.' be corrected to 'law.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
@@ -189,6 +245,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [
    "clue:A18",
@@ -640,87 +697,108 @@
   "waits_on": [
    {
     "value": "clue:A18",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D8",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A18^Printed",
-    "why": "reading 1 guessed “28-30” (blurred label; word runs between squares 28 and 29 of the upper right diagonal)"
+    "why": "reading 1 guessed “28-30” (blurred label; word runs between squares 28 and 29 of the upper right diagonal)",
+    "kind": "guess"
    },
    {
     "value": "clue:D18^Printed",
-    "why": "reading 1 guessed “28-29” (blurred label; word runs between squares 28 and 36 (misprint?))"
+    "why": "reading 1 guessed “28-29” (blurred label; word runs between squares 28 and 36 (misprint?))",
+    "kind": "guess"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "reading 1 guessed “25-33” (blurred label; word runs between 25 and 33)"
+    "why": "reading 1 guessed “25-33” (blurred label; word runs between 25 and 33)",
+    "kind": "guess"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "reading 2 guessed “25-21” (second number worn; word runs between squares 25 and 33; misprint?)"
+    "why": "reading 2 guessed “25-21” (second number worn; word runs between squares 25 and 33; misprint?)",
+    "kind": "guess"
    },
    {
     "value": "clue:D2",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D2^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D3",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D3^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D9",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D9^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D14",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D14^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D31",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D31^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A18^Printed",
-    "why": "reading 2 proposes '28-30' be corrected to '28-29' (other: '0', other: '2', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '28-30' be corrected to '28-29' (other: '0', other: '2', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A38",
-    "why": "reading 1 proposes 'war.' be corrected to 'law.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'war.' be corrected to 'law.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D18^Printed",
-    "why": "reading 1 proposes '28-29' be corrected to '28-20; 28-36' (a hyphen, other: '0', other: '2', other: '3', other: '6', other: '8', other: '9', other: ';'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '28-29' be corrected to '28-20; 28-36' (a hyphen, other: '0', other: '2', other: '3', other: '6', other: '8', other: '9', other: ';'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D55^Printed",
-    "why": "reading 1 proposes '27-24' be corrected to '27-34' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '27-24' be corrected to '27-34' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -805,10 +883,10 @@
    "readings/2.xd": "sha256:a2a630b9b1907031138f114c4fcf26249378f43e4ee8da7851ac22915f398513",
    "readings/2.doubts.tsv": "sha256:f84d3bbdb7fee28269946c2fcd78d5d1655cd2b486e679be3c6c56080193b821",
    "compare.json": "sha256:57274e895860f97e8e97473654d8df29c779d2dc5e5182b98c83229fe74a0326",
-   "trace.json": "sha256:534ef743767c7d490b6ee27cec0a3083da33da02ac6fc89982d2c5a23780cdb3",
-   "checks.json": "sha256:5b9088500103b325195fdf75ea4c2c88edd689c0fdc9c52e2dccf67206223d87",
+   "trace.json": "sha256:6ba52bff24e9a98120ffa3bf9695a02ca540f1329a31a28a6d59a5f5c8b053e4",
+   "checks.json": "sha256:1c65a034ddf3897cd6607d1e341838b5cb2ac8c8991798b68507a63ce9ab4315",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

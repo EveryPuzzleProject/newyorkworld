@@ -189,10 +189,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:01:12Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 53, loose 25, page only 2; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:14:30Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 53, loose 25, page only 2; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:31:14Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 53, loose 25, page only 2; squares grid tight, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -519,27 +576,33 @@
   "waits_on": [
    {
     "value": "clue:D32",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D32^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D34",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D34^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D19^Printed",
-    "why": "reading 4 proposes '13-21' be corrected to '18-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 4 proposes '13-21' be corrected to '18-21' (other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D23",
-    "why": "reading 3 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 3 proposes 'weight.' be corrected to 'pounds.' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -628,10 +691,10 @@
    "readings/4.xd": "sha256:41d5a6efb47fb02ab2df21ce35694c2468ef57908de79271e756556e64d08882",
    "readings/4.doubts.tsv": "sha256:b851e31f56e3966ed1c4365965194f08c5b7605752694f50d60bbfb77f40ab3d",
    "compare.json": "sha256:021c4bab30d6d4038d4fe615bd27f529b8c282f90cd07f73eabfb85ae7dcbdbd",
-   "trace.json": "sha256:e54a76230949bd170d29c15be14414ee65bc49d0c93207cbd949ed21c41eb2fd",
-   "checks.json": "sha256:51e765276816f8767aadb0f3eef80030f09d33f9348867d978baeecc05296dc6",
+   "trace.json": "sha256:cf2973bb4cfc8c623a65974ba162081ed2314b0889d89f01dbc01e9a11a4caba",
+   "checks.json": "sha256:79ea37611d86c81b914119ba3ec68c5762419fc4761cee8a7bd8a153907d7a0e",
    "calls.jsonl": "sha256:58240daa8bab3c5ad648fa2ab468d2ef08c04ec934946cd1b375dc26b698e871",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  },
  "voting": [

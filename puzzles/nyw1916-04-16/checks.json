@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:57:42Z",
+ "made": "2026-12-13T19:44:10Z",
  "inputs": {
   "readings/1.xd": "sha256:5234e2d8eb96a94c975c1a6edac1c926200e106fb231922bd98eabdbeb04b36b",
   "readings/2.xd": "sha256:225cd915d58941ddad16078a1f454c8e1a50b2e6775e66ffb6e58c15e9d64560",
   "compare.json": "sha256:83942e67046e17811e8d9c3ab55a2d7b62e61b31d1e51a7280471f05db3c3912",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:21d8a547180326a538a1dd31198ff2236db2ca08536838da9cba9bd55c5ccabe"
+  "puzzle.json#pages": "sha256:21d8a547180326a538a1dd31198ff2236db2ca08536838da9cba9bd55c5ccabe",
+  "trace.json": "sha256:48382467e28229c7dfdaafb3952b8c8d23182d50e5fa2b33c73b0f59b593b2f6"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “One of the notes in scale of music.” at A38, A82"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “One of the notes in scale of music.” at A38, A82"
   },
   {
    "code": "no-clue-inside-clue",

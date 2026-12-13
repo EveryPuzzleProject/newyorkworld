@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:57:14Z",
+ "made": "2026-12-13T19:44:10Z",
  "inputs": {
   "readings/1.xd": "sha256:2c9d0ef839cfb6c39a0c5e09cfe14bb4424b08b8e59fe1a3e320858aa62ae3a2",
   "readings/2.xd": "sha256:ad0a6585b85e70d6aa94a47763e36585c972c444d65269c6b8aaff1b9aac23a8",
   "compare.json": "sha256:02dd77c605e827e2a763677e04b3ce17ff5b04cecf180f846cd373bc26b95993",
   "calls.jsonl": "sha256:83fee36f5a00f15de8680899145f71a3ec8e45e40324a681c2dbe345364ad32d",
-  "puzzle.json#pages": "sha256:1c16d1820d46be5ae90ca60968fd5c34494a55b640cab20530c90edb369842b3"
+  "puzzle.json#pages": "sha256:1c16d1820d46be5ae90ca60968fd5c34494a55b640cab20530c90edb369842b3",
+  "trace.json": "sha256:fc82b9f34a555c1c2e6cbe26b3093c4aa10ba817d6c53047ad543a6816735ad5"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 9,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “Toward the thing to be accomplished.” at A11, D31; “In or into such a position.” at A27, D2"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Toward the thing to be accomplished.” at A11, D31; “In or into such a position.” at A27, D2"
   },
   {
    "code": "no-clue-inside-clue",

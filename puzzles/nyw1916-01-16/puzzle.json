@@ -101,10 +101,67 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: five separate diagrams (center X, Figures A-D), each with its own printed numbering and clue list; written as one grid with _ between them; reading 2: five separate diagrams (center X plus figures A-D), each numbered from 1 with its own clue list; all put in one grid",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T18:54:51Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 27, page only 18; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:47Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (center X, Figures A-D), each with its own printed numbering and clue list; written as one grid with _ between them; reading 2: five separate diagrams (center X plus figures A-D), each numbered from 1 with its own clue list; all put in one grid",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:11:22Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 27, page only 18; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (center X, Figures A-D), each with its own printed numbering and clue list; written as one grid with _ between them; reading 2: five separate diagrams (center X plus figures A-D), each numbered from 1 with its own clue list; all put in one grid",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:25:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 30, loose 27, page only 18; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:10Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: five separate diagrams (center X, Figures A-D), each with its own printed numbering and clue list; written as one grid with _ between them; reading 2: five separate diagrams (center X plus figures A-D), each numbered from 1 with its own clue list; all put in one grid",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
@@ -121,7 +178,7 @@
    "clue:D4: the readings differ (not adjudicated)",
    "clue:D28: the readings differ (not adjudicated)",
    "clue:A35^Printed: reading 2 guessed “1-5” (first digit worn, looks like 1; word runs 4 to 5 in figure B)",
-   "check no-text-twice: text twice: “A preposition.”",
+   "check no-text-twice: text twice: “A preposition.” (D60 has no box on the page)",
    "no box on the page for 36 clue(s): A23, A23^Printed, A25, A25^Printed, A27, A27^Printed, A33, A33^Printed, A34, A34^Printed, A44, A44^Printed",
    "clue:D1^Printed: reading 1 proposes '1-2' be corrected to '1-3' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
    "header:Title: reading 2 proposes 'FUN'' be corrected to 'FUN'S' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
@@ -251,6 +308,43 @@
     "class": "the printed word is a real spelling",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r11c6",
+    "printed": "C",
+    "meant": "G",
+    "by": "reading 1",
+    "why": "key letter C/G hard to tell in heavy type; AGE (Period of time), BADINAGE"
+   },
+   {
+    "value": "cell:r15c1",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 1",
+    "why": "key T looks like I, top bar merged with cell border; TEAR, TO"
+   },
+   {
+    "value": "cell:r2c15",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 1",
+    "why": "key T looks like I, top bar merged with border; TOOT, STAID"
+   },
+   {
+    "value": "cell:r2c18",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 1",
+    "why": "key T looks like I; TOOT, IT"
+   },
+   {
+    "value": "cell:r5c13",
+    "printed": "G",
+    "meant": "C",
+    "by": "reading 1",
+    "why": "key letter looks like G or C in heavy type; COD (A fish) and CHESTNUT (A nut)"
    }
   ],
   "marked_wrong": [],
@@ -1370,195 +1464,243 @@
   "waits_on": [
    {
     "value": "clue:A11",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A23",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A27",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A31",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A35",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A35^Printed",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A49",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D4",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D28",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A35^Printed",
-    "why": "reading 2 guessed “1-5” (first digit worn, looks like 1; word runs 4 to 5 in figure B)"
+    "why": "reading 2 guessed “1-5” (first digit worn, looks like 1; word runs 4 to 5 in figure B)",
+    "kind": "guess"
    },
    {
     "value": "clue:A23",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A23^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A25",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A25^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A27",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A27^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A34",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A34^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A44",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A44^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A45",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A45^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A47",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A47^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A51",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A51^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A56^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A62",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A62^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D4^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D5",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D5^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D12",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D12^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D13",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D13^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D55",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D55^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D63",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D63^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1^Printed",
-    "why": "reading 1 proposes '1-2' be corrected to '1-3' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '1-2' be corrected to '1-3' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "header:Title",
-    "why": "reading 2 proposes 'FUN'' be corrected to 'FUN'S' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'FUN'' be corrected to 'FUN'S' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -1641,10 +1783,10 @@
    "readings/2.xd": "sha256:984a6b268080f5630634a83d25c8bcda20f22018c1f81b95bb1804a077adadbd",
    "readings/2.doubts.tsv": "sha256:004aa06d57c3f11b8ec9c536b7b648e9890ee6aeeb9f3c45efc9f22aa4cd6ffe",
    "compare.json": "sha256:8da7e70ab219a62ecc93f6856a6977c051be796844e083e4c826fbdd2f45c291",
-   "trace.json": "sha256:1f5ca29101b5f02e5b8683872478f0881de7b8e654cc9ac6dcb600c9328636d6",
-   "checks.json": "sha256:ebf0beeda1c66d98378bd8188e492c007007492c7f65ce04244b693a1601499d",
+   "trace.json": "sha256:5746e4d7ee1f144471bd0aaec957d9fa77fe59dba1b773e01fc8d81c862b20da",
+   "checks.json": "sha256:3939e8f14c33faffce13d40739b8a2ee012405a098fa5c87499007e9d041f459",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

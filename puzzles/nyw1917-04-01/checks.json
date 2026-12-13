@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:58:55Z",
+ "made": "2026-12-13T20:30:44Z",
  "inputs": {
   "readings/1.xd": "sha256:acd21ade965ca1a61ae9ccd725e8c0f5ee55e2e4752576a695d79ebb667646e1",
   "readings/2.xd": "sha256:e6ed633769fc90c8f23cf12226db48a8d9fd6cacf081cb059ba16162d2d2774a",
   "compare.json": "sha256:d51ea58c5f0aa3e763fe118d66824bcc50b8be23572e800da09444e80b164b5f",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:b808b2e6860c7fbc3c622f48dd5d2000b2f5811f03a08d259a2d2e0c3ae088f6"
+  "puzzle.json#pages": "sha256:b808b2e6860c7fbc3c622f48dd5d2000b2f5811f03a08d259a2d2e0c3ae088f6",
+  "trace.json": "sha256:73538c9d652811994abc37ee53154a486ae2e57f3f538984c5acba22a4e3a2dc"
  },
  "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “An interjection.” at A11, A42, D2; “A preposition.” at A15, A64"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “An interjection.” at A11, A42, D2; “A preposition.” at A15, A64"
   },
   {
    "code": "no-clue-inside-clue",

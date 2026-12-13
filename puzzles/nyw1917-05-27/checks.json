@@ -2,13 +2,14 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:59:07Z",
+ "made": "2026-12-13T19:44:12Z",
  "inputs": {
   "readings/1.xd": "sha256:76ffaf780dbb6deb829965d9529a9b4ded25272c2a83f14b8824a6657f4a7b7c",
   "readings/2.xd": "sha256:76ffaf780dbb6deb829965d9529a9b4ded25272c2a83f14b8824a6657f4a7b7c",
   "compare.json": "sha256:2e672a8ab08fe5fa43dee3ed1bf2a333090da066c2559e6be23ec3a468d51dd6",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:4cac135960d485bc554e346f584e01fb22106c23aed821bef36f95539ce4f836"
+  "puzzle.json#pages": "sha256:4cac135960d485bc554e346f584e01fb22106c23aed821bef36f95539ce4f836",
+  "trace.json": "sha256:10f43576f622a6d00655912d20b0929e9d7a5368b724d3292ca22985591e6b0c"
  },
  "of": "the merge of readings 1 and 2 with the calls",
  "passed": 8,
@@ -43,7 +44,7 @@
   {
    "code": "no-text-twice",
    "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “Abbreviation of the name of a State.” at A31, A50"
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Abbreviation of the name of a State.” at A31, A50"
   },
   {
    "code": "no-clue-inside-clue",

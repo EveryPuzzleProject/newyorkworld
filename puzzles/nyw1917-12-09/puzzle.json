@@ -114,10 +114,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 6 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:09:34Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 98, loose 36, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:10:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:43:59Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 98, loose 36, page only 1; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 3 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -198,6 +236,15 @@
     "class": "other: '2', other: '3'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r4c11",
+    "printed": "K",
+    "meant": "H",
+    "by": "reading 2",
+    "why": "key glyph looks K-like; clue NH / HAM"
    }
   ],
   "marked_wrong": [],
@@ -417,23 +464,28 @@
   "waits_on": [
    {
     "value": "clue:A36",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A36^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A70^Printed",
-    "why": "reading 1 proposes '104-106' be corrected to '104-105' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '104-106' be corrected to '104-105' (other: '5', other: '6'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D108",
-    "why": "reading 1 proposes 'proposition.' be corrected to 'preposition.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'proposition.' be corrected to 'preposition.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D8^Printed",
-    "why": "reading 1 proposes '8-34' be corrected to '8-24' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '8-34' be corrected to '8-24' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -565,10 +617,10 @@
    "readings/2.xd": "sha256:b7271898ace43ab02d16ffd0feadbd5bd616d57b3274a60726da54085e5e4a68",
    "readings/2.doubts.tsv": "sha256:69ef7d6930c14f9c0bb6aa640bcc6b65b972997b6f7e115a9bf2348161b46652",
    "compare.json": "sha256:6e8744f41969c9928fbcaa58e7a7189681c6c04e1a0bc6f7c84aa140d71a26d3",
-   "trace.json": "sha256:701291d9981b1523d623b70e21baba82cdd37eaa01e53ac4ccd593713f5f7e09",
-   "checks.json": "sha256:d7a7e49a45a3ddd8b814dd194ba50eed0a9aa8df59c1c87d054cd3b53763d1c9",
+   "trace.json": "sha256:b8c9f26ea38f26a2928d38fadfc5ab2cf35f4dea1b1d01d75a1456179fac6da3",
+   "checks.json": "sha256:a89b2e4a11576269270bb9fb7d8e6dfa15fb6ae3fdc01d7e2afd88c1496b3af5",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

@@ -141,10 +141,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:58:25Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 45, loose 16, page only 1; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:29:07Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 45, loose 16, page only 1; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -182,6 +220,22 @@
     "class": "other: '2', other: '3'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r8c8",
+    "printed": "D",
+    "meant": "P",
+    "by": "reading 1",
+    "why": "key letter drawn like D (full bowl); PREPARE / SHIPPER need P"
+   },
+   {
+    "value": "cell:r9c8",
+    "printed": "D",
+    "meant": "P",
+    "by": "reading 2",
+    "why": "same D-like P glyph in the key; SHIPPER"
    }
   ],
   "marked_wrong": [],
@@ -403,19 +457,23 @@
   "waits_on": [
    {
     "value": "clue:A14^Printed",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A13",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A13^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A9^Printed",
-    "why": "reading 1 proposes '13-14' be corrected to '12-14' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '13-14' be corrected to '12-14' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -492,10 +550,10 @@
    "readings/2.xd": "sha256:c5665a27f7c804fb63a8dd8194edeeb8374d62942e6b1489ba90cbe27e0ba42d",
    "readings/2.doubts.tsv": "sha256:a7cab088b047cc71fbd62d0ef71431811b847610b7aa3b508e2b8dcc483a7008",
    "compare.json": "sha256:a504c88ca43cb29be82b18615dd2e68be8a7ee9243c7fab5c78743d6817711a2",
-   "trace.json": "sha256:0acccf5f8615d9a28bc179d35717076bb4088f30ad49a70616647f2b4d421c1f",
-   "checks.json": "sha256:841029fbc6fbe5d7c2b903686fe8eb00c2b0d2998b4494c9e6c70cfab72e5a2b",
+   "trace.json": "sha256:5f9c91334fd8aa2d7f3aa2c3697a70f2a7adb0b40d8d169e5df1825c110d86cc",
+   "checks.json": "sha256:47ea721ec965ae8cfe266deda368fce08e3aa5746af31f921198c76096052265",
    "calls.jsonl": "sha256:182a564e7018767e137b426d9981b2f129d01406e3c7ad8a70aa31faa9f144ec",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

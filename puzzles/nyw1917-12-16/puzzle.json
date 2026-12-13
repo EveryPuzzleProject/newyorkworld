@@ -139,10 +139,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:09:45Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 46, loose 33, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:10:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:19:41Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 46, loose 33, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:50Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:44:08Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 46, loose 33, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -182,6 +239,15 @@
     "class": "other: '0', other: '3', other: '9'",
     "applies": false,
     "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r3c14",
+    "printed": "O",
+    "meant": "C",
+    "by": "reading 1",
+    "why": "key letter blotted, open side unclear; CONE (D20) decides C"
    }
   ],
   "marked_wrong": [],
@@ -321,19 +387,23 @@
   "waits_on": [
    {
     "value": "clue:A26",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A26^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A61",
-    "why": "reading 1 proposes 'coon.' be corrected to 'coop.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'coon.' be corrected to 'coop.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D38^Printed",
-    "why": "reading 2 proposes '50-53' be corrected to '53-59' (other: '0', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes '50-53' be corrected to '53-59' (other: '0', other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -420,10 +490,10 @@
    "readings/2.xd": "sha256:97920dd27dbfcbaea30f420781b2fcb63a123b009f9d55e04d4a78aeb20b01ae",
    "readings/2.doubts.tsv": "sha256:eac881108ab51c0d8cfa123107f6f14259f07b4856a117c7fc7355e82c07c93b",
    "compare.json": "sha256:7346aede9665459b120c947cbe2ea878457d0d61bae521f300ec584816e25eda",
-   "trace.json": "sha256:72701d92009c3d2ab69c79a15bc813e9b9c92240f18c5ac667fd28b39838bd90",
-   "checks.json": "sha256:2141a239cb92f69a93363d594a0be3de947e85da66e6ecc19db0a50d04bc906f",
+   "trace.json": "sha256:d6b2f4305a72824f311715e439dedce421f2a6bb28da7dca065dd38e092bba6d",
+   "checks.json": "sha256:14fd9399ec462b1360a5e97adbc179d66beded12f16bb3e86f8fba6e6ad42807",
    "calls.jsonl": "sha256:144f53522a64055c69622f22e168b312fb7162831753c74cca832c60c1946459",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

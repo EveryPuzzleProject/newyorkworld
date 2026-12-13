@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T06:57:09Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:26:08Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:e1cfc503ccd919684958b226c516d9cf2bd6919e123b0614efd08e2994ba635d",
   "readings/2.xd": "sha256:e1cfc503ccd919684958b226c516d9cf2bd6919e123b0614efd08e2994ba635d",
-  "puzzle.json#pages": "sha256:46ccc9fa532e160be125eb57ed6e62cbfe3f4547718a246291df7778b1948b15"
+  "puzzle.json#pages": "sha256:46ccc9fa532e160be125eb57ed6e62cbfe3f4547718a246291df7778b1948b15",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "minneapolis-journal-1916-03-12/0": "ocr record ocr/4 47e4d6bf2bf2"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 1.12,
+ "seconds": 1.66,
  "values": {
   "clue:A2": {
    "status": "high",
@@ -1160,7 +1161,12 @@
     "scan": "minneapolis-journal-1916-03-19",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 52c3df3bf67d)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 52c3df3bf67d); the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted",
+   "fit": {
+    "found": false,
+    "squares": 323,
+    "why": "the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted"
+   }
   }
  }
 }

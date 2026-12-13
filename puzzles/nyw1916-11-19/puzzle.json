@@ -208,10 +208,67 @@
    "step": "ship",
    "tool": "blitz 0.1.0",
    "says": "withdrawn: xd/nyw1916-11-19.xd taken out: the key it shipped with was another puzzle's: relinked (blitz world relink) and read again, it now has letters and waits on a person's calls (r9c11, A49); its xd/ file was taken out 2026-12-13 (review of newyorkworld #42), this row recorded after the fact"
+  },
+  {
+   "at": "2026-12-13T19:00:45Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 44, loose 30, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:14:23Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 44, loose 30, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:19:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:19:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:30:47Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 44, loose 30, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:11Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:21Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -485,11 +542,13 @@
   "waits_on": [
    {
     "value": "cell:r9c11",
-    "why": "reading 3 guessed “O” (misprint? key letter looks like a closed O (narrower than the O beside it, could be an ink-filled U); OPOS / ABOSE where OPUS / ABUSE expected)"
+    "why": "reading 3 guessed “O” (misprint? key letter looks like a closed O (narrower than the O beside it, could be an ink-filled U); OPOS / ABOSE where OPUS / ABUSE expected)",
+    "kind": "guess"
    },
    {
     "value": "clue:A49",
-    "why": "reading 3 proposes 'boy.' be corrected to 'bay.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 3 proposes 'boy.' be corrected to 'bay.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -572,10 +631,10 @@
    "readings/4.xd": "sha256:f9bfbeeeb70a7bd047fc8c849f45c67707d77945bbe6e6db5ac07e9e224e599a",
    "readings/4.doubts.tsv": "sha256:056ce55e07ee1eb5fa77ecfaa3367086ae9db33b6d2c3e414292062d31a7b6a4",
    "compare.json": "sha256:f8a68b8d948538536e32bd704cfc2ca63689745b1b373ce16c2d2443fb36e7b3",
-   "trace.json": "sha256:e0cf7a87b29fa71e80a26e399163529e677445bd786a3abea90507a27c59aef9",
-   "checks.json": "sha256:97fe7f27d6df55e0fafc8d15b6334a3aec7f068b9624f5a692140cb22976d553",
+   "trace.json": "sha256:6bb7fb1bef5e60250e49518ce3b1847cc574afe2bdcbb90a155ef3fabf084bd4",
+   "checks.json": "sha256:b2bd0e116d1507f8d90c0be1170808e5425f00d21661575455b8cfbef93faefa",
    "calls.jsonl": "sha256:c6e7eedf4de983320cd9053268a388b4199be6c9f3e88e5b277de0a18b623831",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  },
  "ships": [],

@@ -115,10 +115,67 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 4 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:52:21Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 28, loose 2, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:46Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:52Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:11:03Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 28, loose 2, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:11:40Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:11:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:22:48Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 28, loose 2, page only 2; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:09Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "9 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -166,6 +223,7 @@
     "unconfirmed": false
    }
   ],
+  "key_letters_from_sense": [],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -283,31 +341,38 @@
   "waits_on": [
    {
     "value": "clue:A22",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A22^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D8",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D8^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A16^Printed",
-    "why": "reading 1 proposes '20-22' be corrected to '21-22' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '20-22' be corrected to '21-22' (other: '0', other: '1'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D17^Printed",
-    "why": "reading 1 proposes '23-31' be corrected to '22-31' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '23-31' be corrected to '22-31' (other: '2', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D21^Printed",
-    "why": "reading 1 proposes '27-43' be corrected to '27-34' (other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '27-43' be corrected to '27-34' (other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -344,10 +409,10 @@
    "readings/2.xd": "sha256:b3020e550c0cae49aaa6ce2dc257ee45d9005323be55dc429f125d3b9df2bbf0",
    "readings/2.doubts.tsv": "sha256:6640d799579834ad2deb2ce6fd935b432114614e390adf7b53b90929d072e6ca",
    "compare.json": "sha256:cb137485400f48685b0bad62f0b63741a3576356e1ffc5724816e82012a14871",
-   "trace.json": "sha256:b6f0ad1b21ef9b453832aa3f45f2aa18a7be4e2c38dd72ca6184e8c9bb82a0fc",
-   "checks.json": "sha256:b1fd01624b4e7030b291477e60b2530c3379c91a7e3c97c92d414c7f770b669c",
+   "trace.json": "sha256:654d07e404d5d5e30ab32c315b2bfcc79f5876dd4818f6f9f8b533a25ede3be7",
+   "checks.json": "sha256:17267ef3c28e25fc87786685cb69d6fb205ed715af000c3e4868e722e45dd2d9",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

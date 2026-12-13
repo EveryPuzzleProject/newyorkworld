@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-13T18:00:21Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:31:49Z",
  "readings": [
   3,
   4
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/3.xd": "sha256:0f75d6e574f3255bd929247bacf5fdc741c686d19054bb9ed1eb297b84e3e60b",
   "readings/4.xd": "sha256:dde00720666fcd2d673718b3b80fea7deba126fea6e9805337e0a78e496e154c",
-  "puzzle.json#pages": "sha256:c655578e765d42934780c3f28a4852e4b8307731a05e5ffb09dc511bc6c6c2c5"
+  "puzzle.json#pages": "sha256:c655578e765d42934780c3f28a4852e4b8307731a05e5ffb09dc511bc6c6c2c5",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "minneapolis-journal-1917-01-07/0": "ocr record ocr/4 14b2b3de0cc3"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 3.85,
+ "seconds": 9.8,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -4658,7 +4659,28 @@
     "scan": "los-angeles-tribune-1917-03-11",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (answer-layout stage layout/10 0d014daa6130)"
+   "why": "no grid recorded on the page (answer-layout stage layout/10 0d014daa6130); the best place the fit found gets 88 of 361 squares wrong, more than the finder's limit of 45: not the key",
+   "fit": {
+    "found": true,
+    "mismatches": 88,
+    "near_limit": 45,
+    "box": [
+     1746,
+     1143,
+     2093,
+     1490
+    ],
+    "pitch": 18.3,
+    "lettered": 0.524,
+    "record": "sha256:13a11f345620280b7283bcb4cf7081998ccdcd689223139bed68e84da25b8466",
+    "version": "keyfit/2",
+    "squares": 361,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "why": "the best place the fit found gets 88 of 361 squares wrong, more than the finder's limit of 45: not the key"
+   }
   }
  }
 }

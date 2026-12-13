@@ -139,10 +139,48 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 3 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:02:42Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 58, loose 24, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:32:45Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 58, loose 24, page only 0; squares grid page, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -175,6 +213,15 @@
    }
   ],
   "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r7c14",
+    "printed": "D",
+    "meant": "P",
+    "by": "reading 1",
+    "why": "key letter's bowl is large, reads close to D; TYPE (32-45) needs P"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [
    "cell:r7c17",
@@ -366,15 +413,18 @@
   "waits_on": [
    {
     "value": "cell:r7c17",
-    "why": "the readings differ (the solution square's box is page)"
+    "why": "the readings differ (the solution square's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A28",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D29",
-    "why": "the readings differ (the adjudicator could not tell)"
+    "why": "the readings differ (the adjudicator could not tell)",
+    "kind": "differ"
    }
   ],
   "numbers": {
@@ -461,10 +511,10 @@
    "readings/2.xd": "sha256:688dc222ce247a0726edaf4ceb3ac3bda2897974164dc3d5fca3e77def581c90",
    "readings/2.doubts.tsv": "sha256:f524ef646abeb6008eefcd1686b3af74dea67344f966e6c1ff0d0ac2326012b7",
    "compare.json": "sha256:3bfc102ddd036b43423f5da3ad4f141034e067c7cd4662b076044818fadcd951",
-   "trace.json": "sha256:941a7108696e09e0c49b1159162b0bc20592837851bb8ee075f9df7ab4f63381",
-   "checks.json": "sha256:69db12c922fbad52dc41eb4141c545012f8b360941163d322a8a9712dccd7842",
+   "trace.json": "sha256:3ee830c98a235b1a1896a475d183c541de166f6ced812f2b3433771345ca824a",
+   "checks.json": "sha256:20717eb2c8965d18121bd8e3a53e022433e577e59f006d7b1909a2bf5128f802",
    "calls.jsonl": "sha256:1446bed8678b0f37bf40e24a1a47452fbf5bf477b17a13cf59eeee5048054dce",
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

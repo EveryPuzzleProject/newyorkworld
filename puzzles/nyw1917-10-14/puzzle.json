@@ -101,17 +101,54 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: a separate small square (Nos. 149-160) set inside the grid with its own INNER SQUARE clue list; disconnected from the outer figure; reading 2: a separate 4x4 INNER SQUARE puzzle sits inside the central panel of the main figure; written in the same grid with the panel and white frame as _",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:08:24Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 71, loose 45, page only 4; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:09:49Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:59Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: a separate small square (Nos. 149-160) set inside the grid with its own INNER SQUARE clue list; disconnected from the outer figure; reading 2: a separate 4x4 INNER SQUARE puzzle sits inside the central panel of the main figure; written in the same grid with the panel and white frame as _",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T19:42:56Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 71, loose 45, page only 4; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:25Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: a separate small square (Nos. 149-160) set inside the grid with its own INNER SQUARE clue list; disconnected from the outer figure; reading 2: a separate 4x4 INNER SQUARE puzzle sits inside the central panel of the main figure; written in the same grid with the panel and white frame as _",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
    "shape: reading 1: a separate small square (Nos. 149-160) set inside the grid with its own INNER SQUARE clue list; disconnected from the outer figure; reading 2: a separate 4x4 INNER SQUARE puzzle sits inside the central panel of the main figure; written in the same grid with the panel and white frame as _"
   ],
   "waits": [
-   "check no-text-twice: text twice: “Abbreviation of a State.”",
    "no box on the page for 8 clue(s): D20, D20^Printed, D63, D63^Printed, D68, D68^Printed, D91, D91^Printed"
   ],
   "solved_not_read": [
@@ -126,6 +163,15 @@
   "misprints": [],
   "misprints_proposed": [],
   "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r3c10",
+    "printed": "I",
+    "meant": "T",
+    "by": "reading 1",
+    "why": "key letter worn, shows only a vertical stroke (I-like); T from STIR / WATT"
+   }
+  ],
   "marked_wrong": [],
   "unsettled": [],
   "doubts": [
@@ -283,35 +329,43 @@
   "waits_on": [
    {
     "value": "clue:D20",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D20^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D63",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D63^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D68",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D68^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D91",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D91^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    }
   ],
   "numbers": {
@@ -431,10 +485,10 @@
    "readings/2.xd": "sha256:395376db8a4868426c0356ba2223f0903225fae0083acd2c15469352bfad18c7",
    "readings/2.doubts.tsv": "sha256:9900093da11fc6deaa50057c90e4e3635cc025974d07d028029c062e55a2a843",
    "compare.json": "sha256:b9c657ed8912d0712e51ca7e6ae620c60445ad4edb964ae7c71db196154cb464",
-   "trace.json": "sha256:f7aa476b4399fbc99f59e010a7891f44734009e8535108709b0a166489807a9c",
-   "checks.json": "sha256:2ba286b11d5bce6f94e28625c0f4fd5eb72a64a9843c45f70f56b2be1760f63b",
+   "trace.json": "sha256:75ed48ed76bfb6fe3834511f4a53690d4f48b0f7e451b95bddf74c543dd120bc",
+   "checks.json": "sha256:229f7012e14d0aab36674fc16bf24b191ae2e7e1e32268ad7b7e3c6af196383e",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  }
 }

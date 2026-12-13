@@ -2,17 +2,18 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-12T08:57:34Z",
+ "made": "2026-12-13T19:44:10Z",
  "inputs": {
   "readings/1.xd": "sha256:af56550c8516794bc0656f9e15ecf7d0056f0e903c1232716f27a5ab190ae654",
   "readings/2.xd": "sha256:af56550c8516794bc0656f9e15ecf7d0056f0e903c1232716f27a5ab190ae654",
   "compare.json": "sha256:54ec207db6b4a880c67b2c0e3b42c61ea0d4d55445c1492141b03704fb315331",
   "calls.jsonl": null,
-  "puzzle.json#pages": "sha256:0184dd3bfa5c6bbd3578a41c264835e40794cd75eab015f6abf88df5a070bbff"
+  "puzzle.json#pages": "sha256:0184dd3bfa5c6bbd3578a41c264835e40794cd75eab015f6abf88df5a070bbff",
+  "trace.json": "sha256:13c47c476e4cebb41412c1db3df563bbdd66d2beb6af6059aab4e1a2d47be4f9"
  },
  "of": "the merge of readings 1 and 2 with the calls",
- "passed": 8,
- "failed": 1,
+ "passed": 7,
+ "failed": 2,
  "skipped": 1,
  "checks": [
   {
@@ -42,8 +43,8 @@
   },
   {
    "code": "no-text-twice",
-   "ok": true,
-   "says": "text twice in every reading, in the same slots (printed so): “A preposition.” at A38, D5; “A boy's name.” at A48, A49, D25, D26"
+   "ok": false,
+   "says": "text twice: “A boy's name.” (A48 has no box on the page)"
   },
   {
    "code": "no-clue-inside-clue",

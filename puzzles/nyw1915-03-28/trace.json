@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T04:39:23Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:22:48Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:b3020e550c0cae49aaa6ce2dc257ee45d9005323be55dc429f125d3b9df2bbf0",
   "readings/2.xd": "sha256:b3020e550c0cae49aaa6ce2dc257ee45d9005323be55dc429f125d3b9df2bbf0",
-  "puzzle.json#pages": "sha256:c57655e467cd85703d70406afd4053be941b11e5260fed2b2c47e5b153150d48"
+  "puzzle.json#pages": "sha256:c57655e467cd85703d70406afd4053be941b11e5260fed2b2c47e5b153150d48",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "milwaukee-sentinel-1915-03-28/1": "ocr record ocr/4 58c62af107a5"
@@ -33,7 +34,7 @@
    "solution": "page"
   }
  },
- "seconds": 0.76,
+ "seconds": 1.16,
  "values": {
   "clue:A2": {
    "status": "high",
@@ -1536,7 +1537,12 @@
     "scan": "minneapolis-journal-1915-04-04",
     "leaf": 0
    },
-   "why": "no grid recorded on the page (no extract record for the page)"
+   "why": "no grid recorded on the page (no extract record for the page); the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted",
+   "fit": {
+    "found": false,
+    "squares": 169,
+    "why": "the readings' grid has no black squares (its shape is made by squares left out, '_'), and the key finder's pattern fit places black squares: not fitted"
+   }
   }
  }
 }

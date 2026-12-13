@@ -168,10 +168,61 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 33 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T18:51:22Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 34, loose 48, page only 14; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T18:51:45Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T18:51:45Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 33 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:09:48Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:09:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 33 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T19:31:49Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 34, loose 48, page only 14; squares grid page, solution page (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T19:44:12Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T19:44:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 33 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -1082,239 +1133,298 @@
   "waits_on": [
    {
     "value": "cell:r1c19",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r3c12",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r3c14",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r4c19",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r6c6",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r8c3",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A50",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:A80",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D8",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "clue:D39",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "grid",
-    "why": "reading 3 guessed “most squares ?” (answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?)"
+    "why": "reading 3 guessed “most squares ?” (answer key on s2-leaf0000 is printed in a band that scanned almost solid black; only the top rows and left edge show letters, every other letter square is ?)",
+    "kind": "guess"
    },
    {
     "value": "clue:A38^Printed",
-    "why": "reading 3 guessed “53-55” (digits blurred; Abroad placed at the only free 53-55 slot)"
+    "why": "reading 3 guessed “53-55” (digits blurred; Abroad placed at the only free 53-55 slot)",
+    "kind": "guess"
    },
    {
     "value": "clue:D38^Printed",
-    "why": "reading 3 guessed “53-74” (first number blurred, looks like 52 or 53; 52 does not start a word ending at 74)"
+    "why": "reading 3 guessed “53-74” (first number blurred, looks like 52 or 53; 52 does not start a word ending at 74)",
+    "kind": "guess"
    },
    {
     "value": "clue:D39^Printed",
-    "why": "reading 3 guessed “55-76” (first number unreadable, scratched area; 76 legible)"
+    "why": "reading 3 guessed “55-76” (first number unreadable, scratched area; 76 legible)",
+    "kind": "guess"
    },
    {
     "value": "clue:A50^Printed",
-    "why": "reading 3 guessed “74-76” (first number unreadable, scratched area)"
+    "why": "reading 3 guessed “74-76” (first number unreadable, scratched area)",
+    "kind": "guess"
    },
    {
     "value": "clue:D60^Printed",
-    "why": "reading 3 guessed “89-99” (digits blurred; placed at the only unclued slot 89-99)"
+    "why": "reading 3 guessed “89-99” (digits blurred; placed at the only unclued slot 89-99)",
+    "kind": "guess"
    },
    {
     "value": "clue:D23^Printed",
-    "why": "reading 4 guessed “29-39” (label smudged)"
+    "why": "reading 4 guessed “29-39” (label smudged)",
+    "kind": "guess"
    },
    {
     "value": "clue:D24^Printed",
-    "why": "reading 4 guessed “30-40” (label smudged)"
+    "why": "reading 4 guessed “30-40” (label smudged)",
+    "kind": "guess"
    },
    {
     "value": "clue:A43^Printed",
-    "why": "reading 4 guessed “61-62” (label blotted by ink)"
+    "why": "reading 4 guessed “61-62” (label blotted by ink)",
+    "kind": "guess"
    },
    {
     "value": "clue:A45^Printed",
-    "why": "reading 4 guessed “65-66” (label blotted by ink)"
+    "why": "reading 4 guessed “65-66” (label blotted by ink)",
+    "kind": "guess"
    },
    {
     "value": "clue:A47^Printed",
-    "why": "reading 4 guessed “69-70” (label blotted by ink)"
+    "why": "reading 4 guessed “69-70” (label blotted by ink)",
+    "kind": "guess"
    },
    {
     "value": "clue:A60^Printed",
-    "why": "reading 4 guessed “89-90” (label blotted)"
+    "why": "reading 4 guessed “89-90” (label blotted)",
+    "kind": "guess"
    },
    {
     "value": "clue:D60^Printed",
-    "why": "reading 4 guessed “89-99” (label blotted)"
+    "why": "reading 4 guessed “89-99” (label blotted)",
+    "kind": "guess"
    },
    {
     "value": "clue:A64^Printed",
-    "why": "reading 4 guessed “94-95” (label blotted)"
+    "why": "reading 4 guessed “94-95” (label blotted)",
+    "kind": "guess"
    },
    {
     "value": "clue:A64",
-    "why": "reading 4 guessed “Worn on arms and ankles.” (heavy ink blur; last word barely legible)"
+    "why": "reading 4 guessed “Worn on arms and ankles.” (heavy ink blur; last word barely legible)",
+    "kind": "guess"
    },
    {
     "value": "clue:A57^Printed",
-    "why": "reading 4 guessed “84-85” (label blotted)"
+    "why": "reading 4 guessed “84-85” (label blotted)",
+    "kind": "guess"
    },
    {
     "value": "clue:A38^Printed",
-    "why": "reading 4 guessed “53-55” (label worn)"
+    "why": "reading 4 guessed “53-55” (label worn)",
+    "kind": "guess"
    },
    {
     "value": "clue:D38^Printed",
-    "why": "reading 4 guessed “53-74” (first number illegible)"
+    "why": "reading 4 guessed “53-74” (first number illegible)",
+    "kind": "guess"
    },
    {
     "value": "clue:A50^Printed",
-    "why": "reading 4 guessed “74-76” (label illegible; scratched paper)"
+    "why": "reading 4 guessed “74-76” (label illegible; scratched paper)",
+    "kind": "guess"
    },
    {
     "value": "clue:D39^Printed",
-    "why": "reading 4 guessed “55-76” (label illegible; scratched paper)"
+    "why": "reading 4 guessed “55-76” (label illegible; scratched paper)",
+    "kind": "guess"
    },
    {
     "value": "clue:A18",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A18^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A20",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A20^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A25",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A25^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A33^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A35",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A35^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A38",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A38^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A43",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A43^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A64",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A64^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D1^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D6",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D6^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D58",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D58^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D60^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D63",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D63^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D66",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D66^Printed",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:D51^Printed",
-    "why": "reading 3 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 3 proposes '95-122' be corrected to '75-122' (other: '7', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -1414,10 +1524,10 @@
    "readings/4.xd": "sha256:dde00720666fcd2d673718b3b80fea7deba126fea6e9805337e0a78e496e154c",
    "readings/4.doubts.tsv": "sha256:ad0a6ca1eef7d7d54e4ff7a4ca4de29851acb96b0530797900808380605c8fde",
    "compare.json": "sha256:7c38c066e1e59f39dc73e6b3700cb2d8e712e2abe5d3efdcee23ba34cc098f85",
-   "trace.json": "sha256:86392afa69749e1128effb842e722a92fb6885708677e419363b4a1dd3be196c",
-   "checks.json": "sha256:4b90e0917b6d277e342e4002033b97c9a508b7126d66218ab14a7fb076ee2b0a",
+   "trace.json": "sha256:8403345928117e675c4c8628d47d64105383f16c34493a5073302603a1402458",
+   "checks.json": "sha256:0100abf9f59e1f576e2c9bfb649166c95a33d0342e3eac4ed299a390e3200227",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:5587aa42dbf9b11dbe8276120a24d2958ad8a3af5c3147f53038e9e870748635"
+   "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
   }
  },
  "voting": [

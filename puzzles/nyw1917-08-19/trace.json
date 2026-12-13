@@ -3,8 +3,8 @@
  "tool": "blitz 0.1.0",
  "toolset": "xword-ocr==1.0.1",
  "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
- "request": "trace/3",
- "made": "2026-12-12T08:45:10Z",
+ "request": "trace/4",
+ "made": "2026-12-13T19:38:56Z",
  "readings": [
   1,
   2
@@ -12,7 +12,8 @@
  "inputs": {
   "readings/1.xd": "sha256:5623db7a0058cce0dc768fae7f7cc68dbfe306d0526ace7025d6de1c5b658b14",
   "readings/2.xd": "sha256:e08f4ce436f81e8b6523c7ee52747cdedaf29d47c78cd12dd440df5257a8d7f8",
-  "puzzle.json#pages": "sha256:ebac83073b14914dda3a62cfdca3e1b04cc19e76b2db4e7ab116e479c89422c3"
+  "puzzle.json#pages": "sha256:ebac83073b14914dda3a62cfdca3e1b04cc19e76b2db4e7ab116e479c89422c3",
+  "../../rules/run.json": "sha256:d80406987a1b078053667d1219e19bfd2209f07589e1032915ddddcc5981103f"
  },
  "pages": {
   "boston-globe-1917-08-19/0": "ocr record ocr/4 ec512ce6320f"
@@ -33,7 +34,7 @@
    "solution": "tight"
   }
  },
- "seconds": 4.15,
+ "seconds": 53.66,
  "values": {
   "clue:A1": {
    "status": "high",
@@ -5179,7 +5180,14 @@
      2027,
      917
     ]
-   }
+   },
+   "area": [
+    1289,
+    241,
+    2027,
+    919
+   ],
+   "area_from": "the bounds of its squares' boxes"
   },
   "solution": {
    "tightness": "tight",
@@ -6540,7 +6548,36 @@
      2075,
      2045
     ]
-   }
+   },
+   "fit": {
+    "found": true,
+    "mismatches": 32,
+    "near_limit": 28,
+    "box": [
+     1911,
+     1699,
+     2267,
+     2055
+    ],
+    "pitch": 23.7,
+    "lettered": 0.956,
+    "record": "sha256:c90aaec64b7d25161c8822060a3d25df68e93f2c3775750ef0ecb8c4a59631be",
+    "version": "keyfit/2",
+    "squares": 225,
+    "pitch_tried": [
+     13,
+     42
+    ],
+    "why": "the best place the fit found gets 32 of 225 squares wrong, more than the finder's limit of 28: not the key"
+   },
+   "why": "the best place the fit found gets 32 of 225 squares wrong, more than the finder's limit of 28: not the key",
+   "area": [
+    1709,
+    1711,
+    2075,
+    2047
+   ],
+   "area_from": "the bounds of its squares' boxes"
   }
  }
 }
